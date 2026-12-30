@@ -55,6 +55,7 @@ class Validator:
         profiles_doc = self.load_json("object_generation_profiles.json")
         manifest_doc = self.load_json("room_furnishing_manifest.json")
         floor_templates_doc = self.load_json("floor_templates.json")
+        template_index_doc = self.load_json("template_index.json")
 
         objects = objects_doc.get("objects", [])
         components = components_doc.get("components", [])
@@ -103,6 +104,14 @@ class Validator:
         }
         if set(floor_template_map) != set(TEMPLATES):
             self.fail("floor_templates.json IDs do not match the three prototype templates")
+        template_index_rows = template_index_doc.get("templates", [])
+        template_index_map = {
+            str(row.get("id", "")): row
+            for row in template_index_rows
+            if isinstance(row, dict)
+        }
+        if set(template_index_map) != set(TEMPLATES):
+            self.fail("template_index.json IDs do not match the three prototype templates")
 
         global_room_ids: set[str] = set()
         global_instance_ids: set[str] = set()
@@ -254,11 +263,17 @@ class Validator:
             tmj = self.load_json(tmj_name)
             width, height = tmj.get("width"), tmj.get("height")
             floor_row = floor_template_map.get(template_id, {})
+            index_row = template_index_map.get(template_id, {})
             if floor_row:
                 if floor_row.get("width_tiles") != width or floor_row.get("height_tiles") != height:
                     self.fail(f"{template_id}: floor_templates dimensions disagree with {tmj_name}")
                 if floor_row.get("tile_pixels") != tmj.get("tilewidth") or tmj.get("tilewidth") != tmj.get("tileheight"):
                     self.fail(f"{template_id}: floor_templates tile pixel size disagrees with {tmj_name}")
+            if index_row:
+                if Path(str(index_row.get("file", ""))).name != tmj_name:
+                    self.fail(f"{template_id}: template_index TMJ path disagrees with expected file")
+                if floor_row and Path(str(index_row.get("source_file", ""))).name != Path(str(floor_row.get("source_image", ""))).name:
+                    self.fail(f"{template_id}: template_index source image disagrees with floor_templates")
             if not isinstance(width, int) or not isinstance(height, int):
                 self.fail(f"{tmj_name}: map width/height must be integers")
             else:
