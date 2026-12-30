@@ -34,12 +34,15 @@ func _run() -> void:
 
 	var expected_rooms: Array[int] = [30, 36, 29]
 	var expected_items: Array[int] = [221, 222, 314]
+	var expected_image_sizes: Array[Vector2] = [Vector2(1536.0, 1256.0), Vector2(1536.0, 1006.0), Vector2(1536.0, 895.0)]
 	for index: int in range(3):
 		app._load_template(index)
 		await process_frame
 		_check(app.map_view.rooms.size() == expected_rooms[index], "Template %d room count mismatch." % index)
 		_check(app.map_view.furnishings.size() == expected_items[index], "Template %d baseline instance count mismatch." % index)
 		_check(app.map_view.source_texture != null, "Template %d source plan did not load." % index)
+		if app.map_view.source_texture != null:
+			_check(app.map_view.source_texture.get_size() == expected_image_sizes[index], "Template %d source plan dimensions mismatch." % index)
 		if not app.map_view.rooms.is_empty():
 			var first_room: Dictionary = app.map_view.rooms[0]
 			var room_center := Vector2(float(first_room.get("x", 0.0)) + float(first_room.get("width", 0.0)) * 0.5, float(first_room.get("y", 0.0)) + float(first_room.get("height", 0.0)) * 0.5)
