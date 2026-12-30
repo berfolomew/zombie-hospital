@@ -161,21 +161,21 @@ func _draw() -> void:
 		if openings.is_empty():
 			draw_line(_world_point(x1, y1), _world_point(x2, y2), wall_color, thickness, true)
 		elif is_equal_approx(y1, y2):
-			var opening: Dictionary = openings[0] if openings[0] is Dictionary else {}
-			var center_x: float = float(opening.get("center", (x1 + x2) * 0.5))
-			var half_width: float = float(opening.get("width", 0.0)) * 0.5
-			var left_edge: float = clampf(center_x - half_width, minf(x1, x2), maxf(x1, x2))
-			var right_edge: float = clampf(center_x + half_width, minf(x1, x2), maxf(x1, x2))
+			var horizontal_opening: Dictionary = openings[0] if openings[0] is Dictionary else {}
+			var center_x: float = float(horizontal_opening.get("center", (x1 + x2) * 0.5))
+			var horizontal_half_width: float = float(horizontal_opening.get("width", 0.0)) * 0.5
+			var left_edge: float = clampf(center_x - horizontal_half_width, minf(x1, x2), maxf(x1, x2))
+			var right_edge: float = clampf(center_x + horizontal_half_width, minf(x1, x2), maxf(x1, x2))
 			if left_edge > minf(x1, x2):
 				draw_line(_world_point(x1, y1), _world_point(left_edge, y1), wall_color, thickness, true)
 			if right_edge < maxf(x1, x2):
 				draw_line(_world_point(right_edge, y1), _world_point(x2, y2), wall_color, thickness, true)
 		else:
-			var opening: Dictionary = openings[0] if openings[0] is Dictionary else {}
-			var center_y: float = float(opening.get("center", (y1 + y2) * 0.5))
-			var half_width: float = float(opening.get("width", 0.0)) * 0.5
-			var top_edge: float = clampf(center_y - half_width, minf(y1, y2), maxf(y1, y2))
-			var bottom_edge: float = clampf(center_y + half_width, minf(y1, y2), maxf(y1, y2))
+			var vertical_opening: Dictionary = openings[0] if openings[0] is Dictionary else {}
+			var center_y: float = float(vertical_opening.get("center", (y1 + y2) * 0.5))
+			var vertical_half_width: float = float(vertical_opening.get("width", 0.0)) * 0.5
+			var top_edge: float = clampf(center_y - vertical_half_width, minf(y1, y2), maxf(y1, y2))
+			var bottom_edge: float = clampf(center_y + vertical_half_width, minf(y1, y2), maxf(y1, y2))
 			if top_edge > minf(y1, y2):
 				draw_line(_world_point(x1, y1), _world_point(x1, top_edge), wall_color, thickness, true)
 			if bottom_edge < maxf(y1, y2):
