@@ -10,6 +10,7 @@ on:
       - "completed_v0_7/*.jpg"
       - "completed_v0_7/*.webp"
       - "completed_v0_7/*.tmj"
+      - "completed_v0_7/*.json"
       - "completed_v0_7/*.import"
       - "project.godot"
       - ".github/workflows/prototype-godot-smoke.yml"
