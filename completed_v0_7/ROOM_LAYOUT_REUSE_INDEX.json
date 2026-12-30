@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Record exact reusable authored room-layout matches already present in the fixed-map baseline. This is a manual design reference, not a room generator or room-population system.",
+  "governing_rule": "Rooms may share an exact copied design only when they are the same intended room type/function. The baseline remains fully authored per room; this index does not create rooms or object instances.",
+  "matching_basis": [
+    "same furnishing profile",
+    "same intended room-type group",
+    "same ordered object IDs",
+    "same normalized anchors",
+    "same rotations",
+    "same normalized footprints",
+    "same placement classes"
+  ],
+  "groups": [
+    {
+      "map_id": "map_001_clinical_diagnostic_floor",
+      "layout_group_id": "patient_room_ward",
+      "furnishing_profile_id": "patient_room",
+      "source_room_id": "ward_801_5",
+      "source_room_name": "Ward 801",
+      "copied_room_ids": [
+        "ward_800_6"
+      ],
+      "copied_room_names": [
+        "Ward 800"
+      ],
+      "room_count": 2,
+      "baseline_object_count": 15,
+      "copy_status": "exact_layout_match",
+      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
+    },
+    {
+      "map_id": "map_001_clinical_diagnostic_floor",
+      "layout_group_id": "delivery_labor_room_delivery_labor",
+      "furnishing_profile_id": "delivery_labor_room",
+      "source_room_id": "delivery_labor_310_9",
+      "source_room_name": "Delivery Labor 310",
+      "copied_room_ids": [
+        "delivery_labor_309_10",
+        "delivery_labor_308_11"
+      ],
+      "copied_room_names": [
+        "Delivery Labor 309",
+        "Delivery Labor 308"
+      ],
+      "room_count": 3,
+      "baseline_object_count": 3,
+      "copy_status": "exact_layout_match",
+      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
+    },
+    {
+      "map_id": "map_001_clinical_diagnostic_floor",
+      "layout_group_id": "office_exam_office",
+      "furnishing_profile_id": "office",
+      "source_room_id": "exam_office_109_26",
+      "source_room_name": "Exam Office 109",
+      "copied_room_ids": [
+        "exam_office_108_27",
+        "exam_office_107_28",
+        "exam_office_106_29",
+        "exam_office_105_30"
+      ],
+      "copied_room_names": [
+        "Exam Office 108",
+        "Exam Office 107",
+        "Exam Office 106",
+        "Exam Office 105"
+      ],
+      "room_count": 5,
+      "baseline_object_count": 4,
+      "copy_status": "exact_layout_match",
+      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
+    },
+    {
+      "map_id": "map_001_clinical_diagnostic_floor",
+      "layout_group_id": "exam_room_exam",
+      "furnishing_profile_id": "exam_room",
+      "source_room_id": "exam_304",
+      "source_room_name": "Exam 304",
+      "copied_room_ids": [
+        "exam_302"
+      ],
+      "copied_room_names": [
+        "Exam 302"
+      ],
+      "room_count": 2,
+      "baseline_object_count": 8,
+      "copy_status": "exact_layout_match",
+      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
+    },
+    {
+      "map_id": "map_002_outpatient_clinic_floor",
+      "layout_group_id": "exam_room_exam_nw",
+      "furnishing_profile_id": "exam_room",
+      "source_room_id": "exam_nw_1_2",
+      "source_room_name": "Exam NW 1",
+      "copied_room_ids": [
+        "exam_nw_2_3"
+      ],
+      "copied_room_names": [
+        "Exam NW 2"
+      ],
+      "room_count": 2,
+      "baseline_object_count": 8,
+      "copy_status": "exact_layout_match",
+      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
+    },
+    {
+      "map_id": "map_002_outpatient_clinic_floor",
+      "layout_group_id": "exam_room_exam_west_lower",
+      "furnishing_profile_id": "exam_room",
+      "source_room_id": "exam_west_lower_1_9",
+      "source_room_name": "Exam West Lower 1",
+      "copied_room_ids": [
+        "exam_west_lower_2_10"
+      ],
+      "copied_room_names": [
+        "Exam West Lower 2"
+      ],
+      "room_count": 2,
+      "baseline_object_count": 8,
+      "copy_status": "exact_layout_match",
+      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
+    },
+    {
+      "map_id": "map_002_outpatient_clinic_floor",
+      "layout_group_id": "treatment_room_treatment_west",
+      "furnishing_profile_id": "treatment_room",
+      "source_room_id": "treatment_west_1_12",
+      "source_room_name": "Treatment West 1",
+      "copied_room_ids": [
+        "treatment_west_2_13"
+      ],
+      "copied_room_names": [
+        "Treatment West 2"
+      ],
+      "room_count": 2,
+      "baseline_object_count": 6,
+      "copy_status": "exact_layout_match",
+      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
+    },
+    {
+      "map_id": "map_002_outpatient_clinic_floor",
+      "layout_group_id": "exam_room_exam_west_inner",
+      "furnishing_profile_id": "exam_room",
+      "source_room_id": "exam_west_inner_1_14",
+      "source_room_name": "Exam West Inner 1",
+      "copied_room_ids": [
+        "exam_west_inner_2_15",
+        "exam_west_inner_3_16"
+      ],
+      "copied_room_names": [
+        "Exam West Inner 2",
+        "Exam West Inner 3"
+      ],
+      "room_count": 3,
+      "baseline_object_count": 8,
+      "copy_status": "exact_layout_match",
+      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
+    },
+    {
+      "map_id": "map_002_outpatient_clinic_floor",
+      "layout_group_id": "ultrasound_room_ultrasound_west",
+      "furnishing_profile_id": "ultrasound_room",
+      "source_room_id": "ultrasound_west_1_19",
+      "source_room_name": "Ultrasound West 1",
+      "copied_room_ids": [
+        "ultrasound_west_2_20"
+      ],
+      "copied_room_names": [
+        "Ultrasound West 2"
+      ],
+      "room_count": 2,
+      "baseline_object_count": 5,
+      "copy_status": "exact_layout_match",
+      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
+    },
+    {
+      "map_id": "map_002_outpatient_clinic_floor",
+      "layout_group_id": "office_office_east",
+      "furnishing_profile_id": "office",
+      "source_room_id": "office_east_1_25",
+      "source_room_name": "Office East 1",
+      "copied_room_ids": [
+        "office_east_2_26"
+      ],
+      "copied_room_names": [
+        "Office East 2"
+      ],
+      "room_count": 2,
+      "baseline_object_count": 4,
+      "copy_status": "exact_layout_match",
+      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
+    },
+    {
+      "map_id": "map_002_outpatient_clinic_floor",
+      "layout_group_id": "exam_room_exam_east_lower",
+      "furnishing_profile_id": "exam_room",
+      "source_room_id": "exam_east_lower_1_34",
+      "source_room_name": "Exam East Lower 1",
+      "copied_room_ids": [
+        "exam_east_lower_2_35"
+      ],
+      "copied_room_names": [
+        "Exam East Lower 2"
+      ],
+      "room_count": 2,
+      "baseline_object_count": 8,
+      "copy_status": "exact_layout_match",
+      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
+    },
+    {
+      "map_id": "map_002_outpatient_clinic_floor",
+      "layout_group_id": "exam_room_exam_south",
+      "furnishing_profile_id": "exam_room",
+      "source_room_id": "exam_south_37",
+      "source_room_name": "Exam South 1",
+      "copied_room_ids": [
+        "exam_south_38",
+        "exam_south_39",
+        "exam_south_42",
+        "exam_south_43",
+        "exam_south_44"
+      ],
+      "copied_room_names": [
+        "Exam South 2",
+        "Exam South 3",
+        "Exam South 4",
+        "Exam South 5",
+        "Exam South 6"
+      ],
+      "room_count": 6,
+      "baseline_object_count": 8,
+      "copy_status": "exact_layout_match",
+      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
+    },
+    {
+      "map_id": "map_002_outpatient_clinic_floor",
+      "layout_group_id": "office_doctor_s_office_south",
+      "furnishing_profile_id": "office",
+      "source_room_id": "doctor_s_office_south_40",
+      "source_room_name": "Doctor's Office South 2",
+      "copied_room_ids": [
+        "doctor_s_office_south_41"
+      ],
+      "copied_room_names": [
+        "Doctor's Office South 3"
+      ],
+      "room_count": 2,
+      "baseline_object_count": 4,
+      "copy_status": "exact_layout_match",
+      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
+    },
+    {
+      "map_id": "map_003_inpatient_rehabilitation_floor",
+      "layout_group_id": "four_patient_room",
+      "furnishing_profile_id": "patient_room",
+      "source_room_id": "four_patient_room_nw_1",
+      "source_room_name": "Four-Patient Room NW",
+      "copied_room_ids": [
+        "four_patient_room_n2_5",
+        "four_patient_room_n3_6",
+        "four_patient_room_n4_7",
+        "four_patient_room_west_2_10",
+        "four_patient_room_west_3_11",
+        "four_patient_room_west_4_12"
+      ],
+      "copied_room_names": [
+        "Four-Patient Room N2",
+        "Four-Patient Room N3",
+        "Four-Patient Room N4",
+        "Four-Patient Room West 2",
+        "Four-Patient Room West 3",
+        "Four-Patient Room West 4"
+      ],
+      "room_count": 7,
+      "baseline_object_count": 15,
+      "copy_status": "exact_layout_match",
+      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
+    },
+    {
+      "map_id": "map_003_inpatient_rehabilitation_floor",
+      "layout_group_id": "office_office",
+      "furnishing_profile_id": "office",
+      "source_room_id": "office_1_18",
+      "source_room_name": "Office 1",
+      "copied_room_ids": [
+        "office_2_19"
+      ],
+      "copied_room_names": [
+        "Office 2"
+      ],
+      "room_count": 2,
+      "baseline_object_count": 4,
+      "copy_status": "exact_layout_match",
+      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
+    }
+  ]
+}
