@@ -626,10 +626,6 @@
         {
           "center": 56.32,
           "width": 1.8
-        },
-        {
-          "center": 56.325,
-          "width": 1.5
         }
       ]
     },
@@ -664,7 +660,12 @@
       "y2": 30.98,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 24.57,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_operating_room_2_306_8_n",
@@ -724,12 +725,7 @@
       "y2": 32.2,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 73.49499999999999,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_delivery_labor_310_9_s",
@@ -740,7 +736,12 @@
       "y2": 38.39000000000001,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 73.49499999999999,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_delivery_labor_310_9_e",
@@ -777,10 +778,6 @@
         {
           "center": 81.38,
           "width": 1.8
-        },
-        {
-          "center": 81.38499999999999,
-          "width": 1.5
         }
       ]
     },
@@ -793,7 +790,12 @@
       "y2": 38.39000000000001,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 81.38499999999999,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_delivery_labor_309_10_e",
@@ -1784,7 +1786,12 @@
       "y2": 52.97,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 23.47,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_administration_office_101_e",
@@ -1888,7 +1895,12 @@
       "y2": 31.400000000000002,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 29.875,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_x_ray_601_s",
@@ -2051,7 +2063,12 @@
       "y2": 38.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 59.839999999999996,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_nurse_station_316_w",
@@ -2100,7 +2117,12 @@
       "y2": 38.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 63.72,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_female_changing_301_w",
@@ -2144,7 +2166,12 @@
       "y2": 38.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 67.6,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_exam_302_w",
@@ -2320,8 +2347,7 @@
       "x": 76.21000000000001,
       "y": 13.03,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "north_clinical_walkway"
+      "type": "hallway_access"
     },
     {
       "id": "door_orthopedic_ward_802_4_hallway",
@@ -2330,8 +2356,7 @@
       "x": 63.095,
       "y": 13.03,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "north_clinical_walkway"
+      "type": "hallway_access"
     },
     {
       "id": "door_ward_801_5_hallway",
@@ -2340,8 +2365,7 @@
       "x": 49.925000000000004,
       "y": 13.03,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "north_clinical_walkway"
+      "type": "hallway_access"
     },
     {
       "id": "door_ward_800_6_hallway",
@@ -2350,18 +2374,16 @@
       "x": 36.64,
       "y": 13.03,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "north_clinical_walkway"
+      "type": "hallway_access"
     },
     {
       "id": "door_operating_room_1_305_7_hallway",
       "room_a": "operating_room_1_305_7",
       "room_b": null,
-      "x": 56.325,
-      "y": 18.16,
+      "x": 48.11,
+      "y": 24.57,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "north_clinical_walkway"
+      "type": "hallway_access"
     },
     {
       "id": "door_operating_room_2_306_8_hallway",
@@ -2370,28 +2392,25 @@
       "x": 72.53,
       "y": 18.16,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "north_clinical_walkway"
+      "type": "hallway_access"
     },
     {
       "id": "door_delivery_labor_310_9_hallway",
       "room_a": "delivery_labor_310_9",
       "room_b": null,
       "x": 73.49499999999999,
-      "y": 32.2,
+      "y": 38.39,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "delivery_connector"
+      "type": "hallway_access"
     },
     {
       "id": "door_delivery_labor_309_10_hallway",
       "room_a": "delivery_labor_309_10",
       "room_b": null,
       "x": 81.38499999999999,
-      "y": 32.2,
+      "y": 38.39,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "delivery_connector"
+      "type": "hallway_access"
     },
     {
       "id": "door_delivery_labor_308_11_hallway",
@@ -2400,8 +2419,7 @@
       "x": 89.27499999999999,
       "y": 32.2,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "delivery_connector"
+      "type": "hallway_access"
     },
     {
       "id": "door_sterile_storage_307_12_hallway",
@@ -2428,8 +2446,7 @@
       "x": 21.76,
       "y": 43.144999999999996,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "diagnostic_connector"
+      "type": "hallway_access"
     },
     {
       "id": "door_dental_clinic_201_15_hallway",
@@ -2465,8 +2482,7 @@
       "x": 16.96,
       "y": 52.815000000000005,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "lower_clinic_walkway"
+      "type": "hallway_access"
     },
     {
       "id": "door_ct_scanner_604_21_hallway",
@@ -2484,8 +2500,7 @@
       "x": 16.96,
       "y": 35.35,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "central_clinical_walkway"
+      "type": "hallway_access"
     },
     {
       "id": "door_adult_emergency_room_702_23_hallway",
@@ -2557,8 +2572,7 @@
       "x": 23.47,
       "y": 52.97,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "lower_clinic_walkway"
+      "type": "hallway_access"
     },
     {
       "id": "door_x_ray_601_hallway",
@@ -2567,8 +2581,7 @@
       "x": 16.96,
       "y": 29.875,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "central_clinical_walkway"
+      "type": "hallway_access"
     },
     {
       "id": "door_nurse_station_316_hallway",
@@ -2828,7 +2841,9 @@
     },
     {
       "room_id": "x_ray_601",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "ultrasound_603"
+      ]
     },
     {
       "room_id": "exam_304",
@@ -2839,12 +2854,15 @@
     {
       "room_id": "male_changing_303",
       "connected_room_ids": [
+        "exam_304",
         "nurse_station_316"
       ]
     },
     {
       "room_id": "nurse_station_316",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "male_changing_303"
+      ]
     },
     {
       "room_id": "female_changing_301",
@@ -2859,6 +2877,6 @@
     "x": 0,
     "y": 0,
     "width": 96,
-    "height": 65.15
+    "height": 65.37
   }
 }
