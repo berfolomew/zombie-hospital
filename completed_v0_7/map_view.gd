@@ -161,25 +161,47 @@ func _draw() -> void:
 		if openings.is_empty():
 			draw_line(_world_point(x1, y1), _world_point(x2, y2), wall_color, thickness, true)
 		elif is_equal_approx(y1, y2):
-			var horizontal_opening: Dictionary = openings[0] if openings[0] is Dictionary else {}
-			var center_x: float = float(horizontal_opening.get("center", (x1 + x2) * 0.5))
-			var horizontal_half_width: float = float(horizontal_opening.get("width", 0.0)) * 0.5
-			var left_edge: float = clampf(center_x - horizontal_half_width, minf(x1, x2), maxf(x1, x2))
-			var right_edge: float = clampf(center_x + horizontal_half_width, minf(x1, x2), maxf(x1, x2))
-			if left_edge > minf(x1, x2):
-				draw_line(_world_point(x1, y1), _world_point(left_edge, y1), wall_color, thickness, true)
-			if right_edge < maxf(x1, x2):
-				draw_line(_world_point(right_edge, y1), _world_point(x2, y2), wall_color, thickness, true)
+			var wall_start: float = minf(x1, x2)
+			var wall_end: float = maxf(x1, x2)
+			var opening_ranges: Array[Vector2] = []
+			for opening_variant: Variant in openings:
+				if opening_variant is Dictionary:
+					var opening: Dictionary = opening_variant
+					var half_width: float = maxf(float(opening.get("width", 0.0)), 0.0) * 0.5
+					var center: float = float(opening.get("center", (wall_start + wall_end) * 0.5))
+					var range_start: float = clampf(center - half_width, wall_start, wall_end)
+					var range_end: float = clampf(center + half_width, wall_start, wall_end)
+					if range_end > range_start:
+						opening_ranges.append(Vector2(range_start, range_end))
+			opening_ranges.sort_custom(func(a: Vector2, b: Vector2) -> bool: return a.x < b.x)
+			var cursor: float = wall_start
+			for opening_range: Vector2 in opening_ranges:
+				if opening_range.x > cursor:
+					draw_line(_world_point(cursor, y1), _world_point(opening_range.x, y1), wall_color, thickness, true)
+				cursor = maxf(cursor, opening_range.y)
+			if cursor < wall_end:
+				draw_line(_world_point(cursor, y1), _world_point(wall_end, y2), wall_color, thickness, true)
 		else:
-			var vertical_opening: Dictionary = openings[0] if openings[0] is Dictionary else {}
-			var center_y: float = float(vertical_opening.get("center", (y1 + y2) * 0.5))
-			var vertical_half_width: float = float(vertical_opening.get("width", 0.0)) * 0.5
-			var top_edge: float = clampf(center_y - vertical_half_width, minf(y1, y2), maxf(y1, y2))
-			var bottom_edge: float = clampf(center_y + vertical_half_width, minf(y1, y2), maxf(y1, y2))
-			if top_edge > minf(y1, y2):
-				draw_line(_world_point(x1, y1), _world_point(x1, top_edge), wall_color, thickness, true)
-			if bottom_edge < maxf(y1, y2):
-				draw_line(_world_point(x2, bottom_edge), _world_point(x2, y2), wall_color, thickness, true)
+			var wall_start: float = minf(y1, y2)
+			var wall_end: float = maxf(y1, y2)
+			var opening_ranges: Array[Vector2] = []
+			for opening_variant: Variant in openings:
+				if opening_variant is Dictionary:
+					var opening: Dictionary = opening_variant
+					var half_width: float = maxf(float(opening.get("width", 0.0)), 0.0) * 0.5
+					var center: float = float(opening.get("center", (wall_start + wall_end) * 0.5))
+					var range_start: float = clampf(center - half_width, wall_start, wall_end)
+					var range_end: float = clampf(center + half_width, wall_start, wall_end)
+					if range_end > range_start:
+						opening_ranges.append(Vector2(range_start, range_end))
+			opening_ranges.sort_custom(func(a: Vector2, b: Vector2) -> bool: return a.x < b.x)
+			var cursor: float = wall_start
+			for opening_range: Vector2 in opening_ranges:
+				if opening_range.x > cursor:
+					draw_line(_world_point(x1, cursor), _world_point(x1, opening_range.x), wall_color, thickness, true)
+				cursor = maxf(cursor, opening_range.y)
+			if cursor < wall_end:
+				draw_line(_world_point(x2, cursor), _world_point(x2, wall_end), wall_color, thickness, true)
 	# Door locations are authored in geometry data; render a small marker at each opening.
 	for door_variant: Variant in doors:
 		if not door_variant is Dictionary:
