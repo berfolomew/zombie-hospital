@@ -12,7 +12,7 @@ Randomized runs may only change or rearrange existing object instances. Every ca
 - 139 catalogue object types and 40 component definitions.
 - Dedicated layouts for Dental Clinic 201, Laundry 501, and X-Ray 601.
 - Nine selected representative equipment models with dimensions recorded in `EQUIPMENT_MODEL_REFERENCE.md`.
-- Fifteen groups of exact repeated room layouts documented in `ROOM_LAYOUT_REUSE_INDEX.json`.
+- Sixteen groups of exact repeated room layouts documented in `ROOM_LAYOUT_REUSE_INDEX.json`.
 
 ## Prototype
 
