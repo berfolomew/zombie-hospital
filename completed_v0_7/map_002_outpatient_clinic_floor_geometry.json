@@ -3968,6 +3968,14 @@
       "y": 51.77,
       "width": 75.09,
       "height": 2.89
+    },
+    {
+      "id": "north_cross_public_corridor",
+      "name": "North cross-public corridor",
+      "x": 4.16,
+      "y": 10.25,
+      "width": 85.33,
+      "height": 2.77
     }
   ],
   "connections": [
