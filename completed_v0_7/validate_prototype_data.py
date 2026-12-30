@@ -24,10 +24,14 @@ class Validator:
     def __init__(self, package_dir: Path) -> None:
         self.package_dir = package_dir
         self.errors: list[str] = []
+        self.warnings: list[str] = []
         self.summary: dict[str, Any] = {}
 
     def fail(self, message: str) -> None:
         self.errors.append(message)
+
+    def warn(self, message: str) -> None:
+        self.warnings.append(message)
 
     def load_json(self, filename: str) -> dict[str, Any]:
         path = self.package_dir / filename
@@ -116,6 +120,75 @@ class Validator:
             self._unique_nonempty(f"{template_id} geometry room", geometry_ids)
             if geometry.get("units") != "abstract_feet":
                 self.fail(f"{geometry_name}: expected abstract_feet units")
+            room_id_set = set(geometry_ids)
+            walls = geometry.get("walls", [])
+            wall_ids: set[str] = set()
+            duplicate_openings = 0
+            out_of_wall_openings = 0
+            for wall in walls if isinstance(walls, list) else []:
+                if not isinstance(wall, dict):
+                    self.fail(f"{geometry_name}: non-object wall record")
+                    continue
+                wall_id = str(wall.get("id", ""))
+                if not wall_id or wall_id in wall_ids:
+                    self.fail(f"{geometry_name}: empty or duplicate wall ID {wall_id}")
+                wall_ids.add(wall_id)
+                if str(wall.get("room_id", "")) not in room_id_set:
+                    self.fail(f"{geometry_name}: wall {wall_id} references unknown room")
+                coords = [wall.get("x1"), wall.get("y1"), wall.get("x2"), wall.get("y2")]
+                if not all(self.finite_number(value) for value in coords):
+                    self.fail(f"{geometry_name}: wall {wall_id} has invalid coordinates")
+                    continue
+                x1, y1, x2, y2 = (float(value) for value in coords)
+                horizontal = math.isclose(y1, y2, abs_tol=1e-8) and not math.isclose(x1, x2, abs_tol=1e-8)
+                vertical = math.isclose(x1, x2, abs_tol=1e-8) and not math.isclose(y1, y2, abs_tol=1e-8)
+                if not (horizontal or vertical):
+                    self.fail(f"{geometry_name}: wall {wall_id} is not a non-zero axis-aligned segment")
+                if not self.finite_number(wall.get("thickness")) or float(wall["thickness"]) <= 0.0:
+                    self.fail(f"{geometry_name}: wall {wall_id} has invalid thickness")
+                low, high = (min(x1, x2), max(x1, x2)) if horizontal else (min(y1, y2), max(y1, y2))
+                seen_openings: set[tuple[float, float]] = set()
+                for opening in wall.get("openings", []):
+                    if not isinstance(opening, dict) or not self.finite_number(opening.get("center")) or not self.finite_number(opening.get("width")) or float(opening["width"]) <= 0.0:
+                        self.fail(f"{geometry_name}: wall {wall_id} has malformed opening")
+                        continue
+                    key = (float(opening["center"]), float(opening["width"]))
+                    if key in seen_openings:
+                        duplicate_openings += 1
+                    seen_openings.add(key)
+                    if key[0] - key[1] / 2.0 < low - 1e-6 or key[0] + key[1] / 2.0 > high + 1e-6:
+                        out_of_wall_openings += 1
+            if duplicate_openings:
+                self.warn(f"{geometry_name}: {duplicate_openings} exact duplicate opening records retained for owner review")
+            if out_of_wall_openings:
+                self.warn(f"{geometry_name}: {out_of_wall_openings} opening spans extend beyond their wall segments; geometry unchanged")
+            doors = geometry.get("doors", [])
+            door_ids: set[str] = set()
+            for door in doors if isinstance(doors, list) else []:
+                if not isinstance(door, dict):
+                    self.fail(f"{geometry_name}: non-object door record")
+                    continue
+                door_id = str(door.get("id", ""))
+                if not door_id or door_id in door_ids:
+                    self.fail(f"{geometry_name}: empty or duplicate door ID {door_id}")
+                door_ids.add(door_id)
+                if str(door.get("room_a", "")) not in room_id_set:
+                    self.fail(f"{geometry_name}: door {door_id} has unknown room_a")
+                room_b = door.get("room_b")
+                if room_b is not None and str(room_b) not in room_id_set:
+                    self.fail(f"{geometry_name}: door {door_id} has unknown room_b")
+                if not all(self.finite_number(door.get(field)) for field in ("x", "y", "width")) or float(door.get("width", 0.0)) <= 0.0:
+                    self.fail(f"{geometry_name}: door {door_id} has invalid position/width")
+            for connection in geometry.get("connections", []):
+                if not isinstance(connection, dict):
+                    self.fail(f"{geometry_name}: non-object connection record")
+                    continue
+                source_room = str(connection.get("room_id", ""))
+                if source_room not in room_id_set:
+                    self.fail(f"{geometry_name}: connection references unknown room {source_room}")
+                for linked_room in connection.get("connected_room_ids", []):
+                    if str(linked_room) not in room_id_set:
+                        self.fail(f"{geometry_name}: connection from {source_room} references unknown room {linked_room}")
             for geometry_room in geometry_rooms:
                 if not isinstance(geometry_room, dict):
                     self.fail(f"{geometry_name}: non-object room geometry record")
@@ -211,6 +284,7 @@ class Validator:
             "baseline_instances": total_instances,
             "templates": template_summary,
             "tmj_maps_checked": len(TEMPLATES),
+            "geometry_warnings": self.warnings,
             "status": "PASS" if not self.errors else "FAIL",
         }
         return not self.errors
@@ -229,6 +303,10 @@ def main() -> int:
     validator = Validator(args.package_dir.resolve())
     passed = validator.run()
     print(json.dumps(validator.summary, indent=2, sort_keys=True))
+    if validator.warnings:
+        print("\nGEOMETRY WARNINGS (source geometry was not modified):")
+        for warning in validator.warnings:
+            print(f"- {warning}")
     if validator.errors:
         print("\nVALIDATION ERRORS:")
         for error in validator.errors:
