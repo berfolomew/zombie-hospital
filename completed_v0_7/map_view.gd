@@ -123,6 +123,17 @@ func _draw() -> void:
 			var image_render: Vector2 = (image_size / 16.0) * map_scale
 			var image_rect := Rect2(map_offset, image_render)
 			draw_texture_rect(source_texture, image_rect, false, Color(0.72, 0.78, 0.82, 0.34))
+	# The entire enclosed map is walkable floor by default. Rooms and furnishings
+	# occupy this floor; corridor annotations are optional visual emphasis only.
+	var floor_rect := _world_rect(min_x, min_y, max_x - min_x, max_y - min_y)
+	draw_rect(floor_rect, Color("#343b40"), true)
+	draw_rect(floor_rect, Color("#59646b"), false, 1.0)
+	# Close the map perimeter while preserving any authored exterior doorway gaps.
+	var perimeter_thickness: float = maxf(0.24 * map_scale, 2.0)
+	_draw_perimeter_wall(true, min_y, min_x, max_x, perimeter_thickness)
+	_draw_perimeter_wall(true, max_y, min_x, max_x, perimeter_thickness)
+	_draw_perimeter_wall(false, min_x, min_y, max_y, perimeter_thickness)
+	_draw_perimeter_wall(false, max_x, min_y, max_y, perimeter_thickness)
 	# Circulation is drawn beneath room footprints so the open public/staff paths remain visible.
 	for corridor_variant: Variant in corridors:
 		if not corridor_variant is Dictionary:
@@ -275,6 +286,38 @@ func _draw() -> void:
 			draw_circle(center, marker_radius, marker_color)
 			if is_prototype:
 				draw_arc(center, marker_radius + 2.0, 0.0, TAU, 16, marker_color, 1.0)
+
+
+func _draw_perimeter_wall(horizontal: bool, fixed: float, start: float, finish: float, thickness: float) -> void:
+	var openings: Array[Vector2] = []
+	for door_variant: Variant in doors:
+		if not door_variant is Dictionary:
+			continue
+		var door: Dictionary = door_variant
+		var dx: float = float(door.get("x", 0.0))
+		var dy: float = float(door.get("y", 0.0))
+		var on_edge: bool = absf(dy - fixed) <= 0.25 if horizontal else absf(dx - fixed) <= 0.25
+		if not on_edge:
+			continue
+		var center: float = dx if horizontal else dy
+		var half_width: float = maxf(float(door.get("width", 1.5)) * 0.5, 0.0)
+		var a: float = clampf(center - half_width, start, finish)
+		var b: float = clampf(center + half_width, start, finish)
+		if b > a:
+			openings.append(Vector2(a, b))
+	openings.sort_custom(func(a: Vector2, b: Vector2) -> bool: return a.x < b.x)
+	var cursor: float = start
+	for opening: Vector2 in openings:
+		if opening.x > cursor:
+			var p1: Vector2 = _world_point(cursor, fixed) if horizontal else _world_point(fixed, cursor)
+			var p2: Vector2 = _world_point(opening.x, fixed) if horizontal else _world_point(fixed, opening.x)
+			draw_line(p1, p2, Color("#d0d9df"), thickness, true)
+		cursor = maxf(cursor, opening.y)
+	if cursor < finish:
+		var p3: Vector2 = _world_point(cursor, fixed) if horizontal else _world_point(fixed, cursor)
+		var p4: Vector2 = _world_point(finish, fixed) if horizontal else _world_point(fixed, finish)
+		draw_line(p3, p4, Color("#d0d9df"), thickness, true)
+
 
 func _gui_input(event: InputEvent) -> void:
 	if event is InputEventScreenTouch:
