@@ -76,7 +76,7 @@ The large central open area is not automatically a missing room; it may be commo
 
 The Tiled room-annotation layers have been rebuilt from the canonical geometry records for all three floors. This resolves prior annotation drift:
 
-- Clinical/diagnostic: 30 geometry rooms and 30 synchronized Tiled room annotations.
+- Clinical/diagnostic: 39 geometry rooms and 39 synchronized Tiled room annotations; nine labelled room spaces have been added with unclassified/pending-access status.
 - Outpatient: 44 geometry rooms and 44 synchronized Tiled room annotations; 8 missing annotations were restored.
 - Inpatient rehabilitation: 29 geometry rooms and 29 synchronized Tiled room annotations; the stale extra “Two-Patient Room NE2” annotation was removed, and “EXPL. RM” was added as an unclassified enclosure.
 - Tiled room IDs now use canonical geometry IDs rather than independent sequential labels.
