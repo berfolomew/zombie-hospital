@@ -53,5 +53,7 @@ jobs:
           done
       - name: Import project resources
         run: godot --headless --editor --path . --import --quit
+      - name: Launch configured main scene
+        run: godot --headless --path . --quit-after 3
       - name: Run prototype smoke test
         run: godot --headless --path . --script res://completed_v0_7/prototype_smoke_test.gd
