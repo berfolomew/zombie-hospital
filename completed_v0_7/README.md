@@ -19,7 +19,7 @@ The authored baseline is distinct from generated population and must remain unch
 
 ## Prototype
 
-Open `res://completed_v0_7/prototype.tscn` in Godot 4.8 or run the project main scene. The prototype displays all three authored floor templates, source plans, room outlines, normalized furnishing footprints, and a selectable room inventory inspector. It supports zoom, pan, fit-to-view, tablet touch input, responsive layout, seed entry, and JSON/report export.
+Open `res://completed_v0_7/prototype.tscn` in Godot 4.8 or run the project main scene. The prototype displays all three freeform connected hospital layouts, room outlines, normalized furnishing footprints, and a selectable room inventory inspector. Legacy source-plan references are optional overlays and are disabled by default because the new game layouts are no longer constrained by those plans. It supports zoom, pan, fit-to-view, tablet touch input, responsive layout, seed entry, and JSON/report export.
 
 The source-plan files contain WebP data and use `.webp` extensions. The viewer preserves the TMJ image-layer origin and does not stretch the rehabilitation source plan across its wider canvas.
 
@@ -45,7 +45,7 @@ GitHub Actions on `repair-v0-7-foundation` has passed both the static data valid
 
 **Procedural population remains intentionally blocked.** Room eligibility, spawn weights, quantities, legal placement zones, condition distributions, modifiers, and relocation parameters remain owner decisions where not established by authoritative source data. Null fields intentionally block unsupported generation. No defaults may be fabricated.
 
-Geometry values marked `abstract_feet` are uncalibrated design units and must not be converted to tactical squares by dividing by two. The validator checks data integrity and geometry references, but does not establish architectural correctness. Newly added clinical enclosures and open-use waiting/play zones are approximate and require owner visual review; door/access details remain unresolved.
+Geometry values marked `abstract_feet` are uncalibrated design units and must not be converted to tactical squares by dividing by two. The validator checks data integrity and geometry references, but does not establish architectural correctness. The source-plan geometry has been superseded by a freeform game-layout design. Each room has a dedicated corridor door, and each floor has two continuous circulation spines joined by cross-corridors. The layout is a gameplay map, not a construction document.
 
 ## Preservation
 
