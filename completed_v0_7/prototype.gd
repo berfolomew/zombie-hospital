@@ -323,7 +323,7 @@ func _generate_outbreak() -> void:
 			infected += 1
 		elif character.get("state", "") == "victim":
 			victims += 1
-	output.text = "OUTBREAK SIMULATION COMPLETE\\nSeed: %d\\nPatient zero: %s\\nRooms processed: %d\\nCharacters: %d (infected: %d, victims: %d)\\nObject overlays: %d\\n\\nExport: %s\\n\\nThe authored map and its 922-instance baseline inventory remain unchanged." % [seed_value, result.get("patient_zero_room_id", ""), result.get("event_count", 0), result.get("character_count", 0), infected, victims, result.get("object_overlays", {}).size(), path]
+	output.text = "OUTBREAK SIMULATION COMPLETE\\nSeed: %d\\nPatient zero: %s\\nRooms processed: %d\\nCharacters: %d (infected: %d, victims: %d)\\nObject overlays: %d\\n\\nExport: %s\\n\\nThe authored map and its 967-instance display inventory (922 room + 45 corridor) remain unchanged." % [seed_value, result.get("patient_zero_room_id", ""), result.get("event_count", 0), result.get("character_count", 0), infected, victims, result.get("object_overlays", {}).size(), path]
 
 func _run_internal_validation() -> void:
 	var failures: Array[String] = data_load_errors.duplicate()
