@@ -1,8 +1,8 @@
 # Base-map validation and acceptance review
 
-**Current result: AUTOMATED VALIDATION PASS; FINAL OWNER ACCEPTANCE PENDING VISUAL REVIEW.**
+**Current result: OWNER-APPROVED BASE MAPS; MILESTONE 1 ACCEPTED.**
 
-The earlier report incorrectly described the validator and smoke test as unverified. Both have now run successfully in GitHub Actions. The three authored maps pass the available automated data and runtime checks. This is not yet full owner acceptance because a visual review of all three floors on the rendered prototype has not been recorded.
+The three authored maps pass the available automated data and runtime checks. The owner has now explicitly approved the three populated base maps, following visual review (owner statement: “Maps look great”) and confirmation of their object populations. This records final owner acceptance of Milestone 1.
 
 ## Governing scope
 
@@ -28,7 +28,7 @@ The three maps remain fixed authored layouts. No procedural map/room/furnishing 
 | Source preservation during test | PASS within smoke-test scope | The smoke test compares the in-memory manifest with its baseline snapshot after each template test. |
 | Authored-baseline export | PASS within smoke-test scope | The smoke test exports the clinical/diagnostic authored baseline and checks that JSON/report files exist, the JSON parses, the export contains 288 existing object instances, and mode is `authored_baseline`. |
 | Repeated export equivalence | NOT TESTED | The current smoke test performs one export and does not compare two exports byte-for-byte or structurally. Do not claim repeat-export equivalence. |
-| Visual inspection | PENDING | Automated rendering/data checks do not replace a human visual pass. Record a visual review of clinical/diagnostic, outpatient, and inpatient rehabilitation floors, including legibility, source-plan alignment, visible furnishing placement, and any obvious rendering defects. |
+| Visual inspection and owner approval | COMPLETE — OWNER APPROVED | Owner visually reviewed the maps and stated “Maps look great,” then explicitly confirmed: “Then I officially approve.” This is recorded as approval of all three populated authored base maps. |
 | Local worktree state | NOT VERIFIED | GitHub confirms the remote branch and commit. It cannot establish whether a separate local checkout has uncommitted changes. |
 
 ## Owner decisions kept visible
@@ -41,6 +41,8 @@ These are known design/definition questions, not newly discovered automated test
 - Geometry remains abstract/un-calibrated (`abstract_feet`); no physical-dimension or collision-safety certification is claimed.
 - Interactive unrestricted build-mode editing is not implemented.
 
-## Acceptance gate and next action
+## Acceptance decision
 
-Automated data validation and the three-map Godot smoke test are now passing. The remaining acceptance action is a human visual review of all three rendered floors. Do not start randomization until that review is recorded and the owner accepts the base maps. No randomizer, procedural room generation, or object spawning is authorized by this report.
+**Milestone 1 — three authored base maps: ACCEPTED by the owner.** The owner explicitly approved all three populated base maps after saying they looked great and confirming the object populations. Automated data validation and the three-map Godot smoke test also pass within their documented scopes.
+
+This acceptance closes the base-map milestone. It does not itself authorize implementation of a randomizer. Any next phase must retain the approved authored maps and existing object inventories as its source baseline, and must follow the governing design boundary above. No procedural room generation, furnishing population, or random object spawning is authorized.
