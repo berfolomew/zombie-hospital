@@ -30,10 +30,15 @@ var labels_toggle: CheckButton
 var content_split: SplitContainer
 
 func _notification(what: int) -> void:
-	if what == NOTIFICATION_RESIZED and content_split != null:
-		var use_vertical_layout: bool = size.x < 900.0
-		if content_split.vertical != use_vertical_layout:
-			content_split.vertical = use_vertical_layout
+	if what == NOTIFICATION_RESIZED:
+		_update_responsive_layout(size.x)
+
+func _update_responsive_layout(viewport_width: float) -> void:
+	if content_split == null:
+		return
+	var use_vertical_layout: bool = viewport_width < 900.0
+	if content_split.vertical != use_vertical_layout:
+		content_split.vertical = use_vertical_layout
 
 func _ready() -> void:
 	_build_ui()
