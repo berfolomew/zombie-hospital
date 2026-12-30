@@ -1,8 +1,9 @@
 {
   "schema_version": "1.1",
   "purpose": "Record exact reusable authored room-layout matches present in the fixed-map baseline. This is a manual design reference, not a room generator or room-population system.",
-  "governing_rule": "Rooms share an exact copied design only when their authored object inventory and complete normalized layout match. The baseline remains fully authored per room; this index does not create rooms or object instances.",
+  "governing_rule": "Rooms share an exact copied design only when their authored object inventory, complete normalized layout, and intended room function match. Similar-looking inventories do not establish that two differently named functions are interchangeable. The baseline remains fully authored per room; this index does not create rooms or object instances.",
   "matching_basis": [
+    "same intended room function",
     "same furnishing profile",
     "same ordered object IDs",
     "same normalized anchors",
@@ -303,25 +304,6 @@
       "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
     },
     {
-      "map_id": "map_002_outpatient_clinic_floor",
-      "layout_group_id": "office_counseling",
-      "furnishing_profile_id": "office",
-      "source_room_id": "counseling_24",
-      "source_room_name": "Counseling",
-      "copied_room_ids": [
-        "office_east_1_25",
-        "office_east_2_26"
-      ],
-      "copied_room_names": [
-        "Office East 1",
-        "Office East 2"
-      ],
-      "room_count": 3,
-      "baseline_object_count": 4,
-      "copy_status": "exact_layout_match",
-      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
-    },
-    {
       "map_id": "map_003_inpatient_rehabilitation_floor",
       "layout_group_id": "patient_room_four_patient_room_nw",
       "furnishing_profile_id": "patient_room",
@@ -364,23 +346,6 @@
       ],
       "room_count": 3,
       "baseline_object_count": 8,
-      "copy_status": "exact_layout_match",
-      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
-    },
-    {
-      "map_id": "map_003_inpatient_rehabilitation_floor",
-      "layout_group_id": "patient_room_two_patient_room_ne1",
-      "furnishing_profile_id": "patient_room",
-      "source_room_id": "two_patient_room_ne1_8",
-      "source_room_name": "Two-Patient Room NE1",
-      "copied_room_ids": [
-        "group_patient_room_27"
-      ],
-      "copied_room_names": [
-        "Group Patient Room"
-      ],
-      "room_count": 2,
-      "baseline_object_count": 15,
       "copy_status": "exact_layout_match",
       "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
     },
@@ -434,25 +399,6 @@
       ],
       "room_count": 2,
       "baseline_object_count": 3,
-      "copy_status": "exact_layout_match",
-      "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
-    },
-    {
-      "map_id": "map_003_inpatient_rehabilitation_floor",
-      "layout_group_id": "office_office_1",
-      "furnishing_profile_id": "office",
-      "source_room_id": "office_1_18",
-      "source_room_name": "Office 1",
-      "copied_room_ids": [
-        "office_2_19",
-        "counseling_20"
-      ],
-      "copied_room_names": [
-        "Office 2",
-        "Counseling"
-      ],
-      "room_count": 3,
-      "baseline_object_count": 4,
       "copy_status": "exact_layout_match",
       "copy_semantics": "Same object IDs, normalized anchors, rotations, normalized footprints, and placement classes; instance IDs remain unique per room."
     }
