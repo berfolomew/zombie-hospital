@@ -3,7 +3,7 @@
   "height": 56,
   "infinite": false,
   "nextlayerid": 4,
-  "nextobjectid": 30,
+  "nextobjectid": 29,
   "orientation": "orthogonal",
   "renderorder": "right-down",
   "tiledversion": "1.11.0",
@@ -5428,9 +5428,9 @@
           "name": "Four-Patient Room NW",
           "type": "rectangle",
           "x": 66.56,
-          "y": 81.83,
-          "width": 249.17,
-          "height": 179,
+          "y": 81.76,
+          "width": 249.12,
+          "height": 179.04,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5438,7 +5438,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_001"
+              "value": "four_patient_room_nw_1"
             },
             {
               "name": "room_type",
@@ -5448,7 +5448,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5462,9 +5462,9 @@
           "name": "Single Patient Room N1",
           "type": "rectangle",
           "x": 317.44,
-          "y": 81.83,
-          "width": 114.35,
-          "height": 179,
+          "y": 81.76,
+          "width": 114.4,
+          "height": 179.04,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5472,7 +5472,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_002"
+              "value": "single_patient_room_n1_2"
             },
             {
               "name": "room_type",
@@ -5482,7 +5482,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5495,10 +5495,10 @@
           "id": 3,
           "name": "Single Patient Room N2",
           "type": "rectangle",
-          "x": 433.49,
-          "y": 81.83,
-          "width": 116.05,
-          "height": 179,
+          "x": 433.44,
+          "y": 81.76,
+          "width": 116,
+          "height": 179.04,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5506,7 +5506,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_003"
+              "value": "single_patient_room_n2_3"
             },
             {
               "name": "room_type",
@@ -5516,7 +5516,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5529,10 +5529,10 @@
           "id": 4,
           "name": "Single Patient Room N3",
           "type": "rectangle",
-          "x": 551.25,
-          "y": 81.83,
+          "x": 551.2,
+          "y": 81.76,
           "width": 112.64,
-          "height": 179,
+          "height": 179.04,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5540,7 +5540,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_004"
+              "value": "single_patient_room_n3_4"
             },
             {
               "name": "room_type",
@@ -5550,7 +5550,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5564,9 +5564,9 @@
           "name": "Four-Patient Room N2",
           "type": "rectangle",
           "x": 665.6,
-          "y": 81.83,
-          "width": 221.87,
-          "height": 179,
+          "y": 81.76,
+          "width": 221.92,
+          "height": 179.04,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5574,7 +5574,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_005"
+              "value": "four_patient_room_n2_5"
             },
             {
               "name": "room_type",
@@ -5584,7 +5584,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5597,10 +5597,10 @@
           "id": 6,
           "name": "Four-Patient Room N3",
           "type": "rectangle",
-          "x": 889.17,
-          "y": 81.83,
-          "width": 223.57,
-          "height": 179,
+          "x": 889.12,
+          "y": 81.76,
+          "width": 223.52,
+          "height": 179.04,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5608,7 +5608,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_006"
+              "value": "four_patient_room_n3_6"
             },
             {
               "name": "room_type",
@@ -5618,7 +5618,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5631,10 +5631,10 @@
           "id": 7,
           "name": "Four-Patient Room N4",
           "type": "rectangle",
-          "x": 1114.45,
-          "y": 81.83,
-          "width": 223.57,
-          "height": 179,
+          "x": 1114.4,
+          "y": 81.76,
+          "width": 223.52,
+          "height": 179.04,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5642,7 +5642,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_007"
+              "value": "four_patient_room_n4_7"
             },
             {
               "name": "room_type",
@@ -5652,7 +5652,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5665,10 +5665,10 @@
           "id": 8,
           "name": "Two-Patient Room NE1",
           "type": "rectangle",
-          "x": 1339.73,
-          "y": 81.83,
-          "width": 226.99,
-          "height": 179,
+          "x": 1339.68,
+          "y": 81.76,
+          "width": 120,
+          "height": 179.04,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5676,7 +5676,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_008"
+              "value": "two_patient_room_ne1_8"
             },
             {
               "name": "room_type",
@@ -5686,7 +5686,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5697,12 +5697,12 @@
         },
         {
           "id": 9,
-          "name": "Two-Patient Room NE2",
+          "name": "Four-Patient Room West 2",
           "type": "rectangle",
-          "x": 1568.43,
-          "y": 81.83,
-          "width": 223.57,
-          "height": 179,
+          "x": 66.56,
+          "y": 262.56,
+          "width": 249.12,
+          "height": 182.4,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5710,7 +5710,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_009"
+              "value": "four_patient_room_west_2_10"
             },
             {
               "name": "room_type",
@@ -5720,7 +5720,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5731,12 +5731,12 @@
         },
         {
           "id": 10,
-          "name": "Four-Patient Room West 2",
+          "name": "Four-Patient Room West 3",
           "type": "rectangle",
           "x": 66.56,
-          "y": 262.53,
-          "width": 249.17,
-          "height": 182.41,
+          "y": 446.72,
+          "width": 249.12,
+          "height": 184.16,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5744,7 +5744,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_010"
+              "value": "four_patient_room_west_3_11"
             },
             {
               "name": "room_type",
@@ -5754,7 +5754,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5765,12 +5765,12 @@
         },
         {
           "id": 11,
-          "name": "Four-Patient Room West 3",
+          "name": "Four-Patient Room West 4",
           "type": "rectangle",
           "x": 66.56,
-          "y": 446.65,
-          "width": 249.17,
-          "height": 184.11,
+          "y": 632.48,
+          "width": 249.12,
+          "height": 180.64,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5778,7 +5778,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_011"
+              "value": "four_patient_room_west_4_12"
             },
             {
               "name": "room_type",
@@ -5788,7 +5788,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5799,12 +5799,12 @@
         },
         {
           "id": 12,
-          "name": "Four-Patient Room West 4",
+          "name": "Toilet Room West",
           "type": "rectangle",
-          "x": 66.56,
-          "y": 632.47,
-          "width": 249.17,
-          "height": 180.7,
+          "x": 317.44,
+          "y": 328.96,
+          "width": 117.76,
+          "height": 138.08,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5812,17 +5812,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_012"
+              "value": "toilet_room_west_13"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "patient_room"
+              "value": "bathroom"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5833,12 +5833,12 @@
         },
         {
           "id": 13,
-          "name": "Toilet Room West",
+          "name": "Shower Room West",
           "type": "rectangle",
-          "x": 317.44,
-          "y": 329.02,
-          "width": 117.76,
-          "height": 138.09,
+          "x": 436.96,
+          "y": 328.96,
+          "width": 114.4,
+          "height": 138.08,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5846,7 +5846,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_013"
+              "value": "shower_room_west_14"
             },
             {
               "name": "room_type",
@@ -5856,7 +5856,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5867,12 +5867,12 @@
         },
         {
           "id": 14,
-          "name": "Shower Room West",
+          "name": "Mechanical Room West",
           "type": "rectangle",
-          "x": 436.91,
-          "y": 329.02,
-          "width": 114.35,
-          "height": 138.09,
+          "x": 317.44,
+          "y": 468.8,
+          "width": 117.76,
+          "height": 69.92,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5880,17 +5880,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_014"
+              "value": "mechanical_room_west_15"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "bathroom"
+              "value": "utility"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5901,12 +5901,12 @@
         },
         {
           "id": 15,
-          "name": "Mechanical Room West",
+          "name": "Quiet Room",
           "type": "rectangle",
           "x": 317.44,
-          "y": 468.81,
-          "width": 117.76,
-          "height": 69.9,
+          "y": 632.48,
+          "width": 233.76,
+          "height": 180.64,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5914,17 +5914,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_015"
+              "value": "quiet_room_16"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "utility"
+              "value": "quiet_room"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5935,12 +5935,12 @@
         },
         {
           "id": 16,
-          "name": "Quiet Room",
+          "name": "Medical Storage / Records",
           "type": "rectangle",
-          "x": 317.44,
-          "y": 632.47,
-          "width": 233.81,
-          "height": 180.7,
+          "x": 614.4,
+          "y": 455.2,
+          "width": 109.28,
+          "height": 114.24,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5948,17 +5948,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_016"
+              "value": "medical_storage_records_17"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "quiet_room"
+              "value": "storage"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -5969,12 +5969,12 @@
         },
         {
           "id": 17,
-          "name": "Medical Storage / Records",
+          "name": "Office 1",
           "type": "rectangle",
-          "x": 614.4,
-          "y": 455.17,
-          "width": 109.23,
-          "height": 114.22,
+          "x": 725.28,
+          "y": 455.2,
+          "width": 97.28,
+          "height": 114.24,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -5982,17 +5982,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_017"
+              "value": "office_1_18"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "storage"
+              "value": "office"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6003,12 +6003,12 @@
         },
         {
           "id": 18,
-          "name": "Office 1",
+          "name": "Office 2",
           "type": "rectangle",
-          "x": 725.33,
-          "y": 455.17,
+          "x": 824.32,
+          "y": 455.2,
           "width": 97.28,
-          "height": 114.22,
+          "height": 114.24,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6016,7 +6016,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_018"
+              "value": "office_2_19"
             },
             {
               "name": "room_type",
@@ -6026,7 +6026,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6037,12 +6037,12 @@
         },
         {
           "id": 19,
-          "name": "Office 2",
+          "name": "Counseling",
           "type": "rectangle",
-          "x": 824.32,
-          "y": 455.17,
-          "width": 97.28,
-          "height": 114.22,
+          "x": 989.92,
+          "y": 328.96,
+          "width": 230.4,
+          "height": 138.08,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6050,17 +6050,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_019"
+              "value": "counseling_20"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "office"
+              "value": "consultation"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6071,12 +6071,12 @@
         },
         {
           "id": 20,
-          "name": "Counseling",
+          "name": "Intake",
           "type": "rectangle",
-          "x": 989.87,
-          "y": 329.02,
-          "width": 230.4,
-          "height": 138.09,
+          "x": 1221.92,
+          "y": 328.96,
+          "width": 112.64,
+          "height": 138.08,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6084,17 +6084,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_020"
+              "value": "intake_21"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "consultation"
+              "value": "intake"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6105,12 +6105,12 @@
         },
         {
           "id": 21,
-          "name": "Intake",
+          "name": "Mechanical Room East",
           "type": "rectangle",
-          "x": 1221.97,
-          "y": 329.02,
-          "width": 112.64,
-          "height": 138.09,
+          "x": 1336.32,
+          "y": 262.56,
+          "width": 114.4,
+          "height": 138.08,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6118,17 +6118,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_021"
+              "value": "mechanical_room_east_22"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "intake"
+              "value": "utility"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6139,12 +6139,12 @@
         },
         {
           "id": 22,
-          "name": "Mechanical Room East",
+          "name": "Men's Toilet",
           "type": "rectangle",
-          "x": 1336.32,
-          "y": 262.53,
-          "width": 114.35,
-          "height": 138.09,
+          "x": 1221.92,
+          "y": 468.8,
+          "width": 112.64,
+          "height": 102.24,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6152,17 +6152,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_022"
+              "value": "men_s_toilet_23"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "utility"
+              "value": "bathroom"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6173,12 +6173,12 @@
         },
         {
           "id": 23,
-          "name": "Men's Toilet",
+          "name": "Women's Shower",
           "type": "rectangle",
-          "x": 1221.97,
-          "y": 468.81,
-          "width": 112.64,
-          "height": 102.29,
+          "x": 1336.32,
+          "y": 402.24,
+          "width": 140.8,
+          "height": 136.32,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6186,7 +6186,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_023"
+              "value": "women_s_shower_24"
             },
             {
               "name": "room_type",
@@ -6196,7 +6196,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6207,12 +6207,12 @@
         },
         {
           "id": 24,
-          "name": "Women's Shower",
+          "name": "Women's Toilet",
           "type": "rectangle",
           "x": 1336.32,
-          "y": 402.32,
-          "width": 230.4,
-          "height": 136.38,
+          "y": 540.48,
+          "width": 140.8,
+          "height": 90.4,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6220,7 +6220,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_024"
+              "value": "women_s_toilet_25"
             },
             {
               "name": "room_type",
@@ -6230,7 +6230,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6241,12 +6241,12 @@
         },
         {
           "id": 25,
-          "name": "Women's Toilet",
+          "name": "Study / Library",
           "type": "rectangle",
-          "x": 1336.32,
-          "y": 540.41,
-          "width": 230.4,
-          "height": 90.35,
+          "x": 614.4,
+          "y": 632.48,
+          "width": 163.84,
+          "height": 180.64,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6254,17 +6254,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_025"
+              "value": "study_library_26"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "bathroom"
+              "value": "library"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6275,12 +6275,12 @@
         },
         {
           "id": 26,
-          "name": "Study / Library",
+          "name": "Group Patient Room",
           "type": "rectangle",
-          "x": 614.4,
-          "y": 632.47,
-          "width": 163.84,
-          "height": 180.7,
+          "x": 780,
+          "y": 632.48,
+          "width": 223.52,
+          "height": 180.64,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6288,17 +6288,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_026"
+              "value": "group_patient_room_27"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "library"
+              "value": "patient_room"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6309,12 +6309,12 @@
         },
         {
           "id": 27,
-          "name": "Group Patient Room",
+          "name": "Activity Room",
           "type": "rectangle",
-          "x": 779.95,
-          "y": 632.47,
-          "width": 223.57,
-          "height": 180.7,
+          "x": 1005.28,
+          "y": 632.48,
+          "width": 220.16,
+          "height": 180.64,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6322,17 +6322,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_027"
+              "value": "activity_room_28"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "patient_room"
+              "value": "activity_room"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6343,46 +6343,12 @@
         },
         {
           "id": 28,
-          "name": "Activity Room",
-          "type": "rectangle",
-          "x": 1005.23,
-          "y": 632.47,
-          "width": 220.16,
-          "height": 180.7,
-          "rotation": 0,
-          "visible": true,
-          "opacity": 0.28,
-          "properties": [
-            {
-              "name": "room_id",
-              "type": "string",
-              "value": "room_028"
-            },
-            {
-              "name": "room_type",
-              "type": "string",
-              "value": "activity_room"
-            },
-            {
-              "name": "annotation_status",
-              "type": "string",
-              "value": "approximate_first_pass"
-            },
-            {
-              "name": "population_enabled",
-              "type": "bool",
-              "value": true
-            }
-          ]
-        },
-        {
-          "id": 29,
           "name": "Storage East",
           "type": "rectangle",
-          "x": 1227.09,
-          "y": 724.52,
-          "width": 339.63,
-          "height": 88.65,
+          "x": 1227.04,
+          "y": 724.48,
+          "width": 228.8,
+          "height": 88.64,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6390,7 +6356,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_029"
+              "value": "storage_east_29"
             },
             {
               "name": "room_type",
@@ -6400,7 +6366,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
