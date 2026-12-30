@@ -1,0 +1,910 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Editable initial character placements for the outbreak randomizer. Coordinates are abstract map coordinates, not calibrated physical positions. These are starting positions only; event simulation may move characters. No room-type restrictions apply to later movement.",
+  "placement_policy": "Starting locations use obvious functional context and existing bed positions. They do not constrain subsequent character movement or object placement.",
+  "templates": {
+    "map_001_clinical_diagnostic_floor": {
+      "title": "Clinical and Diagnostic Floor",
+      "characters": [
+        {
+          "character_id": "normal_ward_804_1__occupant_1",
+          "room_id": "normal_ward_804_1",
+          "x": 84.70139999999999,
+          "y": 1.8242,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "normal_ward_804_1__occupant_2",
+          "room_id": "normal_ward_804_1",
+          "x": 87.0432,
+          "y": 1.8242,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "pediatric_ward_805_2__occupant_1",
+          "room_id": "pediatric_ward_805_2",
+          "x": 84.70139999999999,
+          "y": 15.0538,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "pediatric_ward_805_2__occupant_2",
+          "room_id": "pediatric_ward_805_2",
+          "x": 87.0432,
+          "y": 15.0538,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "special_ward_803_3__occupant_1",
+          "room_id": "special_ward_803_3",
+          "x": 71.4868,
+          "y": 1.8242,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "special_ward_803_3__occupant_2",
+          "room_id": "special_ward_803_3",
+          "x": 73.8484,
+          "y": 1.8242,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "orthopedic_ward_802_4__occupant_1",
+          "room_id": "orthopedic_ward_802_4",
+          "x": 58.4474,
+          "y": 1.8242,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "orthopedic_ward_802_4__occupant_2",
+          "room_id": "orthopedic_ward_802_4",
+          "x": 60.7712,
+          "y": 1.8242,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "ward_801_5__occupant_1",
+          "room_id": "ward_801_5",
+          "x": 45.162200000000006,
+          "y": 1.8242,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "ward_801_5__occupant_2",
+          "room_id": "ward_801_5",
+          "x": 47.543600000000005,
+          "y": 1.8242,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "ward_800_6__occupant_1",
+          "room_id": "ward_800_6",
+          "x": 31.9168,
+          "y": 1.8242,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "ward_800_6__occupant_2",
+          "room_id": "ward_800_6",
+          "x": 34.2784,
+          "y": 1.8242,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "operating_room_1_305_7__staff_1",
+          "room_id": "operating_room_1_305_7",
+          "x": 55.0106,
+          "y": 25.211000000000002,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "operating_room_1_305_7__staff_2",
+          "room_id": "operating_room_1_305_7",
+          "x": 57.639399999999995,
+          "y": 25.211000000000002,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "operating_room_2_306_8__staff_1",
+          "room_id": "operating_room_2_306_8",
+          "x": 71.25,
+          "y": 25.211000000000002,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "operating_room_2_306_8__staff_2",
+          "room_id": "operating_room_2_306_8",
+          "x": 73.81,
+          "y": 25.211000000000002,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "delivery_labor_310_9__staff_1",
+          "room_id": "delivery_labor_310_9",
+          "x": 72.8638,
+          "y": 35.6045,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "delivery_labor_310_9__staff_2",
+          "room_id": "delivery_labor_310_9",
+          "x": 74.1262,
+          "y": 35.6045,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "delivery_labor_309_10__staff_1",
+          "room_id": "delivery_labor_309_10",
+          "x": 80.7538,
+          "y": 35.6045,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "delivery_labor_309_10__staff_2",
+          "room_id": "delivery_labor_309_10",
+          "x": 82.0162,
+          "y": 35.6045,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "delivery_labor_308_11__staff_1",
+          "room_id": "delivery_labor_308_11",
+          "x": 88.6438,
+          "y": 35.6045,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "delivery_labor_308_11__staff_2",
+          "room_id": "delivery_labor_308_11",
+          "x": 89.9062,
+          "y": 35.6045,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "laboratory_office_202_13__staff_1",
+          "room_id": "laboratory_office_202_13",
+          "x": 35.568599999999996,
+          "y": 33.5855,
+          "role_hint": "scientist",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "laboratory_204_14__staff_1",
+          "room_id": "laboratory_204_14",
+          "x": 30.7648,
+          "y": 43.668499999999995,
+          "role_hint": "scientist",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "examination_office_208_17__staff_1",
+          "room_id": "examination_office_208_17",
+          "x": 46.1786,
+          "y": 34.687000000000005,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "pharmacy_400_18__staff_1",
+          "room_id": "pharmacy_400_18",
+          "x": 7.1232,
+          "y": 61.716,
+          "role_hint": "pharmacist",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "laundry_501_20__staff_1",
+          "room_id": "laundry_501_20",
+          "x": 3.5406,
+          "y": 53.2475,
+          "role_hint": "engineer",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "imaging_waiting_606_22__visitor_1",
+          "room_id": "imaging_waiting_606_22",
+          "x": 8.48,
+          "y": 35.35,
+          "role_hint": "visitor",
+          "source": "authored public-area center"
+        },
+        {
+          "character_id": "adult_emergency_room_702_23__staff_1",
+          "room_id": "adult_emergency_room_702_23",
+          "x": 7.1232,
+          "y": 21.423000000000002,
+          "role_hint": "patient",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "pediatric_emergency_room_703_24__staff_1",
+          "room_id": "pediatric_emergency_room_703_24",
+          "x": 7.1232,
+          "y": 7.1665,
+          "role_hint": "patient",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "exam_office_109_26__staff_1",
+          "room_id": "exam_office_109_26",
+          "x": 32.8562,
+          "y": 59.669,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "exam_office_108_27__staff_1",
+          "room_id": "exam_office_108_27",
+          "x": 39.4662,
+          "y": 59.669,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "exam_office_107_28__staff_1",
+          "room_id": "exam_office_107_28",
+          "x": 46.086200000000005,
+          "y": 59.669,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "exam_office_106_29__staff_1",
+          "room_id": "exam_office_106_29",
+          "x": 52.696200000000005,
+          "y": 59.669,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "exam_office_105_30__staff_1",
+          "room_id": "exam_office_105_30",
+          "x": 59.306200000000004,
+          "y": 59.669,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "administration_office_101__staff_1",
+          "room_id": "administration_office_101",
+          "x": 22.446,
+          "y": 59.669,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "nurse_station_316__staff_1",
+          "room_id": "nurse_station_316",
+          "x": 59.5296,
+          "y": 35.0555,
+          "role_hint": "nurse",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "nurse_station_316__staff_2",
+          "room_id": "nurse_station_316",
+          "x": 60.1504,
+          "y": 35.0555,
+          "role_hint": "nurse",
+          "source": "authored room function; editable center-based starting position"
+        }
+      ]
+    },
+    "map_002_outpatient_clinic_floor": {
+      "title": "Outpatient Clinic Floor",
+      "characters": [
+        {
+          "character_id": "doctor_s_office_nw_1__staff_1",
+          "room_id": "doctor_s_office_nw_1",
+          "x": 8.507,
+          "y": 7.176500000000001,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "reception_4__staff_1",
+          "room_id": "reception_4",
+          "x": 45.6666,
+          "y": 17.6565,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "nurse_station_nw_5__staff_1",
+          "room_id": "nurse_station_nw_5",
+          "x": 20.3598,
+          "y": 17.9105,
+          "role_hint": "nurse",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "nurse_station_nw_5__staff_2",
+          "room_id": "nurse_station_nw_5",
+          "x": 22.630200000000002,
+          "y": 17.9105,
+          "role_hint": "nurse",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "doctor_s_office_west_mid_7__staff_1",
+          "room_id": "doctor_s_office_west_mid_7",
+          "x": 8.460799999999999,
+          "y": 26.719,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "treatment_west_1_12__staff_1",
+          "room_id": "treatment_west_1_12",
+          "x": 25.633200000000002,
+          "y": 29.369999999999997,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "treatment_west_1_12__staff_2",
+          "room_id": "treatment_west_1_12",
+          "x": 27.0668,
+          "y": 29.369999999999997,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "treatment_west_2_13__staff_1",
+          "room_id": "treatment_west_2_13",
+          "x": 25.633200000000002,
+          "y": 44.4445,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "treatment_west_2_13__staff_2",
+          "room_id": "treatment_west_2_13",
+          "x": 27.0668,
+          "y": 44.4445,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "nurse_station_west_17__staff_1",
+          "room_id": "nurse_station_west_17",
+          "x": 17.4912,
+          "y": 47.8005,
+          "role_hint": "nurse",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "nurse_station_west_17__staff_2",
+          "room_id": "nurse_station_west_17",
+          "x": 18.6688,
+          "y": 47.8005,
+          "role_hint": "nurse",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "records_21__staff_1",
+          "room_id": "records_21",
+          "x": 51.9154,
+          "y": 29.414,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "laboratory_22__staff_1",
+          "room_id": "laboratory_22",
+          "x": 51.9154,
+          "y": 40.0445,
+          "role_hint": "scientist",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "treatment_central_23__staff_1",
+          "room_id": "treatment_central_23",
+          "x": 51.9154,
+          "y": 47.9445,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "treatment_central_23__staff_2",
+          "room_id": "treatment_central_23",
+          "x": 53.8946,
+          "y": 47.9445,
+          "role_hint": "clinical_staff",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "counseling_24__staff_1",
+          "room_id": "counseling_24",
+          "x": 69.587,
+          "y": 26.5375,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "office_east_1_25__staff_1",
+          "room_id": "office_east_1_25",
+          "x": 69.587,
+          "y": 34.523,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "office_east_2_26__staff_1",
+          "room_id": "office_east_2_26",
+          "x": 69.587,
+          "y": 41.717,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "storage_and_housekeeping_27__staff_1",
+          "room_id": "storage_and_housekeeping_27",
+          "x": 69.587,
+          "y": 48.635999999999996,
+          "role_hint": "engineer",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "nurse_station_east_28__staff_1",
+          "room_id": "nurse_station_east_28",
+          "x": 73.7282,
+          "y": 17.9105,
+          "role_hint": "nurse",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "nurse_station_east_28__staff_2",
+          "room_id": "nurse_station_east_28",
+          "x": 75.2818,
+          "y": 17.9105,
+          "role_hint": "nurse",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "doctor_s_office_ne_29__staff_1",
+          "room_id": "doctor_s_office_ne_29",
+          "x": 83.429,
+          "y": 7.176500000000001,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "doctor_s_office_east_mid_32__staff_1",
+          "room_id": "doctor_s_office_east_mid_32",
+          "x": 84.7398,
+          "y": 26.719,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "doctor_s_office_south_36__staff_1",
+          "room_id": "doctor_s_office_south_36",
+          "x": 8.507,
+          "y": 58.537499999999994,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "doctor_s_office_south_40__staff_1",
+          "room_id": "doctor_s_office_south_40",
+          "x": 39.7962,
+          "y": 58.537499999999994,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "doctor_s_office_south_41__staff_1",
+          "room_id": "doctor_s_office_south_41",
+          "x": 49.7172,
+          "y": 58.537499999999994,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "doctor_s_office_south_45__staff_1",
+          "room_id": "doctor_s_office_south_45",
+          "x": 84.59479999999999,
+          "y": 58.537499999999994,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        }
+      ]
+    },
+    "map_003_inpatient_rehabilitation_floor": {
+      "title": "Inpatient Rehabilitation Floor",
+      "characters": [
+        {
+          "character_id": "four_patient_room_nw_1__occupant_1",
+          "room_id": "four_patient_room_nw_1",
+          "x": 8.5196,
+          "y": 8.1313,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_nw_1__occupant_2",
+          "room_id": "four_patient_room_nw_1",
+          "x": 15.3704,
+          "y": 8.1313,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_nw_1__occupant_3",
+          "room_id": "four_patient_room_nw_1",
+          "x": 8.5196,
+          "y": 13.2787,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_nw_1__occupant_4",
+          "room_id": "four_patient_room_nw_1",
+          "x": 15.3704,
+          "y": 13.2787,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "single_patient_room_n1_2__occupant_1",
+          "room_id": "single_patient_room_n1_2",
+          "x": 22.9145,
+          "y": 10.2574,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "single_patient_room_n2_3__occupant_1",
+          "room_id": "single_patient_room_n2_3",
+          "x": 30.2075,
+          "y": 10.2574,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "single_patient_room_n3_4__occupant_1",
+          "room_id": "single_patient_room_n3_4",
+          "x": 37.4772,
+          "y": 10.2574,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_n2_5__occupant_1",
+          "room_id": "four_patient_room_n2_5",
+          "x": 45.4836,
+          "y": 8.1313,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_n2_5__occupant_2",
+          "room_id": "four_patient_room_n2_5",
+          "x": 51.5864,
+          "y": 8.1313,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_n2_5__occupant_3",
+          "room_id": "four_patient_room_n2_5",
+          "x": 45.4836,
+          "y": 13.2787,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_n2_5__occupant_4",
+          "room_id": "four_patient_room_n2_5",
+          "x": 51.5864,
+          "y": 13.2787,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_n3_6__occupant_1",
+          "room_id": "four_patient_room_n3_6",
+          "x": 59.4816,
+          "y": 8.1313,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_n3_6__occupant_2",
+          "room_id": "four_patient_room_n3_6",
+          "x": 65.6284,
+          "y": 8.1313,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_n3_6__occupant_3",
+          "room_id": "four_patient_room_n3_6",
+          "x": 59.4816,
+          "y": 13.2787,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_n3_6__occupant_4",
+          "room_id": "four_patient_room_n3_6",
+          "x": 65.6284,
+          "y": 13.2787,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_n4_7__occupant_1",
+          "room_id": "four_patient_room_n4_7",
+          "x": 73.56160000000001,
+          "y": 8.1313,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_n4_7__occupant_2",
+          "room_id": "four_patient_room_n4_7",
+          "x": 79.70840000000001,
+          "y": 8.1313,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_n4_7__occupant_3",
+          "room_id": "four_patient_room_n4_7",
+          "x": 73.56160000000001,
+          "y": 13.2787,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_n4_7__occupant_4",
+          "room_id": "four_patient_room_n4_7",
+          "x": 79.70840000000001,
+          "y": 13.2787,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "two_patient_room_ne1_8__occupant_1",
+          "room_id": "two_patient_room_ne1_8",
+          "x": 84.78,
+          "y": 6.6766000000000005,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "two_patient_room_ne1_8__occupant_2",
+          "room_id": "two_patient_room_ne1_8",
+          "x": 86.13000000000001,
+          "y": 6.6766000000000005,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_west_2_10__occupant_1",
+          "room_id": "four_patient_room_west_2_10",
+          "x": 8.5196,
+          "y": 19.488,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_west_2_10__occupant_2",
+          "room_id": "four_patient_room_west_2_10",
+          "x": 15.3704,
+          "y": 19.488,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_west_2_10__occupant_3",
+          "room_id": "four_patient_room_west_2_10",
+          "x": 8.5196,
+          "y": 24.732,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_west_2_10__occupant_4",
+          "room_id": "four_patient_room_west_2_10",
+          "x": 15.3704,
+          "y": 24.732,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_west_3_11__occupant_1",
+          "room_id": "four_patient_room_west_3_11",
+          "x": 8.5196,
+          "y": 31.027700000000003,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_west_3_11__occupant_2",
+          "room_id": "four_patient_room_west_3_11",
+          "x": 15.3704,
+          "y": 31.027700000000003,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_west_3_11__occupant_3",
+          "room_id": "four_patient_room_west_3_11",
+          "x": 8.5196,
+          "y": 36.3223,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_west_3_11__occupant_4",
+          "room_id": "four_patient_room_west_3_11",
+          "x": 15.3704,
+          "y": 36.3223,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_west_4_12__occupant_1",
+          "room_id": "four_patient_room_west_4_12",
+          "x": 8.5196,
+          "y": 42.5783,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_west_4_12__occupant_2",
+          "room_id": "four_patient_room_west_4_12",
+          "x": 15.3704,
+          "y": 42.5783,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_west_4_12__occupant_3",
+          "room_id": "four_patient_room_west_4_12",
+          "x": 8.5196,
+          "y": 47.7717,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "four_patient_room_west_4_12__occupant_4",
+          "room_id": "four_patient_room_west_4_12",
+          "x": 15.3704,
+          "y": 47.7717,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "mechanical_room_west_15__staff_1",
+          "room_id": "mechanical_room_west_15",
+          "x": 22.9312,
+          "y": 31.703500000000002,
+          "role_hint": "engineer",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "medical_storage_records_17__staff_1",
+          "room_id": "medical_storage_records_17",
+          "x": 41.2686,
+          "y": 32.377,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "office_1_18__staff_1",
+          "room_id": "office_1_18",
+          "x": 47.8836,
+          "y": 32.377,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "office_2_19__staff_1",
+          "room_id": "office_2_19",
+          "x": 54.073600000000006,
+          "y": 32.377,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "counseling_20__staff_1",
+          "room_id": "counseling_20",
+          "x": 67.91799999999999,
+          "y": 25.3065,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "intake_21__staff_1",
+          "room_id": "intake_21",
+          "x": 79.3268,
+          "y": 25.3065,
+          "role_hint": "administrator",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "mechanical_room_east_22__staff_1",
+          "room_id": "mechanical_room_east_22",
+          "x": 86.523,
+          "y": 21.1565,
+          "role_hint": "engineer",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "study_library_26__visitor_1",
+          "room_id": "study_library_26",
+          "x": 43.519999999999996,
+          "y": 45.175,
+          "role_hint": "visitor",
+          "source": "authored public-area center"
+        },
+        {
+          "character_id": "group_patient_room_27__occupant_1",
+          "room_id": "group_patient_room_27",
+          "x": 50.7058,
+          "y": 41.1106,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "group_patient_room_27__occupant_2",
+          "room_id": "group_patient_room_27",
+          "x": 53.2204,
+          "y": 41.1106,
+          "role_hint": "patient",
+          "source": "authored bed position"
+        },
+        {
+          "character_id": "activity_room_28__visitor_1",
+          "room_id": "activity_room_28",
+          "x": 69.71,
+          "y": 45.175,
+          "role_hint": "visitor",
+          "source": "authored public-area center"
+        },
+        {
+          "character_id": "storage_east_29__staff_1",
+          "room_id": "storage_east_29",
+          "x": 82.696,
+          "y": 48.327,
+          "role_hint": "engineer",
+          "source": "authored room function; editable center-based starting position"
+        },
+        {
+          "character_id": "expl_rm_30__staff_1",
+          "room_id": "expl_rm_30",
+          "x": 53.818,
+          "y": 24.564999999999998,
+          "role_hint": "engineer",
+          "source": "authored room function; editable center-based starting position"
+        }
+      ]
+    }
+  }
+}
