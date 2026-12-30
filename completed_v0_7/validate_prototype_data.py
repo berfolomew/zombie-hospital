@@ -186,6 +186,24 @@ class Validator:
                 room_b = door.get("room_b")
                 if room_b is not None and str(room_b) not in room_id_set:
                     self.fail(f"{geometry_name}: door {door_id} has unknown room_b")
+                corridor_id = door.get("corridor_id")
+                if corridor_id is not None:
+                    corridor_rows = geometry.get("corridors", [])
+                    corridor = next((row for row in corridor_rows if isinstance(row, dict) and str(row.get("id", "")) == str(corridor_id)), None)
+                    if corridor is None:
+                        self.fail(f"{geometry_name}: door {door_id} references unknown corridor {corridor_id}")
+                    else:
+                        cx, cy = float(corridor.get("x", 0.0)), float(corridor.get("y", 0.0))
+                        cr, cb = cx + float(corridor.get("width", 0.0)), cy + float(corridor.get("height", 0.0))
+                        dx, dy = float(door.get("x", 0.0)), float(door.get("y", 0.0))
+                        tolerance = 0.25
+                        on_boundary = (
+                            (abs(dy - cy) <= tolerance or abs(dy - cb) <= tolerance) and cx - tolerance <= dx <= cr + tolerance
+                        ) or (
+                            (abs(dx - cx) <= tolerance or abs(dx - cr) <= tolerance) and cy - tolerance <= dy <= cb + tolerance
+                        )
+                        if not on_boundary:
+                            self.fail(f"{geometry_name}: door {door_id} does not physically meet corridor {corridor_id}")
                 if not all(self.finite_number(door.get(field)) for field in ("x", "y", "width")) or float(door.get("width", 0.0)) <= 0.0:
                     self.fail(f"{geometry_name}: door {door_id} has invalid position/width")
                     continue
