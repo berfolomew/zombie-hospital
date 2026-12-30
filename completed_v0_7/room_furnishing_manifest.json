@@ -7214,7 +7214,7 @@
     },
     "map_003_inpatient_rehabilitation_floor": {
       "title": "Inpatient Rehabilitation Floor",
-      "room_count": 28,
+      "room_count": 29,
       "rooms": [
         {
           "room_id": "four_patient_room_nw_1",
@@ -11980,6 +11980,15 @@
           ],
           "object_count": 6,
           "design_rationale": "Baseline storage layout: functional equipment and furniture appropriate to this room use; random displacement and condition changes are applied later."
+        },
+        {
+          "room_id": "expl_rm_30",
+          "room_name": "EXPL. RM",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": "unassigned_pending_source_review",
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Source label and enclosed footprint added. No furnishing profile or baseline objects assigned; doorway/access remains unresolved pending higher-confidence tracing."
         }
       ],
       "object_instance_count": 299
