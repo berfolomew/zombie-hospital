@@ -14,7 +14,7 @@ The package contains a Godot map-and-furnishing inspection prototype and an auth
 |---|---|---|
 | Catalogue identity/descriptions/footprints/mounting/components | `objects.json` | All existing IDs and authored descriptions preserved; current physical estimates provisional. |
 | Generalized component names and definitions | `component_library.json` | Must not erase catalogue `component_parts`. |
-| Exact authored room baseline, room assignments, positions, rotations | `room_furnishing_manifest.json` | 110 rooms and 787 room furnishing instances. |
+| Exact authored room baseline, room assignments, positions, rotations | `room_furnishing_manifest.json` | 110 rooms and 827 room furnishing instances. |
 | Current room geometry and links | Three `*_geometry.json` files | Abstract units only; calibration unresolved. |
 | Object population/placement/condition design | `OBJECT_GENERATION_SPEC.md` | No unapproved probability defaults. |
 | Cross-check/reference | `baseline_furnishing.json`, `floor_templates.json`, `template_index.json`, TMJ, images, previews | Never silently override authorities. |
@@ -22,7 +22,7 @@ The package contains a Godot map-and-furnishing inspection prototype and an auth
 
 ## Immutable conventions and preservation
 
-Keep catalogue 130 objects, authored room baseline 787 instances/110 rooms, template counts 37/44/29, room identities and relationships, object IDs, component mappings/descriptions, source descriptions, source images, and existing room positions/rotations. Corridor/open-use-area furnishings are additional authored records and do not replace room furnishings. Do not recreate or infer the original ZIP; no ZIP is present in this project inventory. Root source files remain unchanged; this package is separate.
+Keep catalogue 130 objects, authored room baseline 827 instances/110 rooms, template counts 37/44/29, room identities and relationships, object IDs, component mappings/descriptions, source descriptions, source images, and existing room positions/rotations. Corridor/open-use-area furnishings are additional authored records and do not replace room furnishings. Do not recreate or infer the original ZIP; no ZIP is present in this project inventory. Root source files remain unchanged; this package is separate.
 
 Tactical occupancy uses a 2x2-foot square, one standing unit 1x1, standard bed 2x4, and physical dimensions round up per axis. Existing dimensions are provisional estimates, not confirmed measurements. Mounted items have zero floor occupancy until detached; relocated mounted items detach, occupy their footprint, and cannot remount. Architectural objects never relocate.
 
