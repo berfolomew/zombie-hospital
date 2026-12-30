@@ -109,3 +109,8 @@ The “EXPL. RM” enclosure has been added to rehabilitation geometry, the floo
 ### Clinical coverage pass
 
 Nine additional labelled clinical spaces were added as unclassified room records: Administration Office 101, Office 701, Ultrasound 603, X-Ray 601, Exam 304, Male Changing 303, Nurse Station 316, Female Changing 301, and Exam 302. Four waiting/play labels were added as open-use zones rather than enclosed rooms. All additions have no baseline furnishings and are marked pending visual boundary/door review. This raises the room total to 112 (39 clinical, 44 outpatient, 29 rehabilitation). These approximate traces improve label coverage but do not close the visual acceptance gate.
+
+
+## Superseded by freeform connected layout
+
+The source-plan coverage audit is retained as historical provenance only. The active game geometry no longer treats the source plans as constraints. All three floors have been reorganized into room rows with dedicated corridor doors, two continuous circulation spines, and cross-corridors. The source-plan overlay is disabled by default in the prototype. The new geometry is a deliberate gameplay layout, not an architectural reconstruction.
