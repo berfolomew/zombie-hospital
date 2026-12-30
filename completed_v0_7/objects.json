@@ -1,8 +1,8 @@
 {
   "catalog_id": "zombie_hospital_objects_v1",
-  "schema_version": "2.0",
+  "schema_version": "1.1",
   "title": "Zombie Hospital — Hospital Object Catalogue",
-  "purpose": "Canonical first-pass list of hospital objects, their natural home room, and major physical components.",
+  "purpose": "Canonical first-pass list of hospital objects, their natural home room, and major physical components. New catalogue entries are dedicated equipment for dental, laundry, and X-ray rooms; provisional footprints are not calibrated dimensions.",
   "population_rules_status": "not_defined",
   "design_principles": [
     "home_room is a natural affinity, not an exclusive placement restriction",
@@ -6526,6 +6526,411 @@
       "placement_type": "architectural",
       "floor_occupancy": "none",
       "footprint_basis": "Assumed plan size 48 x 6 in. Part of the architecture; never relocated."
+    },
+    {
+      "id": "dental_treatment_chair",
+      "name": "Dental treatment chair",
+      "category": "medical_furniture",
+      "home_room": "dental_clinic",
+      "components": [
+        "powered adjustable chair frame",
+        "patient seat and back upholstery",
+        "headrest",
+        "arm supports",
+        "position controls"
+      ],
+      "notes": "Dedicated dental patient chair; footprint estimate is provisional and may vary by model.",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "powered adjustable chair frame"
+        },
+        {
+          "component_id": "soft_padding",
+          "source_part_description": "patient seat and back padding"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "medical upholstery"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "headrest and arm supports"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "position controls"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "soft_padding",
+        "soft_covering",
+        "valve_fitting",
+        "display_interface"
+      ],
+      "grid_width": 2,
+      "grid_depth": 3,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Provisional gameplay envelope; confirm against selected dental chair model."
+    },
+    {
+      "id": "dental_operating_light",
+      "name": "Dental operating light",
+      "category": "medical_equipment",
+      "home_room": "dental_clinic",
+      "components": [
+        "articulated support arm",
+        "LED light source",
+        "reflector and diffuser",
+        "mounting base"
+      ],
+      "notes": "Dedicated dental examination light; shown as a movable floor-supported stand in the initial prototype until mounting detail is authored.",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "articulated support arm"
+        },
+        {
+          "component_id": "light_source",
+          "source_part_description": "LED light source"
+        },
+        {
+          "component_id": "diffuser_optic",
+          "source_part_description": "reflector and diffuser"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting base"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "light_source",
+        "diffuser_optic",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Provisional base footprint; actual arm reach is not represented by floor footprint."
+    },
+    {
+      "id": "dental_instrument_delivery_unit",
+      "name": "Dental instrument delivery unit",
+      "category": "medical_equipment",
+      "home_room": "dental_clinic",
+      "components": [
+        "equipment support frame",
+        "instrument tray",
+        "handpiece hoses",
+        "control panel",
+        "delivery connections"
+      ],
+      "notes": "Dental instrument and handpiece delivery unit; exact configuration varies by chair system.",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "equipment support frame"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "instrument tray"
+        },
+        {
+          "component_id": "pipe_tube",
+          "source_part_description": "handpiece hoses"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "control panel"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "delivery connections"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "rigid_panel",
+        "pipe_tube",
+        "display_interface",
+        "valve_fitting"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Provisional mobile unit footprint; confirm against chosen dental unit."
+    },
+    {
+      "id": "commercial_laundry_washer",
+      "name": "Commercial laundry washer",
+      "category": "laundry_equipment",
+      "home_room": "laundry",
+      "components": [
+        "industrial cabinet",
+        "rotating wash drum",
+        "drive motor",
+        "water inlet and drain connections",
+        "control interface"
+      ],
+      "notes": "Commercial healthcare laundry washer; exact dimensions and utility connections depend on model.",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "industrial cabinet"
+        },
+        {
+          "component_id": "mechanical_bearing",
+          "source_part_description": "rotating wash drum"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "drive motor"
+        },
+        {
+          "component_id": "pipe_tube",
+          "source_part_description": "water inlet and drain connections"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "control interface"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "mechanical_bearing",
+        "motor_drive",
+        "pipe_tube",
+        "display_interface"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Provisional commercial-machine envelope; model dimensions not selected."
+    },
+    {
+      "id": "commercial_laundry_dryer",
+      "name": "Commercial laundry dryer",
+      "category": "laundry_equipment",
+      "home_room": "laundry",
+      "components": [
+        "industrial cabinet",
+        "rotating drying drum",
+        "drive motor",
+        "air heating and exhaust path",
+        "control interface"
+      ],
+      "notes": "Commercial healthcare laundry dryer; exact dimensions and exhaust configuration depend on model.",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "industrial cabinet"
+        },
+        {
+          "component_id": "mechanical_bearing",
+          "source_part_description": "rotating drying drum"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "drive motor"
+        },
+        {
+          "component_id": "heat_exchange",
+          "source_part_description": "air heating and exhaust path"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "control interface"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "mechanical_bearing",
+        "motor_drive",
+        "heat_exchange",
+        "display_interface"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Provisional commercial-machine envelope; model dimensions not selected."
+    },
+    {
+      "id": "linen_sorting_table",
+      "name": "Linen sorting and folding table",
+      "category": "laundry_furniture",
+      "home_room": "laundry",
+      "components": [
+        "stainless or laminate worktop",
+        "support frame",
+        "lower shelf"
+      ],
+      "notes": "Work surface for sorting, folding, and staging clean linen.",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "stainless or laminate worktop"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "support frame"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "lower shelf"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "structural_frame",
+        "rigid_panel"
+      ],
+      "grid_width": 3,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Provisional worktable envelope; exact length is not selected."
+    },
+    {
+      "id": "xray_imaging_system",
+      "name": "General radiography X-ray system",
+      "category": "imaging_equipment",
+      "home_room": "xray_room",
+      "components": [
+        "X-ray tube assembly",
+        "support column or ceiling support",
+        "generator and controls",
+        "collimator",
+        "detector interface"
+      ],
+      "notes": "General radiography system. Exact room configuration, mounting, and dimensions remain model-dependent.",
+      "component_parts": [
+        {
+          "component_id": "sensor_transducer",
+          "source_part_description": "X-ray tube assembly"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "support column or ceiling support"
+        },
+        {
+          "component_id": "power_supply",
+          "source_part_description": "generator and controls"
+        },
+        {
+          "component_id": "optical_element",
+          "source_part_description": "collimator"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "detector interface"
+        }
+      ],
+      "component_ids": [
+        "sensor_transducer",
+        "structural_frame",
+        "power_supply",
+        "optical_element",
+        "display_interface"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Provisional floor-support envelope; final X-ray room configuration must be selected."
+    },
+    {
+      "id": "radiographic_patient_table",
+      "name": "Radiographic patient table",
+      "category": "imaging_equipment",
+      "home_room": "xray_room",
+      "components": [
+        "radiolucent tabletop",
+        "support frame",
+        "height adjustment",
+        "positioning controls"
+      ],
+      "notes": "General radiography patient table; exact configuration varies by system.",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "radiolucent tabletop"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "support frame"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "height adjustment"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "positioning controls"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "structural_frame",
+        "motor_drive",
+        "display_interface"
+      ],
+      "grid_width": 2,
+      "grid_depth": 3,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Provisional table footprint; confirm against selected radiography system."
+    },
+    {
+      "id": "radiographic_wall_detector_stand",
+      "name": "Radiographic wall detector stand",
+      "category": "imaging_equipment",
+      "home_room": "xray_room",
+      "components": [
+        "wall support frame",
+        "vertical detector housing",
+        "height adjustment mechanism"
+      ],
+      "notes": "Upright wall-bucky detector stand for general radiography.",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "wall support frame"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "vertical detector housing"
+        },
+        {
+          "component_id": "mechanical_bearing",
+          "source_part_description": "height adjustment mechanism"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "rigid_panel",
+        "mechanical_bearing"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Small floor/base envelope; detector face and wall clearance are not represented in footprint."
     }
   ],
   "component_library_id": "zombie_hospital_components_v1",
