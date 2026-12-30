@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.1",
-  "purpose": "Authored per-room baseline furnishing manifest. Every room in each supplied floor template has an explicit object inventory and deterministic room-local placements. Positions are normalized 0..1 within each room footprint; runtime converts them to floor coordinates. Normalized footprint_normalized values are layout anchors only; tactical-grid occupancy comes from objects.json grid_width/grid_depth (see GENERATOR_SPEC.md).",
+  "schema_version": "1.2",
+  "purpose": "Authored per-room baseline furnishing manifest. Every room in each supplied floor template has an explicit object inventory and deterministic room-local placements. Positions are normalized 0..1 within each room footprint; runtime converts them to floor coordinates. Normalized footprint_normalized values are layout anchors only; tactical-grid occupancy comes from objects.json grid_width/grid_depth (see GENERATOR_SPEC.md). Corridor and open-use-area fixtures are authored separately in each template's corridor_furnishings collection; these use absolute geometry coordinates and do not alter room geometry.",
   "placement_convention": "x/y are normalized room-local center coordinates. Wall-mounted/fixed objects use wall-adjacent anchors. These are authored gameplay layout placements, not construction drawings. footprint_normalized is a room-relative layout hint, NOT the physical or tactical-grid object size; use catalogue grid_width/grid_depth for occupancy. Random chaos transforms these instances; it must not replace the baseline manifest. placement_class \"ceiling\" marks a ceiling-mounted object.",
   "templates": {
     "map_001_clinical_diagnostic_floor": {
@@ -3580,7 +3580,201 @@
           "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
         }
       ],
-      "object_instance_count": 214
+      "object_instance_count": 214,
+      "corridor_furnishings": [
+        {
+          "instance_id": "central_clinical_walkway__wayfinding_sign__1",
+          "object_id": "wayfinding_sign",
+          "corridor_id": "central_clinical_walkway",
+          "world_position": {
+            "x": 17.824,
+            "y": 33.85
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "central_clinical_walkway__fire_extinguisher__2",
+          "object_id": "fire_extinguisher",
+          "corridor_id": "central_clinical_walkway",
+          "world_position": {
+            "x": 20.896,
+            "y": 33.85
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "diagnostic_connector__wayfinding_sign__3",
+          "object_id": "wayfinding_sign",
+          "corridor_id": "diagnostic_connector",
+          "world_position": {
+            "x": 17.92,
+            "y": 43.95
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "diagnostic_connector__fire_extinguisher__4",
+          "object_id": "fire_extinguisher",
+          "corridor_id": "diagnostic_connector",
+          "world_position": {
+            "x": 20.8,
+            "y": 43.95
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "lower_clinic_walkway__wayfinding_sign__5",
+          "object_id": "wayfinding_sign",
+          "corridor_id": "lower_clinic_walkway",
+          "world_position": {
+            "x": 19.322,
+            "y": 50.65
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "lower_clinic_walkway__fire_extinguisher__6",
+          "object_id": "fire_extinguisher",
+          "corridor_id": "lower_clinic_walkway",
+          "world_position": {
+            "x": 27.718,
+            "y": 50.65
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "delivery_connector__wayfinding_sign__7",
+          "object_id": "wayfinding_sign",
+          "corridor_id": "delivery_connector",
+          "world_position": {
+            "x": 74.818,
+            "y": 31.49
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "delivery_connector__fire_extinguisher__8",
+          "object_id": "fire_extinguisher",
+          "corridor_id": "delivery_connector",
+          "world_position": {
+            "x": 90.622,
+            "y": 31.49
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "north_clinical_walkway__wayfinding_sign__9",
+          "object_id": "wayfinding_sign",
+          "corridor_id": "north_clinical_walkway",
+          "world_position": {
+            "x": 24.87,
+            "y": 15.54
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "north_clinical_walkway__digital_information_display__10",
+          "object_id": "digital_information_display",
+          "corridor_id": "north_clinical_walkway",
+          "world_position": {
+            "x": 74.97,
+            "y": 15.54
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "central_diagnostic_connector__wayfinding_sign__11",
+          "object_id": "wayfinding_sign",
+          "corridor_id": "central_diagnostic_connector",
+          "world_position": {
+            "x": 17.9,
+            "y": 38.4
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "central_diagnostic_connector__fire_extinguisher__12",
+          "object_id": "fire_extinguisher",
+          "corridor_id": "central_diagnostic_connector",
+          "world_position": {
+            "x": 20.72,
+            "y": 38.4
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "waiting_110__digital_information_display__13",
+          "object_id": "digital_information_display",
+          "corridor_id": "waiting_110",
+          "world_position": {
+            "x": 67.325,
+            "y": 66.76
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Open-use-area wayfinding/display fixture; final seating and floor layout remains to be authored."
+        },
+        {
+          "instance_id": "waiting_111__digital_information_display__14",
+          "object_id": "digital_information_display",
+          "corridor_id": "waiting_111",
+          "world_position": {
+            "x": 75.475,
+            "y": 66.76
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Open-use-area wayfinding/display fixture; final seating and floor layout remains to be authored."
+        },
+        {
+          "instance_id": "children_play_area_112__wayfinding_sign__15",
+          "object_id": "wayfinding_sign",
+          "corridor_id": "children_play_area_112",
+          "world_position": {
+            "x": 83.625,
+            "y": 66.76
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Open-use-area wayfinding/display fixture; final seating and floor layout remains to be authored."
+        },
+        {
+          "instance_id": "waiting_113__digital_information_display__16",
+          "object_id": "digital_information_display",
+          "corridor_id": "waiting_113",
+          "world_position": {
+            "x": 91.85,
+            "y": 66.76
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Open-use-area wayfinding/display fixture; final seating and floor layout remains to be authored."
+        }
+      ]
     },
     "map_002_outpatient_clinic_floor": {
       "title": "Outpatient Clinic Floor",
@@ -8137,7 +8331,105 @@
           "design_rationale": "Baseline office furnishing layout copied from Doctor's Office West Mid to complete the previously empty south-row room."
         }
       ],
-      "object_instance_count": 274
+      "object_instance_count": 274,
+      "corridor_furnishings": [
+        {
+          "instance_id": "north_public_corridor__wayfinding_sign__1",
+          "object_id": "wayfinding_sign",
+          "corridor_id": "north_public_corridor",
+          "world_position": {
+            "x": 30.395,
+            "y": 15.85
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "north_public_corridor__digital_information_display__2",
+          "object_id": "digital_information_display",
+          "corridor_id": "north_public_corridor",
+          "world_position": {
+            "x": 38.305,
+            "y": 15.85
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "central_south_corridor__wayfinding_sign__3",
+          "object_id": "wayfinding_sign",
+          "corridor_id": "central_south_corridor",
+          "world_position": {
+            "x": 37.18,
+            "y": 53.15
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "central_south_corridor__fire_extinguisher__4",
+          "object_id": "fire_extinguisher",
+          "corridor_id": "central_south_corridor",
+          "world_position": {
+            "x": 56.02,
+            "y": 53.15
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "south_public_corridor__wayfinding_sign__5",
+          "object_id": "wayfinding_sign",
+          "corridor_id": "south_public_corridor",
+          "world_position": {
+            "x": 23.411,
+            "y": 53.215
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "south_public_corridor__digital_information_display__6",
+          "object_id": "digital_information_display",
+          "corridor_id": "south_public_corridor",
+          "world_position": {
+            "x": 80.479,
+            "y": 53.215
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "north_cross_public_corridor__wayfinding_sign__7",
+          "object_id": "wayfinding_sign",
+          "corridor_id": "north_cross_public_corridor",
+          "world_position": {
+            "x": 35.91,
+            "y": 11.635
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "north_cross_public_corridor__fire_extinguisher__8",
+          "object_id": "fire_extinguisher",
+          "corridor_id": "north_cross_public_corridor",
+          "world_position": {
+            "x": 57.54,
+            "y": 11.635
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        }
+      ]
     },
     "map_003_inpatient_rehabilitation_floor": {
       "title": "Inpatient Rehabilitation Floor",
@@ -12918,7 +13210,105 @@
           "design_rationale": "Source label and enclosed footprint added. No furnishing profile or baseline objects assigned; doorway/access remains unresolved pending higher-confidence tracing."
         }
       ],
-      "object_instance_count": 299
+      "object_instance_count": 299,
+      "corridor_furnishings": [
+        {
+          "instance_id": "north_patient_corridor__wayfinding_sign__1",
+          "object_id": "wayfinding_sign",
+          "corridor_id": "north_patient_corridor",
+          "world_position": {
+            "x": 40.33,
+            "y": 18.4
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "north_patient_corridor__fire_extinguisher__2",
+          "object_id": "fire_extinguisher",
+          "corridor_id": "north_patient_corridor",
+          "world_position": {
+            "x": 77.57,
+            "y": 18.4
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "central_staff_corridor__wayfinding_sign__3",
+          "object_id": "wayfinding_sign",
+          "corridor_id": "central_staff_corridor",
+          "world_position": {
+            "x": 40.21,
+            "y": 37.55
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "central_staff_corridor__fire_extinguisher__4",
+          "object_id": "fire_extinguisher",
+          "corridor_id": "central_staff_corridor",
+          "world_position": {
+            "x": 76.69,
+            "y": 37.55
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "east_public_corridor__wayfinding_sign__5",
+          "object_id": "wayfinding_sign",
+          "corridor_id": "east_public_corridor",
+          "world_position": {
+            "x": 78.04,
+            "y": 42.35
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "east_public_corridor__fire_extinguisher__6",
+          "object_id": "fire_extinguisher",
+          "corridor_id": "east_public_corridor",
+          "world_position": {
+            "x": 82.06,
+            "y": 42.35
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "west_rehabilitation_connector__wayfinding_sign__7",
+          "object_id": "wayfinding_sign",
+          "corridor_id": "west_rehabilitation_connector",
+          "world_position": {
+            "x": 35.043,
+            "y": 30.045
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        },
+        {
+          "instance_id": "west_rehabilitation_connector__fire_extinguisher__8",
+          "object_id": "fire_extinguisher",
+          "corridor_id": "west_rehabilitation_connector",
+          "world_position": {
+            "x": 37.808,
+            "y": 30.045
+          },
+          "rotation_deg": 0,
+          "placement_class": "wall_adjacent",
+          "authored_note": "Wall-adjacent circulation fixture; keep the central route unobstructed."
+        }
+      ]
     }
   },
   "room_count": 110,
