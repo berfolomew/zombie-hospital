@@ -406,6 +406,28 @@ class Validator:
                     self.fail(f"{template_id}: floor_templates dimensions disagree with {tmj_name}")
                 if floor_row.get("tile_pixels") != tmj.get("tilewidth") or tmj.get("tilewidth") != tmj.get("tileheight"):
                     self.fail(f"{template_id}: floor_templates tile pixel size disagrees with {tmj_name}")
+                floor_rooms = floor_row.get("rooms", [])
+                floor_by_id = {
+                    str(row.get("id", "")): row
+                    for row in floor_rooms
+                    if isinstance(row, dict)
+                }
+                if set(floor_by_id) != room_id_set:
+                    self.fail(f"{template_id}: floor_templates/geometry room IDs differ")
+                for geometry_room in geometry_rooms:
+                    if not isinstance(geometry_room, dict):
+                        continue
+                    rid = str(geometry_room.get("id", ""))
+                    floor_room = floor_by_id.get(rid)
+                    if floor_room is None:
+                        continue
+                    if str(floor_room.get("name", "")) != str(geometry_room.get("name", "")):
+                        self.fail(f"{template_id}: floor_templates room {rid} name differs from geometry")
+                    for key in ("x", "y", "width", "height"):
+                        expected = float(geometry_room.get(key, 0.0)) * 16.0
+                        actual = floor_room.get(key)
+                        if not self.finite_number(actual) or abs(float(actual) - expected) > 0.2:
+                            self.fail(f"{template_id}: floor_templates room {rid} {key} is not synchronized with geometry")
             if index_row:
                 if Path(str(index_row.get("file", ""))).name != tmj_name:
                     self.fail(f"{template_id}: template_index TMJ path disagrees with expected file")
