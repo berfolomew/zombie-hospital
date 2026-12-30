@@ -233,7 +233,7 @@ class Validator:
                 source_room = str(connection.get("room_id", ""))
                 if source_room not in room_id_set:
                     self.fail(f"{geometry_name}: connection references unknown room {source_room}")
-                for linked_room in connection.get("connected_set(geometry_ids)", []):
+                for linked_room in connection.get("connected_room_ids", []):
                     if str(linked_room) not in room_id_set:
                         self.fail(f"{geometry_name}: connection from {source_room} references unknown room {linked_room}")
             for geometry_room in geometry_rooms:
@@ -278,7 +278,7 @@ class Validator:
                     self.fail(f"{geometry_name}: non-object connection record")
                     continue
                 source_id = str(connection.get("room_id", ""))
-                targets = connection.get("connected_set(geometry_ids)", [])
+                targets = connection.get("connected_room_ids", [])
                 if source_id not in set(geometry_ids):
                     self.fail(f"{geometry_name}: connection references unknown source room {source_id}")
                     continue
@@ -311,9 +311,9 @@ class Validator:
                     continue
                 rid = str(room.get("room_id", ""))
                 manifest_ids.append(rid)
-                if rid in global_set(geometry_ids):
+                if rid in global_room_ids:
                     self.fail(f"duplicate manifest room ID across templates: {rid}")
-                global_set(geometry_ids).add(rid)
+                global_room_ids.add(rid)
                 items = room.get("objects", [])
                 if not isinstance(items, list):
                     self.fail(f"{rid}: objects must be an array")
