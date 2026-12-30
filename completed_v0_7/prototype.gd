@@ -309,6 +309,14 @@ func _run_internal_validation() -> void:
 	if objects_by_id.size() != 139:
 		failures.append("catalogue size %d != 139" % objects_by_id.size())
 
+	var placement_policy: Dictionary = _read_json(PACKAGE + "map_placement_policy.json")
+	var placement_rules: Dictionary = placement_policy.get("rules", {})
+	if placement_policy.get("status") != "owner_approved" or placement_rules.get("any_object_any_square") != true:
+		failures.append("map-wide unrestricted placement policy is missing or invalid")
+	for rule_key: String in ["room_type_is_placement_gate", "home_room_is_placement_gate", "room_zone_is_placement_gate", "corridor_or_open_area_is_placement_gate", "authored_baseline_positions_are_reserved", "authored_baseline_positions_are_permanent", "built_in_or_architectural_catalogue_objects_are_location_locked", "mounted_objects_require_a_wall_or_ceiling_to_be_eligible"]:
+		if placement_rules.get(rule_key) != false:
+			failures.append("placement restriction is enabled: " + rule_key)
+
 	var instance_ids_seen: Dictionary = {}
 	var geometry_room_ids_seen: Dictionary = {}
 	var global_rooms: int = 0
@@ -393,7 +401,7 @@ func _run_internal_validation() -> void:
 	if _baseline_fingerprint() != baseline_hash or manifest != baseline_snapshot:
 		failures.append("complete authored baseline fingerprint/snapshot mismatch")
 	var status: String = "PASS" if failures.is_empty() else "FAIL"
-	output.text = "Runtime data validation: %s\\nCatalogue: %d/139 | Components: %d/40\\nBaseline: %d instances / %d rooms\\n%s\\nFingerprint: %s" % [status, objects_by_id.size(), component_ids.size(), global_objects, global_rooms, PLACEMENT_NOTICE, baseline_hash]
+	output.text = "Runtime data validation: %s\nCatalogue: %d/139 | Components: %d/40\nBaseline: %d instances / %d rooms\n%s\nFingerprint: %s" % [status, objects_by_id.size(), component_ids.size(), global_objects, global_rooms, PLACEMENT_NOTICE, baseline_hash]
 	if not failures.is_empty():
 		output.text += "\n\n" + "\n".join(failures)
 
