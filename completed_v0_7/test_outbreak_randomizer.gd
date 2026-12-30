@@ -25,8 +25,8 @@ func _run() -> void:
 		var template_id: String = TEMPLATE_IDS[index]
 		var template_data: Dictionary = manifest.get("templates", {}).get(template_id, {})
 		var geometry := _read_json("res://completed_v0_7/" + GEOMETRY_FILES[index])
-		var first: Dictionary = Randomizer.new().generate(template_id, template_data, geometry, spawn_data, 20261230)
-		var second: Dictionary = Randomizer.new().generate(template_id, template_data, geometry, spawn_data, 20261230)
+		var first: Dictionary = _generate(template_id, template_data, geometry, spawn_data, 20261230)
+		var second: Dictionary = _generate(template_id, template_data, geometry, spawn_data, 20261230)
 		if JSON.stringify(first) != JSON.stringify(second):
 			failures.append(template_id + ": same-seed output is not deterministic.")
 		if int(first.get("event_count", -1)) != int(template_data.get("room_count", -2)):
@@ -69,6 +69,11 @@ func _run() -> void:
 		for failure in failures:
 			push_error(failure)
 		quit(1)
+
+func _generate(template_id: String, template_data: Dictionary, geometry: Dictionary, spawn_data: Dictionary, seed_value: int) -> Dictionary:
+	var progress_mutex := Mutex.new()
+	var progress := {"stage": "Test starting", "current": 0, "total": 1}
+	return Randomizer.new().generate(template_id, template_data, geometry, spawn_data, seed_value, progress_mutex, progress)
 
 func _read_json(path: String) -> Dictionary:
 	if not FileAccess.file_exists(path):
