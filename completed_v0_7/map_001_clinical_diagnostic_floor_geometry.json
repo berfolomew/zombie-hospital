@@ -8,7 +8,7 @@
       "id": "normal_ward_804_1",
       "name": "Normal Ward 804",
       "x": 82.88,
-      "y": 0.0,
+      "y": 0,
       "width": 13.01,
       "height": 13.03
     },
@@ -24,7 +24,7 @@
       "id": "special_ward_803_3",
       "name": "Special Ward 803",
       "x": 69.65,
-      "y": 0.0,
+      "y": 0,
       "width": 13.12,
       "height": 13.03
     },
@@ -32,7 +32,7 @@
       "id": "orthopedic_ward_802_4",
       "name": "Orthopedic Ward 802",
       "x": 56.64,
-      "y": 0.0,
+      "y": 0,
       "width": 12.91,
       "height": 13.03
     },
@@ -40,7 +40,7 @@
       "id": "ward_801_5",
       "name": "Ward 801",
       "x": 43.31,
-      "y": 0.0,
+      "y": 0,
       "width": 13.23,
       "height": 13.03
     },
@@ -48,7 +48,7 @@
       "id": "ward_800_6",
       "name": "Ward 800",
       "x": 30.08,
-      "y": 0.0,
+      "y": 0,
       "width": 13.12,
       "height": 13.03
     },
@@ -65,7 +65,7 @@
       "name": "Operating Room 2 (306)",
       "x": 64.53,
       "y": 18.16,
-      "width": 16.0,
+      "width": 16,
       "height": 12.82
     },
     {
@@ -97,7 +97,7 @@
       "name": "Sterile Storage 307",
       "x": 85.33,
       "y": 24.46,
-      "width": 8.0,
+      "width": 8,
       "height": 6.41
     },
     {
@@ -143,7 +143,7 @@
     {
       "id": "pharmacy_400_18",
       "name": "Pharmacy 400",
-      "x": 0.0,
+      "x": 0,
       "y": 57.25,
       "width": 16.96,
       "height": 8.12
@@ -159,7 +159,7 @@
     {
       "id": "laundry_501_20",
       "name": "Laundry 501",
-      "x": 0.0,
+      "x": 0,
       "y": 48.49,
       "width": 8.43,
       "height": 8.65
@@ -167,7 +167,7 @@
     {
       "id": "ct_scanner_604_21",
       "name": "CT Scanner 604",
-      "x": 0.0,
+      "x": 0,
       "y": 39.41,
       "width": 11.84,
       "height": 8.86
@@ -175,7 +175,7 @@
     {
       "id": "imaging_waiting_606_22",
       "name": "Imaging Waiting 606",
-      "x": 0.0,
+      "x": 0,
       "y": 31.4,
       "width": 16.96,
       "height": 7.9
@@ -183,7 +183,7 @@
     {
       "id": "adult_emergency_room_702_23",
       "name": "Adult Emergency Room 702",
-      "x": 0.0,
+      "x": 0,
       "y": 13.14,
       "width": 16.96,
       "height": 15.06
@@ -191,8 +191,8 @@
     {
       "id": "pediatric_emergency_room_703_24",
       "name": "Pediatric Emergency Room 703",
-      "x": 0.0,
-      "y": 0.0,
+      "x": 0,
+      "y": 0,
       "width": 16.96,
       "height": 13.03
     },
@@ -250,9 +250,9 @@
       "id": "wall_normal_ward_804_1_n",
       "room_id": "normal_ward_804_1",
       "x1": 82.88,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 95.89,
-      "y2": 0.0,
+      "y2": 0,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -286,7 +286,7 @@
       "id": "wall_normal_ward_804_1_e",
       "room_id": "normal_ward_804_1",
       "x1": 95.89,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 95.89,
       "y2": 13.03,
       "thickness": 0.18,
@@ -302,7 +302,7 @@
       "id": "wall_normal_ward_804_1_w",
       "room_id": "normal_ward_804_1",
       "x1": 82.88,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 82.88,
       "y2": 13.03,
       "thickness": 0.18,
@@ -375,9 +375,9 @@
       "id": "wall_special_ward_803_3_n",
       "room_id": "special_ward_803_3",
       "x1": 69.65,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 82.77000000000001,
-      "y2": 0.0,
+      "y2": 0,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -397,7 +397,7 @@
       "id": "wall_special_ward_803_3_e",
       "room_id": "special_ward_803_3",
       "x1": 82.77000000000001,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 82.77000000000001,
       "y2": 13.03,
       "thickness": 0.18,
@@ -417,7 +417,7 @@
       "id": "wall_special_ward_803_3_w",
       "room_id": "special_ward_803_3",
       "x1": 69.65,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 69.65,
       "y2": 13.03,
       "thickness": 0.18,
@@ -437,9 +437,9 @@
       "id": "wall_orthopedic_ward_802_4_n",
       "room_id": "orthopedic_ward_802_4",
       "x1": 56.64,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 69.55,
-      "y2": 0.0,
+      "y2": 0,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -469,7 +469,7 @@
       "id": "wall_orthopedic_ward_802_4_e",
       "room_id": "orthopedic_ward_802_4",
       "x1": 69.55,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 69.55,
       "y2": 13.03,
       "thickness": 0.18,
@@ -489,7 +489,7 @@
       "id": "wall_orthopedic_ward_802_4_w",
       "room_id": "orthopedic_ward_802_4",
       "x1": 56.64,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 56.64,
       "y2": 13.03,
       "thickness": 0.18,
@@ -509,9 +509,9 @@
       "id": "wall_ward_801_5_n",
       "room_id": "ward_801_5",
       "x1": 43.31,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 56.540000000000006,
-      "y2": 0.0,
+      "y2": 0,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -531,7 +531,7 @@
       "id": "wall_ward_801_5_e",
       "room_id": "ward_801_5",
       "x1": 56.540000000000006,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 56.540000000000006,
       "y2": 13.03,
       "thickness": 0.18,
@@ -551,7 +551,7 @@
       "id": "wall_ward_801_5_w",
       "room_id": "ward_801_5",
       "x1": 43.31,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 43.31,
       "y2": 13.03,
       "thickness": 0.18,
@@ -571,9 +571,9 @@
       "id": "wall_ward_800_6_n",
       "room_id": "ward_800_6",
       "x1": 30.08,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 43.199999999999996,
-      "y2": 0.0,
+      "y2": 0,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -593,7 +593,7 @@
       "id": "wall_ward_800_6_e",
       "room_id": "ward_800_6",
       "x1": 43.199999999999996,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 43.199999999999996,
       "y2": 13.03,
       "thickness": 0.18,
@@ -613,7 +613,7 @@
       "id": "wall_ward_800_6_w",
       "room_id": "ward_800_6",
       "x1": 30.08,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 30.08,
       "y2": 13.03,
       "thickness": 0.18,
@@ -1332,7 +1332,7 @@
     {
       "id": "wall_pharmacy_400_18_n",
       "room_id": "pharmacy_400_18",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 57.25,
       "x2": 16.96,
       "y2": 57.25,
@@ -1356,7 +1356,7 @@
     {
       "id": "wall_pharmacy_400_18_s",
       "room_id": "pharmacy_400_18",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 65.37,
       "x2": 16.96,
       "y2": 65.37,
@@ -1378,9 +1378,9 @@
     {
       "id": "wall_pharmacy_400_18_w",
       "room_id": "pharmacy_400_18",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 57.25,
-      "x2": 0.0,
+      "x2": 0,
       "y2": 65.37,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
@@ -1461,7 +1461,7 @@
     {
       "id": "wall_laundry_501_20_n",
       "room_id": "laundry_501_20",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 48.49,
       "x2": 8.43,
       "y2": 48.49,
@@ -1481,7 +1481,7 @@
     {
       "id": "wall_laundry_501_20_s",
       "room_id": "laundry_501_20",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 57.14,
       "x2": 8.43,
       "y2": 57.14,
@@ -1517,9 +1517,9 @@
     {
       "id": "wall_laundry_501_20_w",
       "room_id": "laundry_501_20",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 48.49,
-      "x2": 0.0,
+      "x2": 0,
       "y2": 57.14,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
@@ -1528,7 +1528,7 @@
     {
       "id": "wall_ct_scanner_604_21_n",
       "room_id": "ct_scanner_604_21",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 39.41,
       "x2": 11.84,
       "y2": 39.41,
@@ -1548,7 +1548,7 @@
     {
       "id": "wall_ct_scanner_604_21_s",
       "room_id": "ct_scanner_604_21",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 48.269999999999996,
       "x2": 11.84,
       "y2": 48.269999999999996,
@@ -1583,9 +1583,9 @@
     {
       "id": "wall_ct_scanner_604_21_w",
       "room_id": "ct_scanner_604_21",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 39.41,
-      "x2": 0.0,
+      "x2": 0,
       "y2": 48.269999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
@@ -1594,7 +1594,7 @@
     {
       "id": "wall_imaging_waiting_606_22_n",
       "room_id": "imaging_waiting_606_22",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 31.4,
       "x2": 16.96,
       "y2": 31.4,
@@ -1610,7 +1610,7 @@
     {
       "id": "wall_imaging_waiting_606_22_s",
       "room_id": "imaging_waiting_606_22",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 39.3,
       "x2": 16.96,
       "y2": 39.3,
@@ -1646,9 +1646,9 @@
     {
       "id": "wall_imaging_waiting_606_22_w",
       "room_id": "imaging_waiting_606_22",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 31.4,
-      "x2": 0.0,
+      "x2": 0,
       "y2": 39.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
@@ -1662,7 +1662,7 @@
     {
       "id": "wall_adult_emergency_room_702_23_n",
       "room_id": "adult_emergency_room_702_23",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 13.14,
       "x2": 16.96,
       "y2": 13.14,
@@ -1682,7 +1682,7 @@
     {
       "id": "wall_adult_emergency_room_702_23_s",
       "room_id": "adult_emergency_room_702_23",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 28.200000000000003,
       "x2": 16.96,
       "y2": 28.200000000000003,
@@ -1704,9 +1704,9 @@
     {
       "id": "wall_adult_emergency_room_702_23_w",
       "room_id": "adult_emergency_room_702_23",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 13.14,
-      "x2": 0.0,
+      "x2": 0,
       "y2": 28.200000000000003,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
@@ -1715,10 +1715,10 @@
     {
       "id": "wall_pediatric_emergency_room_703_24_n",
       "room_id": "pediatric_emergency_room_703_24",
-      "x1": 0.0,
-      "y1": 0.0,
+      "x1": 0,
+      "y1": 0,
       "x2": 16.96,
-      "y2": 0.0,
+      "y2": 0,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1726,7 +1726,7 @@
     {
       "id": "wall_pediatric_emergency_room_703_24_s",
       "room_id": "pediatric_emergency_room_703_24",
-      "x1": 0.0,
+      "x1": 0,
       "y1": 13.03,
       "x2": 16.96,
       "y2": 13.03,
@@ -1747,7 +1747,7 @@
       "id": "wall_pediatric_emergency_room_703_24_e",
       "room_id": "pediatric_emergency_room_703_24",
       "x1": 16.96,
-      "y1": 0.0,
+      "y1": 0,
       "x2": 16.96,
       "y2": 13.03,
       "thickness": 0.18,
@@ -1757,9 +1757,9 @@
     {
       "id": "wall_pediatric_emergency_room_703_24_w",
       "room_id": "pediatric_emergency_room_703_24",
-      "x1": 0.0,
-      "y1": 0.0,
-      "x2": 0.0,
+      "x1": 0,
+      "y1": 0,
+      "x2": 0,
       "y2": 13.03,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
@@ -2138,7 +2138,7 @@
       "room_a": "normal_ward_804_1",
       "room_b": null,
       "x": 89.38,
-      "y": 0.0,
+      "y": 0,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
       "status": "closed"
@@ -2208,7 +2208,7 @@
       "room_a": "orthopedic_ward_802_4",
       "room_b": null,
       "x": 63.09,
-      "y": 0.0,
+      "y": 0,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
       "status": "closed"
@@ -2687,7 +2687,7 @@
       "id": "exterior_imaging_waiting_606_22_w",
       "room_a": "imaging_waiting_606_22",
       "room_b": null,
-      "x": 0.0,
+      "x": 0,
       "y": 35.35,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
@@ -2864,7 +2864,40 @@
       "status": "closed"
     }
   ],
-  "corridors": [],
+  "corridors": [
+    {
+      "id": "central_clinical_walkway",
+      "name": "Central clinical walkway",
+      "x": 16.96,
+      "y": 28.35,
+      "width": 78.9,
+      "height": 2.45
+    },
+    {
+      "id": "diagnostic_connector",
+      "name": "Diagnostic connector",
+      "x": 16.96,
+      "y": 39.41,
+      "width": 4.8,
+      "height": 9.08
+    },
+    {
+      "id": "lower_clinic_walkway",
+      "name": "Lower clinic walkway",
+      "x": 16.96,
+      "y": 48.55,
+      "width": 13.12,
+      "height": 4.2
+    },
+    {
+      "id": "main_entrance_walkway",
+      "name": "Main entrance walkway",
+      "x": 16.96,
+      "y": 62,
+      "width": 13.12,
+      "height": 3.2
+    }
+  ],
   "connections": [
     {
       "room_id": "normal_ward_804_1",
