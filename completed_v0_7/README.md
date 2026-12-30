@@ -1,14 +1,14 @@
-# Zombie Hospital — v0.7 Data Foundation Review Package
+# Zombie Hospital — v0.7 Data Foundation and Prototype
 
 ## Purpose
 
-This directory contains a non-destructive review package for the Zombie Hospital project. It documents the proposed object-generation architecture and preserves copies of project source material for review. It is **not** a completed generator, playable game, or owner-approved set of generation parameters.
+This directory contains the v0.7 data foundation, its generation specifications, and a limited Godot 4.8 map/furnishing inspection prototype. The prototype is **not** a completed procedural generator, playable game, or owner-approved set of generation parameters.
 
 ## Project foundation
 
-The project includes a hospital object catalogue, component classifications, authored room-furnishing baseline, floor/room geometry, floor templates, and map/reference assets. The canonical source files and their meanings are identified in the package documentation.
+The package includes a hospital object catalogue, component classifications, authored room-furnishing baseline, floor/room geometry, floor templates, and map/reference assets.
 
-The current design separates four operations:
+The generation design separates four operations:
 
 1. **Population** — whether and how many additional instances of an object may be generated in a room.
 2. **Placement** — legal zones, anchors, rotations, footprints, and spatial constraints.
@@ -17,38 +17,36 @@ The current design separates four operations:
 
 The authored baseline is distinct from generated population and must remain unchanged.
 
-## Current known project constraints
+## Prototype
 
-- The catalogue is documented as containing 130 objects.
-- The authored furnishing baseline is documented as containing 757 instances across 95 rooms.
-- The three floor templates are documented as containing 30, 36, and 29 rooms.
-- The tactical grid is 2 ft × 2 ft per square. A standing character occupies 1×1 squares; a standard hospital bed occupies 2×4 squares.
-- Geometry values marked `abstract_feet` are uncalibrated design units and must not be converted to tactical squares by dividing by two.
-- Mounted objects occupy no floor squares while mounted. If an allowed relocation detaches one, it becomes a floor object and must never remount. Architectural objects never relocate.
-- Unapproved probabilities and owner decisions must remain explicitly unresolved. No defaults may be fabricated.
+Open `res://completed_v0_7/prototype.tscn` in Godot 4.8 or run the project main scene. The prototype displays all three authored floor templates, source plans, room outlines, normalized furnishing footprints, and a selectable room inventory inspector. It supports zoom, pan, fit-to-view, tablet touch input, responsive layout, seed entry, and JSON/report export.
 
-These counts are inherited project declarations and are not presented here as independently verified validator results.
+The source-plan files contain WebP data and use `.webp` extensions. The viewer preserves the TMJ image-layer origin and does not stretch the rehabilitation source plan across its wider canvas.
 
-## Files to read first
+See:
+- `README_PROTOTYPE.md` — prototype controls and usage.
+- `PROTOTYPE_IMPLEMENTATION_STATUS.md` — implementation and automated test status.
+- `PROTOTYPE_COMPLETION_HANDOFF.md` — current handoff and remaining human review.
+- `GEOMETRY_REVIEW_NOTES.md` — retained wall-opening anomalies requiring owner review.
+- `prototype_smoke_test.gd` — Godot runtime smoke test.
+- `validate_prototype_data.py` — static source-data validator.
 
-- `OBJECT_GENERATION_SPEC.md` — normative design proposal for the four generation stages and their constraints.
-- `object_generation_profiles.json` — one explicit, fail-closed profile placeholder for each catalogue object. Source-derived fields are populated; unresolved generation parameters remain null.
-- `DATA_SCHEMA_REFERENCE.md` — core source-file relationships and key fields.
-- `GENERATOR_SPEC.md` — inherited generator specification, subject to the v0.7 review status.
-- `COMPONENT_SYSTEM.md` — component classification system.
-- `FOOTPRINT_AUDIT.md` — footprint assumptions and audit notes.
-- `PACKAGE_MANIFEST.json` — package status and preservation targets.
-- `CHANGE_REPORT_v0_7.md` — changes and unresolved owner decisions.
-- `VALIDATION_REPORT.md` — validation evidence and outstanding acceptance gates.
+## Current verified facts
 
-## Status and limitations
+- Catalogue: 130 objects.
+- Component library: 40 records.
+- Generation profiles: 130 records, one per catalogue object.
+- Authored furnishing baseline: 757 instances across 95 rooms.
+- Template totals: clinical/diagnostic 30 rooms / 221 instances; outpatient 36 / 222; rehabilitation 29 / 314.
 
-**Status: review only; not accepted; implementation hold remains.**
+GitHub Actions on `repair-v0-7-foundation` has passed both the static data validator and Godot 4.8 headless scene/import smoke tests. See the status and validation reports for exact scope.
 
-The presence of a profile record for every catalogue object does not mean that generation is ready. Room eligibility, spawn weights, quantities, legal placement zones, condition distributions, modifiers, and relocation parameters remain owner decisions where not established by authoritative source data. Null fields intentionally block generation.
+## Generation and geometry limitations
 
-Automated parsing, cross-file reconciliation, exact preservation verification, and runtime validation must be reported only after they have actually been executed. See `VALIDATION_REPORT.md` for the current evidence and remaining work.
+**Procedural population remains intentionally blocked.** Room eligibility, spawn weights, quantities, legal placement zones, condition distributions, modifiers, and relocation parameters remain owner decisions where not established by authoritative source data. Null fields intentionally block unsupported generation. No defaults may be fabricated.
+
+Geometry values marked `abstract_feet` are uncalibrated design units and must not be converted to tactical squares by dividing by two. The validator also reports duplicate opening records in all three geometry files and 12 outpatient opening spans extending beyond short wall segments. These records remain unchanged pending owner review; see `GEOMETRY_REVIEW_NOTES.md`.
 
 ## Preservation
 
-This package is intended to remain separate from the original project source. Do not overwrite the v0.6 source files while reviewing or repairing this package. Any later approved implementation should be a separate, explicitly authorized phase.
+Work remains on `repair-v0-7-foundation`. Do not merge or copy changes to `main` without explicit owner approval. Do not overwrite the authored baseline, catalogue, component mappings, room IDs, or source geometry. Do not commit generated `.godot/` cache or temporary exports.
