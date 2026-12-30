@@ -48,12 +48,11 @@ This audit covers every room in the three fixed authored maps. It does not gener
 | Inpatient Rehabilitation Floor | Group Patient Room | patient_room | 15 |
 | Inpatient Rehabilitation Floor | Activity Room | activity_room | 12 |
 | Inpatient Rehabilitation Floor | Storage East | storage | 6 |
+| Inpatient Rehabilitation Floor | EXPL. RM | equipment_storage | 6 |
 
-## Unresolved empty room
+## Formerly unresolved room
 
-| Floor | Room | Current status |
-|---|---|---|
-| Inpatient rehabilitation | EXPL. RM | No objects assigned. The abbreviation does not establish the room's intended function; furnishing it would require guessing. |
+`EXPL. RM` is now assigned a distinct `equipment_storage` profile with six catalogue-backed instances: two open storage shelving units, two closed storage cabinets, and two medical supply carts. The source abbreviation itself remains unresolved; the equipment-storage function is an owner-approved practical assignment, not a claim about the original label.
 
 ## Explicitly preserved distinctions
 
@@ -65,7 +64,7 @@ This audit covers every room in the three fixed authored maps. It does not gener
 ## Validation checks
 
 - Every room furnishing instance references a catalogue object.
-- All 916 instance IDs are unique.
+- All 922 instance IDs are unique.
 - No normalized furnishing footprint extends beyond its room-local normalized bounds.
 - No exact duplicate object/anchor/rotation records were found within a room.
 - This is a static data audit; it does not certify real-world physical fit, collision safety, pathfinding, or runtime acceptance.
