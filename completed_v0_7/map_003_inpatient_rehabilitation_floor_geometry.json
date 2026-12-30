@@ -234,7 +234,8 @@
       "x": 50.5,
       "y": 22.2,
       "width": 7.9,
-      "height": 4.3
+      "height": 4.3,
+      "source_trace_status": "enclosure_preserved_door_added_to_open_floor"
     }
   ],
   "walls": [
@@ -1902,7 +1903,12 @@
       "y2": 26.5,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 24.349999999999998,
+          "width": 1.5
+        }
+      ]
     }
   ],
   "doors": [
@@ -2639,6 +2645,16 @@
       "width": 1.5,
       "type": "interior",
       "status": "closed"
+    },
+    {
+      "id": "door_expl_rm_30_open_floor",
+      "room_a": "expl_rm_30",
+      "room_b": null,
+      "x": 50.5,
+      "y": 24.349999999999998,
+      "width": 1.5,
+      "type": "interior_to_open_floor",
+      "status": "closed"
     }
   ],
   "corridors": [
@@ -2876,5 +2892,11 @@
       "room_id": "expl_rm_30",
       "connected_room_ids": []
     }
-  ]
+  ],
+  "map_bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 96,
+    "height": 63
+  }
 }
