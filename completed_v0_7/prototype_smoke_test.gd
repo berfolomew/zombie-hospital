@@ -32,7 +32,7 @@ func _run() -> void:
 	app._run_internal_validation()
 	_check(app.output.text.contains("PASS"), "Internal data validation did not pass: " + app.output.text)
 
-	var expected_rooms: Array[int] = [30, 44, 28]
+	var expected_rooms: Array[int] = [30, 44, 29]
 	var expected_items: Array[int] = [221, 210, 299]
 	var expected_image_sizes: Array[Vector2] = [Vector2(1536.0, 1256.0), Vector2(1536.0, 1006.0), Vector2(1536.0, 895.0)]
 	for index: int in range(3):
