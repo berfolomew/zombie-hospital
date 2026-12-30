@@ -51,12 +51,14 @@ func _ready() -> void:
 	if get_tree().root.has_meta("zombie_hospital_active_floor"):
 		active_floor_id = String(get_tree().root.get_meta("zombie_hospital_active_floor"))
 	_configure_input()
-	_load_and_build_world()
+	# Make the controls and player available immediately. Build the large
+	# authored hospital over multiple frames so mobile devices can keep drawing.
 	_build_player()
 	_build_interface()
-	# Start optional external models only after the playable scene and UI exist.
-	_start_asset_downloads.call_deferred()
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	await _load_and_build_world()
+	# Optional model downloads begin only after the authored scene is present.
+	_start_asset_downloads.call_deferred()
 
 func _configure_input() -> void:
 	_add_key_action("move_forward", [KEY_W, KEY_UP])
@@ -94,12 +96,15 @@ func _load_and_build_world() -> void:
 	_build_walls(geometry.get("walls", []))
 	_build_doors(geometry.get("doors", []), geometry.get("walls", []))
 	_build_ceiling_fixtures(geometry.get("rooms", []))
+	await get_tree().process_frame
 	_build_room_lighting(geometry.get("rooms", []))
+	await get_tree().process_frame
 	var template: Dictionary = manifest.get("templates", {}).get(active_floor_id, {})
 	var room_by_id: Dictionary = {}
 	for room_variant in geometry.get("rooms", []):
 		if room_variant is Dictionary:
 			room_by_id[String(room_variant.get("id", ""))] = room_variant
+	var built_items := 0
 	for room_variant in template.get("rooms", []):
 		if not room_variant is Dictionary:
 			continue
@@ -109,10 +114,16 @@ func _load_and_build_world() -> void:
 		for item_variant in room.get("objects", []):
 			if item_variant is Dictionary:
 				_build_furnishing(item_variant, room_geometry, catalogue.get("objects", []))
+				built_items += 1
+				if built_items % 8 == 0:
+					await get_tree().process_frame
 	# Corridor fixtures are world-positioned in the authored manifest.
 	for item_variant in template.get("corridor_furnishings", []):
 		if item_variant is Dictionary:
 			_build_furnishing(item_variant, {}, catalogue.get("objects", []))
+			built_items += 1
+			if built_items % 8 == 0:
+				await get_tree().process_frame
 	var environment := WorldEnvironment.new()
 	var env := Environment.new()
 	env.background_mode = Environment.BG_SKY
