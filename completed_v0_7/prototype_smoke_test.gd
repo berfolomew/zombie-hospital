@@ -32,8 +32,20 @@ func _run() -> void:
 	var expected_items: Array[int] = [221, 222, 314]
 	for index: int in range(3):
 		app._load_template(index)
+		await process_frame
 		_check(app.map_view.rooms.size() == expected_rooms[index], "Template %d room count mismatch." % index)
 		_check(app.map_view.furnishings.size() == expected_items[index], "Template %d baseline instance count mismatch." % index)
+		_check(app.map_view.source_texture != null, "Template %d source plan did not load." % index)
+		if not app.map_view.rooms.is_empty():
+			var first_room: Dictionary = app.map_view.rooms[0]
+			var room_center := Vector2(float(first_room.get("x", 0.0)) + float(first_room.get("width", 0.0)) * 0.5, float(first_room.get("y", 0.0)) + float(first_room.get("height", 0.0)) * 0.5)
+			app.map_view._select_room_at(app.map_view._world_point(room_center.x, room_center.y))
+			_check(app.map_view.selected_room_id == String(first_room.get("id", "")), "Template %d room selection failed." % index)
+			_check(app.room_detail.text.contains(String(first_room.get("id", ""))), "Template %d room inspector did not update." % index)
+		app.map_view.zoom_by(1.5, app.map_view.size * 0.5)
+		_check(app.map_view.zoom_factor > 1.0, "Template %d zoom control failed." % index)
+		app.map_view.fit_view()
+		_check(is_equal_approx(app.map_view.zoom_factor, 1.0), "Template %d fit-view reset failed." % index)
 		app.seed_edit.text = "8675309"
 		app._generate()
 		_check(app.generated_additions.is_empty(), "Blocked generation unexpectedly emitted additions.")
