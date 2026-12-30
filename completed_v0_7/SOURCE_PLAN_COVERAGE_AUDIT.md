@@ -27,10 +27,12 @@ Current geometry: 30 room annotations.
 | Ultrasound 603 | Missing | Separate labelled imaging room. |
 | X-Ray 601 | Missing | Separate labelled imaging room. |
 | Male Changing 303 | Missing | Adjacent to the operating-room suite. |
+| Exam 302 | Missing | Distinct small exam room beside the operating-room suite. |
+| Nurse Station 316 | Missing | Clearly labelled nurse station beside the operating-room suite. |
 | Female Changing 301 | Missing | Adjacent to the operating-room suite. |
 | Exam 304 | Missing | Small room adjacent to the operating-room suite. |
-| Exam 302 | Unresolved | Small central room label is partially obscured/unclear in the source image. |
-| Nurse station (label appears to be 316) | Unresolved | Visible near the delivery/operating-room area; exact number should be checked at higher resolution. |
+| Exam 302 | Missing | A distinct exam room is visible beside the operating-room suite; not represented by a current room annotation. |
+| Nurse Station 316 | Missing | Clearly visible beside the operating-room suite; not represented by a current room annotation. |
 | Medical storage (number unclear) | Unresolved | Visible adjacent to imaging rooms; label is not sufficiently legible to assert an exact room identity. |
 
 ### Represented source spaces
