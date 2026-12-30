@@ -10,7 +10,7 @@
 - The former seed/check-generation controls have been removed.
 - The old random placer configuration, object-generation profiles, and object-generation specifications have been removed.
 - Nine dedicated dental/laundry/radiography catalogue objects now have selected representative models and manufacturer dimension references. The FWFC tube-stand floor footprint remains provisional.
-- Fifteen exact repeated-room layout groups are indexed in `ROOM_LAYOUT_REUSE_INDEX.json`.
+- Sixteen exact repeated-room layout groups are indexed in `ROOM_LAYOUT_REUSE_INDEX.json`.
 
 ## Governing design boundary
 
