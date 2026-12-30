@@ -21,12 +21,27 @@ var last_look_position := Vector2.ZERO
 var yaw := 0.0
 var pitch := 0.0
 var floor_bounds := Rect2(0, 0, 96, 65.37)
+const EXTERNAL_ASSET_CACHE_DIR := "user://zombie_hospital_assets"
+const EXTERNAL_ASSET_MAX_PER_TYPE := 8
+const EXTERNAL_ASSET_SOURCES := {
+	"bed": "https://mint.gg/free-3d-models/download/adjustable-hospital-bed.glb",
+	"wheelchair": "https://mint.gg/free-3d-models/download/folding-wheelchair.glb",
+	"cabinet": "https://mint.gg/free-3d-models/download/hospital-bedside-cabinet.glb",
+	"monitor": "https://mint.gg/free-3d-models/download/hospital-patient-monitor.glb",
+	"crash_cart": "https://mint.gg/free-3d-models/download/medical-crash-cart.glb",
+	"trolley": "https://mint.gg/free-3d-models/download/stainless-instrument-trolley.glb"
+}
+var asset_targets: Dictionary = {}
+var asset_templates: Dictionary = {}
+var asset_requests: Dictionary = {}
+var material_cache: Dictionary = {}
 
 func _ready() -> void:
 	if get_tree().root.has_meta("zombie_hospital_active_floor"):
 		active_floor_id = String(get_tree().root.get_meta("zombie_hospital_active_floor"))
 	_configure_input()
 	_load_and_build_world()
+	_start_asset_downloads()
 	_build_player()
 	_build_interface()
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
@@ -101,10 +116,15 @@ func _load_and_build_world() -> void:
 	sun.light_energy = 1.0
 	add_child(sun)
 
-func _material(color: Color, roughness := 0.88) -> StandardMaterial3D:
+func _material(color: Color, roughness := 0.88, metallic := 0.0) -> StandardMaterial3D:
+	var cache_key := "%s|%.3f|%.3f" % [color.to_html(), roughness, metallic]
+	if material_cache.has(cache_key):
+		return material_cache[cache_key] as StandardMaterial3D
 	var mat := StandardMaterial3D.new()
 	mat.albedo_color = color
 	mat.roughness = roughness
+	mat.metallic = metallic
+	material_cache[cache_key] = mat
 	return mat
 
 func _static_box(parent: Node3D, position: Vector3, size: Vector3, color: Color, collision := true) -> MeshInstance3D:
@@ -399,6 +419,9 @@ func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> 
 			height = 0.6
 		_static_box(group, Vector3(0, height*0.5+0.25, 0), Vector3(maxf(w,0.25), height, maxf(d,0.18)), color, false)
 	group.set_meta("object_id", object_id)
+	var external_kind := _asset_kind_for_object(kind)
+	if not external_kind.is_empty():
+		_register_asset_target(external_kind, group)
 
 func _add_legs(parent: Node3D, width: float, depth: float, height: float) -> void:
 	for x in [-0.38, 0.38]:
@@ -425,6 +448,144 @@ func _object_color(kind: String, category: String) -> Color:
 	if kind.contains("curtain"): return Color("#a8bec8")
 	if kind.contains("light") or kind.contains("display") or kind.contains("monitor"): return Color("#3b535e")
 	return Color("#aeb9bc")
+
+func _asset_kind_for_object(kind: String) -> String:
+	if kind.contains("wheelchair"):
+		return "wheelchair"
+	if kind.contains("crash_cart") or kind.contains("crash cart"):
+		return "crash_cart"
+	if kind.contains("bed") and not kind.contains("bedside"):
+		return "bed"
+	if kind.contains("monitor") and not kind.contains("wall"):
+		return "monitor"
+	if kind.contains("cabinet") or kind.contains("locker") or kind.contains("cupboard"):
+		return "cabinet"
+	if kind.contains("cart") or kind.contains("trolley") or kind.contains("instrument"):
+		return "trolley"
+	return ""
+
+func _register_asset_target(kind: String, target: Node3D) -> void:
+	if not asset_targets.has(kind):
+		asset_targets[kind] = []
+	var targets: Array = asset_targets[kind]
+	if targets.size() >= EXTERNAL_ASSET_MAX_PER_TYPE:
+		return
+	targets.append(target)
+	asset_targets[kind] = targets
+
+func _start_asset_downloads() -> void:
+	var absolute_cache := ProjectSettings.globalize_path(EXTERNAL_ASSET_CACHE_DIR)
+	var dir_error := DirAccess.make_dir_recursive_absolute(absolute_cache)
+	if dir_error != OK and dir_error != ERR_ALREADY_EXISTS:
+		push_warning("Could not create hospital asset cache: " + error_string(dir_error))
+		return
+	for kind_variant in EXTERNAL_ASSET_SOURCES.keys():
+		var kind := String(kind_variant)
+		if not asset_targets.has(kind) or (asset_targets[kind] as Array).is_empty():
+			continue
+		var cache_path := EXTERNAL_ASSET_CACHE_DIR + "/" + kind + ".glb"
+		if FileAccess.file_exists(cache_path):
+			_load_external_asset(kind, cache_path)
+			continue
+		var request := HTTPRequest.new()
+		request.name = "HospitalAssetDownload_" + kind
+		request.use_threads = true
+		request.timeout = 60.0
+		request.body_size_limit = 12 * 1024 * 1024
+		request.max_redirects = 8
+		add_child(request)
+		asset_requests[kind] = request
+		request.request_completed.connect(_on_asset_download_completed.bind(kind, request))
+		var start_error := request.request(String(EXTERNAL_ASSET_SOURCES[kind]))
+		if start_error != OK:
+			push_warning("Could not start download for " + kind + ": " + error_string(start_error))
+			asset_requests.erase(kind)
+			request.queue_free()
+
+func _on_asset_download_completed(result: int, response_code: int, _headers: PackedStringArray, body: PackedByteArray, kind: String, request: HTTPRequest) -> void:
+	asset_requests.erase(kind)
+	if is_instance_valid(request):
+		request.queue_free()
+	if result != HTTPRequest.RESULT_SUCCESS or response_code < 200 or response_code >= 300 or body.size() < 20:
+		push_warning("Hospital asset download failed for " + kind + " (HTTP " + str(response_code) + "). Keeping the built-in placeholder.")
+		return
+	if body.slice(0, 4) != PackedByteArray([0x67, 0x6c, 0x54, 0x46]):
+		push_warning("Hospital asset response was not a GLB for " + kind + ". Keeping the built-in placeholder.")
+		return
+	var cache_path := EXTERNAL_ASSET_CACHE_DIR + "/" + kind + ".glb"
+	var file := FileAccess.open(cache_path, FileAccess.WRITE)
+	if file == null:
+		push_warning("Could not cache downloaded hospital asset " + kind + ".")
+		return
+	file.store_buffer(body)
+	file.close()
+	_load_external_asset(kind, cache_path)
+
+func _load_external_asset(kind: String, path: String) -> void:
+	var document := GLTFDocument.new()
+	var state := GLTFState.new()
+	var load_error := document.append_from_file(path, state)
+	if load_error != OK:
+		push_warning("Could not import hospital GLB " + kind + ": " + error_string(load_error))
+		return
+	var template := document.generate_scene(state)
+	if template == null:
+		push_warning("GLB scene generation returned no scene for " + kind + ".")
+		return
+	asset_templates[kind] = template
+	var targets: Array = asset_targets.get(kind, [])
+	for target_variant in targets:
+		if target_variant is Node3D and is_instance_valid(target_variant):
+			_replace_placeholder_with_asset(kind, target_variant)
+
+func _replace_placeholder_with_asset(kind: String, target: Node3D) -> void:
+	if not asset_templates.has(kind) or not is_instance_valid(target):
+		return
+	for child in target.get_children():
+		target.remove_child(child)
+		child.queue_free()
+	var template := asset_templates[kind] as Node3D
+	var instance := template.duplicate() as Node3D
+	if instance == null:
+		return
+	target.add_child(instance)
+	_fit_external_asset(instance, kind)
+
+func _fit_external_asset(root: Node3D, kind: String) -> void:
+	var combined := AABB()
+	var found_mesh := false
+	for node in root.find_children("*", "MeshInstance3D", true, false):
+		var mesh_instance := node as MeshInstance3D
+		if mesh_instance == null or mesh_instance.mesh == null:
+			continue
+		var relative_transform := root.global_transform.affine_inverse() * mesh_instance.global_transform
+		var mesh_bounds := relative_transform * mesh_instance.get_aabb()
+		if not found_mesh:
+			combined = mesh_bounds
+			found_mesh = true
+		else:
+			combined = combined.merge(mesh_bounds)
+	if not found_mesh or combined.size.length() <= 0.001:
+		return
+	var target_size := Vector3(0.8, 1.0, 0.8)
+	match kind:
+		"bed":
+			target_size = Vector3(0.95, 1.05, 1.9)
+		"wheelchair":
+			target_size = Vector3(0.82, 1.1, 1.05)
+		"cabinet":
+			target_size = Vector3(0.62, 0.95, 0.55)
+		"monitor":
+			target_size = Vector3(0.48, 0.58, 0.42)
+		"crash_cart":
+			target_size = Vector3(0.68, 0.98, 0.55)
+		"trolley":
+			target_size = Vector3(0.62, 0.9, 0.48)
+	var scale_factor := minf(target_size.x / maxf(combined.size.x, 0.001), minf(target_size.y / maxf(combined.size.y, 0.001), target_size.z / maxf(combined.size.z, 0.001)))
+	root.scale = Vector3.ONE * scale_factor
+	var center_x := combined.position.x + combined.size.x * 0.5
+	var center_z := combined.position.z + combined.size.z * 0.5
+	root.position = Vector3(-center_x * scale_factor, -combined.position.y * scale_factor, -center_z * scale_factor)
 
 func _build_player() -> void:
 	player = CharacterBody3D.new()
