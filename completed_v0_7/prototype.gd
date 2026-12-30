@@ -98,8 +98,8 @@ func _build_ui() -> void:
 	view_controls.add_theme_constant_override("h_separation", 12)
 	outer.add_child(view_controls)
 	image_toggle = CheckButton.new()
-	image_toggle.text = "Source plan"
-	image_toggle.button_pressed = true
+	image_toggle.text = "Legacy source reference"
+	image_toggle.button_pressed = false
 	image_toggle.toggled.connect(_on_view_option_changed)
 	view_controls.add_child(image_toggle)
 	footprint_toggle = CheckButton.new()
