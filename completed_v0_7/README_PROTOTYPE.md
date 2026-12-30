@@ -8,10 +8,10 @@ The supplied floor plans remain the spatial authority. Existing retained rooms p
 
 | Floor | Rooms | Furnishing instances |
 |---|---:|---:|
-| Clinical and diagnostic | 37 | 214 |
+| Clinical and diagnostic | 37 | 254 |
 | Outpatient clinic | 44 | 274 |
 | Inpatient rehabilitation | 29 | 299 |
-| **Total** | **110** | **787** |
+| **Total** | **110** | **827** |
 
 The clinical map no longer includes Main Entrance (the isolated bottom-row room) or Office 701, as requested. The outpatient south row now has furnishings in all ten rooms, using existing office and examination-room layouts as templates.
 
@@ -22,6 +22,10 @@ The clinical map no longer includes Main Entrance (the isolated bottom-row room)
 - Clinical/diagnostic: the isolated bottom-row Main Entrance and Office 701 are removed; the bottom boundary now aligns with the remaining room row.
 - Hallway-facing doors are retained or added for rooms that can open directly to circulation. Room-to-room links are limited to rooms that need a connection through another room: 6 links on clinical/diagnostic, 6 on outpatient, and 5 on rehabilitation (including the east shower/service connection).
 - Each door is backed by a corresponding wall opening. Room-to-room connection metadata is regenerated symmetrically.
+
+Seven previously empty but clearly identified clinical rooms now have authored furnishing inventories: Administration Office 101, Ultrasound 603, Exam 304, Exam 302, Nurse Station 316, Male Changing 303, and Female Changing 301. Changing-room profile assignment remains pending a dedicated profile.
+
+A further 32 wall-adjacent fixtures are authored for corridors and open-use areas across all three maps. They are stored separately from room-local object anchors and rendered in geometry coordinates. Open-use-area seating and full floor furnishing are not yet complete.
 
 ## Prototype features
 
