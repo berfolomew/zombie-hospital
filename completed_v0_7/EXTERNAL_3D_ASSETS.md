@@ -1,32 +1,54 @@
-# First-person hospital GLB asset pack
+# First-person hospital GLB asset replacement
 
-The first-person prototype can replace its procedural placeholders with six reusable, textured GLB props. The files are downloaded on first use and cached locally under `user://zombie_hospital_assets/`; subsequent runs use the cached files.
+The first-person prototype can replace procedural prop placeholders with a reusable library of cached, textured GLB models. The current multi-family pass uses 22 CC0 model families. The troublesome Stainless Instrument Trolley download is deliberately excluded.
 
-## Assets and licenses
+## Model library and licenses
 
-All six source model pages identify their downloadable GLB and embedded textures as CC0 1.0. The assets may be modified and used in commercial projects without attribution.
+The model pages below identify the downloads as CC0 1.0, allowing modification and commercial use without attribution.
 
-| In-game category | Asset | Source | Published mesh detail |
-|---|---|---|---:|
-| Hospital beds | Adjustable Hospital Bed | https://mint.gg/free-3d-models/adjustable-hospital-bed | 19,814 triangles |
-| Wheelchairs | Folding Wheelchair | https://mint.gg/free-3d-models/folding-wheelchair | 19,400 triangles |
-| Bedside cabinets | Hospital Bedside Cabinet | https://mint.gg/free-3d-models/hospital-bedside-cabinet | 19,064 triangles |
-| Patient monitors | Hospital Patient Monitor | https://mint.gg/free-3d-models/hospital-patient-monitor | 19,174 triangles |
-| Medical crash carts | Medical Crash Cart | https://mint.gg/free-3d-models/medical-crash-cart | 19,942 triangles |
-| Instrument trolleys | Stainless Instrument Trolley | https://mint.gg/free-3d-models/stainless-instrument-trolley | 18,790 triangles |
+| Runtime family | Model | Source page |
+|---|---|---|
+| Bed | Adjustable Hospital Bed | https://mint.gg/free-3d-models/adjustable-hospital-bed |
+| Gurney / stretcher | Hospital Gurney Stretcher | https://mint.gg/free-3d-models/hospital-gurney-stretcher |
+| Wheelchair | Folding Wheelchair | https://mint.gg/free-3d-models/folding-wheelchair |
+| Cabinets / lockers / shelving | Hospital Bedside Cabinet | https://mint.gg/free-3d-models/hospital-bedside-cabinet |
+| Patient monitors / display props | Hospital Patient Monitor | https://mint.gg/free-3d-models/hospital-patient-monitor |
+| Carts / trolleys | Medical Crash Cart | https://mint.gg/free-3d-models/medical-crash-cart |
+| Seating | Hospital Waiting Room Chairs | https://mint.gg/free-3d-models/hospital-waiting-room-chairs |
+| Exam / treatment tables | Hospital Exam Table | https://mint.gg/free-3d-models/hospital-exam-table |
+| Mobile privacy screens | Hospital Privacy Screen | https://mint.gg/free-3d-models/hospital-privacy-screen |
+| Waste / sharps containers | Biohazard Waste Bag Bin | https://mint.gg/free-3d-models/biohazard-waste-bag-bin |
+| CT / MRI scanner family | CT Scanner Machine | https://mint.gg/free-3d-models/ct-scanner-machine |
+| ECG carts | ECG Machine | https://mint.gg/free-3d-models/ecg-machine |
+| Ultrasound | Ultrasound Machine | https://mint.gg/free-3d-models/ultrasound-machine |
+| Mammography | Mammography Machine | https://mint.gg/free-3d-models/mammography-machine |
+| Anesthesia | Anesthesia Machine | https://mint.gg/free-3d-models/anesthesia-machine |
+| Oxygen cylinder assembly | Medical Oxygen Cylinder | https://mint.gg/free-3d-models/medical-oxygen-cylinder |
+| Fire extinguisher | Fire Extinguisher | https://mint.gg/free-3d-models/fire-extinguisher |
+| Tables / desks / counters | Oak Dining Table | https://mint.gg/free-3d-models/oak-dining-table |
+| Bookshelves / literature racks | Wooden Bookshelf | https://mint.gg/free-3d-models/wooden-bookshelf |
+| Sink / washbasin family | Pedestal Bathroom Sink | https://mint.gg/free-3d-models/pedestal-bathroom-sink |
+| Toilets | White Porcelain Toilet | https://mint.gg/free-3d-models/white-porcelain-toilet |
+| Refrigerators | Refrigerator | https://mint.gg/free-3d-models/white-top-freezer-refrigerator |
 
 License reference: https://creativecommons.org/publicdomain/zero/1.0/
 
 ## Runtime behavior
 
-- The prototype keeps its existing procedural furnishing as a fallback.
-- On first use, it requests the GLB from the source download endpoint, checks the response is a GLB, and writes it to the user's local cache.
-- Godot's runtime glTF importer loads the cached file and replaces up to eight matching placeholders per asset category on the active floor.
-- The imported model is uniformly scaled to a category-specific display envelope and centered on the floor.
-- If the network request or import fails, the original placeholder remains visible and an error is logged. No authored map data or furnishing manifest is changed.
+- The authored map geometry, furnishing manifests, object inventory, and procedural fallback models are not changed.
+- The loader starts only after the procedural hospital, player, and interface have been built.
+- Only model families that have matching targets on the currently selected floor are requested.
+- Requests run sequentially, on a threaded HTTPRequest, with a 60-second timeout and a 12 MB response limit.
+- Every response is checked for successful HTTP status and the GLB file signature before it is cached.
+- Imported models are duplicated into every matching target on the active floor. Replacement is batched with frame yields.
+- Each model family has its own local cache file under `user://zombie_hospital_assets/`; later launches and floor switches reuse cached files.
+- If a download or import fails, that family's procedural props remain visible and the loader continues to other families.
+- The prototype switches one floor into the scene at a time. Each floor independently replaces all matching targets when it is selected.
 
-## Important limitation
+## Coverage and deliberate limits
 
-The GLB files are not committed into the repository in this implementation. A first launch on each device needs an internet connection to obtain the assets; after successful caching, the models are available offline on that device. The source download URLs are third-party dependencies and may change. If the project later adopts a packaged offline asset bundle, these same CC0 GLBs can be downloaded once and moved into the project's asset directory without changing the source licenses.
+The current mapping covers 58 of the 92 distinct object IDs used by the authored furnishing manifests, representing 680 of 967 placed instances (70.3%). The remaining 34 specialized object IDs retain their procedural placeholders because no sufficiently appropriate replacement has been selected in this pass. This is intentional: a visibly unrelated model should not be substituted merely to force every catalogue entry to use a GLB.
 
-The models are static set-dressing props. They do not include animation or furnishing collision in this pass.
+The loader does not download the former Stainless Instrument Trolley model. Instrument trolley and other cart-like targets use the separate Medical Crash Cart model family instead. No trolley GLB is requested.
+
+These models are static set-dressing props. This pass does not add animation, furnishing collision, or changes to authored placement. The models are not committed into the repository: the first time a particular family is needed on a device, it requires an internet connection; after caching, that family is available offline on that device.
