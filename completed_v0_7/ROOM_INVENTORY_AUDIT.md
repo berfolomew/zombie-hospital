@@ -7,11 +7,11 @@ This audit covers every room in the three fixed authored maps. It does not gener
 ## Results
 
 - Total rooms: 110.
-- Furnished rooms: 109.
-- Empty rooms: 1.
-- Room furnishing instances: 916.
+- Furnished rooms: 110.
+- Empty rooms: 0.
+- Room furnishing instances: 922.
 - Exact repeated-layout groups: 18, covering 78 rooms.
-- Furnished rooms with individually authored/singleton layouts: 31.
+- Furnished rooms with individually authored/singleton layouts: 32.
 
 ## Individually authored or singleton rooms
 
