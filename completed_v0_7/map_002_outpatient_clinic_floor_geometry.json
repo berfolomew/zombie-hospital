@@ -1,6 +1,6 @@
 {
   "template_id": "map_002_outpatient_clinic_floor",
-  "geometry_version": "1.1",
+  "geometry_version": "1.2",
   "units": "abstract_feet",
   "design_note": "Freeform connected hospital game layout. Source plans are historical references only. Room identities, dimensions and furnishing placements are preserved. Rooms are arranged in bottom-aligned rows opening directly to cross-corridors; two continuous circulation spines connect every cross-corridor. This is a game-map design, not a construction document.",
   "rooms": [
