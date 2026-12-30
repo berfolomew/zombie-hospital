@@ -26,6 +26,3 @@ The source floor plans remain the authority for existing room locations, proport
 The static validator checks room-door coverage, door-to-wall-opening correspondence, explicit map bounds, and existing data integrity. The Godot smoke test checks project import/runtime startup. These checks do not certify a calibrated navigation mesh, collision-safe tactical pathfinding, physical accessibility, or real-world dimensions. Geometry uses uncalibrated `abstract_feet`.
 
 Procedural furnishing remains blocked until owner-approved per-object rules are supplied. Preserve all authored baseline instances.
-## Limits
-
-The geometry uses uncalibrated `abstract_feet`. Connectivity and visual alignment do not certify physical scale, collision safety, or tactical pathfinding. Procedural furnishing remains blocked until owner-approved per-object rules are supplied.
