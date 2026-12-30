@@ -12,7 +12,7 @@ Do not add a guessed room type, furnishing eligibility, spawn weight, placement 
 
 ## 1. Clinical and diagnostic floor
 
-Current geometry: 30 room annotations. The source image directly confirms at least 15 additional labelled spaces or distinct open-use areas that are not represented by current room annotations; several of the waiting areas may need to be modelled as shared circulation rather than enclosed rooms.
+Current geometry: 30 room annotations. The source image directly confirms 14 additional labelled spaces or distinct open-use areas, of which 13 have legible labels and one has an unclear room number that are not represented by current room annotations; several of the waiting areas may need to be modelled as shared circulation rather than enclosed rooms.
 
 ### Clearly visible source spaces not represented by a current room annotation
 
