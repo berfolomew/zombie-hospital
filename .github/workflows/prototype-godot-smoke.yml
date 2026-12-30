@@ -8,6 +8,7 @@ on:
       - "completed_v0_7/*.gd"
       - "completed_v0_7/*.tscn"
       - "completed_v0_7/*.jpg"
+      - "completed_v0_7/*.webp"
       - "completed_v0_7/*.tmj"
       - "completed_v0_7/*.import"
       - "project.godot"
@@ -41,6 +42,14 @@ jobs:
           include-templates: false
       - name: Verify Godot version
         run: godot --version
+      - name: Disable optional Ziva extensions unavailable in CI
+        run: |
+          mkdir -p "$RUNNER_TEMP/disabled-gdextensions"
+          for extension in Addons/ziva_agent/ziva_agent.gdextension completed_v0_7/ziva_agent.gdextension; do
+            if [ -f "$extension" ]; then
+              mv "$extension" "$RUNNER_TEMP/disabled-gdextensions/$(echo "$extension" | tr '/' '_')"
+            fi
+          done
       - name: Import project resources
         run: godot --headless --editor --path . --import --quit
       - name: Run prototype smoke test
