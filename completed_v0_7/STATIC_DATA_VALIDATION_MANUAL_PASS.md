@@ -22,6 +22,9 @@
 | Missing / invalid normalized footprints | 0 |
 | Manifest room IDs missing from matching geometry | 0 |
 | Duplicate geometry room IDs | 0 |
+| Invalid normalized anchors | 0 |
+| Missing / non-finite rotations | 0 |
+| Missing / invalid normalized footprints | 0 |
 
 ## Per-template totals
 
@@ -45,6 +48,10 @@
 
 All 757 baseline instances have normalized x/y anchors within [0, 1], a finite `rotation_deg`, and positive numeric normalized footprint width/height. Rotation values currently present are 0° (582), 90° (72), 180° (48), and 270° (55). These are static source-data checks; the viewer currently renders anchor markers rather than rotated footprint shapes.
 
+## Automated static validation
+
+Added `validate_prototype_data.py` and `.github/workflows/prototype-data-validation.yml`. The first GitHub Actions run completed successfully with status **PASS**. It parsed the catalogue, component library, profiles, manifest, three geometry files, and three TMJ maps; checked object/component/profile references, room and instance IDs, normalized placement fields, template counts, tile-layer dimensions, and TMJ image-layer file references. The run reported 130 catalogue objects, 40 components, 130 profiles, 95 rooms, 757 baseline instances, and 3 TMJ maps checked.
+
 ## Remaining work
 
 - Godot 4.8 import/runtime verification is not available through the GitHub repository interface used for this correction pass.
@@ -52,6 +59,8 @@ All 757 baseline instances have normalized x/y anchors within [0, 1], a finite `
 - The rehabilitation TMJ tile layer has 112 × 56 dimensions in the current branch, but visual Tiled verification remains outstanding.
 - The rehabilitation canvas/source image width discrepancy remains unresolved pending inspection of source-image alignment and intended canvas extent.
 - No procedural additions are generated. This is intentional until the owner-approved generation rules exist.
+- The map viewer now supports room selection, zoom/pan/fit, source-plan and label toggles, and normalized rotated footprint overlays. Footprint overlays remain provisional visualization only, not collision proof.
+- A Godot runtime smoke-test script has been added but has not been run in Godot.
 - Export, all-template runtime display, and runtime regression tests remain unverified.
 
 **Assessment:** Static data integrity checks pass for the listed checks. The prototype is safer and has stronger baseline validation, but it is not yet accepted as a functioning procedural generator.
