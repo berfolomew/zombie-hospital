@@ -52,6 +52,7 @@ var rng := RandomNumberGenerator.new()
 func generate(template_id: String, template_data: Dictionary, geometry: Dictionary, spawn_data: Dictionary, seed_value: int, progress_mutex: Mutex, progress: Dictionary) -> Dictionary:
 	_set_progress(progress_mutex, progress, "Starting simulation", 0, 1)
 	rng.seed = seed_value
+	_set_progress(progress_mutex, progress, "Building room graph", 0, template_data.get("rooms", []).size())
 	var rooms: Dictionary = {}
 	var adjacency: Dictionary = {}
 	var corridor_rooms: Dictionary = {}
@@ -89,7 +90,7 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 			for j in range(i + 1, ids.size()):
 				_add_edge(adjacency, String(ids[i]), String(ids[j]))
 
-	_set_progress(progress_mutex, progress, "Building room connections", 0, rooms.size())
+	_set_progress(progress_mutex, progress, "Mapping corridor furnishings", 0, template_data.get("corridor_furnishings", []).size())
 	var corridor_objects_by_room: Dictionary = {}
 	for corridor_item_variant in template_data.get("corridor_furnishings", []):
 		if not corridor_item_variant is Dictionary:
@@ -115,7 +116,7 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 				corridor_objects_by_room[nearest_room] = []
 			corridor_objects_by_room[nearest_room].append(corridor_item)
 
-	_set_progress(progress_mutex, progress, "Assigning corridor furnishings", 0, template_data.get("corridor_furnishings", []).size())
+	_set_progress(progress_mutex, progress, "Assigning character starting positions", 0, spawn_data.get("templates", {}).get(template_id, {}).get("characters", []).size())
 	var slots: Array = spawn_data.get("templates", {}).get(template_id, {}).get("characters", [])
 	var characters: Array = []
 	var occupants_by_room: Dictionary = {}
@@ -138,7 +139,7 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 			occupants_by_room[rid] = []
 		occupants_by_room[rid].append(character)
 
-	_set_progress(progress_mutex, progress, "Placing characters", characters.size(), characters.size())
+	_set_progress(progress_mutex, progress, "Characters placed", characters.size(), characters.size())
 	var unvisited: Dictionary = {}
 	for rid in rooms:
 		unvisited[rid] = true
