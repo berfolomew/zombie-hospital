@@ -1,0 +1,87 @@
+# Source-Plan Coverage Audit — v0.7
+
+**Branch:** `repair-v0-7-foundation`  
+**Status:** Visual audit in progress; floor plans are not accepted.  
+**Purpose:** Compare visible source-plan spaces with the current geometry annotations. This document is an evidence ledger, not an architectural certification.
+
+## Method and limits
+
+The three `*_source.webp` files were inspected directly. Existing geometry room names and coordinates were compared with visible labels and partitions. A visible label is considered represented only when an existing geometry room can reasonably be matched to it. Similar naming is not treated as proof of exact boundary alignment.
+
+Do not add a guessed room type, furnishing eligibility, spawn weight, placement rule, condition distribution, or baseline item. Where a label is uncertain, retain it as an unresolved source observation until the source can be read more clearly.
+
+## 1. Clinical and diagnostic floor
+
+Current geometry: 30 room annotations.
+
+### Clearly visible source spaces not represented by a current room annotation
+
+| Visible source label / space | Audit status | Notes |
+|---|---|---|
+| Administration Office 101 | Missing | Visible adjacent to the south entrance/waiting area. |
+| Waiting 110 | Missing | Long waiting area adjoining the row of exam offices. |
+| Waiting 111 | Missing | Long central waiting/circulation area. |
+| Children's Play Area 112 | Missing | Explicitly labelled space adjoining Waiting 111. |
+| Waiting 113 | Missing | Waiting area at the far end of the same run. |
+| Office 701 | Missing | Small room adjacent to Adult Emergency Room 702. |
+| Ultrasound 603 | Missing | Separate labelled imaging room. |
+| X-Ray 601 | Missing | Separate labelled imaging room. |
+| Male Changing 303 | Missing | Adjacent to the operating-room suite. |
+| Female Changing 301 | Missing | Adjacent to the operating-room suite. |
+| Exam 304 | Missing | Small room adjacent to the operating-room suite. |
+| Exam 302 | Unresolved | Small central room label is partially obscured/unclear in the source image. |
+| Nurse station (label appears to be 316) | Unresolved | Visible near the delivery/operating-room area; exact number should be checked at higher resolution. |
+| Medical storage (number unclear) | Unresolved | Visible adjacent to imaging rooms; label is not sufficiently legible to assert an exact room identity. |
+
+### Represented source spaces
+
+The current geometry includes the six north-side wards, two operating rooms, three delivery/labor rooms, sterile storage, laboratory spaces, dental spaces, pharmacy, kitchen, laundry, CT scanner, imaging waiting, emergency rooms, main entrance, and five exam offices (105–109).
+
+### Required next actions
+
+1. Trace the clearly labelled missing spaces from the source image, preserving their visible partitions and door openings.
+2. Recheck the unclear labels against a higher-resolution source before naming or classifying them.
+3. Revisit the large waiting/circulation areas: do not treat open waiting space as a room if the source indicates it is a shared corridor or open public area.
+4. Reconcile the resulting room and door annotations with the TMJ map and source-image transform.
+
+## 2. Outpatient clinic floor
+
+Current geometry: 44 room annotations.
+
+The visible source plan contains the major room groups currently represented in geometry: north-west and north-east doctor/exam rooms, nurse stations, reception, west-side doctor/exam rooms, treatment rooms, central records/breakroom/ultrasound/laboratory/treatment spaces, east-side offices/exam rooms and storage/housekeeping, and the south row of doctor/exam rooms.
+
+This is a stronger apparent match than the clinical/diagnostic floor, but it is not accepted yet. The next review must verify each partition and door position against the source, especially:
+- The reception and north public entrance/corridor.
+- The west and east side corridors and their connections to the central room groups.
+- The stepped nurse-station and treatment-room boundaries.
+- The south row and the continuous public circulation space immediately north of it.
+
+Do not infer a room merely from furniture symbols in an open circulation area.
+
+## 3. Inpatient rehabilitation floor
+
+Current geometry: 28 room annotations.
+
+The visible source plan appears to contain the patient rooms and support spaces currently represented, including the north patient-room row, west patient rooms, toilet/shower/mechanical rooms, quiet room, medical storage/records, offices, counselling, intake, east-side washrooms, study/library, group patient room, activity room, and storage.
+
+### Unresolved source observation
+
+| Visible source label / space | Audit status | Notes |
+|---|---|---|
+| “EXPL. RM” (source abbreviation) | Unresolved / likely missing | A distinct labelled room is visible near the central/east staff-support area. Do not expand the abbreviation or assign a room type without confirming the original label. |
+
+The large central open area is not automatically a missing room; it may be common circulation or shared patient/staff space. It must be traced as circulation/open area where appropriate, not filled with invented room rectangles.
+
+## 4. Acceptance gates
+
+The floor-plan work is not ready for owner acceptance until:
+
+- Every clearly labelled enclosed source room has a matching geometry annotation or a documented reason for exclusion.
+- Room boundaries follow the source partitions without unintended overlap or drift.
+- Open circulation areas are represented separately from enclosed rooms.
+- Door markers correspond to visible wall openings and connect the correct spaces.
+- Corridor routes are continuous where the source plan shows continuous circulation.
+- The source image, geometry, and TMJ rendering remain aligned.
+- Static validation and Godot 4.8 smoke tests pass after the final geometry changes.
+
+The existing validator's pass means the checked data is internally consistent. It does not establish source-plan completeness or architectural correctness.
