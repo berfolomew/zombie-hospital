@@ -23,10 +23,10 @@ Source-plan files were found to contain WebP data despite their former `.jpg` ex
 
 | Template | Room annotations | Baseline instances |
 |---|---:|---:|
-| Clinical and diagnostic | 30 | 221 |
+| Clinical and diagnostic | 39 | 221 |
 | Outpatient clinic | 44 | 210 |
 | Inpatient rehabilitation | 29 | 299 |
-| **Total** | **103** | **730** |
+| **Total** | **112** | **730** |
 
 These are counts of current annotations and baseline records, not a claim that every room in the source drawings has been captured.
 
@@ -47,7 +47,7 @@ https://github.com/berfolomew/zombie-hospital/actions/runs/52673055266
 The Godot 4.8 headless workflow has passed on the preceding geometry-change revision:
 https://github.com/berfolomew/zombie-hospital/actions/runs/52671972874
 
-The latest commit only changed the Python static validator, not Godot scene, script, template, image, or map files. The smoke test therefore has not been rerun on the exact current documentation/validator-only head. Re-run it after any subsequent Godot/data changes.
+The latest Godot smoke test passed after the rehabilitation room-count update. The clinical coverage pass has since changed the clinical geometry, template, manifest, Tiled annotations, and prototype expected counts; CI must be rerun on that exact revision before owner testing.
 
 CI temporarily moves optional Ziva GDExtension descriptors outside the project because compiled Ziva binaries are not present in the checkout. This is a CI-only adjustment.
 
@@ -71,11 +71,11 @@ The current static validator reports no geometry warnings. This means the checke
 
 ## 6. Source-plan coverage audit
 
-A first direct visual comparison is recorded in [`SOURCE_PLAN_COVERAGE_AUDIT.md`](SOURCE_PLAN_COVERAGE_AUDIT.md). It identifies clearly visible but currently unannotated clinical/diagnostic spaces, including Administration Office 101, Waiting 110–113, Office 701, Ultrasound 603, X-Ray 601, Male Changing 303, Female Changing 301, and Exam 304. It also records unresolved source labels. The rehabilitation “EXPL. RM” enclosure has since been added to geometry and synchronized to the template and Tiled annotation layer, preserving the abbreviation and leaving its room type, doorway, and furnishing profile unresolved. No baseline furnishing instances were added.
+A first direct visual comparison is recorded in [`SOURCE_PLAN_COVERAGE_AUDIT.md`](SOURCE_PLAN_COVERAGE_AUDIT.md). It identifies clearly visible but currently unannotated clinical/diagnostic spaces, including Administration Office 101, Waiting 110–113, Office 701, Ultrasound 603, X-Ray 601, Male Changing 303, Female Changing 301, and Exam 304. It also records unresolved source labels. The rehabilitation “EXPL. RM” enclosure and nine additional clinical room labels have approximate geometry and synchronized template/Tiled records. Four waiting/play areas are represented as open-use zones. New rooms remain unclassified, have no baseline furnishings, and need visual verification of boundaries and access.
 
 ## 7. Remaining owner review
 
-Before treating the floor plans as accepted, inspect all three source plans in Godot and verify:
+Before treating the floor plans as accepted, inspect all three source plans in Godot and verify (especially the newly approximate clinical enclosures and waiting/play zones):
 - Every visible room/space intended for the prototype is represented.
 - Room outlines follow the source plan and do not overlap or drift into adjacent rooms.
 - Hallways and open circulation areas connect the intended spaces.
