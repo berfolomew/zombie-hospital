@@ -25,8 +25,8 @@ Source-plan files were found to contain WebP data despite their former `.jpg` ex
 |---|---:|---:|
 | Clinical and diagnostic | 30 | 221 |
 | Outpatient clinic | 44 | 210 |
-| Inpatient rehabilitation | 28 | 299 |
-| **Total** | **102** | **730** |
+| Inpatient rehabilitation | 29 | 299 |
+| **Total** | **103** | **730** |
 
 These are counts of current annotations and baseline records, not a claim that every room in the source drawings has been captured.
 
@@ -71,7 +71,7 @@ The current static validator reports no geometry warnings. This means the checke
 
 ## 6. Source-plan coverage audit
 
-A first direct visual comparison is recorded in [`SOURCE_PLAN_COVERAGE_AUDIT.md`](SOURCE_PLAN_COVERAGE_AUDIT.md). It identifies clearly visible but currently unannotated clinical/diagnostic spaces, including Administration Office 101, Waiting 110–113, Office 701, Ultrasound 603, X-Ray 601, Male Changing 303, Female Changing 301, and Exam 304. It also records unresolved source labels and identifies the missing rehabilitation “EXPL. RM” room without guessing its expansion. This is an audit record only; these rooms have not yet been added to geometry or assigned furnishing baselines.
+A first direct visual comparison is recorded in [`SOURCE_PLAN_COVERAGE_AUDIT.md`](SOURCE_PLAN_COVERAGE_AUDIT.md). It identifies clearly visible but currently unannotated clinical/diagnostic spaces, including Administration Office 101, Waiting 110–113, Office 701, Ultrasound 603, X-Ray 601, Male Changing 303, Female Changing 301, and Exam 304. It also records unresolved source labels. The rehabilitation “EXPL. RM” enclosure has since been added to geometry and synchronized to the template and Tiled annotation layer, preserving the abbreviation and leaving its room type, doorway, and furnishing profile unresolved. No baseline furnishing instances were added.
 
 ## 7. Remaining owner review
 
