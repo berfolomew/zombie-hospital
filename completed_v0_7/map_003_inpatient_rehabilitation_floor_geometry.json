@@ -69,14 +69,6 @@
       "height": 11.19
     },
     {
-      "id": "two_patient_room_ne2_9",
-      "name": "Two-Patient Room NE2",
-      "x": 98.03,
-      "y": 5.11,
-      "width": 13.97,
-      "height": 11.19
-    },
-    {
       "id": "four_patient_room_west_2_10",
       "name": "Four-Patient Room West 2",
       "x": 4.16,
@@ -759,59 +751,6 @@
       "x1": 83.73,
       "y1": 5.11,
       "x2": 83.73,
-      "y2": 16.3,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 10.71,
-          "width": 1.5
-        },
-        {
-          "center": 10.71,
-          "width": 1.5
-        }
-      ]
-    },
-    {
-      "id": "wall_two_patient_room_ne2_9_n",
-      "room_id": "two_patient_room_ne2_9",
-      "x1": 98.03,
-      "y1": 5.11,
-      "x2": 112.0,
-      "y2": 5.11,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_two_patient_room_ne2_9_s",
-      "room_id": "two_patient_room_ne2_9",
-      "x1": 98.03,
-      "y1": 16.3,
-      "x2": 112.0,
-      "y2": 16.3,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_two_patient_room_ne2_9_e",
-      "room_id": "two_patient_room_ne2_9",
-      "x1": 112.0,
-      "y1": 5.11,
-      "x2": 112.0,
-      "y2": 16.3,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_two_patient_room_ne2_9_w",
-      "room_id": "two_patient_room_ne2_9",
-      "x1": 98.03,
-      "y1": 5.11,
-      "x2": 98.03,
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
@@ -2340,26 +2279,6 @@
       "status": "closed"
     },
     {
-      "id": "door_two_patient_room_ne1_8_two_patient_room_ne2_9",
-      "room_a": "two_patient_room_ne1_8",
-      "room_b": "two_patient_room_ne2_9",
-      "x": 97.92,
-      "y": 10.71,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_two_patient_room_ne2_9_two_patient_room_ne1_8",
-      "room_a": "two_patient_room_ne2_9",
-      "room_b": "two_patient_room_ne1_8",
-      "x": 98.03,
-      "y": 10.71,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
       "id": "door_four_patient_room_west_2_10_four_patient_room_nw_1",
       "room_a": "four_patient_room_west_2_10",
       "room_b": "four_patient_room_nw_1",
@@ -2870,7 +2789,32 @@
       "status": "closed"
     }
   ],
-  "corridors": [],
+  "corridors": [
+    {
+      "id": "north_patient_corridor",
+      "name": "North patient corridor",
+      "x": 34.45,
+      "y": 16.4,
+      "width": 49,
+      "height": 4
+    },
+    {
+      "id": "central_staff_corridor",
+      "name": "Central staff corridor",
+      "x": 34.45,
+      "y": 35.7,
+      "width": 48,
+      "height": 3.7
+    },
+    {
+      "id": "east_public_corridor",
+      "name": "East public corridor",
+      "x": 76.7,
+      "y": 39.5,
+      "width": 6.7,
+      "height": 5.7
+    }
+  ],
   "connections": [
     {
       "room_id": "four_patient_room_nw_1",
@@ -2925,14 +2869,7 @@
       "room_id": "two_patient_room_ne1_8",
       "connected_room_ids": [
         "four_patient_room_n4_7",
-        "mechanical_room_east_22",
-        "two_patient_room_ne2_9"
-      ]
-    },
-    {
-      "room_id": "two_patient_room_ne2_9",
-      "connected_room_ids": [
-        "two_patient_room_ne1_8"
+        "mechanical_room_east_22"
       ]
     },
     {
