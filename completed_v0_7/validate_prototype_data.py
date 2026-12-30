@@ -478,6 +478,32 @@ class Validator:
                         actual = obj.get(tmj_key)
                         if not self.finite_number(actual) or abs(float(actual) - expected) > 0.02:
                             self.fail(f"{tmj_name}: Tiled room {rid} {tmj_key} is not synchronized with geometry")
+            architecture_groups = [
+                layer for layer in tmj.get("layers", [])
+                if isinstance(layer, dict) and layer.get("type") == "group" and layer.get("name") == "Connected architecture"
+            ]
+            if len(architecture_groups) != 1:
+                self.fail(f"{tmj_name}: expected one Connected architecture group")
+            else:
+                architecture_layers = {
+                    str(layer.get("name", "")): layer
+                    for layer in architecture_groups[0].get("layers", [])
+                    if isinstance(layer, dict)
+                }
+                for layer_name, expected_count in (
+                    ("Corridors", len(geometry.get("corridors", []))),
+                    ("Doors", len(geometry.get("doors", []))),
+                ):
+                    layer = architecture_layers.get(layer_name)
+                    if layer is None or len(layer.get("objects", [])) != expected_count:
+                        actual = len(layer.get("objects", [])) if layer else -1
+                        self.fail(f"{tmj_name}: {layer_name} object count {actual} != {expected_count}")
+                expected_wall_segments = sum(2 if w.get("openings") else 1 for w in geometry.get("walls", []) if isinstance(w, dict))
+                wall_layer = architecture_layers.get("Walls")
+                actual_wall_segments = len(wall_layer.get("objects", [])) if wall_layer else -1
+                if actual_wall_segments != expected_wall_segments:
+                    self.fail(f"{tmj_name}: Tiled wall segments {actual_wall_segments} != {expected_wall_segments}")
+
             width, height = tmj.get("width"), tmj.get("height")
             floor_row = floor_template_map.get(template_id, {})
             index_row = template_index_map.get(template_id, {})
