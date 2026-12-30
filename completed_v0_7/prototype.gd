@@ -253,9 +253,38 @@ func _run_internal_validation() -> void:
 					if item_variant is Dictionary:
 						var item: Dictionary = item_variant
 						var instance_id: String = String(item.get("instance_id", ""))
-						if instance_ids_seen.has(instance_id):
+						if instance_id.is_empty():
+							failures.append("baseline instance has empty ID in room: " + String(room.get("room_id", "")))
+						elif instance_ids_seen.has(instance_id):
 							failures.append("duplicate baseline instance ID: " + instance_id)
 						instance_ids_seen[instance_id] = true
+						var position_value: Variant = item.get("position", null)
+						if not position_value is Dictionary:
+							failures.append("baseline instance missing position dictionary: " + instance_id)
+						else:
+							var position: Dictionary = position_value
+							var px: Variant = position.get("x", null)
+							var py: Variant = position.get("y", null)
+							if (typeof(px) != TYPE_INT and typeof(px) != TYPE_FLOAT) or (typeof(py) != TYPE_INT and typeof(py) != TYPE_FLOAT):
+								failures.append("baseline instance has non-numeric anchor: " + instance_id)
+							elif not is_finite(float(px)) or not is_finite(float(py)) or float(px) < 0.0 or float(px) > 1.0 or float(py) < 0.0 or float(py) > 1.0:
+								failures.append("baseline instance anchor outside normalized room bounds: " + instance_id)
+						var rotation_value: Variant = item.get("rotation_deg", null)
+						if typeof(rotation_value) != TYPE_INT and typeof(rotation_value) != TYPE_FLOAT:
+							failures.append("baseline instance missing numeric rotation_deg: " + instance_id)
+						elif not is_finite(float(rotation_value)):
+							failures.append("baseline instance has non-finite rotation_deg: " + instance_id)
+						var footprint_value: Variant = item.get("footprint_normalized", null)
+						if not footprint_value is Dictionary:
+							failures.append("baseline instance missing normalized footprint: " + instance_id)
+						else:
+							var footprint: Dictionary = footprint_value
+							var fw: Variant = footprint.get("width", null)
+							var fh: Variant = footprint.get("height", null)
+							if (typeof(fw) != TYPE_INT and typeof(fw) != TYPE_FLOAT) or (typeof(fh) != TYPE_INT and typeof(fh) != TYPE_FLOAT) or float(fw) <= 0.0 or float(fh) <= 0.0:
+								failures.append("baseline instance has invalid normalized footprint: " + instance_id)
+						if String(item.get("placement_class", "")).is_empty():
+							failures.append("baseline instance missing placement_class: " + instance_id)
 						if not objects_by_id.has(String(item.get("object_id", ""))):
 							failures.append("missing catalogue object reference: " + String(item.get("object_id", "")))
 		global_objects += count
