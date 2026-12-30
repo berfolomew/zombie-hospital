@@ -1,18 +1,31 @@
 class_name HospitalMapView
 extends Control
 
+signal room_selected(room_data: Dictionary)
+
 var rooms: Array = []
 var furnishings: Array = []
 var room_records: Dictionary = {}
 var selected_room_id: String = ""
 var source_texture: Texture2D
 var display_image: bool = true
+var show_footprints: bool = true
+var show_room_labels: bool = true
+var zoom_factor: float = 1.0
+var pan_offset: Vector2 = Vector2.ZERO
 var map_scale: float = 1.0
 var map_offset: Vector2 = Vector2.ZERO
 var min_x: float = 0.0
 var min_y: float = 0.0
 var max_x: float = 100.0
 var max_y: float = 100.0
+var _panning: bool = false
+var _last_pointer: Vector2 = Vector2.ZERO
+
+func _ready() -> void:
+	mouse_filter = Control.MOUSE_FILTER_STOP
+	clip_contents = true
+	focus_mode = Control.FOCUS_ALL
 
 func configure(geometry: Dictionary, manifest_template: Dictionary, texture: Texture2D, show_image: bool) -> void:
 	rooms = geometry.get("rooms", [])
@@ -24,9 +37,17 @@ func configure(geometry: Dictionary, manifest_template: Dictionary, texture: Tex
 			room_records[String(room_record.get("room_id", ""))] = room_record
 			for item_variant: Variant in room_record.get("objects", []):
 				if item_variant is Dictionary:
-					furnishings.append(item_variant)
+					var item_copy: Dictionary = (item_variant as Dictionary).duplicate(true)
+					item_copy["room_id"] = String(room_record.get("room_id", ""))
+					furnishings.append(item_copy)
 	source_texture = texture
 	display_image = show_image
+	selected_room_id = ""
+	_fit_bounds()
+	fit_view()
+	queue_redraw()
+
+func _fit_bounds() -> void:
 	min_x = INF
 	min_y = INF
 	max_x = -INF
@@ -45,22 +66,43 @@ func configure(geometry: Dictionary, manifest_template: Dictionary, texture: Tex
 		min_y = 0.0
 		max_x = 100.0
 		max_y = 100.0
+
+func fit_view() -> void:
+	zoom_factor = 1.0
+	pan_offset = Vector2.ZERO
+	queue_redraw()
+
+func zoom_by(factor: float, anchor: Vector2 = Vector2.ZERO) -> void:
+	var old_scale: float = map_scale
+	var new_zoom: float = clampf(zoom_factor * factor, 0.25, 8.0)
+	if is_zero_approx(old_scale) or is_equal_approx(new_zoom, zoom_factor):
+		return
+	var world_under_anchor: Vector2 = (anchor - map_offset) / old_scale
+	zoom_factor = new_zoom
+	var usable: Vector2 = size - Vector2(40.0, 40.0)
+	var world: Vector2 = Vector2(max_x - min_x, max_y - min_y)
+	var fit_scale: float = minf(usable.x / maxf(world.x, 1.0), usable.y / maxf(world.y, 1.0))
+	map_scale = maxf(fit_scale, 0.01) * zoom_factor
+	var rendered: Vector2 = world * map_scale
+	map_offset = anchor - world_under_anchor * map_scale
+	pan_offset = map_offset - (size - rendered) * 0.5
 	queue_redraw()
 
 func _draw() -> void:
+	draw_rect(Rect2(Vector2.ZERO, size), Color("#111821"), true)
 	var usable: Vector2 = size - Vector2(40.0, 40.0)
 	var world: Vector2 = Vector2(max_x - min_x, max_y - min_y)
-	map_scale = minf(usable.x / maxf(world.x, 1.0), usable.y / maxf(world.y, 1.0))
-	map_scale = maxf(map_scale, 0.1)
+	var fit_scale: float = minf(usable.x / maxf(world.x, 1.0), usable.y / maxf(world.y, 1.0))
+	map_scale = maxf(fit_scale, 0.01) * zoom_factor
 	var rendered: Vector2 = world * map_scale
-	map_offset = (size - rendered) * 0.5
-	draw_rect(Rect2(Vector2.ZERO, size), Color("#111821"), true)
+	map_offset = (size - rendered) * 0.5 + pan_offset
 	if display_image and source_texture != null:
 		var image_size: Vector2 = source_texture.get_size()
-		var target: Rect2 = Rect2(map_offset, rendered)
-		var scale_image: float = minf(target.size.x / image_size.x, target.size.y / image_size.y)
-		var image_render: Vector2 = image_size * scale_image
-		draw_texture_rect(source_texture, Rect2(target.position + (target.size - image_render) * 0.5, image_render), false, Color(0.34, 0.38, 0.42, 0.34))
+		if image_size.x > 0.0 and image_size.y > 0.0:
+			var image_scale: float = minf(rendered.x / image_size.x, rendered.y / image_size.y)
+			var image_render: Vector2 = image_size * image_scale
+			var image_rect := Rect2(map_offset + (rendered - image_render) * 0.5, image_render)
+			draw_texture_rect(source_texture, image_rect, false, Color(0.72, 0.78, 0.82, 0.34))
 	for room_variant: Variant in rooms:
 		if not room_variant is Dictionary:
 			continue
@@ -70,30 +112,88 @@ func _draw() -> void:
 		var is_selected: bool = rid == selected_room_id
 		draw_rect(rect, Color(0.16, 0.42, 0.48, 0.22 if not is_selected else 0.44), true)
 		draw_rect(rect, Color("#57d6dc") if is_selected else Color("#7d9ba8"), false, 1.4 if is_selected else 0.8)
-		var label: String = String(room.get("name", rid))
-		var font: Font = ThemeDB.fallback_font
-		if font != null and rect.size.x > 30.0 and rect.size.y > 16.0:
-			draw_string(font, rect.position + Vector2(4.0, 13.0), label.substr(0, 22), HORIZONTAL_ALIGNMENT_LEFT, minf(rect.size.x - 6.0, 220.0), 11, Color("#e5edf0"))
+		if show_room_labels and rect.size.x > 34.0 and rect.size.y > 17.0:
+			var label: String = String(room.get("name", rid))
+			draw_string(ThemeDB.fallback_font, rect.position + Vector2(4.0, 13.0), label.substr(0, 24), HORIZONTAL_ALIGNMENT_LEFT, minf(rect.size.x - 6.0, 240.0), 11, Color("#e5edf0"))
 	for item_variant: Variant in furnishings:
 		if not item_variant is Dictionary:
 			continue
 		var item: Dictionary = item_variant
-		var room_id: String = String(item.get("room_id", ""))
-		var room_data: Dictionary = _geometry_room(room_id)
+		var room_data: Dictionary = _geometry_room(String(item.get("room_id", "")))
 		if room_data.is_empty():
 			continue
 		var pos_data: Dictionary = item.get("position", {})
 		var nx: float = float(pos_data.get("x", 0.5))
 		var ny: float = float(pos_data.get("y", 0.5))
-		var px: float = float(room_data.get("x", 0.0)) + nx * float(room_data.get("width", 0.0))
-		var py: float = float(room_data.get("y", 0.0)) + ny * float(room_data.get("height", 0.0))
-		var center: Vector2 = _world_point(px, py)
+		var room_width: float = float(room_data.get("width", 0.0))
+		var room_height: float = float(room_data.get("height", 0.0))
+		var world_x: float = float(room_data.get("x", 0.0)) + nx * room_width
+		var world_y: float = float(room_data.get("y", 0.0)) + ny * room_height
+		var center: Vector2 = _world_point(world_x, world_y)
 		var is_prototype: bool = bool(item.get("prototype_only", false))
-		var category_color: Color = Color("#ff8b75") if is_prototype else (Color("#ffd36a") if String(item.get("placement_class", "")) != "ceiling" else Color("#b59aff"))
-		var marker_radius: float = 3.2 if is_prototype else 2.0
-		draw_circle(center, marker_radius, category_color)
-		if is_prototype:
-			draw_arc(center, marker_radius + 2.0, 0.0, TAU, 16, category_color, 1.0)
+		var placement: String = String(item.get("placement_class", "interior"))
+		var marker_color: Color = Color("#ff8b75") if is_prototype else (Color("#b59aff") if placement == "ceiling" else (Color("#8bc8ff") if placement == "wall_adjacent" else Color("#ffd36a")))
+		if show_footprints and placement == "interior":
+			var footprint: Dictionary = item.get("footprint_normalized", {})
+			var fw: float = float(footprint.get("width", 0.0)) * room_width * map_scale
+			var fh: float = float(footprint.get("height", 0.0)) * room_height * map_scale
+			if fw > 0.0 and fh > 0.0:
+				var half: Vector2 = Vector2(fw, fh) * 0.5
+				var angle: float = deg_to_rad(float(item.get("rotation_deg", 0.0)))
+				var points := PackedVector2Array()
+				for corner: Vector2 in [Vector2(-half.x, -half.y), Vector2(half.x, -half.y), Vector2(half.x, half.y), Vector2(-half.x, half.y)]:
+					points.append(center + corner.rotated(angle))
+				var fill_color: Color = Color(marker_color.r, marker_color.g, marker_color.b, 0.23)
+				draw_colored_polygon(points, fill_color)
+				var outline := PackedVector2Array(points)
+				outline.append(points[0])
+				draw_polyline(outline, marker_color, 1.0, true)
+		else:
+			var marker_radius: float = 3.2 if is_prototype else 2.0
+			draw_circle(center, marker_radius, marker_color)
+			if is_prototype:
+				draw_arc(center, marker_radius + 2.0, 0.0, TAU, 16, marker_color, 1.0)
+
+func _gui_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton:
+		var mouse_event: InputEventMouseButton = event
+		if mouse_event.button_index == MOUSE_BUTTON_WHEEL_UP and mouse_event.pressed:
+			zoom_by(1.18, mouse_event.position)
+			accept_event()
+		elif mouse_event.button_index == MOUSE_BUTTON_WHEEL_DOWN and mouse_event.pressed:
+			zoom_by(1.0 / 1.18, mouse_event.position)
+			accept_event()
+		elif mouse_event.button_index == MOUSE_BUTTON_MIDDLE or mouse_event.button_index == MOUSE_BUTTON_RIGHT:
+			_panning = mouse_event.pressed
+			_last_pointer = mouse_event.position
+			accept_event()
+		elif mouse_event.button_index == MOUSE_BUTTON_LEFT and mouse_event.pressed:
+			_select_room_at(mouse_event.position)
+			accept_event()
+	elif event is InputEventMouseMotion and _panning:
+		var motion: InputEventMouseMotion = event
+		pan_offset += motion.position - _last_pointer
+		_last_pointer = motion.position
+		queue_redraw()
+		accept_event()
+
+func _select_room_at(pointer: Vector2) -> void:
+	if map_scale <= 0.0:
+		return
+	var world_point: Vector2 = (pointer - map_offset) / map_scale + Vector2(min_x, min_y)
+	for room_variant: Variant in rooms:
+		if not room_variant is Dictionary:
+			continue
+		var room: Dictionary = room_variant
+		var rect := Rect2(Vector2(float(room.get("x", 0.0)), float(room.get("y", 0.0))), Vector2(float(room.get("width", 0.0)), float(room.get("height", 0.0))))
+		if rect.has_point(world_point):
+			selected_room_id = String(room.get("id", ""))
+			room_selected.emit(room)
+			queue_redraw()
+			return
+	selected_room_id = ""
+	room_selected.emit({})
+	queue_redraw()
 
 func _world_rect(x: float, y: float, width: float, height: float) -> Rect2:
 	return Rect2(_world_point(x, y), Vector2(width, height) * map_scale)
