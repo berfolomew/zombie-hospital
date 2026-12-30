@@ -20,19 +20,19 @@
   },
   "preservation_targets": {
     "catalogue_objects": 139,
-    "baseline_instances": 832,
+    "baseline_instances": 916,
     "rooms": 110,
     "template_room_counts": [
       37,
       44,
       29
     ],
-    "furnishing_instances": 832,
+    "furnishing_instances": 916,
     "corridor_furnishing_instances": 45,
     "template_furnishing_counts": [
       259,
       274,
-      299
+      383
     ]
   },
   "tactical_grid": {
@@ -65,12 +65,12 @@
     "randomization_scope": "changes/rearranges existing instances only; no map/room/object generation"
   },
   "automated_validation": {
-    "static_data_validation": "not_run_on_current_revision_after_equipment_model_updates",
-    "godot_4_8_headless_import_and_smoke_test": "not_run_on_current_revision_after_equipment_model_updates",
+    "static_data_validation": "pending_on_current_patient_room_redesign",
+    "godot_4_8_headless_import_and_smoke_test": "pending_on_current_patient_room_redesign",
     "human_visual_inspection": "pending",
     "physical_device_usability": "pending",
     "geometry_warnings": "see GEOMETRY_REVIEW_NOTES.md"
   },
   "selected_equipment_models": 9,
-  "exact_reused_room_layout_groups": 16
+  "exact_reused_room_layout_groups": 17
 }
