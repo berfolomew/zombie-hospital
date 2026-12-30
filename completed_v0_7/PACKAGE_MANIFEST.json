@@ -2,8 +2,8 @@
   "package_id": "zombie_hospital_data_foundation",
   "version": "0.7-review",
   "source_version": "0.6",
-  "status": "owner_review_required_implementation_hold",
-  "purpose": "Non-destructive data and specification completion package; no generator implementation.",
+  "status": "owner_review_required_prototype_automated_checks_passed_generation_hold",
+  "purpose": "Non-destructive data/specification foundation plus a limited Godot map/furnishing inspection and baseline-export prototype; procedural generation remains blocked pending owner-approved rules.",
   "authority": {
     "catalogue": "objects.json",
     "components": "component_library.json",
@@ -41,5 +41,26 @@
   "generation_profile_count": 130,
   "source_file_count_status": "unreconciled; prior reports conflict (32 vs 37); do not treat either as verified",
   "package_total_file_count": null,
-  "package_total_file_count_status": "not independently enumerated in this repair pass"
+  "package_total_file_count_status": "not independently enumerated in this repair pass",
+  "prototype": {
+    "scene": "prototype.tscn",
+    "usage": "README_PROTOTYPE.md",
+    "implementation_status": "PROTOTYPE_IMPLEMENTATION_STATUS.md",
+    "completion_handoff": "PROTOTYPE_COMPLETION_HANDOFF.md",
+    "geometry_review_notes": "GEOMETRY_REVIEW_NOTES.md",
+    "static_validator": "validate_prototype_data.py",
+    "godot_smoke_test": "prototype_smoke_test.gd",
+    "automated_workflows": [
+      "../.github/workflows/prototype-data-validation.yml",
+      "../.github/workflows/prototype-godot-smoke.yml"
+    ],
+    "procedural_generation_status": "blocked_pending_owner_approved_profiles_and_geometry_confidence"
+  },
+  "automated_validation": {
+    "static_data_validation": "passed",
+    "godot_4_8_headless_import_and_smoke_test": "passed",
+    "human_visual_inspection": "pending",
+    "physical_device_usability": "pending",
+    "geometry_warnings": "see GEOMETRY_REVIEW_NOTES.md"
+  }
 }
