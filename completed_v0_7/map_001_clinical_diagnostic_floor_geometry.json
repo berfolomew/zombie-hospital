@@ -11,7 +11,8 @@
       "y": 0,
       "width": 13.01,
       "height": 13.03,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_normal_ward_804_1"
     },
     {
       "id": "pediatric_ward_805_2",
@@ -20,7 +21,8 @@
       "y": 0,
       "width": 13.01,
       "height": 13.67,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_pediatric_ward_805_2"
     },
     {
       "id": "special_ward_803_3",
@@ -29,7 +31,8 @@
       "y": 0,
       "width": 13.12,
       "height": 13.03,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_special_ward_803_3"
     },
     {
       "id": "orthopedic_ward_802_4",
@@ -38,7 +41,8 @@
       "y": 0,
       "width": 12.91,
       "height": 13.03,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_orthopedic_ward_802_4"
     },
     {
       "id": "ward_801_5",
@@ -47,7 +51,8 @@
       "y": 0,
       "width": 13.23,
       "height": 13.03,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_ward_801_5"
     },
     {
       "id": "ward_800_6",
@@ -56,7 +61,8 @@
       "y": 17.87,
       "width": 13.12,
       "height": 13.03,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_ward_800_6"
     },
     {
       "id": "operating_room_1_305_7",
@@ -65,7 +71,8 @@
       "y": 17.87,
       "width": 16.43,
       "height": 12.82,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_operating_room_1_305_7"
     },
     {
       "id": "operating_room_2_306_8",
@@ -74,7 +81,8 @@
       "y": 17.87,
       "width": 16,
       "height": 12.82,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_operating_room_2_306_8"
     },
     {
       "id": "delivery_labor_310_9",
@@ -83,7 +91,8 @@
       "y": 17.87,
       "width": 7.89,
       "height": 6.19,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_delivery_labor_310_9"
     },
     {
       "id": "delivery_labor_309_10",
@@ -92,7 +101,8 @@
       "y": 17.87,
       "width": 7.89,
       "height": 6.19,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_delivery_labor_309_10"
     },
     {
       "id": "delivery_labor_308_11",
@@ -101,7 +111,8 @@
       "y": 35.1,
       "width": 7.89,
       "height": 6.19,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_delivery_labor_308_11"
     },
     {
       "id": "sterile_storage_307_12",
@@ -110,7 +121,8 @@
       "y": 35.1,
       "width": 8,
       "height": 6.41,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_sterile_storage_307_12"
     },
     {
       "id": "laboratory_office_202_13",
@@ -119,7 +131,8 @@
       "y": 35.1,
       "width": 13.33,
       "height": 9.61,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_laboratory_office_202_13"
     },
     {
       "id": "laboratory_204_14",
@@ -128,7 +141,8 @@
       "y": 35.1,
       "width": 21.44,
       "height": 10.47,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_laboratory_204_14"
     },
     {
       "id": "dental_clinic_201_15",
@@ -137,7 +151,8 @@
       "y": 35.1,
       "width": 6.93,
       "height": 7.05,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_dental_clinic_201_15"
     },
     {
       "id": "dental_exam_200_16",
@@ -146,7 +161,8 @@
       "y": 49.77,
       "width": 6.93,
       "height": 7.05,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_dental_exam_200_16"
     },
     {
       "id": "examination_office_208_17",
@@ -155,7 +171,8 @@
       "y": 49.77,
       "width": 6.83,
       "height": 6.94,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_examination_office_208_17"
     },
     {
       "id": "pharmacy_400_18",
@@ -164,7 +181,8 @@
       "y": 49.77,
       "width": 16.96,
       "height": 8.12,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_pharmacy_400_18"
     },
     {
       "id": "kitchen_500_19",
@@ -173,7 +191,8 @@
       "y": 49.77,
       "width": 8.43,
       "height": 8.65,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_kitchen_500_19"
     },
     {
       "id": "laundry_501_20",
@@ -182,7 +201,8 @@
       "y": 49.77,
       "width": 8.43,
       "height": 8.65,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_laundry_501_20"
     },
     {
       "id": "ct_scanner_604_21",
@@ -191,7 +211,8 @@
       "y": 62.620000000000005,
       "width": 11.84,
       "height": 8.86,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_ct_scanner_604_21"
     },
     {
       "id": "imaging_waiting_606_22",
@@ -200,7 +221,8 @@
       "y": 62.620000000000005,
       "width": 16.96,
       "height": 7.9,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_imaging_waiting_606_22"
     },
     {
       "id": "adult_emergency_room_702_23",
@@ -209,7 +231,8 @@
       "y": 62.620000000000005,
       "width": 16.96,
       "height": 15.06,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_adult_emergency_room_702_23"
     },
     {
       "id": "pediatric_emergency_room_703_24",
@@ -218,7 +241,8 @@
       "y": 62.620000000000005,
       "width": 16.96,
       "height": 13.03,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_pediatric_emergency_room_703_24"
     },
     {
       "id": "main_entrance_25",
@@ -227,7 +251,8 @@
       "y": 62.620000000000005,
       "width": 12.8,
       "height": 13.03,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_main_entrance_25"
     },
     {
       "id": "exam_office_109_26",
@@ -236,7 +261,8 @@
       "y": 81.88000000000001,
       "width": 6.61,
       "height": 12.18,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_exam_office_109_26"
     },
     {
       "id": "exam_office_108_27",
@@ -245,7 +271,8 @@
       "y": 81.88000000000001,
       "width": 6.61,
       "height": 12.18,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_exam_office_108_27"
     },
     {
       "id": "exam_office_107_28",
@@ -254,7 +281,8 @@
       "y": 81.88000000000001,
       "width": 6.61,
       "height": 12.18,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_exam_office_107_28"
     },
     {
       "id": "exam_office_106_29",
@@ -263,7 +291,8 @@
       "y": 81.88000000000001,
       "width": 6.61,
       "height": 12.18,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_exam_office_106_29"
     },
     {
       "id": "exam_office_105_30",
@@ -272,7 +301,8 @@
       "y": 81.88000000000001,
       "width": 6.61,
       "height": 12.18,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_exam_office_105_30"
     },
     {
       "id": "administration_office_101",
@@ -281,7 +311,8 @@
       "y": 98.26,
       "width": 12.8,
       "height": 12.18,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_administration_office_101"
     },
     {
       "id": "office_701",
@@ -290,7 +321,8 @@
       "y": 98.26,
       "width": 13.01,
       "height": 10.14,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_office_701"
     },
     {
       "id": "ultrasound_603",
@@ -299,7 +331,8 @@
       "y": 98.26,
       "width": 8.43,
       "height": 3.05,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_ultrasound_603"
     },
     {
       "id": "x_ray_601",
@@ -308,7 +341,8 @@
       "y": 98.26,
       "width": 8.43,
       "height": 3.05,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_x_ray_601"
     },
     {
       "id": "exam_304",
@@ -317,7 +351,8 @@
       "y": 98.26,
       "width": 3.88,
       "height": 7.41,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_exam_304"
     },
     {
       "id": "male_changing_303",
@@ -326,7 +361,8 @@
       "y": 114.64,
       "width": 3.88,
       "height": 7.41,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_male_changing_303"
     },
     {
       "id": "nurse_station_316",
@@ -335,7 +371,8 @@
       "y": 114.64,
       "width": 3.88,
       "height": 7.41,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_nurse_station_316"
     },
     {
       "id": "female_changing_301",
@@ -344,7 +381,8 @@
       "y": 114.64,
       "width": 3.88,
       "height": 7.41,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_female_changing_301"
     },
     {
       "id": "exam_302",
@@ -353,7 +391,8 @@
       "y": 114.64,
       "width": 3.88,
       "height": 7.41,
-      "layout_status": "freeform_connected_layout"
+      "layout_status": "freeform_connected_layout",
+      "access_door_id": "corridor_door_exam_302"
     }
   ],
   "walls": [
@@ -2940,5 +2979,559 @@
       "room_id": "exam_302",
       "connected_room_ids": []
     }
-  ]
+  ],
+  "circulation_network": {
+    "nodes": [
+      {
+        "id": "main_spine_west",
+        "kind": "corridor"
+      },
+      {
+        "id": "main_spine_east",
+        "kind": "corridor"
+      },
+      {
+        "id": "cross_corridor_01",
+        "kind": "corridor"
+      },
+      {
+        "id": "cross_corridor_02",
+        "kind": "corridor"
+      },
+      {
+        "id": "cross_corridor_03",
+        "kind": "corridor"
+      },
+      {
+        "id": "cross_corridor_04",
+        "kind": "corridor"
+      },
+      {
+        "id": "cross_corridor_05",
+        "kind": "corridor"
+      },
+      {
+        "id": "cross_corridor_06",
+        "kind": "corridor"
+      },
+      {
+        "id": "cross_corridor_07",
+        "kind": "corridor"
+      },
+      {
+        "id": "cross_corridor_08",
+        "kind": "corridor"
+      },
+      {
+        "id": "waiting_110",
+        "kind": "open_use_area"
+      },
+      {
+        "id": "waiting_111",
+        "kind": "open_use_area"
+      },
+      {
+        "id": "children_play_area_112",
+        "kind": "open_use_area"
+      },
+      {
+        "id": "waiting_113",
+        "kind": "open_use_area"
+      },
+      {
+        "id": "normal_ward_804_1",
+        "kind": "room"
+      },
+      {
+        "id": "pediatric_ward_805_2",
+        "kind": "room"
+      },
+      {
+        "id": "special_ward_803_3",
+        "kind": "room"
+      },
+      {
+        "id": "orthopedic_ward_802_4",
+        "kind": "room"
+      },
+      {
+        "id": "ward_801_5",
+        "kind": "room"
+      },
+      {
+        "id": "ward_800_6",
+        "kind": "room"
+      },
+      {
+        "id": "operating_room_1_305_7",
+        "kind": "room"
+      },
+      {
+        "id": "operating_room_2_306_8",
+        "kind": "room"
+      },
+      {
+        "id": "delivery_labor_310_9",
+        "kind": "room"
+      },
+      {
+        "id": "delivery_labor_309_10",
+        "kind": "room"
+      },
+      {
+        "id": "delivery_labor_308_11",
+        "kind": "room"
+      },
+      {
+        "id": "sterile_storage_307_12",
+        "kind": "room"
+      },
+      {
+        "id": "laboratory_office_202_13",
+        "kind": "room"
+      },
+      {
+        "id": "laboratory_204_14",
+        "kind": "room"
+      },
+      {
+        "id": "dental_clinic_201_15",
+        "kind": "room"
+      },
+      {
+        "id": "dental_exam_200_16",
+        "kind": "room"
+      },
+      {
+        "id": "examination_office_208_17",
+        "kind": "room"
+      },
+      {
+        "id": "pharmacy_400_18",
+        "kind": "room"
+      },
+      {
+        "id": "kitchen_500_19",
+        "kind": "room"
+      },
+      {
+        "id": "laundry_501_20",
+        "kind": "room"
+      },
+      {
+        "id": "ct_scanner_604_21",
+        "kind": "room"
+      },
+      {
+        "id": "imaging_waiting_606_22",
+        "kind": "room"
+      },
+      {
+        "id": "adult_emergency_room_702_23",
+        "kind": "room"
+      },
+      {
+        "id": "pediatric_emergency_room_703_24",
+        "kind": "room"
+      },
+      {
+        "id": "main_entrance_25",
+        "kind": "room"
+      },
+      {
+        "id": "exam_office_109_26",
+        "kind": "room"
+      },
+      {
+        "id": "exam_office_108_27",
+        "kind": "room"
+      },
+      {
+        "id": "exam_office_107_28",
+        "kind": "room"
+      },
+      {
+        "id": "exam_office_106_29",
+        "kind": "room"
+      },
+      {
+        "id": "exam_office_105_30",
+        "kind": "room"
+      },
+      {
+        "id": "administration_office_101",
+        "kind": "room"
+      },
+      {
+        "id": "office_701",
+        "kind": "room"
+      },
+      {
+        "id": "ultrasound_603",
+        "kind": "room"
+      },
+      {
+        "id": "x_ray_601",
+        "kind": "room"
+      },
+      {
+        "id": "exam_304",
+        "kind": "room"
+      },
+      {
+        "id": "male_changing_303",
+        "kind": "room"
+      },
+      {
+        "id": "nurse_station_316",
+        "kind": "room"
+      },
+      {
+        "id": "female_changing_301",
+        "kind": "room"
+      },
+      {
+        "id": "exam_302",
+        "kind": "room"
+      }
+    ],
+    "edges": [
+      {
+        "from": "main_spine_west",
+        "to": "cross_corridor_01",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "main_spine_east",
+        "to": "cross_corridor_01",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "main_spine_west",
+        "to": "cross_corridor_02",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "main_spine_east",
+        "to": "cross_corridor_02",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "main_spine_west",
+        "to": "cross_corridor_03",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "main_spine_east",
+        "to": "cross_corridor_03",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "main_spine_west",
+        "to": "cross_corridor_04",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "main_spine_east",
+        "to": "cross_corridor_04",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "main_spine_west",
+        "to": "cross_corridor_05",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "main_spine_east",
+        "to": "cross_corridor_05",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "main_spine_west",
+        "to": "cross_corridor_06",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "main_spine_east",
+        "to": "cross_corridor_06",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "main_spine_west",
+        "to": "cross_corridor_07",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "main_spine_east",
+        "to": "cross_corridor_07",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "main_spine_west",
+        "to": "cross_corridor_08",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "main_spine_east",
+        "to": "cross_corridor_08",
+        "connection": "continuous_intersection"
+      },
+      {
+        "from": "normal_ward_804_1",
+        "to": "cross_corridor_01",
+        "connection": "door",
+        "door_id": "corridor_door_normal_ward_804_1"
+      },
+      {
+        "from": "pediatric_ward_805_2",
+        "to": "cross_corridor_01",
+        "connection": "door",
+        "door_id": "corridor_door_pediatric_ward_805_2"
+      },
+      {
+        "from": "special_ward_803_3",
+        "to": "cross_corridor_01",
+        "connection": "door",
+        "door_id": "corridor_door_special_ward_803_3"
+      },
+      {
+        "from": "orthopedic_ward_802_4",
+        "to": "cross_corridor_01",
+        "connection": "door",
+        "door_id": "corridor_door_orthopedic_ward_802_4"
+      },
+      {
+        "from": "ward_801_5",
+        "to": "cross_corridor_01",
+        "connection": "door",
+        "door_id": "corridor_door_ward_801_5"
+      },
+      {
+        "from": "ward_800_6",
+        "to": "cross_corridor_02",
+        "connection": "door",
+        "door_id": "corridor_door_ward_800_6"
+      },
+      {
+        "from": "operating_room_1_305_7",
+        "to": "cross_corridor_02",
+        "connection": "door",
+        "door_id": "corridor_door_operating_room_1_305_7"
+      },
+      {
+        "from": "operating_room_2_306_8",
+        "to": "cross_corridor_02",
+        "connection": "door",
+        "door_id": "corridor_door_operating_room_2_306_8"
+      },
+      {
+        "from": "delivery_labor_310_9",
+        "to": "cross_corridor_02",
+        "connection": "door",
+        "door_id": "corridor_door_delivery_labor_310_9"
+      },
+      {
+        "from": "delivery_labor_309_10",
+        "to": "cross_corridor_02",
+        "connection": "door",
+        "door_id": "corridor_door_delivery_labor_309_10"
+      },
+      {
+        "from": "delivery_labor_308_11",
+        "to": "cross_corridor_03",
+        "connection": "door",
+        "door_id": "corridor_door_delivery_labor_308_11"
+      },
+      {
+        "from": "sterile_storage_307_12",
+        "to": "cross_corridor_03",
+        "connection": "door",
+        "door_id": "corridor_door_sterile_storage_307_12"
+      },
+      {
+        "from": "laboratory_office_202_13",
+        "to": "cross_corridor_03",
+        "connection": "door",
+        "door_id": "corridor_door_laboratory_office_202_13"
+      },
+      {
+        "from": "laboratory_204_14",
+        "to": "cross_corridor_03",
+        "connection": "door",
+        "door_id": "corridor_door_laboratory_204_14"
+      },
+      {
+        "from": "dental_clinic_201_15",
+        "to": "cross_corridor_03",
+        "connection": "door",
+        "door_id": "corridor_door_dental_clinic_201_15"
+      },
+      {
+        "from": "dental_exam_200_16",
+        "to": "cross_corridor_04",
+        "connection": "door",
+        "door_id": "corridor_door_dental_exam_200_16"
+      },
+      {
+        "from": "examination_office_208_17",
+        "to": "cross_corridor_04",
+        "connection": "door",
+        "door_id": "corridor_door_examination_office_208_17"
+      },
+      {
+        "from": "pharmacy_400_18",
+        "to": "cross_corridor_04",
+        "connection": "door",
+        "door_id": "corridor_door_pharmacy_400_18"
+      },
+      {
+        "from": "kitchen_500_19",
+        "to": "cross_corridor_04",
+        "connection": "door",
+        "door_id": "corridor_door_kitchen_500_19"
+      },
+      {
+        "from": "laundry_501_20",
+        "to": "cross_corridor_04",
+        "connection": "door",
+        "door_id": "corridor_door_laundry_501_20"
+      },
+      {
+        "from": "ct_scanner_604_21",
+        "to": "cross_corridor_05",
+        "connection": "door",
+        "door_id": "corridor_door_ct_scanner_604_21"
+      },
+      {
+        "from": "imaging_waiting_606_22",
+        "to": "cross_corridor_05",
+        "connection": "door",
+        "door_id": "corridor_door_imaging_waiting_606_22"
+      },
+      {
+        "from": "adult_emergency_room_702_23",
+        "to": "cross_corridor_05",
+        "connection": "door",
+        "door_id": "corridor_door_adult_emergency_room_702_23"
+      },
+      {
+        "from": "pediatric_emergency_room_703_24",
+        "to": "cross_corridor_05",
+        "connection": "door",
+        "door_id": "corridor_door_pediatric_emergency_room_703_24"
+      },
+      {
+        "from": "main_entrance_25",
+        "to": "cross_corridor_05",
+        "connection": "door",
+        "door_id": "corridor_door_main_entrance_25"
+      },
+      {
+        "from": "exam_office_109_26",
+        "to": "cross_corridor_06",
+        "connection": "door",
+        "door_id": "corridor_door_exam_office_109_26"
+      },
+      {
+        "from": "exam_office_108_27",
+        "to": "cross_corridor_06",
+        "connection": "door",
+        "door_id": "corridor_door_exam_office_108_27"
+      },
+      {
+        "from": "exam_office_107_28",
+        "to": "cross_corridor_06",
+        "connection": "door",
+        "door_id": "corridor_door_exam_office_107_28"
+      },
+      {
+        "from": "exam_office_106_29",
+        "to": "cross_corridor_06",
+        "connection": "door",
+        "door_id": "corridor_door_exam_office_106_29"
+      },
+      {
+        "from": "exam_office_105_30",
+        "to": "cross_corridor_06",
+        "connection": "door",
+        "door_id": "corridor_door_exam_office_105_30"
+      },
+      {
+        "from": "administration_office_101",
+        "to": "cross_corridor_07",
+        "connection": "door",
+        "door_id": "corridor_door_administration_office_101"
+      },
+      {
+        "from": "office_701",
+        "to": "cross_corridor_07",
+        "connection": "door",
+        "door_id": "corridor_door_office_701"
+      },
+      {
+        "from": "ultrasound_603",
+        "to": "cross_corridor_07",
+        "connection": "door",
+        "door_id": "corridor_door_ultrasound_603"
+      },
+      {
+        "from": "x_ray_601",
+        "to": "cross_corridor_07",
+        "connection": "door",
+        "door_id": "corridor_door_x_ray_601"
+      },
+      {
+        "from": "exam_304",
+        "to": "cross_corridor_07",
+        "connection": "door",
+        "door_id": "corridor_door_exam_304"
+      },
+      {
+        "from": "male_changing_303",
+        "to": "cross_corridor_08",
+        "connection": "door",
+        "door_id": "corridor_door_male_changing_303"
+      },
+      {
+        "from": "nurse_station_316",
+        "to": "cross_corridor_08",
+        "connection": "door",
+        "door_id": "corridor_door_nurse_station_316"
+      },
+      {
+        "from": "female_changing_301",
+        "to": "cross_corridor_08",
+        "connection": "door",
+        "door_id": "corridor_door_female_changing_301"
+      },
+      {
+        "from": "exam_302",
+        "to": "cross_corridor_08",
+        "connection": "door",
+        "door_id": "corridor_door_exam_302"
+      },
+      {
+        "from": "waiting_110",
+        "to": "cross_corridor_08",
+        "connection": "open_threshold"
+      },
+      {
+        "from": "waiting_111",
+        "to": "cross_corridor_08",
+        "connection": "open_threshold"
+      },
+      {
+        "from": "children_play_area_112",
+        "to": "cross_corridor_08",
+        "connection": "open_threshold"
+      },
+      {
+        "from": "waiting_113",
+        "to": "cross_corridor_08",
+        "connection": "open_threshold"
+      }
+    ],
+    "design_status": "connected_by_construction",
+    "connectivity_note": "Every room is linked by one corridor-access door to a cross-corridor. Every cross-corridor intersects both continuous circulation spines; named open-use bays connect to the final clinical cross-corridor."
+  }
 }
