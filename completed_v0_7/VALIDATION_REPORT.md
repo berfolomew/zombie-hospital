@@ -54,3 +54,33 @@ No actual runtime tests were run. No generator or game was implemented.
 - Godot runtime or generator tests.
 
 **Result:** targeted documentation and profile-coverage repairs have been committed to the repair branch, but v0.7 remains **NOT ACCEPTED**. No generator implementation was performed.
+
+
+## Subsequent prototype build and automated validation — 2026-12-30
+
+The earlier "not verified" items above describe the historical audit state and are superseded where the later automated checks below cover the same subject.
+
+### Static validator
+
+A repeatable Python validator and GitHub Actions workflow were added. The latest successful run reports:
+
+- 130 catalogue objects, 40 components, and 130 profiles with exact catalogue/profile ID correspondence.
+- 95 manifest rooms and 757 baseline instances, with per-template totals of 30/221, 36/222, and 29/314.
+- Valid object/component/profile references, unique IDs, normalized anchors, finite rotations, and positive normalized footprints.
+- All three geometry files, TMJ maps, template metadata, and source-image references parse and reconcile.
+- TMJ tile-layer dimensions match map dimensions.
+- Source-plan files have been renamed to `.webp` because their contents were WebP data despite the former `.jpg` extensions; WebP signatures are validated.
+
+### Godot 4.8 headless smoke test
+
+A GitHub Actions workflow now imports the project, launches the configured main scene, and runs `prototype_smoke_test.gd`. Successful runs verify all three source images load, template room and furnishing counts, room selection/inspector updates, responsive layout switching, zoom/fit reset, repeatable blocked-seed output, baseline immutability, and JSON/report export.
+
+The CI workflow temporarily disables the optional Ziva GDExtension descriptors because their compiled binaries are not included in the repository checkout. This is a CI-only step and does not alter local Ziva files.
+
+### Remaining geometry warnings
+
+The validator reports 171 exact duplicate opening records across the three geometry files (48 clinical/diagnostic, 67 outpatient, 56 rehabilitation) and 12 outpatient opening spans extending beyond short wall segments. These source geometry records were preserved and documented in `GEOMETRY_REVIEW_NOTES.md`; they remain owner-review items and are not treated as collision-safe geometry.
+
+### Current conclusion
+
+The limited Godot map/furnishing inspection and baseline-export prototype passes the automated headless checks. It is not an accepted procedural generator: population, placement, condition, pose, and relocation remain blocked until owner-approved rules and adequate geometry confidence exist. Human visual inspection and physical-device usability review remain outstanding.
