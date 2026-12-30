@@ -17,14 +17,14 @@
   },
   "preservation_targets": {
     "catalogue_objects": 130,
-    "baseline_instances": 787,
+    "baseline_instances": 827,
     "rooms": 110,
     "template_room_counts": [
       37,
       44,
       29
     ],
-    "furnishing_instances": 787,
+    "furnishing_instances": 827,
     "corridor_furnishing_instances": 32
   },
   "tactical_grid": {
@@ -36,7 +36,7 @@
   "geometry_units": "abstract_feet; uncalibrated; do not convert to tactical grid",
   "probabilities": "v0.6 inherited values retained as historical evidence only; v0.7 owner approval required",
   "validation_report": "VALIDATION_REPORT.md",
-  "change_report": "CHANGE_REPORT_v0_7.md Added 32 authored corridor/open-use-area wall fixture records across the three fixed maps and runtime rendering support. Room geometry and the 787 room furnishing instances are unchanged.",
+  "change_report": "CHANGE_REPORT_v0_7.md Added 32 authored corridor/open-use-area wall fixture records across the three fixed maps and runtime rendering support. Room geometry and the 787 room furnishing instances are unchanged. Seven previously empty, clearly identified rooms now have authored furnishing inventories and corrected room-use assignments. The two changing rooms retain an unassigned furnishing profile pending a dedicated profile.",
   "source_zip_found": false,
   "source_files_copied": 37,
   "generation_profiles": "object_generation_profiles.json",
