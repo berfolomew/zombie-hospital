@@ -8448,40 +8448,6 @@
           ]
         },
         {
-          "id": 25,
-          "name": "Main Entrance",
-          "type": "rectangle",
-          "x": 273.12,
-          "y": 1045.76,
-          "width": 204.8,
-          "height": 208.48,
-          "rotation": 0,
-          "visible": true,
-          "opacity": 0.28,
-          "properties": [
-            {
-              "name": "room_id",
-              "type": "string",
-              "value": "main_entrance_25"
-            },
-            {
-              "name": "room_type",
-              "type": "string",
-              "value": "entrance"
-            },
-            {
-              "name": "annotation_status",
-              "type": "string",
-              "value": "geometry_synchronized_pending_visual_acceptance"
-            },
-            {
-              "name": "population_enabled",
-              "type": "bool",
-              "value": true
-            }
-          ]
-        },
-        {
           "id": 26,
           "name": "Exam Office 109",
           "type": "rectangle",
@@ -8667,40 +8633,6 @@
               "name": "room_id",
               "type": "string",
               "value": "administration_office_101"
-            },
-            {
-              "name": "room_type",
-              "type": "string",
-              "value": "unclassified"
-            },
-            {
-              "name": "annotation_status",
-              "type": "string",
-              "value": "approximate_label_and_enclosure_trace_pending_door_review"
-            },
-            {
-              "name": "population_enabled",
-              "type": "bool",
-              "value": false
-            }
-          ]
-        },
-        {
-          "id": 32,
-          "name": "Office 701",
-          "type": "rectangle",
-          "x": 271.36,
-          "y": 290.56,
-          "width": 208.16,
-          "height": 162.24,
-          "rotation": 0,
-          "visible": true,
-          "opacity": 0.28,
-          "properties": [
-            {
-              "name": "room_id",
-              "type": "string",
-              "value": "office_701"
             },
             {
               "name": "room_type",
