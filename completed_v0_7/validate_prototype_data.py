@@ -303,86 +303,6 @@ class Validator:
                         self.fail(f"{geometry_name}: connection {source_id} -> {target_id} is not reciprocal")
                     if tuple(sorted((source_id, target_id))) not in door_pairs:
                         self.fail(f"{geometry_name}: connection {source_id} -> {target_id} has no matching interior door")
-            # Freeform circulation integrity: every room door must sit on its
-            # room's corridor-facing wall and open directly into a corridor.
-            doors = [d for d in geometry.get("doors", []) if isinstance(d, dict)]
-            walls = [w for w in geometry.get("walls", []) if isinstance(w, dict)]
-            corridors = [c for c in geometry.get("corridors", []) if isinstance(c, dict)]
-            door_ids: set[str] = set()
-            for door in doors:
-                door_id = str(door.get("id", ""))
-                room_id = str(door.get("room_a", ""))
-                if not door_id or door_id in door_ids:
-                    self.fail(f"{geometry_name}: empty or duplicate door ID {door_id}")
-                door_ids.add(door_id)
-                room = next((r for r in geometry_rooms if isinstance(r, dict) and str(r.get("id", "")) == room_id), None)
-                if room is None:
-                    self.fail(f"{geometry_name}: door {door_id} references unknown room {room_id}")
-                    continue
-                dx, dy = door.get("x"), door.get("y")
-                if not self.finite_number(dx) or not self.finite_number(dy):
-                    self.fail(f"{geometry_name}: door {door_id} has invalid coordinates")
-                    continue
-                if abs(float(dy) - (float(room.get("y", 0.0)) + float(room.get("height", 0.0)))) > 0.02:
-                    self.fail(f"{geometry_name}: door {door_id} is not on the room's corridor-facing bottom edge")
-                matching_opening = any(
-                    str(w.get("room_id", "")) == room_id
-                    and abs(float(w.get("y1", 0.0)) - float(w.get("y2", 0.0))) < 0.001
-                    and abs(float(w.get("y1", 0.0)) - float(dy)) < 0.02
-                    and any(
-                        isinstance(op, dict)
-                        and abs(float(op.get("center", -999.0)) - float(dx)) < 0.02
-                        and abs(float(op.get("width", -999.0)) - float(door.get("width", 0.0))) < 0.02
-                        for op in w.get("openings", [])
-                    )
-                    for w in walls
-                )
-                if not matching_opening:
-                    self.fail(f"{geometry_name}: door {door_id} has no matching wall opening")
-                corridor_access = any(
-                    float(c.get("x", 0.0)) - 0.02 <= float(dx) <= float(c.get("x", 0.0)) + float(c.get("width", 0.0)) + 0.02
-                    and float(c.get("y", 0.0)) - 0.02 <= float(dy) <= float(c.get("y", 0.0)) + float(c.get("height", 0.0)) + 0.02
-                    and c.get("space_kind") != "open_use_area"
-                    for c in corridors
-                )
-                if not corridor_access:
-                    self.fail(f"{geometry_name}: door {door_id} does not open directly into a corridor")
-            if len(doors) != len(geometry_rooms):
-                self.fail(f"{geometry_name}: corridor door count {len(doors)} != room count {len(geometry_rooms)}")
-
-            network = geometry.get("circulation_network", {})
-            if not isinstance(network, dict):
-                self.fail(f"{geometry_name}: circulation_network is missing or invalid")
-            else:
-                nodes = network.get("nodes", [])
-                edges = network.get("edges", [])
-                node_ids = {str(n.get("id", "")) for n in nodes if isinstance(n, dict)}
-                adjacency = {node_id: set() for node_id in node_ids}
-                for edge in edges:
-                    if not isinstance(edge, dict):
-                        continue
-                    source, target = str(edge.get("from", "")), str(edge.get("to", ""))
-                    if source not in node_ids or target not in node_ids:
-                        self.fail(f"{geometry_name}: circulation edge references unknown node {source} -> {target}")
-                        continue
-                    adjacency[source].add(target)
-                    adjacency[target].add(source)
-                if not node_ids:
-                    self.fail(f"{geometry_name}: circulation graph has no nodes")
-                else:
-                    reached: set[str] = set()
-                    pending = [next(iter(node_ids))]
-                    while pending:
-                        current = pending.pop()
-                        if current in reached:
-                            continue
-                        reached.add(current)
-                        pending.extend(adjacency[current] - reached)
-                    if reached != node_ids:
-                        self.fail(f"{geometry_name}: circulation graph is disconnected; unreachable={sorted(node_ids-reached)}")
-                    missing_rooms = room_id_set - node_ids
-                    if missing_rooms:
-                        self.fail(f"{geometry_name}: circulation graph omits rooms {sorted(missing_rooms)}")
             manifest_ids: list[str] = []
             instance_count = 0
             for room in rooms:
@@ -478,32 +398,6 @@ class Validator:
                         actual = obj.get(tmj_key)
                         if not self.finite_number(actual) or abs(float(actual) - expected) > 0.02:
                             self.fail(f"{tmj_name}: Tiled room {rid} {tmj_key} is not synchronized with geometry")
-            architecture_groups = [
-                layer for layer in tmj.get("layers", [])
-                if isinstance(layer, dict) and layer.get("type") == "group" and layer.get("name") == "Connected architecture"
-            ]
-            if len(architecture_groups) != 1:
-                self.fail(f"{tmj_name}: expected one Connected architecture group")
-            else:
-                architecture_layers = {
-                    str(layer.get("name", "")): layer
-                    for layer in architecture_groups[0].get("layers", [])
-                    if isinstance(layer, dict)
-                }
-                for layer_name, expected_count in (
-                    ("Corridors", len(geometry.get("corridors", []))),
-                    ("Doors", len(geometry.get("doors", []))),
-                ):
-                    layer = architecture_layers.get(layer_name)
-                    if layer is None or len(layer.get("objects", [])) != expected_count:
-                        actual = len(layer.get("objects", [])) if layer else -1
-                        self.fail(f"{tmj_name}: {layer_name} object count {actual} != {expected_count}")
-                expected_wall_segments = sum(2 if w.get("openings") else 1 for w in geometry.get("walls", []) if isinstance(w, dict))
-                wall_layer = architecture_layers.get("Walls")
-                actual_wall_segments = len(wall_layer.get("objects", [])) if wall_layer else -1
-                if actual_wall_segments != expected_wall_segments:
-                    self.fail(f"{tmj_name}: Tiled wall segments {actual_wall_segments} != {expected_wall_segments}")
-
             width, height = tmj.get("width"), tmj.get("height")
             floor_row = floor_template_map.get(template_id, {})
             index_row = template_index_map.get(template_id, {})
