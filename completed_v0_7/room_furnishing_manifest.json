@@ -2216,7 +2216,7 @@
             }
           ],
           "object_count": 6,
-          "design_rationale": "Baseline storage layout: functional equipment and furniture appropriate to this room use; random displacement and condition changes are applied later."
+          "design_rationale": "Dedicated dental operatory baseline using a Belmont Q3300 chair, Clesta LED unit-mounted light, and EVOGUE Flex delivery cart, with clinical handwashing and waste support."
         },
         {
           "room_id": "dental_exam_200_16",
@@ -2797,7 +2797,7 @@
             }
           ],
           "object_count": 6,
-          "design_rationale": "Baseline storage layout: functional equipment and furniture appropriate to this room use; random displacement and condition changes are applied later."
+          "design_rationale": "Healthcare laundry baseline with a commercial washer-extractor, single-pocket commercial dryer, stainless sorting/folding work table, linen handling equipment, and waste receptacle."
         },
         {
           "room_id": "ct_scanner_604_21",
@@ -3792,7 +3792,7 @@
             }
           ],
           "object_count": 5,
-          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+          "design_rationale": "General radiography baseline with a tube-stand system, radiographic patient table, wall detector stand, mobile lead screen, and patient changing cubicle. Physical fit remains unverified against uncalibrated map geometry."
         },
         {
           "room_id": "exam_304",
