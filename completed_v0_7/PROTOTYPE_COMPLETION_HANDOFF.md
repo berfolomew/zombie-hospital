@@ -69,7 +69,11 @@ The second correction pass reconstructed outpatient east-side and south-row room
 
 The current static validator reports no geometry warnings. This means the checked records are internally consistent; it does **not** prove complete source-plan coverage, accurate architectural tracing, complete navigable corridors, physical dimensions, or collision safety. Room/corridor annotations remain approximate and need visual owner review against all three source images.
 
-## 6. Remaining owner review
+## 6. Source-plan coverage audit
+
+A first direct visual comparison is recorded in [`SOURCE_PLAN_COVERAGE_AUDIT.md`](SOURCE_PLAN_COVERAGE_AUDIT.md). It identifies clearly visible but currently unannotated clinical/diagnostic spaces, including Administration Office 101, Waiting 110–113, Office 701, Ultrasound 603, X-Ray 601, Male Changing 303, Female Changing 301, and Exam 304. It also records unresolved source labels and calls out the rehabilitation “EXPL. RM” abbreviation without guessing its expansion. This is an audit record only; these rooms have not yet been added to geometry or assigned furnishing baselines.
+
+## 7. Remaining owner review
 
 Before treating the floor plans as accepted, inspect all three source plans in Godot and verify:
 - Every visible room/space intended for the prototype is represented.
@@ -81,6 +85,6 @@ Before treating the floor plans as accepted, inspect all three source plans in G
 
 The validator and headless test do not replace this visual/device review.
 
-## 7. Git scope
+## 8. Git scope
 
 Continue only on `repair-v0-7-foundation`. Do not merge, rebase onto, or push changes to `main` without explicit owner approval. Do not commit `.godot/`, generated import cache, temporary exports, or machine-specific absolute paths.
