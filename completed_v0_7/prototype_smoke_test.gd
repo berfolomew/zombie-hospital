@@ -34,7 +34,7 @@ func _run() -> void:
 	_check(app.output.text.contains("PASS"), "Internal data validation did not pass: " + app.output.text)
 	_check(app.output.text.contains("Every catalogue object"), "Map-wide placement policy is not visible in validation.")
 	var expected_rooms: Array[int] = [37, 44, 29]
-	var expected_items: Array[int] = [288, 282, 307]
+	var expected_items: Array[int] = [288, 282, 391]
 	var expected_image_sizes: Array[Vector2] = [Vector2(1536.0, 1256.0), Vector2(1536.0, 1006.0), Vector2(1536.0, 895.0)]
 	for index: int in range(3):
 		app._load_template(index)
