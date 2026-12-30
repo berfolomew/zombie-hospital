@@ -13,7 +13,7 @@
 | Inpatient rehabilitation | 29 | 299 |
 | **Total** | **110** | **832** |
 
-There are also 32 separately authored corridor/open-use-area fixture instances. The catalogue contains 139 object types.
+There are also 45 separately authored corridor/open-use-area fixture instances: 32 wall-adjacent fixtures and 13 floor-level furnishings in waiting/play areas. The catalogue contains 139 object types.
 
 ## Governing architecture
 
