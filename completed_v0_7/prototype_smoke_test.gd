@@ -25,6 +25,10 @@ func _run() -> void:
 	await process_frame
 	_check(app.map_view != null, "Map view was not created.")
 	_check(app.output != null, "Output panel was not created.")
+	app._update_responsive_layout(540.0)
+	_check(app.content_split.vertical, "Narrow viewport did not switch to vertical layout.")
+	app._update_responsive_layout(1280.0)
+	_check(not app.content_split.vertical, "Wide viewport did not switch to horizontal layout.")
 	app._run_internal_validation()
 	_check(app.output.text.contains("PASS"), "Internal data validation did not pass: " + app.output.text)
 
