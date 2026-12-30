@@ -3,7 +3,7 @@
   "height": 91,
   "infinite": false,
   "nextlayerid": 8,
-  "nextobjectid": 182,
+  "nextobjectid": 3029,
   "orientation": "orthogonal",
   "renderorder": "right-down",
   "tiledversion": "1.11.0",
@@ -7775,7 +7775,7 @@
           "name": "Four-Patient Room N3",
           "type": "rectangle",
           "x": 86.4,
-          "y": 246.24,
+          "y": 251.36,
           "width": 223.52,
           "height": 179.04,
           "rotation": 0,
@@ -7809,7 +7809,7 @@
           "name": "Four-Patient Room N4",
           "type": "rectangle",
           "x": 329.12,
-          "y": 246.24,
+          "y": 251.36,
           "width": 223.52,
           "height": 179.04,
           "rotation": 0,
@@ -7843,7 +7843,7 @@
           "name": "Two-Patient Room NE1",
           "type": "rectangle",
           "x": 571.84,
-          "y": 246.24,
+          "y": 251.36,
           "width": 120,
           "height": 179.04,
           "rotation": 0,
@@ -7877,7 +7877,7 @@
           "name": "Four-Patient Room West 2",
           "type": "rectangle",
           "x": 711.04,
-          "y": 246.24,
+          "y": 248,
           "width": 249.12,
           "height": 182.4,
           "rotation": 0,
@@ -7979,7 +7979,7 @@
           "name": "Toilet Room West",
           "type": "rectangle",
           "x": 354.72,
-          "y": 497.6,
+          "y": 540.16,
           "width": 117.76,
           "height": 138.08,
           "rotation": 0,
@@ -8013,7 +8013,7 @@
           "name": "Shower Room West",
           "type": "rectangle",
           "x": 491.68000000000006,
-          "y": 497.6,
+          "y": 540.16,
           "width": 114.4,
           "height": 138.08,
           "rotation": 0,
@@ -8047,7 +8047,7 @@
           "name": "Mechanical Room West",
           "type": "rectangle",
           "x": 625.2800000000001,
-          "y": 497.6,
+          "y": 608.32,
           "width": 117.76,
           "height": 69.92,
           "rotation": 0,
@@ -8115,7 +8115,7 @@
           "name": "Medical Storage / Records",
           "type": "rectangle",
           "x": 86.4,
-          "y": 745.44,
+          "y": 769.28,
           "width": 109.28,
           "height": 114.24,
           "rotation": 0,
@@ -8149,7 +8149,7 @@
           "name": "Office 1",
           "type": "rectangle",
           "x": 214.88,
-          "y": 745.44,
+          "y": 769.28,
           "width": 97.28,
           "height": 114.24,
           "rotation": 0,
@@ -8183,7 +8183,7 @@
           "name": "Office 2",
           "type": "rectangle",
           "x": 331.36,
-          "y": 745.44,
+          "y": 769.28,
           "width": 97.28,
           "height": 114.24,
           "rotation": 0,
@@ -8285,7 +8285,7 @@
           "name": "Mechanical Room East",
           "type": "rectangle",
           "x": 86.4,
-          "y": 950.72,
+          "y": 993.28,
           "width": 114.4,
           "height": 138.08,
           "rotation": 0,
@@ -8319,7 +8319,7 @@
           "name": "Men's Toilet",
           "type": "rectangle",
           "x": 220,
-          "y": 950.72,
+          "y": 1029.12,
           "width": 112.64,
           "height": 102.24,
           "rotation": 0,
@@ -8353,7 +8353,7 @@
           "name": "Women's Shower",
           "type": "rectangle",
           "x": 351.84000000000003,
-          "y": 950.72,
+          "y": 995.04,
           "width": 140.8,
           "height": 136.32,
           "rotation": 0,
@@ -8387,7 +8387,7 @@
           "name": "Women's Toilet",
           "type": "rectangle",
           "x": 511.84000000000003,
-          "y": 950.72,
+          "y": 1040.96,
           "width": 140.8,
           "height": 90.4,
           "rotation": 0,
@@ -8523,7 +8523,7 @@
           "name": "Storage East",
           "type": "rectangle",
           "x": 568.48,
-          "y": 1198.56,
+          "y": 1290.56,
           "width": 228.8,
           "height": 88.64,
           "rotation": 0,
@@ -8557,7 +8557,7 @@
           "name": "EXPL. RM",
           "type": "rectangle",
           "x": 816.48,
-          "y": 1198.56,
+          "y": 1310.4,
           "width": 126.4,
           "height": 68.8,
           "rotation": 0,
@@ -8604,13 +8604,13 @@
           "opacity": 0.65,
           "objects": [
             {
-              "id": 29,
+              "id": 1000,
               "name": "West main circulation spine",
               "type": "rectangle",
               "x": 0,
               "y": 0,
               "width": 67.2,
-              "height": 1446.3999999999999,
+              "height": 1446.4,
               "rotation": 0,
               "visible": true,
               "opacity": 0.45,
@@ -8628,13 +8628,13 @@
               ]
             },
             {
-              "id": 30,
+              "id": 1001,
               "name": "East main circulation spine",
               "type": "rectangle",
               "x": 1247.68,
               "y": 0,
               "width": 67.2,
-              "height": 1446.3999999999999,
+              "height": 1446.4,
               "rotation": 0,
               "visible": true,
               "opacity": 0.45,
@@ -8652,7 +8652,7 @@
               ]
             },
             {
-              "id": 31,
+              "id": 1002,
               "name": "Cross corridor 1",
               "type": "rectangle",
               "x": 0,
@@ -8676,7 +8676,7 @@
               ]
             },
             {
-              "id": 32,
+              "id": 1003,
               "name": "Cross corridor 2",
               "type": "rectangle",
               "x": 0,
@@ -8700,7 +8700,7 @@
               ]
             },
             {
-              "id": 33,
+              "id": 1004,
               "name": "Cross corridor 3",
               "type": "rectangle",
               "x": 0,
@@ -8724,11 +8724,11 @@
               ]
             },
             {
-              "id": 34,
+              "id": 1005,
               "name": "Cross corridor 4",
               "type": "rectangle",
               "x": 0,
-              "y": 883.5200000000001,
+              "y": 883.52,
               "width": 1314.88,
               "height": 67.2,
               "rotation": 0,
@@ -8748,11 +8748,11 @@
               ]
             },
             {
-              "id": 35,
+              "id": 1006,
               "name": "Cross corridor 5",
               "type": "rectangle",
               "x": 0,
-              "y": 1131.3600000000001,
+              "y": 1131.36,
               "width": 1314.88,
               "height": 67.2,
               "rotation": 0,
@@ -8772,11 +8772,11 @@
               ]
             },
             {
-              "id": 36,
+              "id": 1007,
               "name": "Cross corridor 6",
               "type": "rectangle",
               "x": 0,
-              "y": 1379.1999999999998,
+              "y": 1379.2,
               "width": 1314.88,
               "height": 67.2,
               "rotation": 0,
@@ -8806,7 +8806,7 @@
           "opacity": 1,
           "objects": [
             {
-              "id": 37,
+              "id": 2000,
               "name": "wall_four_patient_room_nw_1_n",
               "type": "polyline",
               "x": 86.4,
@@ -8844,7 +8844,7 @@
               ]
             },
             {
-              "id": 38,
+              "id": 2001,
               "name": "wall_four_patient_room_nw_1_e",
               "type": "polyline",
               "x": 335.52,
@@ -8882,7 +8882,7 @@
               ]
             },
             {
-              "id": 39,
+              "id": 2002,
               "name": "wall_four_patient_room_nw_1_s",
               "type": "polyline",
               "x": 86.4,
@@ -8920,7 +8920,7 @@
               ]
             },
             {
-              "id": 40,
+              "id": 2003,
               "name": "wall_four_patient_room_nw_1_w",
               "type": "polyline",
               "x": 86.4,
@@ -8958,7 +8958,7 @@
               ]
             },
             {
-              "id": 41,
+              "id": 2004,
               "name": "wall_single_patient_room_n1_2_n",
               "type": "polyline",
               "x": 354.72,
@@ -8996,7 +8996,7 @@
               ]
             },
             {
-              "id": 42,
+              "id": 2005,
               "name": "wall_single_patient_room_n1_2_e",
               "type": "polyline",
               "x": 469.12,
@@ -9034,7 +9034,7 @@
               ]
             },
             {
-              "id": 43,
+              "id": 2006,
               "name": "wall_single_patient_room_n1_2_s",
               "type": "polyline",
               "x": 354.72,
@@ -9072,7 +9072,7 @@
               ]
             },
             {
-              "id": 44,
+              "id": 2007,
               "name": "wall_single_patient_room_n1_2_w",
               "type": "polyline",
               "x": 354.72,
@@ -9110,7 +9110,7 @@
               ]
             },
             {
-              "id": 45,
+              "id": 2008,
               "name": "wall_single_patient_room_n2_3_n",
               "type": "polyline",
               "x": 488.32000000000005,
@@ -9148,7 +9148,7 @@
               ]
             },
             {
-              "id": 46,
+              "id": 2009,
               "name": "wall_single_patient_room_n2_3_e",
               "type": "polyline",
               "x": 604.32,
@@ -9186,7 +9186,7 @@
               ]
             },
             {
-              "id": 47,
+              "id": 2010,
               "name": "wall_single_patient_room_n2_3_s",
               "type": "polyline",
               "x": 488.32000000000005,
@@ -9224,7 +9224,7 @@
               ]
             },
             {
-              "id": 48,
+              "id": 2011,
               "name": "wall_single_patient_room_n2_3_w",
               "type": "polyline",
               "x": 488.32000000000005,
@@ -9262,7 +9262,7 @@
               ]
             },
             {
-              "id": 49,
+              "id": 2012,
               "name": "wall_single_patient_room_n3_4_n",
               "type": "polyline",
               "x": 623.52,
@@ -9300,7 +9300,7 @@
               ]
             },
             {
-              "id": 50,
+              "id": 2013,
               "name": "wall_single_patient_room_n3_4_e",
               "type": "polyline",
               "x": 736.16,
@@ -9338,7 +9338,7 @@
               ]
             },
             {
-              "id": 51,
+              "id": 2014,
               "name": "wall_single_patient_room_n3_4_s",
               "type": "polyline",
               "x": 623.52,
@@ -9376,7 +9376,7 @@
               ]
             },
             {
-              "id": 52,
+              "id": 2015,
               "name": "wall_single_patient_room_n3_4_w",
               "type": "polyline",
               "x": 623.52,
@@ -9414,7 +9414,7 @@
               ]
             },
             {
-              "id": 53,
+              "id": 2016,
               "name": "wall_four_patient_room_n2_5_n",
               "type": "polyline",
               "x": 755.36,
@@ -9452,7 +9452,7 @@
               ]
             },
             {
-              "id": 54,
+              "id": 2017,
               "name": "wall_four_patient_room_n2_5_e",
               "type": "polyline",
               "x": 977.28,
@@ -9490,7 +9490,7 @@
               ]
             },
             {
-              "id": 55,
+              "id": 2018,
               "name": "wall_four_patient_room_n2_5_s",
               "type": "polyline",
               "x": 755.36,
@@ -9528,7 +9528,7 @@
               ]
             },
             {
-              "id": 56,
+              "id": 2019,
               "name": "wall_four_patient_room_n2_5_w",
               "type": "polyline",
               "x": 755.36,
@@ -9566,11 +9566,11 @@
               ]
             },
             {
-              "id": 57,
+              "id": 2020,
               "name": "wall_four_patient_room_n3_6_n",
               "type": "polyline",
               "x": 86.4,
-              "y": 246.24,
+              "y": 251.36,
               "width": 223.52,
               "height": 0,
               "rotation": 0,
@@ -9604,11 +9604,11 @@
               ]
             },
             {
-              "id": 58,
+              "id": 2021,
               "name": "wall_four_patient_room_n3_6_e",
               "type": "polyline",
               "x": 309.92,
-              "y": 246.24,
+              "y": 251.36,
               "width": 0,
               "height": 179.03999999999996,
               "rotation": 0,
@@ -9642,11 +9642,11 @@
               ]
             },
             {
-              "id": 59,
+              "id": 2022,
               "name": "wall_four_patient_room_n3_6_s",
               "type": "polyline",
               "x": 86.4,
-              "y": 425.28,
+              "y": 430.4,
               "width": 223.52,
               "height": 0,
               "rotation": 0,
@@ -9680,11 +9680,11 @@
               ]
             },
             {
-              "id": 60,
+              "id": 2023,
               "name": "wall_four_patient_room_n3_6_w",
               "type": "polyline",
               "x": 86.4,
-              "y": 246.24,
+              "y": 251.36,
               "width": 0,
               "height": 179.03999999999996,
               "rotation": 0,
@@ -9718,11 +9718,11 @@
               ]
             },
             {
-              "id": 61,
+              "id": 2024,
               "name": "wall_four_patient_room_n4_7_n",
               "type": "polyline",
               "x": 329.12,
-              "y": 246.24,
+              "y": 251.36,
               "width": 223.51999999999998,
               "height": 0,
               "rotation": 0,
@@ -9756,11 +9756,11 @@
               ]
             },
             {
-              "id": 62,
+              "id": 2025,
               "name": "wall_four_patient_room_n4_7_e",
               "type": "polyline",
               "x": 552.64,
-              "y": 246.24,
+              "y": 251.36,
               "width": 0,
               "height": 179.03999999999996,
               "rotation": 0,
@@ -9794,11 +9794,11 @@
               ]
             },
             {
-              "id": 63,
+              "id": 2026,
               "name": "wall_four_patient_room_n4_7_s",
               "type": "polyline",
               "x": 329.12,
-              "y": 425.28,
+              "y": 430.4,
               "width": 223.51999999999998,
               "height": 0,
               "rotation": 0,
@@ -9832,11 +9832,11 @@
               ]
             },
             {
-              "id": 64,
+              "id": 2027,
               "name": "wall_four_patient_room_n4_7_w",
               "type": "polyline",
               "x": 329.12,
-              "y": 246.24,
+              "y": 251.36,
               "width": 0,
               "height": 179.03999999999996,
               "rotation": 0,
@@ -9870,11 +9870,11 @@
               ]
             },
             {
-              "id": 65,
+              "id": 2028,
               "name": "wall_two_patient_room_ne1_8_n",
               "type": "polyline",
               "x": 571.84,
-              "y": 246.24,
+              "y": 251.36,
               "width": 120,
               "height": 0,
               "rotation": 0,
@@ -9908,11 +9908,11 @@
               ]
             },
             {
-              "id": 66,
+              "id": 2029,
               "name": "wall_two_patient_room_ne1_8_e",
               "type": "polyline",
               "x": 691.84,
-              "y": 246.24,
+              "y": 251.36,
               "width": 0,
               "height": 179.03999999999996,
               "rotation": 0,
@@ -9946,11 +9946,11 @@
               ]
             },
             {
-              "id": 67,
+              "id": 2030,
               "name": "wall_two_patient_room_ne1_8_s",
               "type": "polyline",
               "x": 571.84,
-              "y": 425.28,
+              "y": 430.4,
               "width": 120,
               "height": 0,
               "rotation": 0,
@@ -9984,11 +9984,11 @@
               ]
             },
             {
-              "id": 68,
+              "id": 2031,
               "name": "wall_two_patient_room_ne1_8_w",
               "type": "polyline",
               "x": 571.84,
-              "y": 246.24,
+              "y": 251.36,
               "width": 0,
               "height": 179.03999999999996,
               "rotation": 0,
@@ -10022,11 +10022,11 @@
               ]
             },
             {
-              "id": 69,
+              "id": 2032,
               "name": "wall_four_patient_room_west_2_10_n",
               "type": "polyline",
               "x": 711.04,
-              "y": 246.24,
+              "y": 248,
               "width": 249.12,
               "height": 0,
               "rotation": 0,
@@ -10060,11 +10060,11 @@
               ]
             },
             {
-              "id": 70,
+              "id": 2033,
               "name": "wall_four_patient_room_west_2_10_e",
               "type": "polyline",
               "x": 960.16,
-              "y": 246.24,
+              "y": 248,
               "width": 0,
               "height": 182.39999999999998,
               "rotation": 0,
@@ -10098,11 +10098,11 @@
               ]
             },
             {
-              "id": 71,
+              "id": 2034,
               "name": "wall_four_patient_room_west_2_10_s",
               "type": "polyline",
               "x": 711.04,
-              "y": 428.64,
+              "y": 430.4,
               "width": 249.12,
               "height": 0,
               "rotation": 0,
@@ -10136,11 +10136,11 @@
               ]
             },
             {
-              "id": 72,
+              "id": 2035,
               "name": "wall_four_patient_room_west_2_10_w",
               "type": "polyline",
               "x": 711.04,
-              "y": 246.24,
+              "y": 248,
               "width": 0,
               "height": 182.39999999999998,
               "rotation": 0,
@@ -10174,7 +10174,7 @@
               ]
             },
             {
-              "id": 73,
+              "id": 2036,
               "name": "wall_four_patient_room_west_3_11_n",
               "type": "polyline",
               "x": 979.3599999999999,
@@ -10212,7 +10212,7 @@
               ]
             },
             {
-              "id": 74,
+              "id": 2037,
               "name": "wall_four_patient_room_west_3_11_e",
               "type": "polyline",
               "x": 1228.48,
@@ -10250,7 +10250,7 @@
               ]
             },
             {
-              "id": 75,
+              "id": 2038,
               "name": "wall_four_patient_room_west_3_11_s",
               "type": "polyline",
               "x": 979.3599999999999,
@@ -10288,7 +10288,7 @@
               ]
             },
             {
-              "id": 76,
+              "id": 2039,
               "name": "wall_four_patient_room_west_3_11_w",
               "type": "polyline",
               "x": 979.3599999999999,
@@ -10326,7 +10326,7 @@
               ]
             },
             {
-              "id": 77,
+              "id": 2040,
               "name": "wall_four_patient_room_west_4_12_n",
               "type": "polyline",
               "x": 86.4,
@@ -10364,7 +10364,7 @@
               ]
             },
             {
-              "id": 78,
+              "id": 2041,
               "name": "wall_four_patient_room_west_4_12_e",
               "type": "polyline",
               "x": 335.52,
@@ -10402,7 +10402,7 @@
               ]
             },
             {
-              "id": 79,
+              "id": 2042,
               "name": "wall_four_patient_room_west_4_12_s",
               "type": "polyline",
               "x": 86.4,
@@ -10440,7 +10440,7 @@
               ]
             },
             {
-              "id": 80,
+              "id": 2043,
               "name": "wall_four_patient_room_west_4_12_w",
               "type": "polyline",
               "x": 86.4,
@@ -10478,11 +10478,11 @@
               ]
             },
             {
-              "id": 81,
+              "id": 2044,
               "name": "wall_toilet_room_west_13_n",
               "type": "polyline",
               "x": 354.72,
-              "y": 497.6,
+              "y": 540.16,
               "width": 117.75999999999999,
               "height": 0,
               "rotation": 0,
@@ -10516,11 +10516,11 @@
               ]
             },
             {
-              "id": 82,
+              "id": 2045,
               "name": "wall_toilet_room_west_13_e",
               "type": "polyline",
               "x": 472.48,
-              "y": 497.6,
+              "y": 540.16,
               "width": 0,
               "height": 138.08000000000004,
               "rotation": 0,
@@ -10554,11 +10554,11 @@
               ]
             },
             {
-              "id": 83,
+              "id": 2046,
               "name": "wall_toilet_room_west_13_s",
               "type": "polyline",
               "x": 354.72,
-              "y": 635.6800000000001,
+              "y": 678.24,
               "width": 117.75999999999999,
               "height": 0,
               "rotation": 0,
@@ -10592,11 +10592,11 @@
               ]
             },
             {
-              "id": 84,
+              "id": 2047,
               "name": "wall_toilet_room_west_13_w",
               "type": "polyline",
               "x": 354.72,
-              "y": 497.6,
+              "y": 540.16,
               "width": 0,
               "height": 138.08000000000004,
               "rotation": 0,
@@ -10630,11 +10630,11 @@
               ]
             },
             {
-              "id": 85,
+              "id": 2048,
               "name": "wall_shower_room_west_14_n",
               "type": "polyline",
               "x": 491.68000000000006,
-              "y": 497.6,
+              "y": 540.16,
               "width": 114.39999999999998,
               "height": 0,
               "rotation": 0,
@@ -10668,11 +10668,11 @@
               ]
             },
             {
-              "id": 86,
+              "id": 2049,
               "name": "wall_shower_room_west_14_e",
               "type": "polyline",
               "x": 606.08,
-              "y": 497.6,
+              "y": 540.16,
               "width": 0,
               "height": 138.08000000000004,
               "rotation": 0,
@@ -10706,11 +10706,11 @@
               ]
             },
             {
-              "id": 87,
+              "id": 2050,
               "name": "wall_shower_room_west_14_s",
               "type": "polyline",
               "x": 491.68000000000006,
-              "y": 635.6800000000001,
+              "y": 678.24,
               "width": 114.39999999999998,
               "height": 0,
               "rotation": 0,
@@ -10744,11 +10744,11 @@
               ]
             },
             {
-              "id": 88,
+              "id": 2051,
               "name": "wall_shower_room_west_14_w",
               "type": "polyline",
               "x": 491.68000000000006,
-              "y": 497.6,
+              "y": 540.16,
               "width": 0,
               "height": 138.08000000000004,
               "rotation": 0,
@@ -10782,11 +10782,11 @@
               ]
             },
             {
-              "id": 89,
+              "id": 2052,
               "name": "wall_mechanical_room_west_15_n",
               "type": "polyline",
               "x": 625.2800000000001,
-              "y": 497.6,
+              "y": 608.32,
               "width": 117.75999999999999,
               "height": 0,
               "rotation": 0,
@@ -10820,11 +10820,11 @@
               ]
             },
             {
-              "id": 90,
+              "id": 2053,
               "name": "wall_mechanical_room_west_15_e",
               "type": "polyline",
               "x": 743.0400000000001,
-              "y": 497.6,
+              "y": 608.32,
               "width": 0,
               "height": 69.91999999999996,
               "rotation": 0,
@@ -10858,11 +10858,11 @@
               ]
             },
             {
-              "id": 91,
+              "id": 2054,
               "name": "wall_mechanical_room_west_15_s",
               "type": "polyline",
               "x": 625.2800000000001,
-              "y": 567.52,
+              "y": 678.24,
               "width": 117.75999999999999,
               "height": 0,
               "rotation": 0,
@@ -10896,11 +10896,11 @@
               ]
             },
             {
-              "id": 92,
+              "id": 2055,
               "name": "wall_mechanical_room_west_15_w",
               "type": "polyline",
               "x": 625.2800000000001,
-              "y": 497.6,
+              "y": 608.32,
               "width": 0,
               "height": 69.91999999999996,
               "rotation": 0,
@@ -10934,7 +10934,7 @@
               ]
             },
             {
-              "id": 93,
+              "id": 2056,
               "name": "wall_quiet_room_16_n",
               "type": "polyline",
               "x": 762.2400000000001,
@@ -10972,7 +10972,7 @@
               ]
             },
             {
-              "id": 94,
+              "id": 2057,
               "name": "wall_quiet_room_16_e",
               "type": "polyline",
               "x": 996.0000000000001,
@@ -11010,7 +11010,7 @@
               ]
             },
             {
-              "id": 95,
+              "id": 2058,
               "name": "wall_quiet_room_16_s",
               "type": "polyline",
               "x": 762.2400000000001,
@@ -11048,7 +11048,7 @@
               ]
             },
             {
-              "id": 96,
+              "id": 2059,
               "name": "wall_quiet_room_16_w",
               "type": "polyline",
               "x": 762.2400000000001,
@@ -11086,11 +11086,11 @@
               ]
             },
             {
-              "id": 97,
+              "id": 2060,
               "name": "wall_medical_storage_records_17_n",
               "type": "polyline",
               "x": 86.4,
-              "y": 745.44,
+              "y": 769.28,
               "width": 109.28,
               "height": 0,
               "rotation": 0,
@@ -11124,11 +11124,11 @@
               ]
             },
             {
-              "id": 98,
+              "id": 2061,
               "name": "wall_medical_storage_records_17_e",
               "type": "polyline",
               "x": 195.68,
-              "y": 745.44,
+              "y": 769.28,
               "width": 0,
               "height": 114.24000000000001,
               "rotation": 0,
@@ -11162,11 +11162,11 @@
               ]
             },
             {
-              "id": 99,
+              "id": 2062,
               "name": "wall_medical_storage_records_17_s",
               "type": "polyline",
               "x": 86.4,
-              "y": 859.6800000000001,
+              "y": 883.52,
               "width": 109.28,
               "height": 0,
               "rotation": 0,
@@ -11200,11 +11200,11 @@
               ]
             },
             {
-              "id": 100,
+              "id": 2063,
               "name": "wall_medical_storage_records_17_w",
               "type": "polyline",
               "x": 86.4,
-              "y": 745.44,
+              "y": 769.28,
               "width": 0,
               "height": 114.24000000000001,
               "rotation": 0,
@@ -11238,11 +11238,11 @@
               ]
             },
             {
-              "id": 101,
+              "id": 2064,
               "name": "wall_office_1_18_n",
               "type": "polyline",
               "x": 214.88,
-              "y": 745.44,
+              "y": 769.28,
               "width": 97.27999999999997,
               "height": 0,
               "rotation": 0,
@@ -11276,11 +11276,11 @@
               ]
             },
             {
-              "id": 102,
+              "id": 2065,
               "name": "wall_office_1_18_e",
               "type": "polyline",
               "x": 312.15999999999997,
-              "y": 745.44,
+              "y": 769.28,
               "width": 0,
               "height": 114.24000000000001,
               "rotation": 0,
@@ -11314,11 +11314,11 @@
               ]
             },
             {
-              "id": 103,
+              "id": 2066,
               "name": "wall_office_1_18_s",
               "type": "polyline",
               "x": 214.88,
-              "y": 859.6800000000001,
+              "y": 883.52,
               "width": 97.27999999999997,
               "height": 0,
               "rotation": 0,
@@ -11352,11 +11352,11 @@
               ]
             },
             {
-              "id": 104,
+              "id": 2067,
               "name": "wall_office_1_18_w",
               "type": "polyline",
               "x": 214.88,
-              "y": 745.44,
+              "y": 769.28,
               "width": 0,
               "height": 114.24000000000001,
               "rotation": 0,
@@ -11390,11 +11390,11 @@
               ]
             },
             {
-              "id": 105,
+              "id": 2068,
               "name": "wall_office_2_19_n",
               "type": "polyline",
               "x": 331.36,
-              "y": 745.44,
+              "y": 769.28,
               "width": 97.27999999999997,
               "height": 0,
               "rotation": 0,
@@ -11428,11 +11428,11 @@
               ]
             },
             {
-              "id": 106,
+              "id": 2069,
               "name": "wall_office_2_19_e",
               "type": "polyline",
               "x": 428.64,
-              "y": 745.44,
+              "y": 769.28,
               "width": 0,
               "height": 114.24000000000001,
               "rotation": 0,
@@ -11466,11 +11466,11 @@
               ]
             },
             {
-              "id": 107,
+              "id": 2070,
               "name": "wall_office_2_19_s",
               "type": "polyline",
               "x": 331.36,
-              "y": 859.6800000000001,
+              "y": 883.52,
               "width": 97.27999999999997,
               "height": 0,
               "rotation": 0,
@@ -11504,11 +11504,11 @@
               ]
             },
             {
-              "id": 108,
+              "id": 2071,
               "name": "wall_office_2_19_w",
               "type": "polyline",
               "x": 331.36,
-              "y": 745.44,
+              "y": 769.28,
               "width": 0,
               "height": 114.24000000000001,
               "rotation": 0,
@@ -11542,7 +11542,7 @@
               ]
             },
             {
-              "id": 109,
+              "id": 2072,
               "name": "wall_counseling_20_n",
               "type": "polyline",
               "x": 447.84000000000003,
@@ -11580,7 +11580,7 @@
               ]
             },
             {
-              "id": 110,
+              "id": 2073,
               "name": "wall_counseling_20_e",
               "type": "polyline",
               "x": 678.24,
@@ -11618,11 +11618,11 @@
               ]
             },
             {
-              "id": 111,
+              "id": 2074,
               "name": "wall_counseling_20_s",
               "type": "polyline",
               "x": 447.84000000000003,
-              "y": 883.5200000000001,
+              "y": 883.52,
               "width": 230.39999999999998,
               "height": 0,
               "rotation": 0,
@@ -11656,7 +11656,7 @@
               ]
             },
             {
-              "id": 112,
+              "id": 2075,
               "name": "wall_counseling_20_w",
               "type": "polyline",
               "x": 447.84000000000003,
@@ -11694,7 +11694,7 @@
               ]
             },
             {
-              "id": 113,
+              "id": 2076,
               "name": "wall_intake_21_n",
               "type": "polyline",
               "x": 697.44,
@@ -11732,7 +11732,7 @@
               ]
             },
             {
-              "id": 114,
+              "id": 2077,
               "name": "wall_intake_21_e",
               "type": "polyline",
               "x": 810.08,
@@ -11770,11 +11770,11 @@
               ]
             },
             {
-              "id": 115,
+              "id": 2078,
               "name": "wall_intake_21_s",
               "type": "polyline",
               "x": 697.44,
-              "y": 883.5200000000001,
+              "y": 883.52,
               "width": 112.63999999999999,
               "height": 0,
               "rotation": 0,
@@ -11808,7 +11808,7 @@
               ]
             },
             {
-              "id": 116,
+              "id": 2079,
               "name": "wall_intake_21_w",
               "type": "polyline",
               "x": 697.44,
@@ -11846,11 +11846,11 @@
               ]
             },
             {
-              "id": 117,
+              "id": 2080,
               "name": "wall_mechanical_room_east_22_n",
               "type": "polyline",
               "x": 86.4,
-              "y": 950.72,
+              "y": 993.28,
               "width": 114.4,
               "height": 0,
               "rotation": 0,
@@ -11884,11 +11884,11 @@
               ]
             },
             {
-              "id": 118,
+              "id": 2081,
               "name": "wall_mechanical_room_east_22_e",
               "type": "polyline",
               "x": 200.8,
-              "y": 950.72,
+              "y": 993.28,
               "width": 0,
               "height": 138.07999999999993,
               "rotation": 0,
@@ -11922,11 +11922,11 @@
               ]
             },
             {
-              "id": 119,
+              "id": 2082,
               "name": "wall_mechanical_room_east_22_s",
               "type": "polyline",
               "x": 86.4,
-              "y": 1088.8,
+              "y": 1131.36,
               "width": 114.4,
               "height": 0,
               "rotation": 0,
@@ -11960,11 +11960,11 @@
               ]
             },
             {
-              "id": 120,
+              "id": 2083,
               "name": "wall_mechanical_room_east_22_w",
               "type": "polyline",
               "x": 86.4,
-              "y": 950.72,
+              "y": 993.28,
               "width": 0,
               "height": 138.07999999999993,
               "rotation": 0,
@@ -11998,11 +11998,11 @@
               ]
             },
             {
-              "id": 121,
+              "id": 2084,
               "name": "wall_men_s_toilet_23_n",
               "type": "polyline",
               "x": 220,
-              "y": 950.72,
+              "y": 1029.12,
               "width": 112.63999999999999,
               "height": 0,
               "rotation": 0,
@@ -12036,11 +12036,11 @@
               ]
             },
             {
-              "id": 122,
+              "id": 2085,
               "name": "wall_men_s_toilet_23_e",
               "type": "polyline",
               "x": 332.64,
-              "y": 950.72,
+              "y": 1029.12,
               "width": 0,
               "height": 102.24000000000001,
               "rotation": 0,
@@ -12074,11 +12074,11 @@
               ]
             },
             {
-              "id": 123,
+              "id": 2086,
               "name": "wall_men_s_toilet_23_s",
               "type": "polyline",
               "x": 220,
-              "y": 1052.96,
+              "y": 1131.36,
               "width": 112.63999999999999,
               "height": 0,
               "rotation": 0,
@@ -12112,11 +12112,11 @@
               ]
             },
             {
-              "id": 124,
+              "id": 2087,
               "name": "wall_men_s_toilet_23_w",
               "type": "polyline",
               "x": 220,
-              "y": 950.72,
+              "y": 1029.12,
               "width": 0,
               "height": 102.24000000000001,
               "rotation": 0,
@@ -12150,11 +12150,11 @@
               ]
             },
             {
-              "id": 125,
+              "id": 2088,
               "name": "wall_women_s_shower_24_n",
               "type": "polyline",
               "x": 351.84000000000003,
-              "y": 950.72,
+              "y": 995.04,
               "width": 140.8,
               "height": 0,
               "rotation": 0,
@@ -12188,11 +12188,11 @@
               ]
             },
             {
-              "id": 126,
+              "id": 2089,
               "name": "wall_women_s_shower_24_e",
               "type": "polyline",
               "x": 492.64000000000004,
-              "y": 950.72,
+              "y": 995.04,
               "width": 0,
               "height": 136.31999999999994,
               "rotation": 0,
@@ -12226,11 +12226,11 @@
               ]
             },
             {
-              "id": 127,
+              "id": 2090,
               "name": "wall_women_s_shower_24_s",
               "type": "polyline",
               "x": 351.84000000000003,
-              "y": 1087.04,
+              "y": 1131.36,
               "width": 140.8,
               "height": 0,
               "rotation": 0,
@@ -12264,11 +12264,11 @@
               ]
             },
             {
-              "id": 128,
+              "id": 2091,
               "name": "wall_women_s_shower_24_w",
               "type": "polyline",
               "x": 351.84000000000003,
-              "y": 950.72,
+              "y": 995.04,
               "width": 0,
               "height": 136.31999999999994,
               "rotation": 0,
@@ -12302,11 +12302,11 @@
               ]
             },
             {
-              "id": 129,
+              "id": 2092,
               "name": "wall_women_s_toilet_25_n",
               "type": "polyline",
               "x": 511.84000000000003,
-              "y": 950.72,
+              "y": 1040.96,
               "width": 140.80000000000007,
               "height": 0,
               "rotation": 0,
@@ -12340,11 +12340,11 @@
               ]
             },
             {
-              "id": 130,
+              "id": 2093,
               "name": "wall_women_s_toilet_25_e",
               "type": "polyline",
               "x": 652.6400000000001,
-              "y": 950.72,
+              "y": 1040.96,
               "width": 0,
               "height": 90.40000000000009,
               "rotation": 0,
@@ -12378,11 +12378,11 @@
               ]
             },
             {
-              "id": 131,
+              "id": 2094,
               "name": "wall_women_s_toilet_25_s",
               "type": "polyline",
               "x": 511.84000000000003,
-              "y": 1041.1200000000001,
+              "y": 1131.36,
               "width": 140.80000000000007,
               "height": 0,
               "rotation": 0,
@@ -12416,11 +12416,11 @@
               ]
             },
             {
-              "id": 132,
+              "id": 2095,
               "name": "wall_women_s_toilet_25_w",
               "type": "polyline",
               "x": 511.84000000000003,
-              "y": 950.72,
+              "y": 1040.96,
               "width": 0,
               "height": 90.40000000000009,
               "rotation": 0,
@@ -12454,7 +12454,7 @@
               ]
             },
             {
-              "id": 133,
+              "id": 2096,
               "name": "wall_study_library_26_n",
               "type": "polyline",
               "x": 671.84,
@@ -12492,7 +12492,7 @@
               ]
             },
             {
-              "id": 134,
+              "id": 2097,
               "name": "wall_study_library_26_e",
               "type": "polyline",
               "x": 835.6800000000001,
@@ -12530,11 +12530,11 @@
               ]
             },
             {
-              "id": 135,
+              "id": 2098,
               "name": "wall_study_library_26_s",
               "type": "polyline",
               "x": 671.84,
-              "y": 1131.3600000000001,
+              "y": 1131.36,
               "width": 163.84000000000003,
               "height": 0,
               "rotation": 0,
@@ -12568,7 +12568,7 @@
               ]
             },
             {
-              "id": 136,
+              "id": 2099,
               "name": "wall_study_library_26_w",
               "type": "polyline",
               "x": 671.84,
@@ -12606,7 +12606,7 @@
               ]
             },
             {
-              "id": 137,
+              "id": 2100,
               "name": "wall_group_patient_room_27_n",
               "type": "polyline",
               "x": 86.4,
@@ -12644,7 +12644,7 @@
               ]
             },
             {
-              "id": 138,
+              "id": 2101,
               "name": "wall_group_patient_room_27_e",
               "type": "polyline",
               "x": 309.92,
@@ -12682,11 +12682,11 @@
               ]
             },
             {
-              "id": 139,
+              "id": 2102,
               "name": "wall_group_patient_room_27_s",
               "type": "polyline",
               "x": 86.4,
-              "y": 1379.1999999999998,
+              "y": 1379.2,
               "width": 223.52,
               "height": 0,
               "rotation": 0,
@@ -12720,7 +12720,7 @@
               ]
             },
             {
-              "id": 140,
+              "id": 2103,
               "name": "wall_group_patient_room_27_w",
               "type": "polyline",
               "x": 86.4,
@@ -12758,7 +12758,7 @@
               ]
             },
             {
-              "id": 141,
+              "id": 2104,
               "name": "wall_activity_room_28_n",
               "type": "polyline",
               "x": 329.12,
@@ -12796,7 +12796,7 @@
               ]
             },
             {
-              "id": 142,
+              "id": 2105,
               "name": "wall_activity_room_28_e",
               "type": "polyline",
               "x": 549.28,
@@ -12834,11 +12834,11 @@
               ]
             },
             {
-              "id": 143,
+              "id": 2106,
               "name": "wall_activity_room_28_s",
               "type": "polyline",
               "x": 329.12,
-              "y": 1379.1999999999998,
+              "y": 1379.2,
               "width": 220.15999999999997,
               "height": 0,
               "rotation": 0,
@@ -12872,7 +12872,7 @@
               ]
             },
             {
-              "id": 144,
+              "id": 2107,
               "name": "wall_activity_room_28_w",
               "type": "polyline",
               "x": 329.12,
@@ -12910,11 +12910,11 @@
               ]
             },
             {
-              "id": 145,
+              "id": 2108,
               "name": "wall_storage_east_29_n",
               "type": "polyline",
               "x": 568.48,
-              "y": 1198.56,
+              "y": 1290.56,
               "width": 228.79999999999995,
               "height": 0,
               "rotation": 0,
@@ -12948,11 +12948,11 @@
               ]
             },
             {
-              "id": 146,
+              "id": 2109,
               "name": "wall_storage_east_29_e",
               "type": "polyline",
               "x": 797.28,
-              "y": 1198.56,
+              "y": 1290.56,
               "width": 0,
               "height": 88.6400000000001,
               "rotation": 0,
@@ -12986,11 +12986,11 @@
               ]
             },
             {
-              "id": 147,
+              "id": 2110,
               "name": "wall_storage_east_29_s",
               "type": "polyline",
               "x": 568.48,
-              "y": 1287.2,
+              "y": 1379.2,
               "width": 228.79999999999995,
               "height": 0,
               "rotation": 0,
@@ -13024,11 +13024,11 @@
               ]
             },
             {
-              "id": 148,
+              "id": 2111,
               "name": "wall_storage_east_29_w",
               "type": "polyline",
               "x": 568.48,
-              "y": 1198.56,
+              "y": 1290.56,
               "width": 0,
               "height": 88.6400000000001,
               "rotation": 0,
@@ -13062,11 +13062,11 @@
               ]
             },
             {
-              "id": 149,
+              "id": 2112,
               "name": "wall_expl_rm_30_n",
               "type": "polyline",
               "x": 816.48,
-              "y": 1198.56,
+              "y": 1310.4,
               "width": 126.39999999999998,
               "height": 0,
               "rotation": 0,
@@ -13100,11 +13100,11 @@
               ]
             },
             {
-              "id": 150,
+              "id": 2113,
               "name": "wall_expl_rm_30_e",
               "type": "polyline",
               "x": 942.88,
-              "y": 1198.56,
+              "y": 1310.4,
               "width": 0,
               "height": 68.79999999999995,
               "rotation": 0,
@@ -13138,11 +13138,11 @@
               ]
             },
             {
-              "id": 151,
+              "id": 2114,
               "name": "wall_expl_rm_30_s",
               "type": "polyline",
               "x": 816.48,
-              "y": 1267.36,
+              "y": 1379.2,
               "width": 126.39999999999998,
               "height": 0,
               "rotation": 0,
@@ -13176,11 +13176,11 @@
               ]
             },
             {
-              "id": 152,
+              "id": 2115,
               "name": "wall_expl_rm_30_w",
               "type": "polyline",
               "x": 816.48,
-              "y": 1198.56,
+              "y": 1310.4,
               "width": 0,
               "height": 68.79999999999995,
               "rotation": 0,
@@ -13224,7 +13224,7 @@
           "opacity": 1,
           "objects": [
             {
-              "id": 153,
+              "id": 3000,
               "name": "corridor_door_four_patient_room_nw_1",
               "type": "",
               "x": 210.96,
@@ -13258,7 +13258,7 @@
               ]
             },
             {
-              "id": 154,
+              "id": 3001,
               "name": "corridor_door_single_patient_room_n1_2",
               "type": "",
               "x": 411.92,
@@ -13292,7 +13292,7 @@
               ]
             },
             {
-              "id": 155,
+              "id": 3002,
               "name": "corridor_door_single_patient_room_n2_3",
               "type": "",
               "x": 546.32,
@@ -13326,7 +13326,7 @@
               ]
             },
             {
-              "id": 156,
+              "id": 3003,
               "name": "corridor_door_single_patient_room_n3_4",
               "type": "",
               "x": 679.84,
@@ -13360,7 +13360,7 @@
               ]
             },
             {
-              "id": 157,
+              "id": 3004,
               "name": "corridor_door_four_patient_room_n2_5",
               "type": "",
               "x": 866.32,
@@ -13394,11 +13394,11 @@
               ]
             },
             {
-              "id": 158,
+              "id": 3005,
               "name": "corridor_door_four_patient_room_n3_6",
               "type": "",
-              "x": 198.16000000000003,
-              "y": 425.28,
+              "x": 198.16,
+              "y": 430.4,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -13428,11 +13428,11 @@
               ]
             },
             {
-              "id": 159,
+              "id": 3006,
               "name": "corridor_door_four_patient_room_n4_7",
               "type": "",
               "x": 440.88,
-              "y": 425.28,
+              "y": 430.4,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -13462,11 +13462,11 @@
               ]
             },
             {
-              "id": 160,
+              "id": 3007,
               "name": "corridor_door_two_patient_room_ne1_8",
               "type": "",
               "x": 631.84,
-              "y": 425.28,
+              "y": 430.4,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -13496,11 +13496,11 @@
               ]
             },
             {
-              "id": 161,
+              "id": 3008,
               "name": "corridor_door_four_patient_room_west_2_10",
               "type": "",
-              "x": 835.5999999999999,
-              "y": 428.64,
+              "x": 835.6,
+              "y": 430.4,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -13530,10 +13530,10 @@
               ]
             },
             {
-              "id": 162,
+              "id": 3009,
               "name": "corridor_door_four_patient_room_west_3_11",
               "type": "",
-              "x": 1103.9199999999998,
+              "x": 1103.92,
               "y": 430.4,
               "width": 0,
               "height": 0,
@@ -13564,7 +13564,7 @@
               ]
             },
             {
-              "id": 163,
+              "id": 3010,
               "name": "corridor_door_four_patient_room_west_4_12",
               "type": "",
               "x": 210.96,
@@ -13598,11 +13598,11 @@
               ]
             },
             {
-              "id": 164,
+              "id": 3011,
               "name": "corridor_door_toilet_room_west_13",
               "type": "",
               "x": 413.6,
-              "y": 635.6800000000001,
+              "y": 678.24,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -13632,11 +13632,11 @@
               ]
             },
             {
-              "id": 165,
+              "id": 3012,
               "name": "corridor_door_shower_room_west_14",
               "type": "",
-              "x": 548.8800000000001,
-              "y": 635.6800000000001,
+              "x": 548.88,
+              "y": 678.24,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -13666,11 +13666,11 @@
               ]
             },
             {
-              "id": 166,
+              "id": 3013,
               "name": "corridor_door_mechanical_room_west_15",
               "type": "",
-              "x": 684.1600000000001,
-              "y": 567.52,
+              "x": 684.16,
+              "y": 678.24,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -13700,10 +13700,10 @@
               ]
             },
             {
-              "id": 167,
+              "id": 3014,
               "name": "corridor_door_quiet_room_16",
               "type": "",
-              "x": 879.1200000000001,
+              "x": 879.12,
               "y": 678.24,
               "width": 0,
               "height": 0,
@@ -13734,11 +13734,11 @@
               ]
             },
             {
-              "id": 168,
+              "id": 3015,
               "name": "corridor_door_medical_storage_records_17",
               "type": "",
-              "x": 141.04000000000002,
-              "y": 859.6800000000001,
+              "x": 141.04,
+              "y": 883.52,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -13768,11 +13768,11 @@
               ]
             },
             {
-              "id": 169,
+              "id": 3016,
               "name": "corridor_door_office_1_18",
               "type": "",
               "x": 263.52,
-              "y": 859.6800000000001,
+              "y": 883.52,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -13802,11 +13802,11 @@
               ]
             },
             {
-              "id": 170,
+              "id": 3017,
               "name": "corridor_door_office_2_19",
               "type": "",
               "x": 380,
-              "y": 859.6800000000001,
+              "y": 883.52,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -13836,11 +13836,11 @@
               ]
             },
             {
-              "id": 171,
+              "id": 3018,
               "name": "corridor_door_counseling_20",
               "type": "",
-              "x": 563.0400000000001,
-              "y": 883.5200000000001,
+              "x": 563.04,
+              "y": 883.52,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -13870,11 +13870,11 @@
               ]
             },
             {
-              "id": 172,
+              "id": 3019,
               "name": "corridor_door_intake_21",
               "type": "",
-              "x": 753.7600000000001,
-              "y": 883.5200000000001,
+              "x": 753.76,
+              "y": 883.52,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -13904,11 +13904,11 @@
               ]
             },
             {
-              "id": 173,
+              "id": 3020,
               "name": "corridor_door_mechanical_room_east_22",
               "type": "",
-              "x": 143.60000000000002,
-              "y": 1088.8,
+              "x": 143.6,
+              "y": 1131.36,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -13938,11 +13938,11 @@
               ]
             },
             {
-              "id": 174,
+              "id": 3021,
               "name": "corridor_door_men_s_toilet_23",
               "type": "",
               "x": 276.32,
-              "y": 1052.96,
+              "y": 1131.36,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -13972,11 +13972,11 @@
               ]
             },
             {
-              "id": 175,
+              "id": 3022,
               "name": "corridor_door_women_s_shower_24",
               "type": "",
               "x": 422.24,
-              "y": 1087.04,
+              "y": 1131.36,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -14006,11 +14006,11 @@
               ]
             },
             {
-              "id": 176,
+              "id": 3023,
               "name": "corridor_door_women_s_toilet_25",
               "type": "",
               "x": 582.24,
-              "y": 1041.1200000000001,
+              "y": 1131.36,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -14040,11 +14040,11 @@
               ]
             },
             {
-              "id": 177,
+              "id": 3024,
               "name": "corridor_door_study_library_26",
               "type": "",
               "x": 753.76,
-              "y": 1131.3600000000001,
+              "y": 1131.36,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -14074,11 +14074,11 @@
               ]
             },
             {
-              "id": 178,
+              "id": 3025,
               "name": "corridor_door_group_patient_room_27",
               "type": "",
-              "x": 198.16000000000003,
-              "y": 1379.1999999999998,
+              "x": 198.16,
+              "y": 1379.2,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -14108,11 +14108,11 @@
               ]
             },
             {
-              "id": 179,
+              "id": 3026,
               "name": "corridor_door_activity_room_28",
               "type": "",
               "x": 439.2,
-              "y": 1379.1999999999998,
+              "y": 1379.2,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -14142,11 +14142,11 @@
               ]
             },
             {
-              "id": 180,
+              "id": 3027,
               "name": "corridor_door_storage_east_29",
               "type": "",
               "x": 682.88,
-              "y": 1287.2,
+              "y": 1379.2,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -14176,11 +14176,11 @@
               ]
             },
             {
-              "id": 181,
+              "id": 3028,
               "name": "corridor_door_expl_rm_30",
               "type": "",
-              "x": 879.6800000000001,
-              "y": 1267.36,
+              "x": 879.68,
+              "y": 1379.2,
               "width": 0,
               "height": 0,
               "rotation": 0,
