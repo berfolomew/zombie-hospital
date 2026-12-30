@@ -9302,12 +9302,12 @@
               "object_id": "hospital_bed",
               "quantity_index": 1,
               "position": {
-                "x": 0.14,
-                "y": 0.14
+                "x": 0.28,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
+                "width": 0.26,
                 "height": 0.18
               },
               "placement_class": "interior"
@@ -9317,12 +9317,42 @@
               "object_id": "hospital_bed",
               "quantity_index": 2,
               "position": {
-                "x": 0.32,
-                "y": 0.14
+                "x": 0.72,
+                "y": 0.27
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
+                "width": 0.26,
+                "height": 0.18
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_nw_1__hospital_bed__3",
+              "object_id": "hospital_bed",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.26,
+                "height": 0.18
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_nw_1__hospital_bed__4",
+              "object_id": "hospital_bed",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.26,
                 "height": 0.18
               },
               "placement_class": "interior"
@@ -9332,13 +9362,13 @@
               "object_id": "overbed_table",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.14
+                "x": 0.28,
+                "y": 0.43
               },
-              "rotation_deg": 180,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -9347,13 +9377,43 @@
               "object_id": "overbed_table",
               "quantity_index": 2,
               "position": {
-                "x": 0.68,
-                "y": 0.14
+                "x": 0.72,
+                "y": 0.43
               },
-              "rotation_deg": 270,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_nw_1__overbed_table__3",
+              "object_id": "overbed_table",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.9
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_nw_1__overbed_table__4",
+              "object_id": "overbed_table",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.9
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -9362,13 +9422,13 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.14
+                "x": 0.08,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -9377,13 +9437,43 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 2,
               "position": {
-                "x": 0.14,
-                "y": 0.5
+                "x": 0.92,
+                "y": 0.27
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_nw_1__bedside_cabinet__3",
+              "object_id": "bedside_cabinet",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.08,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_nw_1__bedside_cabinet__4",
+              "object_id": "bedside_cabinet",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.92,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -9392,13 +9482,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 1,
               "position": {
-                "x": 0.32,
-                "y": 0.5
+                "x": 0.28,
+                "y": 0.53
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -9407,13 +9497,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 2,
               "position": {
-                "x": 0.5,
-                "y": 0.5
+                "x": 0.72,
+                "y": 0.53
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -9422,13 +9512,28 @@
               "object_id": "general_waste_bin",
               "quantity_index": 1,
               "position": {
-                "x": 0.68,
+                "x": 0.08,
                 "y": 0.5
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.06,
+                "height": 0.06
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_nw_1__general_waste_bin__2",
+              "object_id": "general_waste_bin",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.92,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.06,
+                "height": 0.06
               },
               "placement_class": "interior"
             },
@@ -9437,13 +9542,58 @@
               "object_id": "privacy_curtain",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.5
+                "x": 0.5,
+                "y": 0.27
               },
               "rotation_deg": 90,
               "footprint_normalized": {
-                "width": 0.12,
-                "height": 0.04
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_nw_1__privacy_curtain__2",
+              "object_id": "privacy_curtain",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.5,
+                "y": 0.73
+              },
+              "rotation_deg": 90,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_nw_1__privacy_curtain__3",
+              "object_id": "privacy_curtain",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_nw_1__privacy_curtain__4",
+              "object_id": "privacy_curtain",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
               },
               "placement_class": "ceiling"
             },
@@ -9452,13 +9602,13 @@
               "object_id": "nurse_call_handset",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.92
+                "x": 0.28,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -9467,13 +9617,43 @@
               "object_id": "nurse_call_handset",
               "quantity_index": 2,
               "position": {
-                "x": 0.08,
-                "y": 0.5
+                "x": 0.72,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_nw_1__nurse_call_handset__3",
+              "object_id": "nurse_call_handset",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_nw_1__nurse_call_handset__4",
+              "object_id": "nurse_call_handset",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -9482,13 +9662,13 @@
               "object_id": "wall_light",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.08
+                "x": 0.12,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -9497,13 +9677,43 @@
               "object_id": "wall_light",
               "quantity_index": 2,
               "position": {
-                "x": 0.92,
-                "y": 0.5
+                "x": 0.88,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_nw_1__wall_light__3",
+              "object_id": "wall_light",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.12,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_nw_1__wall_light__4",
+              "object_id": "wall_light",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.88,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -9512,19 +9722,34 @@
               "object_id": "hand_hygiene_dispenser",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
+                "x": 0.08,
+                "y": 0.08
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_nw_1__hand_hygiene_dispenser__2",
+              "object_id": "hand_hygiene_dispenser",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.92,
                 "y": 0.92
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             }
           ],
-          "object_count": 15,
-          "design_rationale": "Baseline patient room layout: functional equipment and furniture appropriate to this room use; random displacement and condition changes are applied later."
+          "object_count": 30,
+          "design_rationale": "Four-patient ward baseline: four complete patient stations with beds, overbed tables, bedside cabinets, visitor seating, individual nurse-call access and lighting, privacy curtains, shared hygiene points, and waste receptacles. The same authored design is copied across all four-patient rooms."
         },
         {
           "room_id": "single_patient_room_n1_2",
@@ -9537,28 +9762,13 @@
               "object_id": "hospital_bed",
               "quantity_index": 1,
               "position": {
-                "x": 0.14,
-                "y": 0.14
+                "x": 0.43,
+                "y": 0.46
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "single_patient_room_n1_2__hospital_bed__2",
-              "object_id": "hospital_bed",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.32,
-                "y": 0.14
-              },
-              "rotation_deg": 90,
-              "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.3,
+                "height": 0.22
               },
               "placement_class": "interior"
             },
@@ -9567,28 +9777,13 @@
               "object_id": "overbed_table",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.14
+                "x": 0.66,
+                "y": 0.46
               },
-              "rotation_deg": 180,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "single_patient_room_n1_2__overbed_table__2",
-              "object_id": "overbed_table",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.68,
-                "y": 0.14
-              },
-              "rotation_deg": 270,
-              "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -9597,28 +9792,13 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.14
+                "x": 0.16,
+                "y": 0.46
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "single_patient_room_n1_2__bedside_cabinet__2",
-              "object_id": "bedside_cabinet",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.14,
-                "y": 0.5
-              },
-              "rotation_deg": 90,
-              "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -9627,28 +9807,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 1,
               "position": {
-                "x": 0.32,
-                "y": 0.5
+                "x": 0.68,
+                "y": 0.72
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "single_patient_room_n1_2__visitor_chair__2",
-              "object_id": "visitor_chair",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.5,
-                "y": 0.5
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -9657,58 +9822,28 @@
               "object_id": "general_waste_bin",
               "quantity_index": 1,
               "position": {
-                "x": 0.68,
-                "y": 0.5
+                "x": 0.16,
+                "y": 0.82
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.06,
+                "height": 0.06
               },
               "placement_class": "interior"
-            },
-            {
-              "instance_id": "single_patient_room_n1_2__privacy_curtain__1",
-              "object_id": "privacy_curtain",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.86,
-                "y": 0.5
-              },
-              "rotation_deg": 90,
-              "footprint_normalized": {
-                "width": 0.12,
-                "height": 0.04
-              },
-              "placement_class": "ceiling"
             },
             {
               "instance_id": "single_patient_room_n1_2__nurse_call_handset__1",
               "object_id": "nurse_call_handset",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.92
+                "x": 0.43,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
-              },
-              "placement_class": "wall_adjacent"
-            },
-            {
-              "instance_id": "single_patient_room_n1_2__nurse_call_handset__2",
-              "object_id": "nurse_call_handset",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.08,
-                "y": 0.5
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -9717,28 +9852,13 @@
               "object_id": "wall_light",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.08
+                "x": 0.16,
+                "y": 0.25
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
-              },
-              "placement_class": "wall_adjacent"
-            },
-            {
-              "instance_id": "single_patient_room_n1_2__wall_light__2",
-              "object_id": "wall_light",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.92,
-                "y": 0.5
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -9747,19 +9867,19 @@
               "object_id": "hand_hygiene_dispenser",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.92
+                "x": 0.86,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             }
           ],
-          "object_count": 15,
-          "design_rationale": "Baseline patient room layout: functional equipment and furniture appropriate to this room use; random displacement and condition changes are applied later."
+          "object_count": 8,
+          "design_rationale": "Single-patient room baseline: one complete patient station with bed, overbed table, bedside cabinet, visitor chair, nurse-call access, wall light, hand-hygiene dispenser, and waste receptacle. The same authored design is copied across all single-patient rooms."
         },
         {
           "room_id": "single_patient_room_n2_3",
@@ -9772,28 +9892,13 @@
               "object_id": "hospital_bed",
               "quantity_index": 1,
               "position": {
-                "x": 0.14,
-                "y": 0.14
+                "x": 0.43,
+                "y": 0.46
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "single_patient_room_n2_3__hospital_bed__2",
-              "object_id": "hospital_bed",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.32,
-                "y": 0.14
-              },
-              "rotation_deg": 90,
-              "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.3,
+                "height": 0.22
               },
               "placement_class": "interior"
             },
@@ -9802,28 +9907,13 @@
               "object_id": "overbed_table",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.14
+                "x": 0.66,
+                "y": 0.46
               },
-              "rotation_deg": 180,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "single_patient_room_n2_3__overbed_table__2",
-              "object_id": "overbed_table",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.68,
-                "y": 0.14
-              },
-              "rotation_deg": 270,
-              "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -9832,28 +9922,13 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.14
+                "x": 0.16,
+                "y": 0.46
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "single_patient_room_n2_3__bedside_cabinet__2",
-              "object_id": "bedside_cabinet",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.14,
-                "y": 0.5
-              },
-              "rotation_deg": 90,
-              "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -9862,28 +9937,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 1,
               "position": {
-                "x": 0.32,
-                "y": 0.5
+                "x": 0.68,
+                "y": 0.72
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "single_patient_room_n2_3__visitor_chair__2",
-              "object_id": "visitor_chair",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.5,
-                "y": 0.5
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -9892,58 +9952,28 @@
               "object_id": "general_waste_bin",
               "quantity_index": 1,
               "position": {
-                "x": 0.68,
-                "y": 0.5
+                "x": 0.16,
+                "y": 0.82
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.06,
+                "height": 0.06
               },
               "placement_class": "interior"
-            },
-            {
-              "instance_id": "single_patient_room_n2_3__privacy_curtain__1",
-              "object_id": "privacy_curtain",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.86,
-                "y": 0.5
-              },
-              "rotation_deg": 90,
-              "footprint_normalized": {
-                "width": 0.12,
-                "height": 0.04
-              },
-              "placement_class": "ceiling"
             },
             {
               "instance_id": "single_patient_room_n2_3__nurse_call_handset__1",
               "object_id": "nurse_call_handset",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.92
+                "x": 0.43,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
-              },
-              "placement_class": "wall_adjacent"
-            },
-            {
-              "instance_id": "single_patient_room_n2_3__nurse_call_handset__2",
-              "object_id": "nurse_call_handset",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.08,
-                "y": 0.5
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -9952,28 +9982,13 @@
               "object_id": "wall_light",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.08
+                "x": 0.16,
+                "y": 0.25
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
-              },
-              "placement_class": "wall_adjacent"
-            },
-            {
-              "instance_id": "single_patient_room_n2_3__wall_light__2",
-              "object_id": "wall_light",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.92,
-                "y": 0.5
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -9982,19 +9997,19 @@
               "object_id": "hand_hygiene_dispenser",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.92
+                "x": 0.86,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             }
           ],
-          "object_count": 15,
-          "design_rationale": "Baseline patient room layout: functional equipment and furniture appropriate to this room use; random displacement and condition changes are applied later."
+          "object_count": 8,
+          "design_rationale": "Single-patient room baseline: one complete patient station with bed, overbed table, bedside cabinet, visitor chair, nurse-call access, wall light, hand-hygiene dispenser, and waste receptacle. The same authored design is copied across all single-patient rooms."
         },
         {
           "room_id": "single_patient_room_n3_4",
@@ -10007,28 +10022,13 @@
               "object_id": "hospital_bed",
               "quantity_index": 1,
               "position": {
-                "x": 0.14,
-                "y": 0.14
+                "x": 0.43,
+                "y": 0.46
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "single_patient_room_n3_4__hospital_bed__2",
-              "object_id": "hospital_bed",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.32,
-                "y": 0.14
-              },
-              "rotation_deg": 90,
-              "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.3,
+                "height": 0.22
               },
               "placement_class": "interior"
             },
@@ -10037,28 +10037,13 @@
               "object_id": "overbed_table",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.14
+                "x": 0.66,
+                "y": 0.46
               },
-              "rotation_deg": 180,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "single_patient_room_n3_4__overbed_table__2",
-              "object_id": "overbed_table",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.68,
-                "y": 0.14
-              },
-              "rotation_deg": 270,
-              "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -10067,28 +10052,13 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.14
+                "x": 0.16,
+                "y": 0.46
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "single_patient_room_n3_4__bedside_cabinet__2",
-              "object_id": "bedside_cabinet",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.14,
-                "y": 0.5
-              },
-              "rotation_deg": 90,
-              "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -10097,28 +10067,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 1,
               "position": {
-                "x": 0.32,
-                "y": 0.5
+                "x": 0.68,
+                "y": 0.72
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "single_patient_room_n3_4__visitor_chair__2",
-              "object_id": "visitor_chair",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.5,
-                "y": 0.5
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -10127,58 +10082,28 @@
               "object_id": "general_waste_bin",
               "quantity_index": 1,
               "position": {
-                "x": 0.68,
-                "y": 0.5
+                "x": 0.16,
+                "y": 0.82
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.06,
+                "height": 0.06
               },
               "placement_class": "interior"
-            },
-            {
-              "instance_id": "single_patient_room_n3_4__privacy_curtain__1",
-              "object_id": "privacy_curtain",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.86,
-                "y": 0.5
-              },
-              "rotation_deg": 90,
-              "footprint_normalized": {
-                "width": 0.12,
-                "height": 0.04
-              },
-              "placement_class": "ceiling"
             },
             {
               "instance_id": "single_patient_room_n3_4__nurse_call_handset__1",
               "object_id": "nurse_call_handset",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.92
+                "x": 0.43,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
-              },
-              "placement_class": "wall_adjacent"
-            },
-            {
-              "instance_id": "single_patient_room_n3_4__nurse_call_handset__2",
-              "object_id": "nurse_call_handset",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.08,
-                "y": 0.5
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -10187,28 +10112,13 @@
               "object_id": "wall_light",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.08
+                "x": 0.16,
+                "y": 0.25
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
-              },
-              "placement_class": "wall_adjacent"
-            },
-            {
-              "instance_id": "single_patient_room_n3_4__wall_light__2",
-              "object_id": "wall_light",
-              "quantity_index": 2,
-              "position": {
-                "x": 0.92,
-                "y": 0.5
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -10217,19 +10127,19 @@
               "object_id": "hand_hygiene_dispenser",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.92
+                "x": 0.86,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             }
           ],
-          "object_count": 15,
-          "design_rationale": "Baseline patient room layout: functional equipment and furniture appropriate to this room use; random displacement and condition changes are applied later."
+          "object_count": 8,
+          "design_rationale": "Single-patient room baseline: one complete patient station with bed, overbed table, bedside cabinet, visitor chair, nurse-call access, wall light, hand-hygiene dispenser, and waste receptacle. The same authored design is copied across all single-patient rooms."
         },
         {
           "room_id": "four_patient_room_n2_5",
@@ -10242,12 +10152,12 @@
               "object_id": "hospital_bed",
               "quantity_index": 1,
               "position": {
-                "x": 0.14,
-                "y": 0.14
+                "x": 0.28,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
+                "width": 0.26,
                 "height": 0.18
               },
               "placement_class": "interior"
@@ -10257,12 +10167,42 @@
               "object_id": "hospital_bed",
               "quantity_index": 2,
               "position": {
-                "x": 0.32,
-                "y": 0.14
+                "x": 0.72,
+                "y": 0.27
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
+                "width": 0.26,
+                "height": 0.18
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n2_5__hospital_bed__3",
+              "object_id": "hospital_bed",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.26,
+                "height": 0.18
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n2_5__hospital_bed__4",
+              "object_id": "hospital_bed",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.26,
                 "height": 0.18
               },
               "placement_class": "interior"
@@ -10272,13 +10212,13 @@
               "object_id": "overbed_table",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.14
+                "x": 0.28,
+                "y": 0.43
               },
-              "rotation_deg": 180,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -10287,13 +10227,43 @@
               "object_id": "overbed_table",
               "quantity_index": 2,
               "position": {
-                "x": 0.68,
-                "y": 0.14
+                "x": 0.72,
+                "y": 0.43
               },
-              "rotation_deg": 270,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n2_5__overbed_table__3",
+              "object_id": "overbed_table",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.9
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n2_5__overbed_table__4",
+              "object_id": "overbed_table",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.9
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -10302,13 +10272,13 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.14
+                "x": 0.08,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -10317,13 +10287,43 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 2,
               "position": {
-                "x": 0.14,
-                "y": 0.5
+                "x": 0.92,
+                "y": 0.27
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n2_5__bedside_cabinet__3",
+              "object_id": "bedside_cabinet",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.08,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n2_5__bedside_cabinet__4",
+              "object_id": "bedside_cabinet",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.92,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -10332,13 +10332,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 1,
               "position": {
-                "x": 0.32,
-                "y": 0.5
+                "x": 0.28,
+                "y": 0.53
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -10347,13 +10347,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 2,
               "position": {
-                "x": 0.5,
-                "y": 0.5
+                "x": 0.72,
+                "y": 0.53
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -10362,13 +10362,28 @@
               "object_id": "general_waste_bin",
               "quantity_index": 1,
               "position": {
-                "x": 0.68,
+                "x": 0.08,
                 "y": 0.5
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.06,
+                "height": 0.06
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n2_5__general_waste_bin__2",
+              "object_id": "general_waste_bin",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.92,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.06,
+                "height": 0.06
               },
               "placement_class": "interior"
             },
@@ -10377,13 +10392,58 @@
               "object_id": "privacy_curtain",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.5
+                "x": 0.5,
+                "y": 0.27
               },
               "rotation_deg": 90,
               "footprint_normalized": {
-                "width": 0.12,
-                "height": 0.04
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_n2_5__privacy_curtain__2",
+              "object_id": "privacy_curtain",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.5,
+                "y": 0.73
+              },
+              "rotation_deg": 90,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_n2_5__privacy_curtain__3",
+              "object_id": "privacy_curtain",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_n2_5__privacy_curtain__4",
+              "object_id": "privacy_curtain",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
               },
               "placement_class": "ceiling"
             },
@@ -10392,13 +10452,13 @@
               "object_id": "nurse_call_handset",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.92
+                "x": 0.28,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -10407,13 +10467,43 @@
               "object_id": "nurse_call_handset",
               "quantity_index": 2,
               "position": {
-                "x": 0.08,
-                "y": 0.5
+                "x": 0.72,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_n2_5__nurse_call_handset__3",
+              "object_id": "nurse_call_handset",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_n2_5__nurse_call_handset__4",
+              "object_id": "nurse_call_handset",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -10422,13 +10512,13 @@
               "object_id": "wall_light",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.08
+                "x": 0.12,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -10437,13 +10527,43 @@
               "object_id": "wall_light",
               "quantity_index": 2,
               "position": {
-                "x": 0.92,
-                "y": 0.5
+                "x": 0.88,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_n2_5__wall_light__3",
+              "object_id": "wall_light",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.12,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_n2_5__wall_light__4",
+              "object_id": "wall_light",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.88,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -10452,19 +10572,34 @@
               "object_id": "hand_hygiene_dispenser",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
+                "x": 0.08,
+                "y": 0.08
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_n2_5__hand_hygiene_dispenser__2",
+              "object_id": "hand_hygiene_dispenser",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.92,
                 "y": 0.92
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             }
           ],
-          "object_count": 15,
-          "design_rationale": "Baseline patient room layout: functional equipment and furniture appropriate to this room use; random displacement and condition changes are applied later."
+          "object_count": 30,
+          "design_rationale": "Four-patient ward baseline: four complete patient stations with beds, overbed tables, bedside cabinets, visitor seating, individual nurse-call access and lighting, privacy curtains, shared hygiene points, and waste receptacles. The same authored design is copied across all four-patient rooms."
         },
         {
           "room_id": "four_patient_room_n3_6",
@@ -10477,12 +10612,12 @@
               "object_id": "hospital_bed",
               "quantity_index": 1,
               "position": {
-                "x": 0.14,
-                "y": 0.14
+                "x": 0.28,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
+                "width": 0.26,
                 "height": 0.18
               },
               "placement_class": "interior"
@@ -10492,12 +10627,42 @@
               "object_id": "hospital_bed",
               "quantity_index": 2,
               "position": {
-                "x": 0.32,
-                "y": 0.14
+                "x": 0.72,
+                "y": 0.27
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
+                "width": 0.26,
+                "height": 0.18
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n3_6__hospital_bed__3",
+              "object_id": "hospital_bed",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.26,
+                "height": 0.18
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n3_6__hospital_bed__4",
+              "object_id": "hospital_bed",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.26,
                 "height": 0.18
               },
               "placement_class": "interior"
@@ -10507,13 +10672,13 @@
               "object_id": "overbed_table",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.14
+                "x": 0.28,
+                "y": 0.43
               },
-              "rotation_deg": 180,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -10522,13 +10687,43 @@
               "object_id": "overbed_table",
               "quantity_index": 2,
               "position": {
-                "x": 0.68,
-                "y": 0.14
+                "x": 0.72,
+                "y": 0.43
               },
-              "rotation_deg": 270,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n3_6__overbed_table__3",
+              "object_id": "overbed_table",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.9
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n3_6__overbed_table__4",
+              "object_id": "overbed_table",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.9
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -10537,13 +10732,13 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.14
+                "x": 0.08,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -10552,13 +10747,43 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 2,
               "position": {
-                "x": 0.14,
-                "y": 0.5
+                "x": 0.92,
+                "y": 0.27
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n3_6__bedside_cabinet__3",
+              "object_id": "bedside_cabinet",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.08,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n3_6__bedside_cabinet__4",
+              "object_id": "bedside_cabinet",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.92,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -10567,13 +10792,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 1,
               "position": {
-                "x": 0.32,
-                "y": 0.5
+                "x": 0.28,
+                "y": 0.53
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -10582,13 +10807,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 2,
               "position": {
-                "x": 0.5,
-                "y": 0.5
+                "x": 0.72,
+                "y": 0.53
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -10597,13 +10822,28 @@
               "object_id": "general_waste_bin",
               "quantity_index": 1,
               "position": {
-                "x": 0.68,
+                "x": 0.08,
                 "y": 0.5
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.06,
+                "height": 0.06
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n3_6__general_waste_bin__2",
+              "object_id": "general_waste_bin",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.92,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.06,
+                "height": 0.06
               },
               "placement_class": "interior"
             },
@@ -10612,13 +10852,58 @@
               "object_id": "privacy_curtain",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.5
+                "x": 0.5,
+                "y": 0.27
               },
               "rotation_deg": 90,
               "footprint_normalized": {
-                "width": 0.12,
-                "height": 0.04
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_n3_6__privacy_curtain__2",
+              "object_id": "privacy_curtain",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.5,
+                "y": 0.73
+              },
+              "rotation_deg": 90,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_n3_6__privacy_curtain__3",
+              "object_id": "privacy_curtain",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_n3_6__privacy_curtain__4",
+              "object_id": "privacy_curtain",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
               },
               "placement_class": "ceiling"
             },
@@ -10627,13 +10912,13 @@
               "object_id": "nurse_call_handset",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.92
+                "x": 0.28,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -10642,13 +10927,43 @@
               "object_id": "nurse_call_handset",
               "quantity_index": 2,
               "position": {
-                "x": 0.08,
-                "y": 0.5
+                "x": 0.72,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_n3_6__nurse_call_handset__3",
+              "object_id": "nurse_call_handset",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_n3_6__nurse_call_handset__4",
+              "object_id": "nurse_call_handset",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -10657,13 +10972,13 @@
               "object_id": "wall_light",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.08
+                "x": 0.12,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -10672,13 +10987,43 @@
               "object_id": "wall_light",
               "quantity_index": 2,
               "position": {
-                "x": 0.92,
-                "y": 0.5
+                "x": 0.88,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_n3_6__wall_light__3",
+              "object_id": "wall_light",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.12,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_n3_6__wall_light__4",
+              "object_id": "wall_light",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.88,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -10687,19 +11032,34 @@
               "object_id": "hand_hygiene_dispenser",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
+                "x": 0.08,
+                "y": 0.08
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_n3_6__hand_hygiene_dispenser__2",
+              "object_id": "hand_hygiene_dispenser",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.92,
                 "y": 0.92
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             }
           ],
-          "object_count": 15,
-          "design_rationale": "Baseline patient room layout: functional equipment and furniture appropriate to this room use; random displacement and condition changes are applied later."
+          "object_count": 30,
+          "design_rationale": "Four-patient ward baseline: four complete patient stations with beds, overbed tables, bedside cabinets, visitor seating, individual nurse-call access and lighting, privacy curtains, shared hygiene points, and waste receptacles. The same authored design is copied across all four-patient rooms."
         },
         {
           "room_id": "four_patient_room_n4_7",
@@ -10712,12 +11072,12 @@
               "object_id": "hospital_bed",
               "quantity_index": 1,
               "position": {
-                "x": 0.14,
-                "y": 0.14
+                "x": 0.28,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
+                "width": 0.26,
                 "height": 0.18
               },
               "placement_class": "interior"
@@ -10727,12 +11087,42 @@
               "object_id": "hospital_bed",
               "quantity_index": 2,
               "position": {
-                "x": 0.32,
-                "y": 0.14
+                "x": 0.72,
+                "y": 0.27
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
+                "width": 0.26,
+                "height": 0.18
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n4_7__hospital_bed__3",
+              "object_id": "hospital_bed",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.26,
+                "height": 0.18
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n4_7__hospital_bed__4",
+              "object_id": "hospital_bed",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.26,
                 "height": 0.18
               },
               "placement_class": "interior"
@@ -10742,13 +11132,13 @@
               "object_id": "overbed_table",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.14
+                "x": 0.28,
+                "y": 0.43
               },
-              "rotation_deg": 180,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -10757,13 +11147,43 @@
               "object_id": "overbed_table",
               "quantity_index": 2,
               "position": {
-                "x": 0.68,
-                "y": 0.14
+                "x": 0.72,
+                "y": 0.43
               },
-              "rotation_deg": 270,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n4_7__overbed_table__3",
+              "object_id": "overbed_table",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.9
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n4_7__overbed_table__4",
+              "object_id": "overbed_table",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.9
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -10772,13 +11192,13 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.14
+                "x": 0.08,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -10787,13 +11207,43 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 2,
               "position": {
-                "x": 0.14,
-                "y": 0.5
+                "x": 0.92,
+                "y": 0.27
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n4_7__bedside_cabinet__3",
+              "object_id": "bedside_cabinet",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.08,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n4_7__bedside_cabinet__4",
+              "object_id": "bedside_cabinet",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.92,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -10802,13 +11252,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 1,
               "position": {
-                "x": 0.32,
-                "y": 0.5
+                "x": 0.28,
+                "y": 0.53
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -10817,13 +11267,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 2,
               "position": {
-                "x": 0.5,
-                "y": 0.5
+                "x": 0.72,
+                "y": 0.53
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -10832,13 +11282,28 @@
               "object_id": "general_waste_bin",
               "quantity_index": 1,
               "position": {
-                "x": 0.68,
+                "x": 0.08,
                 "y": 0.5
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.06,
+                "height": 0.06
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_n4_7__general_waste_bin__2",
+              "object_id": "general_waste_bin",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.92,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.06,
+                "height": 0.06
               },
               "placement_class": "interior"
             },
@@ -10847,13 +11312,58 @@
               "object_id": "privacy_curtain",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.5
+                "x": 0.5,
+                "y": 0.27
               },
               "rotation_deg": 90,
               "footprint_normalized": {
-                "width": 0.12,
-                "height": 0.04
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_n4_7__privacy_curtain__2",
+              "object_id": "privacy_curtain",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.5,
+                "y": 0.73
+              },
+              "rotation_deg": 90,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_n4_7__privacy_curtain__3",
+              "object_id": "privacy_curtain",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_n4_7__privacy_curtain__4",
+              "object_id": "privacy_curtain",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
               },
               "placement_class": "ceiling"
             },
@@ -10862,13 +11372,13 @@
               "object_id": "nurse_call_handset",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.92
+                "x": 0.28,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -10877,13 +11387,43 @@
               "object_id": "nurse_call_handset",
               "quantity_index": 2,
               "position": {
-                "x": 0.08,
-                "y": 0.5
+                "x": 0.72,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_n4_7__nurse_call_handset__3",
+              "object_id": "nurse_call_handset",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_n4_7__nurse_call_handset__4",
+              "object_id": "nurse_call_handset",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -10892,13 +11432,13 @@
               "object_id": "wall_light",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.08
+                "x": 0.12,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -10907,13 +11447,43 @@
               "object_id": "wall_light",
               "quantity_index": 2,
               "position": {
-                "x": 0.92,
-                "y": 0.5
+                "x": 0.88,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_n4_7__wall_light__3",
+              "object_id": "wall_light",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.12,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_n4_7__wall_light__4",
+              "object_id": "wall_light",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.88,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -10922,19 +11492,34 @@
               "object_id": "hand_hygiene_dispenser",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
+                "x": 0.08,
+                "y": 0.08
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_n4_7__hand_hygiene_dispenser__2",
+              "object_id": "hand_hygiene_dispenser",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.92,
                 "y": 0.92
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             }
           ],
-          "object_count": 15,
-          "design_rationale": "Baseline patient room layout: functional equipment and furniture appropriate to this room use; random displacement and condition changes are applied later."
+          "object_count": 30,
+          "design_rationale": "Four-patient ward baseline: four complete patient stations with beds, overbed tables, bedside cabinets, visitor seating, individual nurse-call access and lighting, privacy curtains, shared hygiene points, and waste receptacles. The same authored design is copied across all four-patient rooms."
         },
         {
           "room_id": "two_patient_room_ne1_8",
@@ -11182,12 +11767,12 @@
               "object_id": "hospital_bed",
               "quantity_index": 1,
               "position": {
-                "x": 0.14,
-                "y": 0.14
+                "x": 0.28,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
+                "width": 0.26,
                 "height": 0.18
               },
               "placement_class": "interior"
@@ -11197,12 +11782,42 @@
               "object_id": "hospital_bed",
               "quantity_index": 2,
               "position": {
-                "x": 0.32,
-                "y": 0.14
+                "x": 0.72,
+                "y": 0.27
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
+                "width": 0.26,
+                "height": 0.18
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_2_10__hospital_bed__3",
+              "object_id": "hospital_bed",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.26,
+                "height": 0.18
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_2_10__hospital_bed__4",
+              "object_id": "hospital_bed",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.26,
                 "height": 0.18
               },
               "placement_class": "interior"
@@ -11212,13 +11827,13 @@
               "object_id": "overbed_table",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.14
+                "x": 0.28,
+                "y": 0.43
               },
-              "rotation_deg": 180,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -11227,13 +11842,43 @@
               "object_id": "overbed_table",
               "quantity_index": 2,
               "position": {
-                "x": 0.68,
-                "y": 0.14
+                "x": 0.72,
+                "y": 0.43
               },
-              "rotation_deg": 270,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_2_10__overbed_table__3",
+              "object_id": "overbed_table",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.9
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_2_10__overbed_table__4",
+              "object_id": "overbed_table",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.9
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -11242,13 +11887,13 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.14
+                "x": 0.08,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -11257,13 +11902,43 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 2,
               "position": {
-                "x": 0.14,
-                "y": 0.5
+                "x": 0.92,
+                "y": 0.27
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_2_10__bedside_cabinet__3",
+              "object_id": "bedside_cabinet",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.08,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_2_10__bedside_cabinet__4",
+              "object_id": "bedside_cabinet",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.92,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -11272,13 +11947,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 1,
               "position": {
-                "x": 0.32,
-                "y": 0.5
+                "x": 0.28,
+                "y": 0.53
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -11287,13 +11962,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 2,
               "position": {
-                "x": 0.5,
-                "y": 0.5
+                "x": 0.72,
+                "y": 0.53
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -11302,13 +11977,28 @@
               "object_id": "general_waste_bin",
               "quantity_index": 1,
               "position": {
-                "x": 0.68,
+                "x": 0.08,
                 "y": 0.5
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.06,
+                "height": 0.06
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_2_10__general_waste_bin__2",
+              "object_id": "general_waste_bin",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.92,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.06,
+                "height": 0.06
               },
               "placement_class": "interior"
             },
@@ -11317,13 +12007,58 @@
               "object_id": "privacy_curtain",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.5
+                "x": 0.5,
+                "y": 0.27
               },
               "rotation_deg": 90,
               "footprint_normalized": {
-                "width": 0.12,
-                "height": 0.04
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_west_2_10__privacy_curtain__2",
+              "object_id": "privacy_curtain",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.5,
+                "y": 0.73
+              },
+              "rotation_deg": 90,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_west_2_10__privacy_curtain__3",
+              "object_id": "privacy_curtain",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_west_2_10__privacy_curtain__4",
+              "object_id": "privacy_curtain",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
               },
               "placement_class": "ceiling"
             },
@@ -11332,13 +12067,13 @@
               "object_id": "nurse_call_handset",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.92
+                "x": 0.28,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -11347,13 +12082,43 @@
               "object_id": "nurse_call_handset",
               "quantity_index": 2,
               "position": {
-                "x": 0.08,
-                "y": 0.5
+                "x": 0.72,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_west_2_10__nurse_call_handset__3",
+              "object_id": "nurse_call_handset",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_west_2_10__nurse_call_handset__4",
+              "object_id": "nurse_call_handset",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -11362,13 +12127,13 @@
               "object_id": "wall_light",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.08
+                "x": 0.12,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -11377,13 +12142,43 @@
               "object_id": "wall_light",
               "quantity_index": 2,
               "position": {
-                "x": 0.92,
-                "y": 0.5
+                "x": 0.88,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_west_2_10__wall_light__3",
+              "object_id": "wall_light",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.12,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_west_2_10__wall_light__4",
+              "object_id": "wall_light",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.88,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -11392,19 +12187,34 @@
               "object_id": "hand_hygiene_dispenser",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
+                "x": 0.08,
+                "y": 0.08
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_west_2_10__hand_hygiene_dispenser__2",
+              "object_id": "hand_hygiene_dispenser",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.92,
                 "y": 0.92
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             }
           ],
-          "object_count": 15,
-          "design_rationale": "Baseline patient room layout: functional equipment and furniture appropriate to this room use; random displacement and condition changes are applied later."
+          "object_count": 30,
+          "design_rationale": "Four-patient ward baseline: four complete patient stations with beds, overbed tables, bedside cabinets, visitor seating, individual nurse-call access and lighting, privacy curtains, shared hygiene points, and waste receptacles. The same authored design is copied across all four-patient rooms."
         },
         {
           "room_id": "four_patient_room_west_3_11",
@@ -11417,12 +12227,12 @@
               "object_id": "hospital_bed",
               "quantity_index": 1,
               "position": {
-                "x": 0.14,
-                "y": 0.14
+                "x": 0.28,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
+                "width": 0.26,
                 "height": 0.18
               },
               "placement_class": "interior"
@@ -11432,12 +12242,42 @@
               "object_id": "hospital_bed",
               "quantity_index": 2,
               "position": {
-                "x": 0.32,
-                "y": 0.14
+                "x": 0.72,
+                "y": 0.27
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
+                "width": 0.26,
+                "height": 0.18
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_3_11__hospital_bed__3",
+              "object_id": "hospital_bed",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.26,
+                "height": 0.18
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_3_11__hospital_bed__4",
+              "object_id": "hospital_bed",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.26,
                 "height": 0.18
               },
               "placement_class": "interior"
@@ -11447,13 +12287,13 @@
               "object_id": "overbed_table",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.14
+                "x": 0.28,
+                "y": 0.43
               },
-              "rotation_deg": 180,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -11462,13 +12302,43 @@
               "object_id": "overbed_table",
               "quantity_index": 2,
               "position": {
-                "x": 0.68,
-                "y": 0.14
+                "x": 0.72,
+                "y": 0.43
               },
-              "rotation_deg": 270,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_3_11__overbed_table__3",
+              "object_id": "overbed_table",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.9
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_3_11__overbed_table__4",
+              "object_id": "overbed_table",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.9
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -11477,13 +12347,13 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.14
+                "x": 0.08,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -11492,13 +12362,43 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 2,
               "position": {
-                "x": 0.14,
-                "y": 0.5
+                "x": 0.92,
+                "y": 0.27
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_3_11__bedside_cabinet__3",
+              "object_id": "bedside_cabinet",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.08,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_3_11__bedside_cabinet__4",
+              "object_id": "bedside_cabinet",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.92,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -11507,13 +12407,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 1,
               "position": {
-                "x": 0.32,
-                "y": 0.5
+                "x": 0.28,
+                "y": 0.53
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -11522,13 +12422,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 2,
               "position": {
-                "x": 0.5,
-                "y": 0.5
+                "x": 0.72,
+                "y": 0.53
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -11537,13 +12437,28 @@
               "object_id": "general_waste_bin",
               "quantity_index": 1,
               "position": {
-                "x": 0.68,
+                "x": 0.08,
                 "y": 0.5
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.06,
+                "height": 0.06
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_3_11__general_waste_bin__2",
+              "object_id": "general_waste_bin",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.92,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.06,
+                "height": 0.06
               },
               "placement_class": "interior"
             },
@@ -11552,13 +12467,58 @@
               "object_id": "privacy_curtain",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.5
+                "x": 0.5,
+                "y": 0.27
               },
               "rotation_deg": 90,
               "footprint_normalized": {
-                "width": 0.12,
-                "height": 0.04
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_west_3_11__privacy_curtain__2",
+              "object_id": "privacy_curtain",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.5,
+                "y": 0.73
+              },
+              "rotation_deg": 90,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_west_3_11__privacy_curtain__3",
+              "object_id": "privacy_curtain",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_west_3_11__privacy_curtain__4",
+              "object_id": "privacy_curtain",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
               },
               "placement_class": "ceiling"
             },
@@ -11567,13 +12527,13 @@
               "object_id": "nurse_call_handset",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.92
+                "x": 0.28,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -11582,13 +12542,43 @@
               "object_id": "nurse_call_handset",
               "quantity_index": 2,
               "position": {
-                "x": 0.08,
-                "y": 0.5
+                "x": 0.72,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_west_3_11__nurse_call_handset__3",
+              "object_id": "nurse_call_handset",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_west_3_11__nurse_call_handset__4",
+              "object_id": "nurse_call_handset",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -11597,13 +12587,13 @@
               "object_id": "wall_light",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.08
+                "x": 0.12,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -11612,13 +12602,43 @@
               "object_id": "wall_light",
               "quantity_index": 2,
               "position": {
-                "x": 0.92,
-                "y": 0.5
+                "x": 0.88,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_west_3_11__wall_light__3",
+              "object_id": "wall_light",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.12,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_west_3_11__wall_light__4",
+              "object_id": "wall_light",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.88,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -11627,19 +12647,34 @@
               "object_id": "hand_hygiene_dispenser",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
+                "x": 0.08,
+                "y": 0.08
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_west_3_11__hand_hygiene_dispenser__2",
+              "object_id": "hand_hygiene_dispenser",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.92,
                 "y": 0.92
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             }
           ],
-          "object_count": 15,
-          "design_rationale": "Baseline patient room layout: functional equipment and furniture appropriate to this room use; random displacement and condition changes are applied later."
+          "object_count": 30,
+          "design_rationale": "Four-patient ward baseline: four complete patient stations with beds, overbed tables, bedside cabinets, visitor seating, individual nurse-call access and lighting, privacy curtains, shared hygiene points, and waste receptacles. The same authored design is copied across all four-patient rooms."
         },
         {
           "room_id": "four_patient_room_west_4_12",
@@ -11652,12 +12687,12 @@
               "object_id": "hospital_bed",
               "quantity_index": 1,
               "position": {
-                "x": 0.14,
-                "y": 0.14
+                "x": 0.28,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
+                "width": 0.26,
                 "height": 0.18
               },
               "placement_class": "interior"
@@ -11667,12 +12702,42 @@
               "object_id": "hospital_bed",
               "quantity_index": 2,
               "position": {
-                "x": 0.32,
-                "y": 0.14
+                "x": 0.72,
+                "y": 0.27
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
+                "width": 0.26,
+                "height": 0.18
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_4_12__hospital_bed__3",
+              "object_id": "hospital_bed",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.26,
+                "height": 0.18
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_4_12__hospital_bed__4",
+              "object_id": "hospital_bed",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.26,
                 "height": 0.18
               },
               "placement_class": "interior"
@@ -11682,13 +12747,13 @@
               "object_id": "overbed_table",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.14
+                "x": 0.28,
+                "y": 0.43
               },
-              "rotation_deg": 180,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -11697,13 +12762,43 @@
               "object_id": "overbed_table",
               "quantity_index": 2,
               "position": {
-                "x": 0.68,
-                "y": 0.14
+                "x": 0.72,
+                "y": 0.43
               },
-              "rotation_deg": 270,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.12,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_4_12__overbed_table__3",
+              "object_id": "overbed_table",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.9
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_4_12__overbed_table__4",
+              "object_id": "overbed_table",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.9
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.1
               },
               "placement_class": "interior"
             },
@@ -11712,13 +12807,13 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.14
+                "x": 0.08,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -11727,13 +12822,43 @@
               "object_id": "bedside_cabinet",
               "quantity_index": 2,
               "position": {
-                "x": 0.14,
-                "y": 0.5
+                "x": 0.92,
+                "y": 0.27
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.24,
-                "height": 0.18
+                "width": 0.1,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_4_12__bedside_cabinet__3",
+              "object_id": "bedside_cabinet",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.08,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_4_12__bedside_cabinet__4",
+              "object_id": "bedside_cabinet",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.92,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.12
               },
               "placement_class": "interior"
             },
@@ -11742,13 +12867,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 1,
               "position": {
-                "x": 0.32,
-                "y": 0.5
+                "x": 0.28,
+                "y": 0.53
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -11757,13 +12882,13 @@
               "object_id": "visitor_chair",
               "quantity_index": 2,
               "position": {
-                "x": 0.5,
-                "y": 0.5
+                "x": 0.72,
+                "y": 0.53
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
+                "width": 0.08,
+                "height": 0.08
               },
               "placement_class": "interior"
             },
@@ -11772,13 +12897,28 @@
               "object_id": "general_waste_bin",
               "quantity_index": 1,
               "position": {
-                "x": 0.68,
+                "x": 0.08,
                 "y": 0.5
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.06,
+                "height": 0.06
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "four_patient_room_west_4_12__general_waste_bin__2",
+              "object_id": "general_waste_bin",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.92,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.06,
+                "height": 0.06
               },
               "placement_class": "interior"
             },
@@ -11787,13 +12927,58 @@
               "object_id": "privacy_curtain",
               "quantity_index": 1,
               "position": {
-                "x": 0.86,
-                "y": 0.5
+                "x": 0.5,
+                "y": 0.27
               },
               "rotation_deg": 90,
               "footprint_normalized": {
-                "width": 0.12,
-                "height": 0.04
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_west_4_12__privacy_curtain__2",
+              "object_id": "privacy_curtain",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.5,
+                "y": 0.73
+              },
+              "rotation_deg": 90,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_west_4_12__privacy_curtain__3",
+              "object_id": "privacy_curtain",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
+              },
+              "placement_class": "ceiling"
+            },
+            {
+              "instance_id": "four_patient_room_west_4_12__privacy_curtain__4",
+              "object_id": "privacy_curtain",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.035
               },
               "placement_class": "ceiling"
             },
@@ -11802,13 +12987,13 @@
               "object_id": "nurse_call_handset",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.92
+                "x": 0.28,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -11817,13 +13002,43 @@
               "object_id": "nurse_call_handset",
               "quantity_index": 2,
               "position": {
-                "x": 0.08,
-                "y": 0.5
+                "x": 0.72,
+                "y": 0.08
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_west_4_12__nurse_call_handset__3",
+              "object_id": "nurse_call_handset",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.28,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_west_4_12__nurse_call_handset__4",
+              "object_id": "nurse_call_handset",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.72,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -11832,13 +13047,13 @@
               "object_id": "wall_light",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
-                "y": 0.08
+                "x": 0.12,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -11847,13 +13062,43 @@
               "object_id": "wall_light",
               "quantity_index": 2,
               "position": {
-                "x": 0.92,
-                "y": 0.5
+                "x": 0.88,
+                "y": 0.27
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_west_4_12__wall_light__3",
+              "object_id": "wall_light",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.12,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_west_4_12__wall_light__4",
+              "object_id": "wall_light",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.88,
+                "y": 0.73
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             },
@@ -11862,19 +13107,34 @@
               "object_id": "hand_hygiene_dispenser",
               "quantity_index": 1,
               "position": {
-                "x": 0.5,
+                "x": 0.08,
+                "y": 0.08
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.05,
+                "height": 0.05
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "four_patient_room_west_4_12__hand_hygiene_dispenser__2",
+              "object_id": "hand_hygiene_dispenser",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.92,
                 "y": 0.92
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.05,
+                "height": 0.05
               },
               "placement_class": "wall_adjacent"
             }
           ],
-          "object_count": 15,
-          "design_rationale": "Baseline patient room layout: functional equipment and furniture appropriate to this room use; random displacement and condition changes are applied later."
+          "object_count": 30,
+          "design_rationale": "Four-patient ward baseline: four complete patient stations with beds, overbed tables, bedside cabinets, visitor seating, individual nurse-call access and lighting, privacy curtains, shared hygiene points, and waste receptacles. The same authored design is copied across all four-patient rooms."
         },
         {
           "room_id": "toilet_room_west_13",
@@ -14066,7 +15326,7 @@
           "design_rationale": "Source label and enclosed footprint added. No furnishing profile or baseline objects assigned; doorway/access remains unresolved pending higher-confidence tracing."
         }
       ],
-      "object_instance_count": 299,
+      "object_instance_count": 383,
       "corridor_furnishings": [
         {
           "instance_id": "north_patient_corridor__wayfinding_sign__1",
@@ -14168,5 +15428,5 @@
     }
   },
   "room_count": 110,
-  "object_instance_count": 832
+  "object_instance_count": 916
 }
