@@ -8,10 +8,16 @@
 
 | Floor | Rooms | Furnishing instances |
 |---|---:|---:|
-| Clinical and diagnostic | 37 | 214 |
+| Clinical and diagnostic | 37 | 254 |
 | Outpatient clinic | 44 | 274 |
 | Inpatient rehabilitation | 29 | 299 |
-| **Total** | **110** | **787** |
+| **Total** | **110** | **827** |
+
+## Additional authored furnishing work
+
+- Added inventories and room-use corrections for Administration Office 101, Ultrasound 603, Exam 304, Exam 302, Nurse Station 316, Male Changing 303, and Female Changing 301.
+- Added 32 corridor/open-use-area wall fixtures with absolute geometry anchors and runtime rendering support.
+- The X-Ray 601 room still lacks a dedicated radiography object in the catalogue; `EXPL. RM` remains unresolved. Dental Clinic 201 and Laundry 501 still need their dedicated equipment and room-specific layouts. The two proposed large-space concepts (physical rehabilitation gym and central sterile processing) have not yet been assigned to specific geometry spaces.
 
 ## Geometry revisions
 
