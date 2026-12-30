@@ -36,7 +36,15 @@ const EXTERNAL_ASSETS := [
 	{"id":"privacy_screen", "url":"https://mint.gg/free-3d-models/download/hospital-privacy-screen.glb", "cache":"privacy_screen.glb", "fit":Vector3(1.55, 1.85, 0.75)},
 	{"id":"waste_bin", "url":"https://mint.gg/free-3d-models/download/biohazard-waste-bag-bin.glb", "cache":"waste_bin.glb", "fit":Vector3(0.55, 0.95, 0.55)},
 	{"id":"ct_scanner", "url":"https://mint.gg/free-3d-models/download/ct-scanner-machine.glb", "cache":"ct_scanner.glb", "fit":Vector3(2.0, 2.0, 2.0)},
-	{"id":"ecg", "url":"https://mint.gg/free-3d-models/download/ecg-machine.glb", "cache":"ecg.glb", "fit":Vector3(0.8, 1.4, 0.8)}
+	{"id":"ecg", "url":"https://mint.gg/free-3d-models/download/ecg-machine.glb", "cache":"ecg.glb", "fit":Vector3(0.8, 1.4, 0.8)},
+	{"id":"ultrasound", "url":"https://mint.gg/free-3d-models/download/ultrasound-machine.glb", "cache":"ultrasound.glb", "fit":Vector3(0.9, 1.5, 0.9)},
+	{"id":"mammography", "url":"https://mint.gg/free-3d-models/download/mammography-machine.glb", "cache":"mammography.glb", "fit":Vector3(1.0, 1.9, 1.2)},
+	{"id":"anesthesia", "url":"https://mint.gg/free-3d-models/download/anesthesia-machine.glb", "cache":"anesthesia.glb", "fit":Vector3(0.9, 1.5, 0.9)},
+	{"id":"oxygen", "url":"https://mint.gg/free-3d-models/download/medical-oxygen-cylinder.glb", "cache":"oxygen.glb", "fit":Vector3(0.7, 1.8, 0.75)},
+	{"id":"fire_extinguisher", "url":"https://mint.gg/free-3d-models/download/fire-extinguisher.glb", "cache":"fire_extinguisher.glb", "fit":Vector3(0.45, 1.0, 0.45)},
+	{"id":"table", "url":"https://mint.gg/free-3d-models/download/oak-dining-table.glb", "cache":"table.glb", "fit":Vector3(1.6, 0.9, 1.1)},
+	{"id":"bookshelf", "url":"https://mint.gg/free-3d-models/download/wooden-bookshelf.glb", "cache":"bookshelf.glb", "fit":Vector3(0.9, 1.8, 0.45)},
+	{"id":"sink", "url":"https://mint.gg/free-3d-models/download/pedestal-bathroom-sink.glb", "cache":"sink.glb", "fit":Vector3(0.9, 1.0, 0.8)}
 ]
 var asset_targets: Dictionary = {}
 var asset_load_status: Dictionary = {}
@@ -469,6 +477,22 @@ func _asset_category_for_object(object_id: String) -> String:
 		return "ct_scanner"
 	if kind.contains("ecg"):
 		return "ecg"
+	if kind.contains("ultrasound"):
+		return "ultrasound"
+	if kind.contains("mammography"):
+		return "mammography"
+	if kind.contains("anesthesia"):
+		return "anesthesia"
+	if kind.contains("oxygen"):
+		return "oxygen"
+	if kind.contains("fire_extinguisher"):
+		return "fire_extinguisher"
+	if kind.contains("bookshelf") or kind.contains("literature_rack"):
+		return "bookshelf"
+	if kind.contains("sink") or kind.contains("washbasin"):
+		return "sink"
+	if kind.contains("round_table") or kind.contains("rectangular_table") or kind.contains("low_table") or kind.contains("office_desk") or kind.contains("reception_desk") or kind.contains("counter") or kind.contains("food_prep_table") or kind.contains("laboratory_bench"):
+		return "table"
 	if kind.contains("monitor") or kind.contains("digital_information_display") or kind == "television" or kind.contains("display_screen"):
 		return "monitor"
 	if kind.contains("cart") or kind.contains("trolley") or kind.contains("delivery_unit"):
@@ -479,7 +503,7 @@ func _asset_category_for_object(object_id: String) -> String:
 		return "waste_bin"
 	if kind.contains("cabinet") or kind.contains("locker") or kind.contains("cupboard") or kind.contains("wardrobe") or kind.contains("shelving"):
 		return "cabinet"
-	if kind.contains("exam") or kind.contains("couch") or kind.contains("operating_table") or kind.contains("treatment_table") or kind.contains("linen_sorting_table"):
+	if kind.contains("exam") or kind.contains("couch") or kind.contains("operating_table") or kind.contains("treatment_table") or kind.contains("linen_sorting_table") or kind.contains("radiographic_patient_table"):
 		return "exam_table"
 	if kind.contains("chair") or kind.contains("stool") or kind.contains("sofa") or kind.contains("seating") or kind.contains("bench"):
 		return "chair"
