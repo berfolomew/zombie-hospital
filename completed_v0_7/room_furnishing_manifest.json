@@ -4280,7 +4280,7 @@
           "design_rationale": "Medical examination room with couch, clinician position, diagnostics, handwashing and clinical supplies."
         }
       ],
-      "object_instance_count": 214,
+      "object_instance_count": 259,
       "corridor_furnishings": [
         {
           "instance_id": "central_clinical_walkway__wayfinding_sign__1",
