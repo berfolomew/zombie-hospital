@@ -408,7 +408,7 @@ func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> 
 		_static_box(group, Vector3(0, height*0.5+0.25, 0), Vector3(maxf(w,0.25), height, maxf(d,0.18)), color, false)
 	group.set_meta("object_id", object_id)
 	# One imported bed model will replace every matching bed-family target.
-	if kind.contains("bed") or kind.contains("stretcher") or kind.contains("patient_trolley"):
+	if (kind.contains("bed") and not kind.contains("bedside")) or kind.contains("stretcher") or kind.contains("patient_trolley"):
 		bed_asset_targets.append(group)
 
 func _add_legs(parent: Node3D, width: float, depth: float, height: float) -> void:
