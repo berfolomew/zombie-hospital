@@ -1,7 +1,7 @@
-# Source-Plan Coverage Audit — v0.7
+**SUPERSEDED:** This audit is retained as historical source-plan comparison only. The source plans are no longer constraints on active game geometry. See `PROTOTYPE_COMPLETION_HANDOFF.md` for the active freeform connected layout and validation status.\n\n# Source-Plan Coverage Audit — v0.7
 
 **Branch:** `repair-v0-7-foundation`  
-**Status:** Visual audit in progress; floor plans are not accepted.  
+**Historical status:** Source-plan comparison retained for provenance; not an active layout acceptance checklist.  
 **Purpose:** Compare visible source-plan spaces with the current geometry annotations. This document is an evidence ledger, not an architectural certification.
 
 ## Method and limits
