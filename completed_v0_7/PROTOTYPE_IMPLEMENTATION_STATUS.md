@@ -15,7 +15,7 @@
 
 ## Verified outside Godot
 
-The GitHub Actions run for the static validator completed successfully:
+The GitHub Actions run for the static validator completed successfully. It also reports retained source-geometry warnings: 48 duplicate opening records in clinical/diagnostic, 67 in outpatient, and 56 in rehabilitation; outpatient additionally has 12 opening spans extending beyond very short wall segments. These source geometry records were not modified because geometry preservation is required.\n\nThe Godot 4.8 headless editor import and prototype smoke test also completed successfully. The smoke test confirmed all three source images load, all three template counts, programmatic room selection/inspector updates, zoom and fit reset, repeatable blocked-seed output, baseline immutability, and result/report export. The optional Ziva extension descriptors are temporarily disabled only in CI because their compiled binaries are not in the repository checkout.\n\nThe GitHub Actions run for the static validator completed successfully:
 
 - 130 catalogue objects.
 - 40 components.
