@@ -1,22 +1,28 @@
-# Historical geometry review notes
+# Geometry Review Notes — Source-Faithful Restoration
 
-**Status: superseded by the freeform connected layout.**
+## Current direction
 
-The findings in this document describe anomalies in the earlier source-plan-derived wall and doorway geometry. Those source-plan constraints are no longer used for the active game map. The active geometry has been rebuilt as a freeform connected layout with new room walls, dedicated corridor doors, corridor openings, and an explicit circulation graph.
+The source floor plans remain the authority for existing room locations, proportions, groupings, and broad spatial relationships. The prior freeform connected-layout pass was incorrect because it moved rooms away from those relationships.
 
-The earlier anomaly counts and wall IDs below are retained only as historical provenance. They do not describe the active geometry and should not be used as a current repair checklist.
+The source-derived room coordinates, source-era corridor annotations, wall records, doorway records, and room connection records have been restored as the basis for the next completion pass.
 
-## Active geometry status
+## Current room totals
 
-- 112 room annotations.
-- 448 room wall records.
-- 112 dedicated corridor doors.
-- 33 corridor/open-use zones.
-- 145 circulation nodes and 162 graph edges.
-- Each room door is placed on its corridor-facing bottom wall.
-- Each door has a matching opening in that wall.
-- Each door opens directly into a corridor.
-- The circulation graph is connected on each floor.
-- Tiled wall geometry is split around openings, and the Godot viewer draws wall segments with door gaps.
+- Clinical and diagnostic: 39 rooms.
+- Outpatient clinic: 44 rooms.
+- Inpatient rehabilitation: 29 rooms.
+- Total: 112 rooms and 730 authored baseline furnishing instances.
 
-The active geometry is a game-map layout in uncalibrated design units, not an architectural or construction plan. See `PROTOTYPE_COMPLETION_HANDOFF.md` for current implementation and validation details.
+## Known remaining issue
+
+The restored source-based connection records are not fully connected. Current connected components show that some room groups still lack a corridor or doorway path to the rest of their floor. This is the intended area for fabrication: add missing hallways, wall sections, doors, and genuinely missing spaces in the open areas between source rooms.
+
+Do not move or rearrange the source rooms to make a generic corridor pattern. Any added corridor must be placed in a plausible blank/open area and physically meet the relevant door openings.
+
+## Rendering
+
+The Godot viewer renders corridors, room walls, and door markers from the geometry files. Wall rendering supports multiple openings per wall. The source-plan overlay remains available for direct comparison.
+
+## Limits
+
+The geometry uses uncalibrated `abstract_feet`. Connectivity and visual alignment do not certify physical scale, collision safety, or tactical pathfinding. Procedural furnishing remains blocked until owner-approved per-object rules are supplied.
