@@ -22,6 +22,7 @@ var min_x: float = 0.0
 var min_y: float = 0.0
 var max_x: float = 100.0
 var max_y: float = 100.0
+var map_bounds: Dictionary = {}
 var _panning: bool = false
 var _last_pointer: Vector2 = Vector2.ZERO
 var _touch_active: bool = false
@@ -34,6 +35,7 @@ func _ready() -> void:
 
 func configure(geometry: Dictionary, manifest_template: Dictionary, texture: Texture2D, show_image: bool) -> void:
 	rooms = geometry.get("rooms", [])
+	map_bounds = geometry.get("map_bounds", {})
 	corridors = geometry.get("corridors", [])
 	doors = geometry.get("doors", [])
 	walls = geometry.get("walls", [])
@@ -56,6 +58,12 @@ func configure(geometry: Dictionary, manifest_template: Dictionary, texture: Tex
 	queue_redraw()
 
 func _fit_bounds() -> void:
+	if not map_bounds.is_empty():
+		min_x = float(map_bounds.get("x", 0.0))
+		min_y = float(map_bounds.get("y", 0.0))
+		max_x = min_x + float(map_bounds.get("width", 100.0))
+		max_y = min_y + float(map_bounds.get("height", 100.0))
+		return
 	min_x = INF
 	min_y = INF
 	max_x = -INF
