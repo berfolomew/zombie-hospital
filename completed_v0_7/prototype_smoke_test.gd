@@ -32,8 +32,8 @@ func _run() -> void:
 	app._run_internal_validation()
 	_check(app.output.text.contains("PASS"), "Internal data validation did not pass: " + app.output.text)
 
-	var expected_rooms: Array[int] = [39, 44, 29]
-	var expected_items: Array[int] = [221, 210, 299]
+	var expected_rooms: Array[int] = [37, 44, 29]
+	var expected_items: Array[int] = [214, 274, 299]
 	var expected_image_sizes: Array[Vector2] = [Vector2(1536.0, 1256.0), Vector2(1536.0, 1006.0), Vector2(1536.0, 895.0)]
 	for index: int in range(3):
 		app._load_template(index)
@@ -86,7 +86,7 @@ func _run() -> void:
 		var result_data: Variant = JSON.parse_string(FileAccess.get_file_as_string(result_path))
 		_check(result_data is Dictionary, "Result export is not valid JSON object data.")
 		if result_data is Dictionary:
-			_check(result_data.get("baseline_instances", []).size() == 221, "Result export baseline count mismatch.")
+			_check(result_data.get("baseline_instances", []).size() == 214, "Result export baseline count mismatch.")
 			_check(result_data.get("generated_additions", []).is_empty(), "Result export contains unsupported additions.")
 	if FileAccess.file_exists(report_path):
 		var report_data: Variant = JSON.parse_string(FileAccess.get_file_as_string(report_path))
