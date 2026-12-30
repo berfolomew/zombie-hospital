@@ -13422,7 +13422,7 @@
           "objects": [
             {
               "id": 2000,
-              "name": "wall_normal_ward_804_1_n",
+              "name": "wall_normal_ward_804_1_n_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 10.24,
@@ -13447,20 +13447,20 @@
                   "value": "normal_ward_804_1"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_normal_ward_804_1_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
               "id": 2001,
-              "name": "wall_normal_ward_804_1_e",
+              "name": "wall_normal_ward_804_1_e_segment_1",
               "type": "polyline",
               "x": 294.56,
               "y": 10.24,
@@ -13485,24 +13485,24 @@
                   "value": "normal_ward_804_1"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_normal_ward_804_1_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
               "id": 2002,
-              "name": "wall_normal_ward_804_1_s",
+              "name": "wall_normal_ward_804_1_s_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 218.72,
-              "width": 208.16,
+              "width": 92.07999999999998,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -13512,7 +13512,7 @@
                   "y": 0
                 },
                 {
-                  "x": 208.16,
+                  "x": 92.07999999999998,
                   "y": 0
                 }
               ],
@@ -13523,20 +13523,58 @@
                   "value": "normal_ward_804_1"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_normal_ward_804_1_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
               "id": 2003,
-              "name": "wall_normal_ward_804_1_w",
+              "name": "wall_normal_ward_804_1_s_segment_2",
+              "type": "polyline",
+              "x": 202.48,
+              "y": 218.72,
+              "width": 92.08000000000001,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 92.08000000000001,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "normal_ward_804_1"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_normal_ward_804_1_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2004,
+              "name": "wall_normal_ward_804_1_w_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 10.24,
@@ -13561,20 +13599,20 @@
                   "value": "normal_ward_804_1"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_normal_ward_804_1_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2004,
-              "name": "wall_pediatric_ward_805_2_n",
+              "id": 2005,
+              "name": "wall_pediatric_ward_805_2_n_segment_1",
               "type": "polyline",
               "x": 313.76,
               "y": 0,
@@ -13599,20 +13637,20 @@
                   "value": "pediatric_ward_805_2"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_pediatric_ward_805_2_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2005,
-              "name": "wall_pediatric_ward_805_2_e",
+              "id": 2006,
+              "name": "wall_pediatric_ward_805_2_e_segment_1",
               "type": "polyline",
               "x": 521.92,
               "y": 0,
@@ -13637,24 +13675,24 @@
                   "value": "pediatric_ward_805_2"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_pediatric_ward_805_2_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2006,
-              "name": "wall_pediatric_ward_805_2_s",
+              "id": 2007,
+              "name": "wall_pediatric_ward_805_2_s_segment_1",
               "type": "polyline",
               "x": 313.76,
               "y": 218.72,
-              "width": 208.15999999999997,
+              "width": 92.07999999999998,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -13664,7 +13702,7 @@
                   "y": 0
                 },
                 {
-                  "x": 208.15999999999997,
+                  "x": 92.07999999999998,
                   "y": 0
                 }
               ],
@@ -13675,20 +13713,58 @@
                   "value": "pediatric_ward_805_2"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_pediatric_ward_805_2_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2007,
-              "name": "wall_pediatric_ward_805_2_w",
+              "id": 2008,
+              "name": "wall_pediatric_ward_805_2_s_segment_2",
+              "type": "polyline",
+              "x": 429.84,
+              "y": 218.72,
+              "width": 92.07999999999998,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 92.07999999999998,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "pediatric_ward_805_2"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_pediatric_ward_805_2_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2009,
+              "name": "wall_pediatric_ward_805_2_w_segment_1",
               "type": "polyline",
               "x": 313.76,
               "y": 0,
@@ -13713,20 +13789,20 @@
                   "value": "pediatric_ward_805_2"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_pediatric_ward_805_2_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2008,
-              "name": "wall_special_ward_803_3_n",
+              "id": 2010,
+              "name": "wall_special_ward_803_3_n_segment_1",
               "type": "polyline",
               "x": 541.12,
               "y": 10.24,
@@ -13751,20 +13827,20 @@
                   "value": "special_ward_803_3"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_special_ward_803_3_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2009,
-              "name": "wall_special_ward_803_3_e",
+              "id": 2011,
+              "name": "wall_special_ward_803_3_e_segment_1",
               "type": "polyline",
               "x": 751.04,
               "y": 10.24,
@@ -13789,24 +13865,24 @@
                   "value": "special_ward_803_3"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_special_ward_803_3_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2010,
-              "name": "wall_special_ward_803_3_s",
+              "id": 2012,
+              "name": "wall_special_ward_803_3_s_segment_1",
               "type": "polyline",
               "x": 541.12,
               "y": 218.72,
-              "width": 209.91999999999996,
+              "width": 92.96000000000004,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -13816,7 +13892,7 @@
                   "y": 0
                 },
                 {
-                  "x": 209.91999999999996,
+                  "x": 92.96000000000004,
                   "y": 0
                 }
               ],
@@ -13827,20 +13903,58 @@
                   "value": "special_ward_803_3"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_special_ward_803_3_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2011,
-              "name": "wall_special_ward_803_3_w",
+              "id": 2013,
+              "name": "wall_special_ward_803_3_s_segment_2",
+              "type": "polyline",
+              "x": 658.08,
+              "y": 218.72,
+              "width": 92.95999999999992,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 92.95999999999992,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "special_ward_803_3"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_special_ward_803_3_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2014,
+              "name": "wall_special_ward_803_3_w_segment_1",
               "type": "polyline",
               "x": 541.12,
               "y": 10.24,
@@ -13865,20 +13979,20 @@
                   "value": "special_ward_803_3"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_special_ward_803_3_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2012,
-              "name": "wall_orthopedic_ward_802_4_n",
+              "id": 2015,
+              "name": "wall_orthopedic_ward_802_4_n_segment_1",
               "type": "polyline",
               "x": 770.24,
               "y": 10.24,
@@ -13903,20 +14017,20 @@
                   "value": "orthopedic_ward_802_4"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_orthopedic_ward_802_4_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2013,
-              "name": "wall_orthopedic_ward_802_4_e",
+              "id": 2016,
+              "name": "wall_orthopedic_ward_802_4_e_segment_1",
               "type": "polyline",
               "x": 976.8,
               "y": 10.24,
@@ -13941,24 +14055,24 @@
                   "value": "orthopedic_ward_802_4"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_orthopedic_ward_802_4_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2014,
-              "name": "wall_orthopedic_ward_802_4_s",
+              "id": 2017,
+              "name": "wall_orthopedic_ward_802_4_s_segment_1",
               "type": "polyline",
               "x": 770.24,
               "y": 218.72,
-              "width": 206.55999999999995,
+              "width": 91.27999999999997,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -13968,7 +14082,7 @@
                   "y": 0
                 },
                 {
-                  "x": 206.55999999999995,
+                  "x": 91.27999999999997,
                   "y": 0
                 }
               ],
@@ -13979,20 +14093,58 @@
                   "value": "orthopedic_ward_802_4"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_orthopedic_ward_802_4_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2015,
-              "name": "wall_orthopedic_ward_802_4_w",
+              "id": 2018,
+              "name": "wall_orthopedic_ward_802_4_s_segment_2",
+              "type": "polyline",
+              "x": 885.52,
+              "y": 218.72,
+              "width": 91.27999999999997,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 91.27999999999997,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "orthopedic_ward_802_4"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_orthopedic_ward_802_4_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2019,
+              "name": "wall_orthopedic_ward_802_4_w_segment_1",
               "type": "polyline",
               "x": 770.24,
               "y": 10.24,
@@ -14017,20 +14169,20 @@
                   "value": "orthopedic_ward_802_4"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_orthopedic_ward_802_4_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2016,
-              "name": "wall_ward_801_5_n",
+              "id": 2020,
+              "name": "wall_ward_801_5_n_segment_1",
               "type": "polyline",
               "x": 996,
               "y": 10.24,
@@ -14055,20 +14207,20 @@
                   "value": "ward_801_5"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ward_801_5_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2017,
-              "name": "wall_ward_801_5_e",
+              "id": 2021,
+              "name": "wall_ward_801_5_e_segment_1",
               "type": "polyline",
               "x": 1207.68,
               "y": 10.24,
@@ -14093,24 +14245,24 @@
                   "value": "ward_801_5"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ward_801_5_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2018,
-              "name": "wall_ward_801_5_s",
+              "id": 2022,
+              "name": "wall_ward_801_5_s_segment_1",
               "type": "polyline",
               "x": 996,
               "y": 218.72,
-              "width": 211.68000000000006,
+              "width": 93.83999999999992,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -14120,7 +14272,7 @@
                   "y": 0
                 },
                 {
-                  "x": 211.68000000000006,
+                  "x": 93.83999999999992,
                   "y": 0
                 }
               ],
@@ -14131,20 +14283,58 @@
                   "value": "ward_801_5"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ward_801_5_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2019,
-              "name": "wall_ward_801_5_w",
+              "id": 2023,
+              "name": "wall_ward_801_5_s_segment_2",
+              "type": "polyline",
+              "x": 1113.84,
+              "y": 218.72,
+              "width": 93.84000000000015,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 93.84000000000015,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "ward_801_5"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ward_801_5_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2024,
+              "name": "wall_ward_801_5_w_segment_1",
               "type": "polyline",
               "x": 996,
               "y": 10.24,
@@ -14169,20 +14359,20 @@
                   "value": "ward_801_5"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ward_801_5_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2020,
-              "name": "wall_ward_800_6_n",
+              "id": 2025,
+              "name": "wall_ward_800_6_n_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 285.92,
@@ -14207,20 +14397,20 @@
                   "value": "ward_800_6"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ward_800_6_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2021,
-              "name": "wall_ward_800_6_e",
+              "id": 2026,
+              "name": "wall_ward_800_6_e_segment_1",
               "type": "polyline",
               "x": 296.32,
               "y": 285.92,
@@ -14245,24 +14435,24 @@
                   "value": "ward_800_6"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ward_800_6_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2022,
-              "name": "wall_ward_800_6_s",
+              "id": 2027,
+              "name": "wall_ward_800_6_s_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 494.4,
-              "width": 209.92,
+              "width": 92.96000000000001,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -14272,7 +14462,7 @@
                   "y": 0
                 },
                 {
-                  "x": 209.92,
+                  "x": 92.96000000000001,
                   "y": 0
                 }
               ],
@@ -14283,20 +14473,58 @@
                   "value": "ward_800_6"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ward_800_6_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2023,
-              "name": "wall_ward_800_6_w",
+              "id": 2028,
+              "name": "wall_ward_800_6_s_segment_2",
+              "type": "polyline",
+              "x": 203.36,
+              "y": 494.4,
+              "width": 92.95999999999998,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 92.95999999999998,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "ward_800_6"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ward_800_6_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2029,
+              "name": "wall_ward_800_6_w_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 285.92,
@@ -14321,20 +14549,20 @@
                   "value": "ward_800_6"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ward_800_6_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2024,
-              "name": "wall_operating_room_1_305_7_n",
+              "id": 2030,
+              "name": "wall_operating_room_1_305_7_n_segment_1",
               "type": "polyline",
               "x": 315.52,
               "y": 289.28,
@@ -14359,20 +14587,20 @@
                   "value": "operating_room_1_305_7"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_operating_room_1_305_7_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2025,
-              "name": "wall_operating_room_1_305_7_e",
+              "id": 2031,
+              "name": "wall_operating_room_1_305_7_e_segment_1",
               "type": "polyline",
               "x": 578.4,
               "y": 289.28,
@@ -14397,24 +14625,24 @@
                   "value": "operating_room_1_305_7"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_operating_room_1_305_7_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2026,
-              "name": "wall_operating_room_1_305_7_s",
+              "id": 2032,
+              "name": "wall_operating_room_1_305_7_s_segment_1",
               "type": "polyline",
               "x": 315.52,
               "y": 494.4,
-              "width": 262.88,
+              "width": 119.44,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -14424,7 +14652,7 @@
                   "y": 0
                 },
                 {
-                  "x": 262.88,
+                  "x": 119.44,
                   "y": 0
                 }
               ],
@@ -14435,20 +14663,58 @@
                   "value": "operating_room_1_305_7"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_operating_room_1_305_7_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2027,
-              "name": "wall_operating_room_1_305_7_w",
+              "id": 2033,
+              "name": "wall_operating_room_1_305_7_s_segment_2",
+              "type": "polyline",
+              "x": 458.96,
+              "y": 494.4,
+              "width": 119.44,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 119.44,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "operating_room_1_305_7"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_operating_room_1_305_7_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2034,
+              "name": "wall_operating_room_1_305_7_w_segment_1",
               "type": "polyline",
               "x": 315.52,
               "y": 289.28,
@@ -14473,20 +14739,20 @@
                   "value": "operating_room_1_305_7"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_operating_room_1_305_7_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2028,
-              "name": "wall_operating_room_2_306_8_n",
+              "id": 2035,
+              "name": "wall_operating_room_2_306_8_n_segment_1",
               "type": "polyline",
               "x": 597.5999999999999,
               "y": 289.28,
@@ -14511,20 +14777,20 @@
                   "value": "operating_room_2_306_8"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_operating_room_2_306_8_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2029,
-              "name": "wall_operating_room_2_306_8_e",
+              "id": 2036,
+              "name": "wall_operating_room_2_306_8_e_segment_1",
               "type": "polyline",
               "x": 853.5999999999999,
               "y": 289.28,
@@ -14549,24 +14815,24 @@
                   "value": "operating_room_2_306_8"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_operating_room_2_306_8_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2030,
-              "name": "wall_operating_room_2_306_8_s",
+              "id": 2037,
+              "name": "wall_operating_room_2_306_8_s_segment_1",
               "type": "polyline",
               "x": 597.5999999999999,
               "y": 494.4,
-              "width": 256,
+              "width": 116.00000000000011,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -14576,7 +14842,7 @@
                   "y": 0
                 },
                 {
-                  "x": 256,
+                  "x": 116.00000000000011,
                   "y": 0
                 }
               ],
@@ -14587,20 +14853,58 @@
                   "value": "operating_room_2_306_8"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_operating_room_2_306_8_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2031,
-              "name": "wall_operating_room_2_306_8_w",
+              "id": 2038,
+              "name": "wall_operating_room_2_306_8_s_segment_2",
+              "type": "polyline",
+              "x": 737.6,
+              "y": 494.4,
+              "width": 115.99999999999989,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 115.99999999999989,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "operating_room_2_306_8"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_operating_room_2_306_8_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2039,
+              "name": "wall_operating_room_2_306_8_w_segment_1",
               "type": "polyline",
               "x": 597.5999999999999,
               "y": 289.28,
@@ -14625,20 +14929,20 @@
                   "value": "operating_room_2_306_8"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_operating_room_2_306_8_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2032,
-              "name": "wall_delivery_labor_310_9_n",
+              "id": 2040,
+              "name": "wall_delivery_labor_310_9_n_segment_1",
               "type": "polyline",
               "x": 872.8,
               "y": 395.36,
@@ -14663,20 +14967,20 @@
                   "value": "delivery_labor_310_9"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_delivery_labor_310_9_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2033,
-              "name": "wall_delivery_labor_310_9_e",
+              "id": 2041,
+              "name": "wall_delivery_labor_310_9_e_segment_1",
               "type": "polyline",
               "x": 999.04,
               "y": 395.36,
@@ -14701,24 +15005,24 @@
                   "value": "delivery_labor_310_9"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_delivery_labor_310_9_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2034,
-              "name": "wall_delivery_labor_310_9_s",
+              "id": 2042,
+              "name": "wall_delivery_labor_310_9_s_segment_1",
               "type": "polyline",
               "x": 872.8,
               "y": 494.4,
-              "width": 126.24000000000001,
+              "width": 51.120000000000005,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -14728,7 +15032,7 @@
                   "y": 0
                 },
                 {
-                  "x": 126.24000000000001,
+                  "x": 51.120000000000005,
                   "y": 0
                 }
               ],
@@ -14739,20 +15043,58 @@
                   "value": "delivery_labor_310_9"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_delivery_labor_310_9_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2035,
-              "name": "wall_delivery_labor_310_9_w",
+              "id": 2043,
+              "name": "wall_delivery_labor_310_9_s_segment_2",
+              "type": "polyline",
+              "x": 947.92,
+              "y": 494.4,
+              "width": 51.120000000000005,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 51.120000000000005,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "delivery_labor_310_9"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_delivery_labor_310_9_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2044,
+              "name": "wall_delivery_labor_310_9_w_segment_1",
               "type": "polyline",
               "x": 872.8,
               "y": 395.36,
@@ -14777,20 +15119,20 @@
                   "value": "delivery_labor_310_9"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_delivery_labor_310_9_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2036,
-              "name": "wall_delivery_labor_309_10_n",
+              "id": 2045,
+              "name": "wall_delivery_labor_309_10_n_segment_1",
               "type": "polyline",
               "x": 1018.24,
               "y": 395.36,
@@ -14815,20 +15157,20 @@
                   "value": "delivery_labor_309_10"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_delivery_labor_309_10_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2037,
-              "name": "wall_delivery_labor_309_10_e",
+              "id": 2046,
+              "name": "wall_delivery_labor_309_10_e_segment_1",
               "type": "polyline",
               "x": 1144.48,
               "y": 395.36,
@@ -14853,24 +15195,24 @@
                   "value": "delivery_labor_309_10"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_delivery_labor_309_10_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2038,
-              "name": "wall_delivery_labor_309_10_s",
+              "id": 2047,
+              "name": "wall_delivery_labor_309_10_s_segment_1",
               "type": "polyline",
               "x": 1018.24,
               "y": 494.4,
-              "width": 126.24000000000001,
+              "width": 51.11999999999989,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -14880,7 +15222,7 @@
                   "y": 0
                 },
                 {
-                  "x": 126.24000000000001,
+                  "x": 51.11999999999989,
                   "y": 0
                 }
               ],
@@ -14891,20 +15233,58 @@
                   "value": "delivery_labor_309_10"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_delivery_labor_309_10_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2039,
-              "name": "wall_delivery_labor_309_10_w",
+              "id": 2048,
+              "name": "wall_delivery_labor_309_10_s_segment_2",
+              "type": "polyline",
+              "x": 1093.36,
+              "y": 494.4,
+              "width": 51.12000000000012,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 51.12000000000012,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "delivery_labor_309_10"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_delivery_labor_309_10_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2049,
+              "name": "wall_delivery_labor_309_10_w_segment_1",
               "type": "polyline",
               "x": 1018.24,
               "y": 395.36,
@@ -14929,20 +15309,20 @@
                   "value": "delivery_labor_309_10"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_delivery_labor_309_10_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2040,
-              "name": "wall_delivery_labor_308_11_n",
+              "id": 2050,
+              "name": "wall_delivery_labor_308_11_n_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 630.08,
@@ -14967,20 +15347,20 @@
                   "value": "delivery_labor_308_11"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_delivery_labor_308_11_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2041,
-              "name": "wall_delivery_labor_308_11_e",
+              "id": 2051,
+              "name": "wall_delivery_labor_308_11_e_segment_1",
               "type": "polyline",
               "x": 212.64,
               "y": 630.08,
@@ -15005,24 +15385,24 @@
                   "value": "delivery_labor_308_11"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_delivery_labor_308_11_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2042,
-              "name": "wall_delivery_labor_308_11_s",
+              "id": 2052,
+              "name": "wall_delivery_labor_308_11_s_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 729.12,
-              "width": 126.23999999999998,
+              "width": 51.120000000000005,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -15032,7 +15412,7 @@
                   "y": 0
                 },
                 {
-                  "x": 126.23999999999998,
+                  "x": 51.120000000000005,
                   "y": 0
                 }
               ],
@@ -15043,20 +15423,58 @@
                   "value": "delivery_labor_308_11"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_delivery_labor_308_11_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2043,
-              "name": "wall_delivery_labor_308_11_w",
+              "id": 2053,
+              "name": "wall_delivery_labor_308_11_s_segment_2",
+              "type": "polyline",
+              "x": 161.52,
+              "y": 729.12,
+              "width": 51.119999999999976,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 51.119999999999976,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "delivery_labor_308_11"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_delivery_labor_308_11_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2054,
+              "name": "wall_delivery_labor_308_11_w_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 630.08,
@@ -15081,20 +15499,20 @@
                   "value": "delivery_labor_308_11"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_delivery_labor_308_11_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2044,
-              "name": "wall_sterile_storage_307_12_n",
+              "id": 2055,
+              "name": "wall_sterile_storage_307_12_n_segment_1",
               "type": "polyline",
               "x": 231.84,
               "y": 626.56,
@@ -15119,20 +15537,20 @@
                   "value": "sterile_storage_307_12"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_sterile_storage_307_12_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2045,
-              "name": "wall_sterile_storage_307_12_e",
+              "id": 2056,
+              "name": "wall_sterile_storage_307_12_e_segment_1",
               "type": "polyline",
               "x": 359.84000000000003,
               "y": 626.56,
@@ -15157,24 +15575,24 @@
                   "value": "sterile_storage_307_12"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_sterile_storage_307_12_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2046,
-              "name": "wall_sterile_storage_307_12_s",
+              "id": 2057,
+              "name": "wall_sterile_storage_307_12_s_segment_1",
               "type": "polyline",
               "x": 231.84,
               "y": 729.12,
-              "width": 128.00000000000003,
+              "width": 51.99999999999997,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -15184,7 +15602,7 @@
                   "y": 0
                 },
                 {
-                  "x": 128.00000000000003,
+                  "x": 51.99999999999997,
                   "y": 0
                 }
               ],
@@ -15195,20 +15613,58 @@
                   "value": "sterile_storage_307_12"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_sterile_storage_307_12_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2047,
-              "name": "wall_sterile_storage_307_12_w",
+              "id": 2058,
+              "name": "wall_sterile_storage_307_12_s_segment_2",
+              "type": "polyline",
+              "x": 307.84,
+              "y": 729.12,
+              "width": 52.00000000000006,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 52.00000000000006,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "sterile_storage_307_12"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_sterile_storage_307_12_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2059,
+              "name": "wall_sterile_storage_307_12_w_segment_1",
               "type": "polyline",
               "x": 231.84,
               "y": 626.56,
@@ -15233,20 +15689,20 @@
                   "value": "sterile_storage_307_12"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_sterile_storage_307_12_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2048,
-              "name": "wall_laboratory_office_202_13_n",
+              "id": 2060,
+              "name": "wall_laboratory_office_202_13_n_segment_1",
               "type": "polyline",
               "x": 379.03999999999996,
               "y": 575.36,
@@ -15271,20 +15727,20 @@
                   "value": "laboratory_office_202_13"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_laboratory_office_202_13_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2049,
-              "name": "wall_laboratory_office_202_13_e",
+              "id": 2061,
+              "name": "wall_laboratory_office_202_13_e_segment_1",
               "type": "polyline",
               "x": 592.3199999999999,
               "y": 575.36,
@@ -15309,24 +15765,24 @@
                   "value": "laboratory_office_202_13"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_laboratory_office_202_13_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2050,
-              "name": "wall_laboratory_office_202_13_s",
+              "id": 2062,
+              "name": "wall_laboratory_office_202_13_s_segment_1",
               "type": "polyline",
               "x": 379.03999999999996,
               "y": 729.12,
-              "width": 213.27999999999997,
+              "width": 94.64000000000004,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -15336,7 +15792,7 @@
                   "y": 0
                 },
                 {
-                  "x": 213.27999999999997,
+                  "x": 94.64000000000004,
                   "y": 0
                 }
               ],
@@ -15347,20 +15803,58 @@
                   "value": "laboratory_office_202_13"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_laboratory_office_202_13_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2051,
-              "name": "wall_laboratory_office_202_13_w",
+              "id": 2063,
+              "name": "wall_laboratory_office_202_13_s_segment_2",
+              "type": "polyline",
+              "x": 497.68,
+              "y": 729.12,
+              "width": 94.63999999999993,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 94.63999999999993,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "laboratory_office_202_13"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_laboratory_office_202_13_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2064,
+              "name": "wall_laboratory_office_202_13_w_segment_1",
               "type": "polyline",
               "x": 379.03999999999996,
               "y": 575.36,
@@ -15385,20 +15879,20 @@
                   "value": "laboratory_office_202_13"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_laboratory_office_202_13_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2052,
-              "name": "wall_laboratory_204_14_n",
+              "id": 2065,
+              "name": "wall_laboratory_204_14_n_segment_1",
               "type": "polyline",
               "x": 611.52,
               "y": 561.6,
@@ -15423,20 +15917,20 @@
                   "value": "laboratory_204_14"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_laboratory_204_14_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2053,
-              "name": "wall_laboratory_204_14_e",
+              "id": 2066,
+              "name": "wall_laboratory_204_14_e_segment_1",
               "type": "polyline",
               "x": 954.56,
               "y": 561.6,
@@ -15461,24 +15955,24 @@
                   "value": "laboratory_204_14"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_laboratory_204_14_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2054,
-              "name": "wall_laboratory_204_14_s",
+              "id": 2067,
+              "name": "wall_laboratory_204_14_s_segment_1",
               "type": "polyline",
               "x": 611.52,
               "y": 729.12,
-              "width": 343.03999999999996,
+              "width": 159.51999999999998,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -15488,7 +15982,7 @@
                   "y": 0
                 },
                 {
-                  "x": 343.03999999999996,
+                  "x": 159.51999999999998,
                   "y": 0
                 }
               ],
@@ -15499,20 +15993,58 @@
                   "value": "laboratory_204_14"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_laboratory_204_14_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2055,
-              "name": "wall_laboratory_204_14_w",
+              "id": 2068,
+              "name": "wall_laboratory_204_14_s_segment_2",
+              "type": "polyline",
+              "x": 795.04,
+              "y": 729.12,
+              "width": 159.51999999999998,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 159.51999999999998,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "laboratory_204_14"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_laboratory_204_14_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2069,
+              "name": "wall_laboratory_204_14_w_segment_1",
               "type": "polyline",
               "x": 611.52,
               "y": 561.6,
@@ -15537,20 +16069,20 @@
                   "value": "laboratory_204_14"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_laboratory_204_14_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2056,
-              "name": "wall_dental_clinic_201_15_n",
+              "id": 2070,
+              "name": "wall_dental_clinic_201_15_n_segment_1",
               "type": "polyline",
               "x": 973.76,
               "y": 616.32,
@@ -15575,20 +16107,20 @@
                   "value": "dental_clinic_201_15"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_dental_clinic_201_15_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2057,
-              "name": "wall_dental_clinic_201_15_e",
+              "id": 2071,
+              "name": "wall_dental_clinic_201_15_e_segment_1",
               "type": "polyline",
               "x": 1084.6399999999999,
               "y": 616.32,
@@ -15613,24 +16145,24 @@
                   "value": "dental_clinic_201_15"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_dental_clinic_201_15_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2058,
-              "name": "wall_dental_clinic_201_15_s",
+              "id": 2072,
+              "name": "wall_dental_clinic_201_15_s_segment_1",
               "type": "polyline",
               "x": 973.76,
               "y": 729.12,
-              "width": 110.87999999999988,
+              "width": 43.440000000000055,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -15640,7 +16172,7 @@
                   "y": 0
                 },
                 {
-                  "x": 110.87999999999988,
+                  "x": 43.440000000000055,
                   "y": 0
                 }
               ],
@@ -15651,20 +16183,58 @@
                   "value": "dental_clinic_201_15"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_dental_clinic_201_15_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2059,
-              "name": "wall_dental_clinic_201_15_w",
+              "id": 2073,
+              "name": "wall_dental_clinic_201_15_s_segment_2",
+              "type": "polyline",
+              "x": 1041.2,
+              "y": 729.12,
+              "width": 43.43999999999983,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 43.43999999999983,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "dental_clinic_201_15"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_dental_clinic_201_15_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2074,
+              "name": "wall_dental_clinic_201_15_w_segment_1",
               "type": "polyline",
               "x": 973.76,
               "y": 616.32,
@@ -15689,20 +16259,20 @@
                   "value": "dental_clinic_201_15"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_dental_clinic_201_15_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2060,
-              "name": "wall_dental_exam_200_16_n",
+              "id": 2075,
+              "name": "wall_dental_exam_200_16_n_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 821.92,
@@ -15727,20 +16297,20 @@
                   "value": "dental_exam_200_16"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_dental_exam_200_16_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2061,
-              "name": "wall_dental_exam_200_16_e",
+              "id": 2076,
+              "name": "wall_dental_exam_200_16_e_segment_1",
               "type": "polyline",
               "x": 197.28,
               "y": 821.92,
@@ -15765,24 +16335,24 @@
                   "value": "dental_exam_200_16"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_dental_exam_200_16_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2062,
-              "name": "wall_dental_exam_200_16_s",
+              "id": 2077,
+              "name": "wall_dental_exam_200_16_s_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 934.72,
-              "width": 110.88,
+              "width": 43.44,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -15792,7 +16362,7 @@
                   "y": 0
                 },
                 {
-                  "x": 110.88,
+                  "x": 43.44,
                   "y": 0
                 }
               ],
@@ -15803,20 +16373,58 @@
                   "value": "dental_exam_200_16"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_dental_exam_200_16_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2063,
-              "name": "wall_dental_exam_200_16_w",
+              "id": 2078,
+              "name": "wall_dental_exam_200_16_s_segment_2",
+              "type": "polyline",
+              "x": 153.84,
+              "y": 934.72,
+              "width": 43.44,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 43.44,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "dental_exam_200_16"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_dental_exam_200_16_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2079,
+              "name": "wall_dental_exam_200_16_w_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 821.92,
@@ -15841,20 +16449,20 @@
                   "value": "dental_exam_200_16"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_dental_exam_200_16_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2064,
-              "name": "wall_examination_office_208_17_n",
+              "id": 2080,
+              "name": "wall_examination_office_208_17_n_segment_1",
               "type": "polyline",
               "x": 216.48,
               "y": 823.68,
@@ -15879,20 +16487,20 @@
                   "value": "examination_office_208_17"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_examination_office_208_17_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2065,
-              "name": "wall_examination_office_208_17_e",
+              "id": 2081,
+              "name": "wall_examination_office_208_17_e_segment_1",
               "type": "polyline",
               "x": 325.76,
               "y": 823.68,
@@ -15917,24 +16525,24 @@
                   "value": "examination_office_208_17"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_examination_office_208_17_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2066,
-              "name": "wall_examination_office_208_17_s",
+              "id": 2082,
+              "name": "wall_examination_office_208_17_s_segment_1",
               "type": "polyline",
               "x": 216.48,
               "y": 934.72,
-              "width": 109.28,
+              "width": 42.640000000000015,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -15944,7 +16552,7 @@
                   "y": 0
                 },
                 {
-                  "x": 109.28,
+                  "x": 42.640000000000015,
                   "y": 0
                 }
               ],
@@ -15955,20 +16563,58 @@
                   "value": "examination_office_208_17"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_examination_office_208_17_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2067,
-              "name": "wall_examination_office_208_17_w",
+              "id": 2083,
+              "name": "wall_examination_office_208_17_s_segment_2",
+              "type": "polyline",
+              "x": 283.12,
+              "y": 934.72,
+              "width": 42.639999999999986,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 42.639999999999986,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "examination_office_208_17"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_examination_office_208_17_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2084,
+              "name": "wall_examination_office_208_17_w_segment_1",
               "type": "polyline",
               "x": 216.48,
               "y": 823.68,
@@ -15993,20 +16639,20 @@
                   "value": "examination_office_208_17"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_examination_office_208_17_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2068,
-              "name": "wall_pharmacy_400_18_n",
+              "id": 2085,
+              "name": "wall_pharmacy_400_18_n_segment_1",
               "type": "polyline",
               "x": 344.96,
               "y": 804.8,
@@ -16031,20 +16677,20 @@
                   "value": "pharmacy_400_18"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_pharmacy_400_18_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2069,
-              "name": "wall_pharmacy_400_18_e",
+              "id": 2086,
+              "name": "wall_pharmacy_400_18_e_segment_1",
               "type": "polyline",
               "x": 616.3199999999999,
               "y": 804.8,
@@ -16069,24 +16715,24 @@
                   "value": "pharmacy_400_18"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_pharmacy_400_18_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2070,
-              "name": "wall_pharmacy_400_18_s",
+              "id": 2087,
+              "name": "wall_pharmacy_400_18_s_segment_1",
               "type": "polyline",
               "x": 344.96,
               "y": 934.72,
-              "width": 271.35999999999996,
+              "width": 123.68,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -16096,7 +16742,7 @@
                   "y": 0
                 },
                 {
-                  "x": 271.35999999999996,
+                  "x": 123.68,
                   "y": 0
                 }
               ],
@@ -16107,20 +16753,58 @@
                   "value": "pharmacy_400_18"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_pharmacy_400_18_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2071,
-              "name": "wall_pharmacy_400_18_w",
+              "id": 2088,
+              "name": "wall_pharmacy_400_18_s_segment_2",
+              "type": "polyline",
+              "x": 492.64,
+              "y": 934.72,
+              "width": 123.67999999999995,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 123.67999999999995,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "pharmacy_400_18"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_pharmacy_400_18_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2089,
+              "name": "wall_pharmacy_400_18_w_segment_1",
               "type": "polyline",
               "x": 344.96,
               "y": 804.8,
@@ -16145,20 +16829,20 @@
                   "value": "pharmacy_400_18"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_pharmacy_400_18_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2072,
-              "name": "wall_kitchen_500_19_n",
+              "id": 2090,
+              "name": "wall_kitchen_500_19_n_segment_1",
               "type": "polyline",
               "x": 635.52,
               "y": 796.32,
@@ -16183,20 +16867,20 @@
                   "value": "kitchen_500_19"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_kitchen_500_19_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2073,
-              "name": "wall_kitchen_500_19_e",
+              "id": 2091,
+              "name": "wall_kitchen_500_19_e_segment_1",
               "type": "polyline",
               "x": 770.4,
               "y": 796.32,
@@ -16221,24 +16905,24 @@
                   "value": "kitchen_500_19"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_kitchen_500_19_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2074,
-              "name": "wall_kitchen_500_19_s",
+              "id": 2092,
+              "name": "wall_kitchen_500_19_s_segment_1",
               "type": "polyline",
               "x": 635.52,
               "y": 934.72,
-              "width": 134.88,
+              "width": 55.440000000000055,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -16248,7 +16932,7 @@
                   "y": 0
                 },
                 {
-                  "x": 134.88,
+                  "x": 55.440000000000055,
                   "y": 0
                 }
               ],
@@ -16259,20 +16943,58 @@
                   "value": "kitchen_500_19"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_kitchen_500_19_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2075,
-              "name": "wall_kitchen_500_19_w",
+              "id": 2093,
+              "name": "wall_kitchen_500_19_s_segment_2",
+              "type": "polyline",
+              "x": 714.96,
+              "y": 934.72,
+              "width": 55.43999999999994,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 55.43999999999994,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "kitchen_500_19"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_kitchen_500_19_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2094,
+              "name": "wall_kitchen_500_19_w_segment_1",
               "type": "polyline",
               "x": 635.52,
               "y": 796.32,
@@ -16297,20 +17019,20 @@
                   "value": "kitchen_500_19"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_kitchen_500_19_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2076,
-              "name": "wall_laundry_501_20_n",
+              "id": 2095,
+              "name": "wall_laundry_501_20_n_segment_1",
               "type": "polyline",
               "x": 789.5999999999999,
               "y": 796.32,
@@ -16335,20 +17057,20 @@
                   "value": "laundry_501_20"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_laundry_501_20_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2077,
-              "name": "wall_laundry_501_20_e",
+              "id": 2096,
+              "name": "wall_laundry_501_20_e_segment_1",
               "type": "polyline",
               "x": 924.4799999999999,
               "y": 796.32,
@@ -16373,24 +17095,24 @@
                   "value": "laundry_501_20"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_laundry_501_20_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2078,
-              "name": "wall_laundry_501_20_s",
+              "id": 2097,
+              "name": "wall_laundry_501_20_s_segment_1",
               "type": "polyline",
               "x": 789.5999999999999,
               "y": 934.72,
-              "width": 134.88,
+              "width": 55.440000000000055,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -16400,7 +17122,7 @@
                   "y": 0
                 },
                 {
-                  "x": 134.88,
+                  "x": 55.440000000000055,
                   "y": 0
                 }
               ],
@@ -16411,20 +17133,58 @@
                   "value": "laundry_501_20"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_laundry_501_20_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2079,
-              "name": "wall_laundry_501_20_w",
+              "id": 2098,
+              "name": "wall_laundry_501_20_s_segment_2",
+              "type": "polyline",
+              "x": 869.04,
+              "y": 934.72,
+              "width": 55.43999999999994,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 55.43999999999994,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "laundry_501_20"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_laundry_501_20_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2099,
+              "name": "wall_laundry_501_20_w_segment_1",
               "type": "polyline",
               "x": 789.5999999999999,
               "y": 796.32,
@@ -16449,20 +17209,20 @@
                   "value": "laundry_501_20"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_laundry_501_20_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2080,
-              "name": "wall_ct_scanner_604_21_n",
+              "id": 2100,
+              "name": "wall_ct_scanner_604_21_n_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 1101.12,
@@ -16487,20 +17247,20 @@
                   "value": "ct_scanner_604_21"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ct_scanner_604_21_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2081,
-              "name": "wall_ct_scanner_604_21_e",
+              "id": 2101,
+              "name": "wall_ct_scanner_604_21_e_segment_1",
               "type": "polyline",
               "x": 275.84000000000003,
               "y": 1101.12,
@@ -16525,24 +17285,24 @@
                   "value": "ct_scanner_604_21"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ct_scanner_604_21_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2082,
-              "name": "wall_ct_scanner_604_21_s",
+              "id": 2102,
+              "name": "wall_ct_scanner_604_21_s_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 1242.88,
-              "width": 189.44000000000003,
+              "width": 82.72,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -16552,7 +17312,7 @@
                   "y": 0
                 },
                 {
-                  "x": 189.44000000000003,
+                  "x": 82.72,
                   "y": 0
                 }
               ],
@@ -16563,20 +17323,58 @@
                   "value": "ct_scanner_604_21"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ct_scanner_604_21_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2083,
-              "name": "wall_ct_scanner_604_21_w",
+              "id": 2103,
+              "name": "wall_ct_scanner_604_21_s_segment_2",
+              "type": "polyline",
+              "x": 193.12,
+              "y": 1242.88,
+              "width": 82.72000000000003,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 82.72000000000003,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "ct_scanner_604_21"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ct_scanner_604_21_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2104,
+              "name": "wall_ct_scanner_604_21_w_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 1101.12,
@@ -16601,20 +17399,20 @@
                   "value": "ct_scanner_604_21"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ct_scanner_604_21_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2084,
-              "name": "wall_imaging_waiting_606_22_n",
+              "id": 2105,
+              "name": "wall_imaging_waiting_606_22_n_segment_1",
               "type": "polyline",
               "x": 295.03999999999996,
               "y": 1116.48,
@@ -16639,20 +17437,20 @@
                   "value": "imaging_waiting_606_22"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_imaging_waiting_606_22_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2085,
-              "name": "wall_imaging_waiting_606_22_e",
+              "id": 2106,
+              "name": "wall_imaging_waiting_606_22_e_segment_1",
               "type": "polyline",
               "x": 566.4,
               "y": 1116.48,
@@ -16677,24 +17475,24 @@
                   "value": "imaging_waiting_606_22"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_imaging_waiting_606_22_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2086,
-              "name": "wall_imaging_waiting_606_22_s",
+              "id": 2107,
+              "name": "wall_imaging_waiting_606_22_s_segment_1",
               "type": "polyline",
               "x": 295.03999999999996,
               "y": 1242.88,
-              "width": 271.36,
+              "width": 123.68000000000006,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -16704,7 +17502,7 @@
                   "y": 0
                 },
                 {
-                  "x": 271.36,
+                  "x": 123.68000000000006,
                   "y": 0
                 }
               ],
@@ -16715,20 +17513,58 @@
                   "value": "imaging_waiting_606_22"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_imaging_waiting_606_22_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2087,
-              "name": "wall_imaging_waiting_606_22_w",
+              "id": 2108,
+              "name": "wall_imaging_waiting_606_22_s_segment_2",
+              "type": "polyline",
+              "x": 442.72,
+              "y": 1242.88,
+              "width": 123.67999999999995,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 123.67999999999995,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "imaging_waiting_606_22"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_imaging_waiting_606_22_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2109,
+              "name": "wall_imaging_waiting_606_22_w_segment_1",
               "type": "polyline",
               "x": 295.03999999999996,
               "y": 1116.48,
@@ -16753,20 +17589,20 @@
                   "value": "imaging_waiting_606_22"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_imaging_waiting_606_22_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2088,
-              "name": "wall_adult_emergency_room_702_23_n",
+              "id": 2110,
+              "name": "wall_adult_emergency_room_702_23_n_segment_1",
               "type": "polyline",
               "x": 585.5999999999999,
               "y": 1001.92,
@@ -16791,20 +17627,20 @@
                   "value": "adult_emergency_room_702_23"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_adult_emergency_room_702_23_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2089,
-              "name": "wall_adult_emergency_room_702_23_e",
+              "id": 2111,
+              "name": "wall_adult_emergency_room_702_23_e_segment_1",
               "type": "polyline",
               "x": 856.9599999999999,
               "y": 1001.92,
@@ -16829,24 +17665,24 @@
                   "value": "adult_emergency_room_702_23"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_adult_emergency_room_702_23_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2090,
-              "name": "wall_adult_emergency_room_702_23_s",
+              "id": 2112,
+              "name": "wall_adult_emergency_room_702_23_s_segment_1",
               "type": "polyline",
               "x": 585.5999999999999,
               "y": 1242.88,
-              "width": 271.36,
+              "width": 123.68000000000006,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -16856,7 +17692,7 @@
                   "y": 0
                 },
                 {
-                  "x": 271.36,
+                  "x": 123.68000000000006,
                   "y": 0
                 }
               ],
@@ -16867,20 +17703,58 @@
                   "value": "adult_emergency_room_702_23"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_adult_emergency_room_702_23_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2091,
-              "name": "wall_adult_emergency_room_702_23_w",
+              "id": 2113,
+              "name": "wall_adult_emergency_room_702_23_s_segment_2",
+              "type": "polyline",
+              "x": 733.28,
+              "y": 1242.88,
+              "width": 123.67999999999995,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 123.67999999999995,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "adult_emergency_room_702_23"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_adult_emergency_room_702_23_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2114,
+              "name": "wall_adult_emergency_room_702_23_w_segment_1",
               "type": "polyline",
               "x": 585.5999999999999,
               "y": 1001.92,
@@ -16905,20 +17779,20 @@
                   "value": "adult_emergency_room_702_23"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_adult_emergency_room_702_23_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2092,
-              "name": "wall_pediatric_emergency_room_703_24_n",
+              "id": 2115,
+              "name": "wall_pediatric_emergency_room_703_24_n_segment_1",
               "type": "polyline",
               "x": 876.1599999999999,
               "y": 1034.4,
@@ -16943,20 +17817,20 @@
                   "value": "pediatric_emergency_room_703_24"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_pediatric_emergency_room_703_24_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2093,
-              "name": "wall_pediatric_emergency_room_703_24_e",
+              "id": 2116,
+              "name": "wall_pediatric_emergency_room_703_24_e_segment_1",
               "type": "polyline",
               "x": 1147.52,
               "y": 1034.4,
@@ -16981,24 +17855,24 @@
                   "value": "pediatric_emergency_room_703_24"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_pediatric_emergency_room_703_24_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2094,
-              "name": "wall_pediatric_emergency_room_703_24_s",
+              "id": 2117,
+              "name": "wall_pediatric_emergency_room_703_24_s_segment_1",
               "type": "polyline",
               "x": 876.1599999999999,
               "y": 1242.88,
-              "width": 271.3600000000001,
+              "width": 123.68000000000018,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -17008,7 +17882,7 @@
                   "y": 0
                 },
                 {
-                  "x": 271.3600000000001,
+                  "x": 123.68000000000018,
                   "y": 0
                 }
               ],
@@ -17019,20 +17893,58 @@
                   "value": "pediatric_emergency_room_703_24"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_pediatric_emergency_room_703_24_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2095,
-              "name": "wall_pediatric_emergency_room_703_24_w",
+              "id": 2118,
+              "name": "wall_pediatric_emergency_room_703_24_s_segment_2",
+              "type": "polyline",
+              "x": 1023.84,
+              "y": 1242.88,
+              "width": 123.67999999999995,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 123.67999999999995,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "pediatric_emergency_room_703_24"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_pediatric_emergency_room_703_24_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2119,
+              "name": "wall_pediatric_emergency_room_703_24_w_segment_1",
               "type": "polyline",
               "x": 876.1599999999999,
               "y": 1034.4,
@@ -17057,20 +17969,20 @@
                   "value": "pediatric_emergency_room_703_24"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_pediatric_emergency_room_703_24_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2096,
-              "name": "wall_main_entrance_25_n",
+              "id": 2120,
+              "name": "wall_main_entrance_25_n_segment_1",
               "type": "polyline",
               "x": 1166.7199999999998,
               "y": 1034.4,
@@ -17095,20 +18007,20 @@
                   "value": "main_entrance_25"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_main_entrance_25_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2097,
-              "name": "wall_main_entrance_25_e",
+              "id": 2121,
+              "name": "wall_main_entrance_25_e_segment_1",
               "type": "polyline",
               "x": 1371.5199999999998,
               "y": 1034.4,
@@ -17133,24 +18045,24 @@
                   "value": "main_entrance_25"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_main_entrance_25_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2098,
-              "name": "wall_main_entrance_25_s",
+              "id": 2122,
+              "name": "wall_main_entrance_25_s_segment_1",
               "type": "polyline",
               "x": 1166.7199999999998,
               "y": 1242.88,
-              "width": 204.79999999999995,
+              "width": 90.40000000000009,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -17160,7 +18072,7 @@
                   "y": 0
                 },
                 {
-                  "x": 204.79999999999995,
+                  "x": 90.40000000000009,
                   "y": 0
                 }
               ],
@@ -17171,20 +18083,58 @@
                   "value": "main_entrance_25"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_main_entrance_25_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2099,
-              "name": "wall_main_entrance_25_w",
+              "id": 2123,
+              "name": "wall_main_entrance_25_s_segment_2",
+              "type": "polyline",
+              "x": 1281.12,
+              "y": 1242.88,
+              "width": 90.39999999999986,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 90.39999999999986,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "main_entrance_25"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_main_entrance_25_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2124,
+              "name": "wall_main_entrance_25_w_segment_1",
               "type": "polyline",
               "x": 1166.7199999999998,
               "y": 1034.4,
@@ -17209,20 +18159,20 @@
                   "value": "main_entrance_25"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_main_entrance_25_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2100,
-              "name": "wall_exam_office_109_26_n",
+              "id": 2125,
+              "name": "wall_exam_office_109_26_n_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 1310.08,
@@ -17247,20 +18197,20 @@
                   "value": "exam_office_109_26"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_109_26_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2101,
-              "name": "wall_exam_office_109_26_e",
+              "id": 2126,
+              "name": "wall_exam_office_109_26_e_segment_1",
               "type": "polyline",
               "x": 192.16000000000003,
               "y": 1310.08,
@@ -17285,24 +18235,24 @@
                   "value": "exam_office_109_26"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_109_26_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2102,
-              "name": "wall_exam_office_109_26_s",
+              "id": 2127,
+              "name": "wall_exam_office_109_26_s_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 1504.96,
-              "width": 105.76000000000002,
+              "width": 40.879999999999995,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -17312,7 +18262,7 @@
                   "y": 0
                 },
                 {
-                  "x": 105.76000000000002,
+                  "x": 40.879999999999995,
                   "y": 0
                 }
               ],
@@ -17323,20 +18273,58 @@
                   "value": "exam_office_109_26"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_109_26_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2103,
-              "name": "wall_exam_office_109_26_w",
+              "id": 2128,
+              "name": "wall_exam_office_109_26_s_segment_2",
+              "type": "polyline",
+              "x": 151.28,
+              "y": 1504.96,
+              "width": 40.880000000000024,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 40.880000000000024,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "exam_office_109_26"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_109_26_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2129,
+              "name": "wall_exam_office_109_26_w_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 1310.08,
@@ -17361,20 +18349,20 @@
                   "value": "exam_office_109_26"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_109_26_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2104,
-              "name": "wall_exam_office_108_27_n",
+              "id": 2130,
+              "name": "wall_exam_office_108_27_n_segment_1",
               "type": "polyline",
               "x": 211.36,
               "y": 1310.08,
@@ -17399,20 +18387,20 @@
                   "value": "exam_office_108_27"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_108_27_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2105,
-              "name": "wall_exam_office_108_27_e",
+              "id": 2131,
+              "name": "wall_exam_office_108_27_e_segment_1",
               "type": "polyline",
               "x": 317.12,
               "y": 1310.08,
@@ -17437,24 +18425,24 @@
                   "value": "exam_office_108_27"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_108_27_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2106,
-              "name": "wall_exam_office_108_27_s",
+              "id": 2132,
+              "name": "wall_exam_office_108_27_s_segment_1",
               "type": "polyline",
               "x": 211.36,
               "y": 1504.96,
-              "width": 105.75999999999999,
+              "width": 40.879999999999995,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -17464,7 +18452,7 @@
                   "y": 0
                 },
                 {
-                  "x": 105.75999999999999,
+                  "x": 40.879999999999995,
                   "y": 0
                 }
               ],
@@ -17475,20 +18463,58 @@
                   "value": "exam_office_108_27"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_108_27_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2107,
-              "name": "wall_exam_office_108_27_w",
+              "id": 2133,
+              "name": "wall_exam_office_108_27_s_segment_2",
+              "type": "polyline",
+              "x": 276.24,
+              "y": 1504.96,
+              "width": 40.879999999999995,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 40.879999999999995,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "exam_office_108_27"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_108_27_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2134,
+              "name": "wall_exam_office_108_27_w_segment_1",
               "type": "polyline",
               "x": 211.36,
               "y": 1310.08,
@@ -17513,20 +18539,20 @@
                   "value": "exam_office_108_27"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_108_27_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2108,
-              "name": "wall_exam_office_107_28_n",
+              "id": 2135,
+              "name": "wall_exam_office_107_28_n_segment_1",
               "type": "polyline",
               "x": 336.32000000000005,
               "y": 1310.08,
@@ -17551,20 +18577,20 @@
                   "value": "exam_office_107_28"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_107_28_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2109,
-              "name": "wall_exam_office_107_28_e",
+              "id": 2136,
+              "name": "wall_exam_office_107_28_e_segment_1",
               "type": "polyline",
               "x": 442.08000000000004,
               "y": 1310.08,
@@ -17589,24 +18615,24 @@
                   "value": "exam_office_107_28"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_107_28_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2110,
-              "name": "wall_exam_office_107_28_s",
+              "id": 2137,
+              "name": "wall_exam_office_107_28_s_segment_1",
               "type": "polyline",
               "x": 336.32000000000005,
               "y": 1504.96,
-              "width": 105.75999999999999,
+              "width": 40.87999999999994,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -17616,7 +18642,7 @@
                   "y": 0
                 },
                 {
-                  "x": 105.75999999999999,
+                  "x": 40.87999999999994,
                   "y": 0
                 }
               ],
@@ -17627,20 +18653,58 @@
                   "value": "exam_office_107_28"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_107_28_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2111,
-              "name": "wall_exam_office_107_28_w",
+              "id": 2138,
+              "name": "wall_exam_office_107_28_s_segment_2",
+              "type": "polyline",
+              "x": 401.2,
+              "y": 1504.96,
+              "width": 40.88000000000005,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 40.88000000000005,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "exam_office_107_28"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_107_28_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2139,
+              "name": "wall_exam_office_107_28_w_segment_1",
               "type": "polyline",
               "x": 336.32000000000005,
               "y": 1310.08,
@@ -17665,20 +18729,20 @@
                   "value": "exam_office_107_28"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_107_28_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2112,
-              "name": "wall_exam_office_106_29_n",
+              "id": 2140,
+              "name": "wall_exam_office_106_29_n_segment_1",
               "type": "polyline",
               "x": 461.2800000000001,
               "y": 1310.08,
@@ -17703,20 +18767,20 @@
                   "value": "exam_office_106_29"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_106_29_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2113,
-              "name": "wall_exam_office_106_29_e",
+              "id": 2141,
+              "name": "wall_exam_office_106_29_e_segment_1",
               "type": "polyline",
               "x": 567.0400000000001,
               "y": 1310.08,
@@ -17741,24 +18805,24 @@
                   "value": "exam_office_106_29"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_106_29_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2114,
-              "name": "wall_exam_office_106_29_s",
+              "id": 2142,
+              "name": "wall_exam_office_106_29_s_segment_1",
               "type": "polyline",
               "x": 461.2800000000001,
               "y": 1504.96,
-              "width": 105.75999999999999,
+              "width": 40.87999999999988,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -17768,7 +18832,7 @@
                   "y": 0
                 },
                 {
-                  "x": 105.75999999999999,
+                  "x": 40.87999999999988,
                   "y": 0
                 }
               ],
@@ -17779,20 +18843,58 @@
                   "value": "exam_office_106_29"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_106_29_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2115,
-              "name": "wall_exam_office_106_29_w",
+              "id": 2143,
+              "name": "wall_exam_office_106_29_s_segment_2",
+              "type": "polyline",
+              "x": 526.16,
+              "y": 1504.96,
+              "width": 40.88000000000011,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 40.88000000000011,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "exam_office_106_29"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_106_29_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2144,
+              "name": "wall_exam_office_106_29_w_segment_1",
               "type": "polyline",
               "x": 461.2800000000001,
               "y": 1310.08,
@@ -17817,20 +18919,20 @@
                   "value": "exam_office_106_29"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_106_29_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2116,
-              "name": "wall_exam_office_105_30_n",
+              "id": 2145,
+              "name": "wall_exam_office_105_30_n_segment_1",
               "type": "polyline",
               "x": 586.2400000000001,
               "y": 1310.08,
@@ -17855,20 +18957,20 @@
                   "value": "exam_office_105_30"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_105_30_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2117,
-              "name": "wall_exam_office_105_30_e",
+              "id": 2146,
+              "name": "wall_exam_office_105_30_e_segment_1",
               "type": "polyline",
               "x": 692.0000000000001,
               "y": 1310.08,
@@ -17893,24 +18995,24 @@
                   "value": "exam_office_105_30"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_105_30_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2118,
-              "name": "wall_exam_office_105_30_s",
+              "id": 2147,
+              "name": "wall_exam_office_105_30_s_segment_1",
               "type": "polyline",
               "x": 586.2400000000001,
               "y": 1504.96,
-              "width": 105.75999999999999,
+              "width": 40.87999999999988,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -17920,7 +19022,7 @@
                   "y": 0
                 },
                 {
-                  "x": 105.75999999999999,
+                  "x": 40.87999999999988,
                   "y": 0
                 }
               ],
@@ -17931,20 +19033,58 @@
                   "value": "exam_office_105_30"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_105_30_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2119,
-              "name": "wall_exam_office_105_30_w",
+              "id": 2148,
+              "name": "wall_exam_office_105_30_s_segment_2",
+              "type": "polyline",
+              "x": 651.12,
+              "y": 1504.96,
+              "width": 40.88000000000011,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 40.88000000000011,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "exam_office_105_30"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_105_30_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2149,
+              "name": "wall_exam_office_105_30_w_segment_1",
               "type": "polyline",
               "x": 586.2400000000001,
               "y": 1310.08,
@@ -17969,20 +19109,20 @@
                   "value": "exam_office_105_30"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_office_105_30_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2120,
-              "name": "wall_administration_office_101_n",
+              "id": 2150,
+              "name": "wall_administration_office_101_n_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 1572.16,
@@ -18007,20 +19147,20 @@
                   "value": "administration_office_101"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_administration_office_101_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2121,
-              "name": "wall_administration_office_101_e",
+              "id": 2151,
+              "name": "wall_administration_office_101_e_segment_1",
               "type": "polyline",
               "x": 291.20000000000005,
               "y": 1572.16,
@@ -18045,24 +19185,24 @@
                   "value": "administration_office_101"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_administration_office_101_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2122,
-              "name": "wall_administration_office_101_s",
+              "id": 2152,
+              "name": "wall_administration_office_101_s_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 1767.04,
-              "width": 204.80000000000004,
+              "width": 90.4,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -18072,7 +19212,7 @@
                   "y": 0
                 },
                 {
-                  "x": 204.80000000000004,
+                  "x": 90.4,
                   "y": 0
                 }
               ],
@@ -18083,20 +19223,58 @@
                   "value": "administration_office_101"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_administration_office_101_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2123,
-              "name": "wall_administration_office_101_w",
+              "id": 2153,
+              "name": "wall_administration_office_101_s_segment_2",
+              "type": "polyline",
+              "x": 200.8,
+              "y": 1767.04,
+              "width": 90.40000000000003,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 90.40000000000003,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "administration_office_101"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_administration_office_101_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2154,
+              "name": "wall_administration_office_101_w_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 1572.16,
@@ -18121,20 +19299,20 @@
                   "value": "administration_office_101"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_administration_office_101_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2124,
-              "name": "wall_office_701_n",
+              "id": 2155,
+              "name": "wall_office_701_n_segment_1",
               "type": "polyline",
               "x": 310.4,
               "y": 1604.8,
@@ -18159,20 +19337,20 @@
                   "value": "office_701"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_office_701_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2125,
-              "name": "wall_office_701_e",
+              "id": 2156,
+              "name": "wall_office_701_e_segment_1",
               "type": "polyline",
               "x": 518.56,
               "y": 1604.8,
@@ -18197,24 +19375,24 @@
                   "value": "office_701"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_office_701_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2126,
-              "name": "wall_office_701_s",
+              "id": 2157,
+              "name": "wall_office_701_s_segment_1",
               "type": "polyline",
               "x": 310.4,
               "y": 1767.04,
-              "width": 208.15999999999997,
+              "width": 92.08000000000004,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -18224,7 +19402,7 @@
                   "y": 0
                 },
                 {
-                  "x": 208.15999999999997,
+                  "x": 92.08000000000004,
                   "y": 0
                 }
               ],
@@ -18235,20 +19413,58 @@
                   "value": "office_701"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_office_701_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2127,
-              "name": "wall_office_701_w",
+              "id": 2158,
+              "name": "wall_office_701_s_segment_2",
+              "type": "polyline",
+              "x": 426.48,
+              "y": 1767.04,
+              "width": 92.07999999999993,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 92.07999999999993,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "office_701"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_office_701_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2159,
+              "name": "wall_office_701_w_segment_1",
               "type": "polyline",
               "x": 310.4,
               "y": 1604.8,
@@ -18273,20 +19489,20 @@
                   "value": "office_701"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_office_701_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2128,
-              "name": "wall_ultrasound_603_n",
+              "id": 2160,
+              "name": "wall_ultrasound_603_n_segment_1",
               "type": "polyline",
               "x": 537.76,
               "y": 1718.24,
@@ -18311,20 +19527,20 @@
                   "value": "ultrasound_603"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ultrasound_603_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2129,
-              "name": "wall_ultrasound_603_e",
+              "id": 2161,
+              "name": "wall_ultrasound_603_e_segment_1",
               "type": "polyline",
               "x": 672.64,
               "y": 1718.24,
@@ -18349,24 +19565,24 @@
                   "value": "ultrasound_603"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ultrasound_603_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2130,
-              "name": "wall_ultrasound_603_s",
+              "id": 2162,
+              "name": "wall_ultrasound_603_s_segment_1",
               "type": "polyline",
               "x": 537.76,
               "y": 1767.04,
-              "width": 134.88,
+              "width": 55.440000000000055,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -18376,7 +19592,7 @@
                   "y": 0
                 },
                 {
-                  "x": 134.88,
+                  "x": 55.440000000000055,
                   "y": 0
                 }
               ],
@@ -18387,20 +19603,58 @@
                   "value": "ultrasound_603"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ultrasound_603_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2131,
-              "name": "wall_ultrasound_603_w",
+              "id": 2163,
+              "name": "wall_ultrasound_603_s_segment_2",
+              "type": "polyline",
+              "x": 617.2,
+              "y": 1767.04,
+              "width": 55.43999999999994,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 55.43999999999994,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "ultrasound_603"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ultrasound_603_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2164,
+              "name": "wall_ultrasound_603_w_segment_1",
               "type": "polyline",
               "x": 537.76,
               "y": 1718.24,
@@ -18425,20 +19679,20 @@
                   "value": "ultrasound_603"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_ultrasound_603_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2132,
-              "name": "wall_x_ray_601_n",
+              "id": 2165,
+              "name": "wall_x_ray_601_n_segment_1",
               "type": "polyline",
               "x": 691.8399999999999,
               "y": 1718.24,
@@ -18463,20 +19717,20 @@
                   "value": "x_ray_601"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_x_ray_601_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2133,
-              "name": "wall_x_ray_601_e",
+              "id": 2166,
+              "name": "wall_x_ray_601_e_segment_1",
               "type": "polyline",
               "x": 826.7199999999999,
               "y": 1718.24,
@@ -18501,24 +19755,24 @@
                   "value": "x_ray_601"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_x_ray_601_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2134,
-              "name": "wall_x_ray_601_s",
+              "id": 2167,
+              "name": "wall_x_ray_601_s_segment_1",
               "type": "polyline",
               "x": 691.8399999999999,
               "y": 1767.04,
-              "width": 134.88,
+              "width": 55.440000000000055,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -18528,7 +19782,7 @@
                   "y": 0
                 },
                 {
-                  "x": 134.88,
+                  "x": 55.440000000000055,
                   "y": 0
                 }
               ],
@@ -18539,20 +19793,58 @@
                   "value": "x_ray_601"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_x_ray_601_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2135,
-              "name": "wall_x_ray_601_w",
+              "id": 2168,
+              "name": "wall_x_ray_601_s_segment_2",
+              "type": "polyline",
+              "x": 771.28,
+              "y": 1767.04,
+              "width": 55.43999999999994,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 55.43999999999994,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "x_ray_601"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_x_ray_601_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2169,
+              "name": "wall_x_ray_601_w_segment_1",
               "type": "polyline",
               "x": 691.8399999999999,
               "y": 1718.24,
@@ -18577,20 +19869,20 @@
                   "value": "x_ray_601"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_x_ray_601_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2136,
-              "name": "wall_exam_304_n",
+              "id": 2170,
+              "name": "wall_exam_304_n_segment_1",
               "type": "polyline",
               "x": 845.9199999999998,
               "y": 1648.48,
@@ -18615,20 +19907,20 @@
                   "value": "exam_304"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_304_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2137,
-              "name": "wall_exam_304_e",
+              "id": 2171,
+              "name": "wall_exam_304_e_segment_1",
               "type": "polyline",
               "x": 907.9999999999999,
               "y": 1648.48,
@@ -18653,24 +19945,24 @@
                   "value": "exam_304"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_304_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2138,
-              "name": "wall_exam_304_s",
+              "id": 2172,
+              "name": "wall_exam_304_s_segment_1",
               "type": "polyline",
               "x": 845.9199999999998,
               "y": 1767.04,
-              "width": 62.08000000000004,
+              "width": 19.04000000000019,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -18680,7 +19972,7 @@
                   "y": 0
                 },
                 {
-                  "x": 62.08000000000004,
+                  "x": 19.04000000000019,
                   "y": 0
                 }
               ],
@@ -18691,20 +19983,58 @@
                   "value": "exam_304"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_304_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2139,
-              "name": "wall_exam_304_w",
+              "id": 2173,
+              "name": "wall_exam_304_s_segment_2",
+              "type": "polyline",
+              "x": 888.96,
+              "y": 1767.04,
+              "width": 19.03999999999985,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 19.03999999999985,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "exam_304"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_304_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2174,
+              "name": "wall_exam_304_w_segment_1",
               "type": "polyline",
               "x": 845.9199999999998,
               "y": 1648.48,
@@ -18729,20 +20059,20 @@
                   "value": "exam_304"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_304_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2140,
-              "name": "wall_male_changing_303_n",
+              "id": 2175,
+              "name": "wall_male_changing_303_n_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 1834.24,
@@ -18767,20 +20097,20 @@
                   "value": "male_changing_303"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_male_changing_303_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2141,
-              "name": "wall_male_changing_303_e",
+              "id": 2176,
+              "name": "wall_male_changing_303_e_segment_1",
               "type": "polyline",
               "x": 148.48000000000002,
               "y": 1834.24,
@@ -18805,24 +20135,24 @@
                   "value": "male_changing_303"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_male_changing_303_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2142,
-              "name": "wall_male_changing_303_s",
+              "id": 2177,
+              "name": "wall_male_changing_303_s_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 1952.8,
-              "width": 62.08000000000001,
+              "width": 19.039999999999992,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -18832,7 +20162,7 @@
                   "y": 0
                 },
                 {
-                  "x": 62.08000000000001,
+                  "x": 19.039999999999992,
                   "y": 0
                 }
               ],
@@ -18843,20 +20173,58 @@
                   "value": "male_changing_303"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_male_changing_303_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2143,
-              "name": "wall_male_changing_303_w",
+              "id": 2178,
+              "name": "wall_male_changing_303_s_segment_2",
+              "type": "polyline",
+              "x": 129.44,
+              "y": 1952.8,
+              "width": 19.04000000000002,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 19.04000000000002,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "male_changing_303"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_male_changing_303_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2179,
+              "name": "wall_male_changing_303_w_segment_1",
               "type": "polyline",
               "x": 86.4,
               "y": 1834.24,
@@ -18881,20 +20249,20 @@
                   "value": "male_changing_303"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_male_changing_303_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2144,
-              "name": "wall_nurse_station_316_n",
+              "id": 2180,
+              "name": "wall_nurse_station_316_n_segment_1",
               "type": "polyline",
               "x": 167.68,
               "y": 1834.24,
@@ -18919,20 +20287,20 @@
                   "value": "nurse_station_316"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_nurse_station_316_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2145,
-              "name": "wall_nurse_station_316_e",
+              "id": 2181,
+              "name": "wall_nurse_station_316_e_segment_1",
               "type": "polyline",
               "x": 229.76,
               "y": 1834.24,
@@ -18957,24 +20325,24 @@
                   "value": "nurse_station_316"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_nurse_station_316_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2146,
-              "name": "wall_nurse_station_316_s",
+              "id": 2182,
+              "name": "wall_nurse_station_316_s_segment_1",
               "type": "polyline",
               "x": 167.68,
               "y": 1952.8,
-              "width": 62.079999999999984,
+              "width": 19.039999999999992,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -18984,7 +20352,7 @@
                   "y": 0
                 },
                 {
-                  "x": 62.079999999999984,
+                  "x": 19.039999999999992,
                   "y": 0
                 }
               ],
@@ -18995,20 +20363,58 @@
                   "value": "nurse_station_316"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_nurse_station_316_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2147,
-              "name": "wall_nurse_station_316_w",
+              "id": 2183,
+              "name": "wall_nurse_station_316_s_segment_2",
+              "type": "polyline",
+              "x": 210.72,
+              "y": 1952.8,
+              "width": 19.039999999999992,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 19.039999999999992,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "nurse_station_316"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_nurse_station_316_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2184,
+              "name": "wall_nurse_station_316_w_segment_1",
               "type": "polyline",
               "x": 167.68,
               "y": 1834.24,
@@ -19033,20 +20439,20 @@
                   "value": "nurse_station_316"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_nurse_station_316_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2148,
-              "name": "wall_female_changing_301_n",
+              "id": 2185,
+              "name": "wall_female_changing_301_n_segment_1",
               "type": "polyline",
               "x": 248.96,
               "y": 1834.24,
@@ -19071,20 +20477,20 @@
                   "value": "female_changing_301"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_female_changing_301_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2149,
-              "name": "wall_female_changing_301_e",
+              "id": 2186,
+              "name": "wall_female_changing_301_e_segment_1",
               "type": "polyline",
               "x": 311.04,
               "y": 1834.24,
@@ -19109,24 +20515,24 @@
                   "value": "female_changing_301"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_female_changing_301_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2150,
-              "name": "wall_female_changing_301_s",
+              "id": 2187,
+              "name": "wall_female_changing_301_s_segment_1",
               "type": "polyline",
               "x": 248.96,
               "y": 1952.8,
-              "width": 62.08000000000001,
+              "width": 19.039999999999992,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -19136,7 +20542,7 @@
                   "y": 0
                 },
                 {
-                  "x": 62.08000000000001,
+                  "x": 19.039999999999992,
                   "y": 0
                 }
               ],
@@ -19147,20 +20553,58 @@
                   "value": "female_changing_301"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_female_changing_301_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2151,
-              "name": "wall_female_changing_301_w",
+              "id": 2188,
+              "name": "wall_female_changing_301_s_segment_2",
+              "type": "polyline",
+              "x": 292,
+              "y": 1952.8,
+              "width": 19.04000000000002,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 19.04000000000002,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "female_changing_301"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_female_changing_301_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2189,
+              "name": "wall_female_changing_301_w_segment_1",
               "type": "polyline",
               "x": 248.96,
               "y": 1834.24,
@@ -19185,20 +20629,20 @@
                   "value": "female_changing_301"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_female_changing_301_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2152,
-              "name": "wall_exam_302_n",
+              "id": 2190,
+              "name": "wall_exam_302_n_segment_1",
               "type": "polyline",
               "x": 330.24,
               "y": 1834.24,
@@ -19223,20 +20667,20 @@
                   "value": "exam_302"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_302_n"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2153,
-              "name": "wall_exam_302_e",
+              "id": 2191,
+              "name": "wall_exam_302_e_segment_1",
               "type": "polyline",
               "x": 392.32,
               "y": 1834.24,
@@ -19261,24 +20705,24 @@
                   "value": "exam_302"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_302_e"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             },
             {
-              "id": 2154,
-              "name": "wall_exam_302_s",
+              "id": 2192,
+              "name": "wall_exam_302_s_segment_1",
               "type": "polyline",
               "x": 330.24,
               "y": 1952.8,
-              "width": 62.079999999999984,
+              "width": 19.039999999999964,
               "height": 0,
               "rotation": 0,
               "visible": true,
@@ -19288,7 +20732,7 @@
                   "y": 0
                 },
                 {
-                  "x": 62.079999999999984,
+                  "x": 19.039999999999964,
                   "y": 0
                 }
               ],
@@ -19299,20 +20743,58 @@
                   "value": "exam_302"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_302_s"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 1
                 }
               ]
             },
             {
-              "id": 2155,
-              "name": "wall_exam_302_w",
+              "id": 2193,
+              "name": "wall_exam_302_s_segment_2",
+              "type": "polyline",
+              "x": 373.28,
+              "y": 1952.8,
+              "width": 19.04000000000002,
+              "height": 0,
+              "rotation": 0,
+              "visible": true,
+              "polyline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 19.04000000000002,
+                  "y": 0
+                }
+              ],
+              "properties": [
+                {
+                  "name": "room_id",
+                  "type": "string",
+                  "value": "exam_302"
+                },
+                {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_302_s"
+                },
+                {
+                  "name": "thickness",
+                  "type": "float",
+                  "value": 2.88
+                }
+              ]
+            },
+            {
+              "id": 2194,
+              "name": "wall_exam_302_w_segment_1",
               "type": "polyline",
               "x": 330.24,
               "y": 1834.24,
@@ -19337,14 +20819,14 @@
                   "value": "exam_302"
                 },
                 {
+                  "name": "source_wall_id",
+                  "type": "string",
+                  "value": "wall_exam_302_w"
+                },
+                {
                   "name": "thickness",
                   "type": "float",
                   "value": 2.88
-                },
-                {
-                  "name": "opening_count",
-                  "type": "int",
-                  "value": 0
                 }
               ]
             }
