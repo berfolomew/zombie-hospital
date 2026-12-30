@@ -69,23 +69,28 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 		_set_progress(progress_mutex, progress, "Building room graph: registering rooms", room_graph_room_index, room_graph_rooms.size())
 	var graph_doors: Array = geometry.get("doors", [])
 	_set_progress(progress_mutex, progress, "Building room graph: processing doors", 0, graph_doors.size())
-	var graph_door_index: int = 0
-	for door_variant in graph_doors:
-		if not door_variant is Dictionary:
-			continue
-		var door: Dictionary = door_variant
-		var a := String(door.get("room_a", ""))
-		var b := String(door.get("room_b", ""))
-		if rooms.has(a) and rooms.has(b) and a != b:
-			_add_edge(adjacency, a, b)
-		var corridor := String(door.get("corridor_id", ""))
-		if rooms.has(a) and not corridor.is_empty():
-			if not corridor_rooms.has(corridor):
-				corridor_rooms[corridor] = []
-			if not corridor_rooms[corridor].has(a):
-				corridor_rooms[corridor].append(a)
-		graph_door_index += 1
-		_set_progress(progress_mutex, progress, "Building room graph: processing doors", graph_door_index, graph_doors.size())
+	for graph_door_index in range(graph_doors.size()):
+		var door_variant: Variant = graph_doors[graph_door_index]
+		var door_id := "record_%d" % (graph_door_index + 1)
+		if door_variant is Dictionary:
+			door_id = String(door_variant.get("id", door_id))
+		_set_progress(progress_mutex, progress, "Building room graph: processing door %d/%d (%s)" % [graph_door_index + 1, graph_doors.size(), door_id], graph_door_index, graph_doors.size())
+		if door_variant is Dictionary:
+			var door: Dictionary = door_variant
+			var room_a_variant: Variant = door.get("room_a", null)
+			var room_b_variant: Variant = door.get("room_b", null)
+			var a := String(room_a_variant) if room_a_variant is String else ""
+			var b := String(room_b_variant) if room_b_variant is String else ""
+			if rooms.has(a) and rooms.has(b) and a != b:
+				_add_edge(adjacency, a, b)
+			var corridor_variant: Variant = door.get("corridor_id", null)
+			var corridor := String(corridor_variant) if corridor_variant is String else ""
+			if rooms.has(a) and not corridor.is_empty():
+				if not corridor_rooms.has(corridor):
+					corridor_rooms[corridor] = []
+				if not corridor_rooms[corridor].has(a):
+					corridor_rooms[corridor].append(a)
+		_set_progress(progress_mutex, progress, "Building room graph: processed door %d/%d (%s)" % [graph_door_index + 1, graph_doors.size(), door_id], graph_door_index + 1, graph_doors.size())
 	var graph_connections: Array = geometry.get("connections", [])
 	_set_progress(progress_mutex, progress, "Building room graph: processing connections", 0, graph_connections.size())
 	var graph_connection_index: int = 0
