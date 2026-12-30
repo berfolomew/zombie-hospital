@@ -5,7 +5,7 @@
   "intent": "Every map square is a valid placement candidate for every catalogue object. Room-specific layouts are starting arrangements, never build-slot restrictions.",
   "scope": {
     "maps": "all_maps",
-    "catalogue_objects": "all_130_catalogue_objects",
+    "catalogue_objects": "all_139_catalogue_objects",
     "destination_squares": "every_square_on_each_map",
     "room_types": "unrestricted",
     "room_identity": "unrestricted",
