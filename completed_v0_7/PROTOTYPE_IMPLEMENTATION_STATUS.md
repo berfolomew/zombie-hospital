@@ -3,7 +3,7 @@
 ## Current implementation
 
 - Three fixed authored floor maps are preserved; room geometry is not procedurally generated.
-- The baseline contains 110 rooms and 832 room furnishing instances, plus 45 corridor/open-use-area fixture instances.
+- The baseline contains 110 rooms and 916 room furnishing instances, plus 45 corridor/open-use-area fixture instances.
 - The catalogue contains 139 object types and 40 component definitions.
 - The map viewer displays the three floors, source-plan reference images, room labels, doors, corridors, and furnishing footprints.
 - The prototype inspects room inventories and exports the authored baseline.
@@ -21,6 +21,10 @@ Every catalogue object may be placed on every square of every map. Room type, ro
 ## Room design reuse
 
 Where multiple rooms have the same intended type/function, one authored baseline design may be copied exactly to the other rooms of that same type. The current exact-match groups are documented in `ROOM_LAYOUT_REUSE_INDEX.json`. Each copy keeps its own instance IDs. This is manual authored-data reuse, not procedural room population.
+
+## Patient-room baseline redesign
+
+The seven Four-Patient Rooms now share one exact four-station, 30-object layout. The three Single Patient Rooms now share one exact single-station, eight-object layout. Group Patient Room remains unchanged pending clarification of its intended function/capacity.
 
 ## Current room-specific furnishing work
 
