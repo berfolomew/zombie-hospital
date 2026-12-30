@@ -2,7 +2,7 @@
   "template_id": "map_003_inpatient_rehabilitation_floor",
   "geometry_version": "1.1",
   "units": "abstract_feet",
-  "design_note": "Freeform connected hospital layout. The supplied source-plan image is no longer a geometric constraint. Existing room identities, dimensions, and authored furnishing placements are preserved; rooms are reorganized into orderly wings with two continuous circulation spines and cross-corridors. Every room has a dedicated corridor door. This is a game-layout design, not a construction document.",
+  "design_note": "Freeform connected hospital game layout. Source plans are historical references only. Room identities, dimensions and furnishing placements are preserved. Rooms are arranged in bottom-aligned rows opening directly to cross-corridors; two continuous circulation spines connect every cross-corridor. This is a game-map design, not a construction document.",
   "rooms": [
     {
       "id": "four_patient_room_nw_1",
@@ -58,7 +58,7 @@
       "id": "four_patient_room_n3_6",
       "name": "Four-Patient Room N3",
       "x": 5.4,
-      "y": 15.39,
+      "y": 15.71,
       "width": 13.97,
       "height": 11.19,
       "layout_status": "freeform_connected_layout",
@@ -68,7 +68,7 @@
       "id": "four_patient_room_n4_7",
       "name": "Four-Patient Room N4",
       "x": 20.57,
-      "y": 15.39,
+      "y": 15.71,
       "width": 13.97,
       "height": 11.19,
       "layout_status": "freeform_connected_layout",
@@ -78,7 +78,7 @@
       "id": "two_patient_room_ne1_8",
       "name": "Two-Patient Room NE1",
       "x": 35.74,
-      "y": 15.39,
+      "y": 15.71,
       "width": 7.5,
       "height": 11.19,
       "layout_status": "freeform_connected_layout",
@@ -88,7 +88,7 @@
       "id": "four_patient_room_west_2_10",
       "name": "Four-Patient Room West 2",
       "x": 44.44,
-      "y": 15.39,
+      "y": 15.5,
       "width": 15.57,
       "height": 11.4,
       "layout_status": "freeform_connected_layout",
@@ -118,7 +118,7 @@
       "id": "toilet_room_west_13",
       "name": "Toilet Room West",
       "x": 22.17,
-      "y": 31.1,
+      "y": 33.76,
       "width": 7.36,
       "height": 8.63,
       "layout_status": "freeform_connected_layout",
@@ -128,7 +128,7 @@
       "id": "shower_room_west_14",
       "name": "Shower Room West",
       "x": 30.730000000000004,
-      "y": 31.1,
+      "y": 33.76,
       "width": 7.15,
       "height": 8.63,
       "layout_status": "freeform_connected_layout",
@@ -138,7 +138,7 @@
       "id": "mechanical_room_west_15",
       "name": "Mechanical Room West",
       "x": 39.080000000000005,
-      "y": 31.1,
+      "y": 38.02,
       "width": 7.36,
       "height": 4.37,
       "layout_status": "freeform_connected_layout",
@@ -158,7 +158,7 @@
       "id": "medical_storage_records_17",
       "name": "Medical Storage / Records",
       "x": 5.4,
-      "y": 46.59,
+      "y": 48.08,
       "width": 6.83,
       "height": 7.14,
       "layout_status": "freeform_connected_layout",
@@ -168,7 +168,7 @@
       "id": "office_1_18",
       "name": "Office 1",
       "x": 13.43,
-      "y": 46.59,
+      "y": 48.08,
       "width": 6.08,
       "height": 7.14,
       "layout_status": "freeform_connected_layout",
@@ -178,7 +178,7 @@
       "id": "office_2_19",
       "name": "Office 2",
       "x": 20.71,
-      "y": 46.59,
+      "y": 48.08,
       "width": 6.08,
       "height": 7.14,
       "layout_status": "freeform_connected_layout",
@@ -208,7 +208,7 @@
       "id": "mechanical_room_east_22",
       "name": "Mechanical Room East",
       "x": 5.4,
-      "y": 59.42,
+      "y": 62.08,
       "width": 7.15,
       "height": 8.63,
       "layout_status": "freeform_connected_layout",
@@ -218,7 +218,7 @@
       "id": "men_s_toilet_23",
       "name": "Men's Toilet",
       "x": 13.75,
-      "y": 59.42,
+      "y": 64.32,
       "width": 7.04,
       "height": 6.39,
       "layout_status": "freeform_connected_layout",
@@ -228,7 +228,7 @@
       "id": "women_s_shower_24",
       "name": "Women's Shower",
       "x": 21.990000000000002,
-      "y": 59.42,
+      "y": 62.19,
       "width": 8.8,
       "height": 8.52,
       "layout_status": "freeform_connected_layout",
@@ -238,7 +238,7 @@
       "id": "women_s_toilet_25",
       "name": "Women's Toilet",
       "x": 31.990000000000002,
-      "y": 59.42,
+      "y": 65.06,
       "width": 8.8,
       "height": 5.65,
       "layout_status": "freeform_connected_layout",
@@ -278,7 +278,7 @@
       "id": "storage_east_29",
       "name": "Storage East",
       "x": 35.53,
-      "y": 74.91,
+      "y": 80.66,
       "width": 14.3,
       "height": 5.54,
       "layout_status": "freeform_connected_layout",
@@ -288,7 +288,7 @@
       "id": "expl_rm_30",
       "name": "EXPL. RM",
       "x": 51.03,
-      "y": 74.91,
+      "y": 81.9,
       "width": 7.9,
       "height": 4.3,
       "layout_status": "freeform_connected_layout",
@@ -545,9 +545,9 @@
       "id": "wall_four_patient_room_n3_6_n",
       "room_id": "four_patient_room_n3_6",
       "x1": 5.4,
-      "y1": 15.39,
+      "y1": 15.71,
       "x2": 19.37,
-      "y2": 15.39,
+      "y2": 15.71,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -556,9 +556,9 @@
       "id": "wall_four_patient_room_n3_6_e",
       "room_id": "four_patient_room_n3_6",
       "x1": 19.37,
-      "y1": 15.39,
+      "y1": 15.71,
       "x2": 19.37,
-      "y2": 26.58,
+      "y2": 26.9,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -567,14 +567,14 @@
       "id": "wall_four_patient_room_n3_6_s",
       "room_id": "four_patient_room_n3_6",
       "x1": 5.4,
-      "y1": 26.58,
+      "y1": 26.9,
       "x2": 19.37,
-      "y2": 26.58,
+      "y2": 26.9,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 12.385000000000002,
+          "center": 12.385,
           "width": 1.5
         }
       ]
@@ -583,9 +583,9 @@
       "id": "wall_four_patient_room_n3_6_w",
       "room_id": "four_patient_room_n3_6",
       "x1": 5.4,
-      "y1": 15.39,
+      "y1": 15.71,
       "x2": 5.4,
-      "y2": 26.58,
+      "y2": 26.9,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -594,9 +594,9 @@
       "id": "wall_four_patient_room_n4_7_n",
       "room_id": "four_patient_room_n4_7",
       "x1": 20.57,
-      "y1": 15.39,
+      "y1": 15.71,
       "x2": 34.54,
-      "y2": 15.39,
+      "y2": 15.71,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -605,9 +605,9 @@
       "id": "wall_four_patient_room_n4_7_e",
       "room_id": "four_patient_room_n4_7",
       "x1": 34.54,
-      "y1": 15.39,
+      "y1": 15.71,
       "x2": 34.54,
-      "y2": 26.58,
+      "y2": 26.9,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -616,9 +616,9 @@
       "id": "wall_four_patient_room_n4_7_s",
       "room_id": "four_patient_room_n4_7",
       "x1": 20.57,
-      "y1": 26.58,
+      "y1": 26.9,
       "x2": 34.54,
-      "y2": 26.58,
+      "y2": 26.9,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -632,9 +632,9 @@
       "id": "wall_four_patient_room_n4_7_w",
       "room_id": "four_patient_room_n4_7",
       "x1": 20.57,
-      "y1": 15.39,
+      "y1": 15.71,
       "x2": 20.57,
-      "y2": 26.58,
+      "y2": 26.9,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -643,9 +643,9 @@
       "id": "wall_two_patient_room_ne1_8_n",
       "room_id": "two_patient_room_ne1_8",
       "x1": 35.74,
-      "y1": 15.39,
+      "y1": 15.71,
       "x2": 43.24,
-      "y2": 15.39,
+      "y2": 15.71,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -654,9 +654,9 @@
       "id": "wall_two_patient_room_ne1_8_e",
       "room_id": "two_patient_room_ne1_8",
       "x1": 43.24,
-      "y1": 15.39,
+      "y1": 15.71,
       "x2": 43.24,
-      "y2": 26.58,
+      "y2": 26.9,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -665,9 +665,9 @@
       "id": "wall_two_patient_room_ne1_8_s",
       "room_id": "two_patient_room_ne1_8",
       "x1": 35.74,
-      "y1": 26.58,
+      "y1": 26.9,
       "x2": 43.24,
-      "y2": 26.58,
+      "y2": 26.9,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -681,9 +681,9 @@
       "id": "wall_two_patient_room_ne1_8_w",
       "room_id": "two_patient_room_ne1_8",
       "x1": 35.74,
-      "y1": 15.39,
+      "y1": 15.71,
       "x2": 35.74,
-      "y2": 26.58,
+      "y2": 26.9,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -692,9 +692,9 @@
       "id": "wall_four_patient_room_west_2_10_n",
       "room_id": "four_patient_room_west_2_10",
       "x1": 44.44,
-      "y1": 15.39,
+      "y1": 15.5,
       "x2": 60.01,
-      "y2": 15.39,
+      "y2": 15.5,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -703,9 +703,9 @@
       "id": "wall_four_patient_room_west_2_10_e",
       "room_id": "four_patient_room_west_2_10",
       "x1": 60.01,
-      "y1": 15.39,
+      "y1": 15.5,
       "x2": 60.01,
-      "y2": 26.79,
+      "y2": 26.9,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -714,14 +714,14 @@
       "id": "wall_four_patient_room_west_2_10_s",
       "room_id": "four_patient_room_west_2_10",
       "x1": 44.44,
-      "y1": 26.79,
+      "y1": 26.9,
       "x2": 60.01,
-      "y2": 26.79,
+      "y2": 26.9,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 52.224999999999994,
+          "center": 52.225,
           "width": 1.5
         }
       ]
@@ -730,9 +730,9 @@
       "id": "wall_four_patient_room_west_2_10_w",
       "room_id": "four_patient_room_west_2_10",
       "x1": 44.44,
-      "y1": 15.39,
+      "y1": 15.5,
       "x2": 44.44,
-      "y2": 26.79,
+      "y2": 26.9,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -770,7 +770,7 @@
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 68.99499999999999,
+          "center": 68.995,
           "width": 1.5
         }
       ]
@@ -839,9 +839,9 @@
       "id": "wall_toilet_room_west_13_n",
       "room_id": "toilet_room_west_13",
       "x1": 22.17,
-      "y1": 31.1,
+      "y1": 33.76,
       "x2": 29.53,
-      "y2": 31.1,
+      "y2": 33.76,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -850,9 +850,9 @@
       "id": "wall_toilet_room_west_13_e",
       "room_id": "toilet_room_west_13",
       "x1": 29.53,
-      "y1": 31.1,
+      "y1": 33.76,
       "x2": 29.53,
-      "y2": 39.730000000000004,
+      "y2": 42.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -861,9 +861,9 @@
       "id": "wall_toilet_room_west_13_s",
       "room_id": "toilet_room_west_13",
       "x1": 22.17,
-      "y1": 39.730000000000004,
+      "y1": 42.39,
       "x2": 29.53,
-      "y2": 39.730000000000004,
+      "y2": 42.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -877,9 +877,9 @@
       "id": "wall_toilet_room_west_13_w",
       "room_id": "toilet_room_west_13",
       "x1": 22.17,
-      "y1": 31.1,
+      "y1": 33.76,
       "x2": 22.17,
-      "y2": 39.730000000000004,
+      "y2": 42.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -888,9 +888,9 @@
       "id": "wall_shower_room_west_14_n",
       "room_id": "shower_room_west_14",
       "x1": 30.730000000000004,
-      "y1": 31.1,
+      "y1": 33.76,
       "x2": 37.88,
-      "y2": 31.1,
+      "y2": 33.76,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -899,9 +899,9 @@
       "id": "wall_shower_room_west_14_e",
       "room_id": "shower_room_west_14",
       "x1": 37.88,
-      "y1": 31.1,
+      "y1": 33.76,
       "x2": 37.88,
-      "y2": 39.730000000000004,
+      "y2": 42.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -910,14 +910,14 @@
       "id": "wall_shower_room_west_14_s",
       "room_id": "shower_room_west_14",
       "x1": 30.730000000000004,
-      "y1": 39.730000000000004,
+      "y1": 42.39,
       "x2": 37.88,
-      "y2": 39.730000000000004,
+      "y2": 42.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 34.30500000000001,
+          "center": 34.305,
           "width": 1.5
         }
       ]
@@ -926,9 +926,9 @@
       "id": "wall_shower_room_west_14_w",
       "room_id": "shower_room_west_14",
       "x1": 30.730000000000004,
-      "y1": 31.1,
+      "y1": 33.76,
       "x2": 30.730000000000004,
-      "y2": 39.730000000000004,
+      "y2": 42.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -937,9 +937,9 @@
       "id": "wall_mechanical_room_west_15_n",
       "room_id": "mechanical_room_west_15",
       "x1": 39.080000000000005,
-      "y1": 31.1,
+      "y1": 38.02,
       "x2": 46.440000000000005,
-      "y2": 31.1,
+      "y2": 38.02,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -948,9 +948,9 @@
       "id": "wall_mechanical_room_west_15_e",
       "room_id": "mechanical_room_west_15",
       "x1": 46.440000000000005,
-      "y1": 31.1,
+      "y1": 38.02,
       "x2": 46.440000000000005,
-      "y2": 35.47,
+      "y2": 42.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -959,14 +959,14 @@
       "id": "wall_mechanical_room_west_15_s",
       "room_id": "mechanical_room_west_15",
       "x1": 39.080000000000005,
-      "y1": 35.47,
+      "y1": 42.39,
       "x2": 46.440000000000005,
-      "y2": 35.47,
+      "y2": 42.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 42.760000000000005,
+          "center": 42.76,
           "width": 1.5
         }
       ]
@@ -975,9 +975,9 @@
       "id": "wall_mechanical_room_west_15_w",
       "room_id": "mechanical_room_west_15",
       "x1": 39.080000000000005,
-      "y1": 31.1,
+      "y1": 38.02,
       "x2": 39.080000000000005,
-      "y2": 35.47,
+      "y2": 42.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1015,7 +1015,7 @@
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 54.94500000000001,
+          "center": 54.945,
           "width": 1.5
         }
       ]
@@ -1035,9 +1035,9 @@
       "id": "wall_medical_storage_records_17_n",
       "room_id": "medical_storage_records_17",
       "x1": 5.4,
-      "y1": 46.59,
+      "y1": 48.08,
       "x2": 12.23,
-      "y2": 46.59,
+      "y2": 48.08,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1046,9 +1046,9 @@
       "id": "wall_medical_storage_records_17_e",
       "room_id": "medical_storage_records_17",
       "x1": 12.23,
-      "y1": 46.59,
+      "y1": 48.08,
       "x2": 12.23,
-      "y2": 53.730000000000004,
+      "y2": 55.22,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1057,14 +1057,14 @@
       "id": "wall_medical_storage_records_17_s",
       "room_id": "medical_storage_records_17",
       "x1": 5.4,
-      "y1": 53.730000000000004,
+      "y1": 55.22,
       "x2": 12.23,
-      "y2": 53.730000000000004,
+      "y2": 55.22,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 8.815000000000001,
+          "center": 8.815,
           "width": 1.5
         }
       ]
@@ -1073,9 +1073,9 @@
       "id": "wall_medical_storage_records_17_w",
       "room_id": "medical_storage_records_17",
       "x1": 5.4,
-      "y1": 46.59,
+      "y1": 48.08,
       "x2": 5.4,
-      "y2": 53.730000000000004,
+      "y2": 55.22,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1084,9 +1084,9 @@
       "id": "wall_office_1_18_n",
       "room_id": "office_1_18",
       "x1": 13.43,
-      "y1": 46.59,
+      "y1": 48.08,
       "x2": 19.509999999999998,
-      "y2": 46.59,
+      "y2": 48.08,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1095,9 +1095,9 @@
       "id": "wall_office_1_18_e",
       "room_id": "office_1_18",
       "x1": 19.509999999999998,
-      "y1": 46.59,
+      "y1": 48.08,
       "x2": 19.509999999999998,
-      "y2": 53.730000000000004,
+      "y2": 55.22,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1106,9 +1106,9 @@
       "id": "wall_office_1_18_s",
       "room_id": "office_1_18",
       "x1": 13.43,
-      "y1": 53.730000000000004,
+      "y1": 55.22,
       "x2": 19.509999999999998,
-      "y2": 53.730000000000004,
+      "y2": 55.22,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -1122,9 +1122,9 @@
       "id": "wall_office_1_18_w",
       "room_id": "office_1_18",
       "x1": 13.43,
-      "y1": 46.59,
+      "y1": 48.08,
       "x2": 13.43,
-      "y2": 53.730000000000004,
+      "y2": 55.22,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1133,9 +1133,9 @@
       "id": "wall_office_2_19_n",
       "room_id": "office_2_19",
       "x1": 20.71,
-      "y1": 46.59,
+      "y1": 48.08,
       "x2": 26.79,
-      "y2": 46.59,
+      "y2": 48.08,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1144,9 +1144,9 @@
       "id": "wall_office_2_19_e",
       "room_id": "office_2_19",
       "x1": 26.79,
-      "y1": 46.59,
+      "y1": 48.08,
       "x2": 26.79,
-      "y2": 53.730000000000004,
+      "y2": 55.22,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1155,9 +1155,9 @@
       "id": "wall_office_2_19_s",
       "room_id": "office_2_19",
       "x1": 20.71,
-      "y1": 53.730000000000004,
+      "y1": 55.22,
       "x2": 26.79,
-      "y2": 53.730000000000004,
+      "y2": 55.22,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -1171,9 +1171,9 @@
       "id": "wall_office_2_19_w",
       "room_id": "office_2_19",
       "x1": 20.71,
-      "y1": 46.59,
+      "y1": 48.08,
       "x2": 20.71,
-      "y2": 53.730000000000004,
+      "y2": 55.22,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1204,14 +1204,14 @@
       "id": "wall_counseling_20_s",
       "room_id": "counseling_20",
       "x1": 27.990000000000002,
-      "y1": 55.220000000000006,
+      "y1": 55.22,
       "x2": 42.39,
-      "y2": 55.220000000000006,
+      "y2": 55.22,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 35.190000000000005,
+          "center": 35.19,
           "width": 1.5
         }
       ]
@@ -1253,14 +1253,14 @@
       "id": "wall_intake_21_s",
       "room_id": "intake_21",
       "x1": 43.59,
-      "y1": 55.220000000000006,
+      "y1": 55.22,
       "x2": 50.63,
-      "y2": 55.220000000000006,
+      "y2": 55.22,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 47.11000000000001,
+          "center": 47.11,
           "width": 1.5
         }
       ]
@@ -1280,9 +1280,9 @@
       "id": "wall_mechanical_room_east_22_n",
       "room_id": "mechanical_room_east_22",
       "x1": 5.4,
-      "y1": 59.42,
+      "y1": 62.08,
       "x2": 12.55,
-      "y2": 59.42,
+      "y2": 62.08,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1291,9 +1291,9 @@
       "id": "wall_mechanical_room_east_22_e",
       "room_id": "mechanical_room_east_22",
       "x1": 12.55,
-      "y1": 59.42,
+      "y1": 62.08,
       "x2": 12.55,
-      "y2": 68.05,
+      "y2": 70.71,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1302,14 +1302,14 @@
       "id": "wall_mechanical_room_east_22_s",
       "room_id": "mechanical_room_east_22",
       "x1": 5.4,
-      "y1": 68.05,
+      "y1": 70.71,
       "x2": 12.55,
-      "y2": 68.05,
+      "y2": 70.71,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 8.975000000000001,
+          "center": 8.975,
           "width": 1.5
         }
       ]
@@ -1318,9 +1318,9 @@
       "id": "wall_mechanical_room_east_22_w",
       "room_id": "mechanical_room_east_22",
       "x1": 5.4,
-      "y1": 59.42,
+      "y1": 62.08,
       "x2": 5.4,
-      "y2": 68.05,
+      "y2": 70.71,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1329,9 +1329,9 @@
       "id": "wall_men_s_toilet_23_n",
       "room_id": "men_s_toilet_23",
       "x1": 13.75,
-      "y1": 59.42,
+      "y1": 64.32,
       "x2": 20.79,
-      "y2": 59.42,
+      "y2": 64.32,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1340,9 +1340,9 @@
       "id": "wall_men_s_toilet_23_e",
       "room_id": "men_s_toilet_23",
       "x1": 20.79,
-      "y1": 59.42,
+      "y1": 64.32,
       "x2": 20.79,
-      "y2": 65.81,
+      "y2": 70.71,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1351,9 +1351,9 @@
       "id": "wall_men_s_toilet_23_s",
       "room_id": "men_s_toilet_23",
       "x1": 13.75,
-      "y1": 65.81,
+      "y1": 70.71,
       "x2": 20.79,
-      "y2": 65.81,
+      "y2": 70.71,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -1367,9 +1367,9 @@
       "id": "wall_men_s_toilet_23_w",
       "room_id": "men_s_toilet_23",
       "x1": 13.75,
-      "y1": 59.42,
+      "y1": 64.32,
       "x2": 13.75,
-      "y2": 65.81,
+      "y2": 70.71,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1378,9 +1378,9 @@
       "id": "wall_women_s_shower_24_n",
       "room_id": "women_s_shower_24",
       "x1": 21.990000000000002,
-      "y1": 59.42,
+      "y1": 62.19,
       "x2": 30.790000000000003,
-      "y2": 59.42,
+      "y2": 62.19,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1389,9 +1389,9 @@
       "id": "wall_women_s_shower_24_e",
       "room_id": "women_s_shower_24",
       "x1": 30.790000000000003,
-      "y1": 59.42,
+      "y1": 62.19,
       "x2": 30.790000000000003,
-      "y2": 67.94,
+      "y2": 70.71,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1400,9 +1400,9 @@
       "id": "wall_women_s_shower_24_s",
       "room_id": "women_s_shower_24",
       "x1": 21.990000000000002,
-      "y1": 67.94,
+      "y1": 70.71,
       "x2": 30.790000000000003,
-      "y2": 67.94,
+      "y2": 70.71,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -1416,9 +1416,9 @@
       "id": "wall_women_s_shower_24_w",
       "room_id": "women_s_shower_24",
       "x1": 21.990000000000002,
-      "y1": 59.42,
+      "y1": 62.19,
       "x2": 21.990000000000002,
-      "y2": 67.94,
+      "y2": 70.71,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1427,9 +1427,9 @@
       "id": "wall_women_s_toilet_25_n",
       "room_id": "women_s_toilet_25",
       "x1": 31.990000000000002,
-      "y1": 59.42,
+      "y1": 65.06,
       "x2": 40.790000000000006,
-      "y2": 59.42,
+      "y2": 65.06,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1438,9 +1438,9 @@
       "id": "wall_women_s_toilet_25_e",
       "room_id": "women_s_toilet_25",
       "x1": 40.790000000000006,
-      "y1": 59.42,
+      "y1": 65.06,
       "x2": 40.790000000000006,
-      "y2": 65.07000000000001,
+      "y2": 70.71000000000001,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1449,9 +1449,9 @@
       "id": "wall_women_s_toilet_25_s",
       "room_id": "women_s_toilet_25",
       "x1": 31.990000000000002,
-      "y1": 65.07000000000001,
+      "y1": 70.71,
       "x2": 40.790000000000006,
-      "y2": 65.07000000000001,
+      "y2": 70.71,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -1465,9 +1465,9 @@
       "id": "wall_women_s_toilet_25_w",
       "room_id": "women_s_toilet_25",
       "x1": 31.990000000000002,
-      "y1": 59.42,
+      "y1": 65.06,
       "x2": 31.990000000000002,
-      "y2": 65.07000000000001,
+      "y2": 70.71000000000001,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1498,9 +1498,9 @@
       "id": "wall_study_library_26_s",
       "room_id": "study_library_26",
       "x1": 41.99,
-      "y1": 70.71000000000001,
+      "y1": 70.71,
       "x2": 52.230000000000004,
-      "y2": 70.71000000000001,
+      "y2": 70.71,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -1547,14 +1547,14 @@
       "id": "wall_group_patient_room_27_s",
       "room_id": "group_patient_room_27",
       "x1": 5.4,
-      "y1": 86.19999999999999,
+      "y1": 86.2,
       "x2": 19.37,
-      "y2": 86.19999999999999,
+      "y2": 86.2,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 12.385000000000002,
+          "center": 12.385,
           "width": 1.5
         }
       ]
@@ -1596,9 +1596,9 @@
       "id": "wall_activity_room_28_s",
       "room_id": "activity_room_28",
       "x1": 20.57,
-      "y1": 86.19999999999999,
+      "y1": 86.2,
       "x2": 34.33,
-      "y2": 86.19999999999999,
+      "y2": 86.2,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -1623,9 +1623,9 @@
       "id": "wall_storage_east_29_n",
       "room_id": "storage_east_29",
       "x1": 35.53,
-      "y1": 74.91,
+      "y1": 80.66,
       "x2": 49.83,
-      "y2": 74.91,
+      "y2": 80.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1634,9 +1634,9 @@
       "id": "wall_storage_east_29_e",
       "room_id": "storage_east_29",
       "x1": 49.83,
-      "y1": 74.91,
+      "y1": 80.66,
       "x2": 49.83,
-      "y2": 80.45,
+      "y2": 86.2,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1645,9 +1645,9 @@
       "id": "wall_storage_east_29_s",
       "room_id": "storage_east_29",
       "x1": 35.53,
-      "y1": 80.45,
+      "y1": 86.2,
       "x2": 49.83,
-      "y2": 80.45,
+      "y2": 86.2,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -1661,9 +1661,9 @@
       "id": "wall_storage_east_29_w",
       "room_id": "storage_east_29",
       "x1": 35.53,
-      "y1": 74.91,
+      "y1": 80.66,
       "x2": 35.53,
-      "y2": 80.45,
+      "y2": 86.2,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1672,9 +1672,9 @@
       "id": "wall_expl_rm_30_n",
       "room_id": "expl_rm_30",
       "x1": 51.03,
-      "y1": 74.91,
+      "y1": 81.9,
       "x2": 58.93,
-      "y2": 74.91,
+      "y2": 81.9,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1683,9 +1683,9 @@
       "id": "wall_expl_rm_30_e",
       "room_id": "expl_rm_30",
       "x1": 58.93,
-      "y1": 74.91,
+      "y1": 81.9,
       "x2": 58.93,
-      "y2": 79.21,
+      "y2": 86.2,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1694,14 +1694,14 @@
       "id": "wall_expl_rm_30_s",
       "room_id": "expl_rm_30",
       "x1": 51.03,
-      "y1": 79.21,
+      "y1": 86.2,
       "x2": 58.93,
-      "y2": 79.21,
+      "y2": 86.2,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 54.980000000000004,
+          "center": 54.98,
           "width": 1.5
         }
       ]
@@ -1710,9 +1710,9 @@
       "id": "wall_expl_rm_30_w",
       "room_id": "expl_rm_30",
       "x1": 51.03,
-      "y1": 74.91,
+      "y1": 81.9,
       "x2": 51.03,
-      "y2": 79.21,
+      "y2": 86.2,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1773,8 +1773,8 @@
       "id": "corridor_door_four_patient_room_n3_6",
       "room_a": "four_patient_room_n3_6",
       "room_b": null,
-      "x": 12.385000000000002,
-      "y": 26.58,
+      "x": 12.385,
+      "y": 26.9,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1784,7 +1784,7 @@
       "room_a": "four_patient_room_n4_7",
       "room_b": null,
       "x": 27.555,
-      "y": 26.58,
+      "y": 26.9,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1794,7 +1794,7 @@
       "room_a": "two_patient_room_ne1_8",
       "room_b": null,
       "x": 39.49,
-      "y": 26.58,
+      "y": 26.9,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1803,8 +1803,8 @@
       "id": "corridor_door_four_patient_room_west_2_10",
       "room_a": "four_patient_room_west_2_10",
       "room_b": null,
-      "x": 52.224999999999994,
-      "y": 26.79,
+      "x": 52.225,
+      "y": 26.9,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1813,7 +1813,7 @@
       "id": "corridor_door_four_patient_room_west_3_11",
       "room_a": "four_patient_room_west_3_11",
       "room_b": null,
-      "x": 68.99499999999999,
+      "x": 68.995,
       "y": 26.9,
       "width": 1.5,
       "type": "corridor_access",
@@ -1834,7 +1834,7 @@
       "room_a": "toilet_room_west_13",
       "room_b": null,
       "x": 25.85,
-      "y": 39.730000000000004,
+      "y": 42.39,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1843,8 +1843,8 @@
       "id": "corridor_door_shower_room_west_14",
       "room_a": "shower_room_west_14",
       "room_b": null,
-      "x": 34.30500000000001,
-      "y": 39.730000000000004,
+      "x": 34.305,
+      "y": 42.39,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1853,8 +1853,8 @@
       "id": "corridor_door_mechanical_room_west_15",
       "room_a": "mechanical_room_west_15",
       "room_b": null,
-      "x": 42.760000000000005,
-      "y": 35.47,
+      "x": 42.76,
+      "y": 42.39,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1863,7 +1863,7 @@
       "id": "corridor_door_quiet_room_16",
       "room_a": "quiet_room_16",
       "room_b": null,
-      "x": 54.94500000000001,
+      "x": 54.945,
       "y": 42.39,
       "width": 1.5,
       "type": "corridor_access",
@@ -1873,8 +1873,8 @@
       "id": "corridor_door_medical_storage_records_17",
       "room_a": "medical_storage_records_17",
       "room_b": null,
-      "x": 8.815000000000001,
-      "y": 53.730000000000004,
+      "x": 8.815,
+      "y": 55.22,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1884,7 +1884,7 @@
       "room_a": "office_1_18",
       "room_b": null,
       "x": 16.47,
-      "y": 53.730000000000004,
+      "y": 55.22,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1894,7 +1894,7 @@
       "room_a": "office_2_19",
       "room_b": null,
       "x": 23.75,
-      "y": 53.730000000000004,
+      "y": 55.22,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1903,8 +1903,8 @@
       "id": "corridor_door_counseling_20",
       "room_a": "counseling_20",
       "room_b": null,
-      "x": 35.190000000000005,
-      "y": 55.220000000000006,
+      "x": 35.19,
+      "y": 55.22,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1913,8 +1913,8 @@
       "id": "corridor_door_intake_21",
       "room_a": "intake_21",
       "room_b": null,
-      "x": 47.11000000000001,
-      "y": 55.220000000000006,
+      "x": 47.11,
+      "y": 55.22,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1923,8 +1923,8 @@
       "id": "corridor_door_mechanical_room_east_22",
       "room_a": "mechanical_room_east_22",
       "room_b": null,
-      "x": 8.975000000000001,
-      "y": 68.05,
+      "x": 8.975,
+      "y": 70.71,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1934,7 +1934,7 @@
       "room_a": "men_s_toilet_23",
       "room_b": null,
       "x": 17.27,
-      "y": 65.81,
+      "y": 70.71,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1944,7 +1944,7 @@
       "room_a": "women_s_shower_24",
       "room_b": null,
       "x": 26.39,
-      "y": 67.94,
+      "y": 70.71,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1954,7 +1954,7 @@
       "room_a": "women_s_toilet_25",
       "room_b": null,
       "x": 36.39,
-      "y": 65.07000000000001,
+      "y": 70.71,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1964,7 +1964,7 @@
       "room_a": "study_library_26",
       "room_b": null,
       "x": 47.11,
-      "y": 70.71000000000001,
+      "y": 70.71,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1973,8 +1973,8 @@
       "id": "corridor_door_group_patient_room_27",
       "room_a": "group_patient_room_27",
       "room_b": null,
-      "x": 12.385000000000002,
-      "y": 86.19999999999999,
+      "x": 12.385,
+      "y": 86.2,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1984,7 +1984,7 @@
       "room_a": "activity_room_28",
       "room_b": null,
       "x": 27.45,
-      "y": 86.19999999999999,
+      "y": 86.2,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -1994,7 +1994,7 @@
       "room_a": "storage_east_29",
       "room_b": null,
       "x": 42.68,
-      "y": 80.45,
+      "y": 86.2,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -2003,8 +2003,8 @@
       "id": "corridor_door_expl_rm_30",
       "room_a": "expl_rm_30",
       "room_b": null,
-      "x": 54.980000000000004,
-      "y": 79.21,
+      "x": 54.98,
+      "y": 86.2,
       "width": 1.5,
       "type": "corridor_access",
       "status": "closed"
@@ -2017,7 +2017,7 @@
       "x": 0,
       "y": 0,
       "width": 4.2,
-      "height": 90.39999999999999
+      "height": 90.4
     },
     {
       "id": "main_spine_east",
@@ -2025,7 +2025,7 @@
       "x": 77.98,
       "y": 0,
       "width": 4.2,
-      "height": 90.39999999999999
+      "height": 90.4
     },
     {
       "id": "cross_corridor_01",
@@ -2055,7 +2055,7 @@
       "id": "cross_corridor_04",
       "name": "Cross corridor 4",
       "x": 0,
-      "y": 55.220000000000006,
+      "y": 55.22,
       "width": 82.18,
       "height": 4.2
     },
@@ -2063,7 +2063,7 @@
       "id": "cross_corridor_05",
       "name": "Cross corridor 5",
       "x": 0,
-      "y": 70.71000000000001,
+      "y": 70.71,
       "width": 82.18,
       "height": 4.2
     },
@@ -2071,7 +2071,7 @@
       "id": "cross_corridor_06",
       "name": "Cross corridor 6",
       "x": 0,
-      "y": 86.19999999999999,
+      "y": 86.2,
       "width": 82.18,
       "height": 4.2
     }
@@ -2581,7 +2581,7 @@
         "door_id": "corridor_door_expl_rm_30"
       }
     ],
-    "design_status": "connected_by_construction",
-    "connectivity_note": "Every room is linked by one corridor-access door to a cross-corridor. Every cross-corridor intersects both continuous circulation spines; named open-use bays connect to the final clinical cross-corridor."
+    "design_status": "connected_by_geometry",
+    "connectivity_note": "Rooms in each row are bottom-aligned to the row's cross-corridor; each access door is on that shared corridor boundary. Both continuous circulation spines intersect every cross-corridor."
   }
 }
