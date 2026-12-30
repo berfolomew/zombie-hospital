@@ -2004,7 +2004,8 @@
       "y": 16.3,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "north_patient_corridor"
     },
     {
       "id": "door_single_patient_room_n3_4_single_patient_room_n2_3",
@@ -2084,7 +2085,8 @@
       "y": 16.3,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "north_patient_corridor"
     },
     {
       "id": "door_four_patient_room_n4_7_four_patient_room_n3_6",
@@ -2364,7 +2366,8 @@
       "y": 35.59,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "central_staff_corridor"
     },
     {
       "id": "door_office_2_19_office_1_18",
@@ -2594,7 +2597,8 @@
       "y": 39.53,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "central_staff_corridor"
     },
     {
       "id": "exterior_activity_room_28_s",
