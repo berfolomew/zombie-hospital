@@ -1,84 +1,56 @@
-# Prototype Completion Handoff — Freeform Connected Hospital Map
+# Prototype Handoff — Source-Faithful Hospital Map
 
 **Target branch:** `repair-v0-7-foundation`  
 **Scope:** Godot 4.8 hospital map and furnishing inspection/export prototype.  
 **Main branch:** untouched; no merge or rebase has been performed.
 
-## 1. Active map design
+## 1. Corrected map direction
 
-The source plans are historical references only and no longer constrain the active geometry. Their image overlays are disabled by default.
+The source floor plans remain the authority for the locations and spatial relationships of the rooms they show. The earlier freeform connected-layout pass was too broad: it moved rooms into a generic row-and-spine arrangement and discarded the source plan's organization.
 
-All three floors use the same deliberate freeform layout pattern:
-- Two continuous circulation spines, one along each side of the room wings.
-- Cross-corridors spanning between the spines.
-- Rooms arranged in rows and bottom-aligned to their cross-corridor.
-- One dedicated corridor-access door per room, placed directly on the corridor-facing wall.
-- Each door has a matching wall opening; no door is left opening into an unconnected gap.
-- Clinical waiting/play areas are represented as open-use bays attached to the final cross-corridor.
+The source-derived room coordinates have now been restored from the last source-faithful geometry revision. Missing architecture may be added to complete the map, but existing rooms must retain their source positions, relative relationships, and approximate proportions.
 
-The room IDs, room names, dimensions, baseline furnishing counts, and normalized furnishing placements are preserved. Only the freeform room coordinates, walls, doors, and circulation structures are newly authored.
+## 2. Current room and baseline totals
 
-## 2. Current geometry totals
+| Floor | Rooms | Baseline instances |
+|---|---:|---:|
+| Clinical and diagnostic | 39 | 221 |
+| Outpatient clinic | 44 | 210 |
+| Inpatient rehabilitation | 29 | 299 |
+| **Total** | **112** | **730** |
 
-| Floor | Rooms | Wall records | Tiled wall segments | Doors | Corridor/open-use zones | Baseline instances |
-|---|---:|---:|---:|---:|---:|---:|
-| Clinical and diagnostic | 39 | 156 | 195 | 39 | 14 | 221 |
-| Outpatient clinic | 44 | 176 | 220 | 44 | 11 | 210 |
-| Inpatient rehabilitation | 29 | 116 | 145 | 29 | 8 | 299 |
-| **Total** | **112** | **448** | **560** | **112** | **33** | **730** |
+The authored furnishing baseline has not been moved or rewritten by this geometry restoration.
 
-Tiled wall segments are split around the door openings. The Godot map viewer draws corridor surfaces, room boundaries, wall segments, and door markers. The circulation graph has 145 nodes and 162 edges; every room is connected to a cross-corridor and every cross-corridor intersects both circulation spines.
+## 3. Restored source-based geometry
 
-## 3. Integrity checks added
+- Clinical and diagnostic: 39 rooms, with the source plan's ward, emergency, operating/delivery, diagnostic, support, exam, entrance, and waiting-area relationships restored.
+- Outpatient clinic: 44 rooms, with the paired north/east/west wings, central reception and service core, and south room row restored to source-based positions.
+- Inpatient rehabilitation: 29 rooms, with the north patient-room row, west patient-room/support group, central staff-support rooms, east washrooms/support spaces, and south activity/group rooms restored to source-based positions.
 
-The static validator now checks:
-- Every room has a unique corridor door.
-- Each door lies on that room's corridor-facing bottom wall.
-- Each door matches a wall opening of the same center and width.
-- Each door point lies directly inside a corridor zone.
-- The circulation graph has no unreachable nodes and includes every room.
-- Tiled corridor and door object counts match geometry.
-- Tiled wall-segment counts account for gaps at every door opening.
-- Room coordinates and floor dimensions remain synchronized across geometry, Tiled, and floor templates.
+The source-based geometry also restores the earlier corridor, wall, doorway, and room-connection annotations. The viewer now renders all openings on a wall rather than assuming a wall can have only one opening.
 
-The authored furnishing baseline remains unchanged at 730 instances.
+## 4. Remaining map-completion work
 
-## 4. Prototype features
+**The floors are not yet certified as fully connected.** The restored source geometry preserves the original spatial arrangement, but its room-connection records still contain disconnected groups. The next implementation pass must:
 
-- Three-floor selection and map view.
-- Corridor, room, wall, and door rendering.
-- Room labels and selectable room inventory inspector.
-- Baseline furnishing footprints and placement-class markers.
-- Zoom, pan, fit-to-view, and tablet touch support.
-- Optional historical source-plan reference overlay, disabled by default.
-- Seed entry with explicit blocked-generation reporting.
-- JSON and machine-readable report export.
-- Runtime integrity checks and SHA-256 baseline fingerprinting.
+1. Identify the disconnected room groups on each floor.
+2. Add corridor segments in genuine blank/open areas between the source rooms.
+3. Add door openings where rooms meet those corridors.
+4. Add wall runs to define missing room and corridor boundaries without moving source rooms.
+5. Connect all circulation areas into a navigable network.
+6. Synchronize the completed geometry with Tiled and the Godot viewer.
+7. Validate physical door-to-corridor intersections and graph reachability.
 
-## 5. Automated validation
+A connection graph alone is insufficient: every new door must correspond to an actual wall opening and physically meet its corridor. Existing source rooms must not be shifted merely to make a simplified corridor template easier to build.
 
-The latest map implementation revision passed both checks:
-- [Static validator — passed](https://github.com/berfolomew/zombie-hospital/actions/runs/52676356868)
-- [Godot 4.8 import, scene launch, and smoke test — passed](https://github.com/berfolomew/zombie-hospital/actions/runs/52676356832)
+## 5. Procedural furnishing boundary
 
-These runs include the corridor-aligned room positions, wall gaps, Tiled architecture layers, validator additions, and Godot wall rendering. Later commits only refreshed documentation.
+Procedural furnishing remains intentionally blocked. Per-object eligibility, population, placement, condition, and relocation values remain owner-decision-required. Do not invent defaults or infer eligibility from `home_room`. Preserve all 730 authored baseline instances.
 
-## 6. Procedural generation boundary
+## 6. Geometry limitations
 
-Procedural population remains intentionally blocked. Canonical profiles contain owner-decision-required nulls for eligibility, population, placement, condition, and relocation. The seed path is a deterministic blocked-baseline path, not meaningful procedural variety.
+The geometry uses uncalibrated `abstract_feet`. It is not a construction plan and does not certify tactical collision safety, physical accessibility, or real-world dimensions. Source alignment and game navigation need separate validation.
 
-A future generation milestone requires approved per-object rules for:
-- Eligible room types and relative population weights.
-- Valid placement zones and positions.
-- Condition-state distributions, potentially modified by room type/events.
-- Relocation behavior.
+## 7. Git scope
 
-Do not invent values or infer eligibility from `home_room`. Preserve the authored baseline exactly.
-
-## 7. Geometry limitations
-
-This is a deliberate game-map layout, not an architectural reconstruction or construction plan. Values marked `abstract_feet` are uncalibrated design units and must not be converted to tactical squares by dividing by two. The validator and graph check establish internal connectivity and data consistency; they do not certify collision safety, tactical pathfinding, physical accessibility, or real-world dimensions.
-
-## 8. Git scope
-
-Continue only on `repair-v0-7-foundation`. Do not merge, rebase onto, or push changes to `main` without explicit owner approval. Do not commit `.godot/`, generated import cache, temporary exports, or machine-specific absolute paths.
+Continue only on `repair-v0-7-foundation`. Do not merge, rebase onto, or push changes to `main` without explicit owner approval. Do not commit generated caches, temporary exports, or machine-specific paths.
