@@ -438,6 +438,34 @@ func _run_internal_validation() -> void:
 		failures.append("manifest rooms %d != 110" % global_rooms)
 	if global_objects != 922:
 		failures.append("baseline instances %d != 922" % global_objects)
+	var spawn_ids_seen: Dictionary = {}
+	for template_id: String in TEMPLATE_IDS:
+		var spawn_records: Array = spawn_data.get("templates", {}).get(template_id, {}).get("characters", [])
+		var geometry_rooms: Dictionary = {}
+		for geometry_room_variant: Variant in geometry_by_template.get(template_id, {}).get("rooms", []):
+			if geometry_room_variant is Dictionary:
+				var geometry_room: Dictionary = geometry_room_variant
+				geometry_rooms[String(geometry_room.get("id", ""))] = geometry_room
+		for spawn_variant: Variant in spawn_records:
+			if not spawn_variant is Dictionary:
+				failures.append("non-dictionary character spawn record in " + template_id)
+				continue
+			var spawn: Dictionary = spawn_variant
+			var character_id: String = String(spawn.get("character_id", ""))
+			var spawn_room_id: String = String(spawn.get("room_id", ""))
+			if character_id.is_empty() or spawn_ids_seen.has(character_id):
+				failures.append("empty or duplicate character spawn ID: " + character_id)
+			spawn_ids_seen[character_id] = true
+			if not geometry_rooms.has(spawn_room_id):
+				failures.append("character spawn references unknown room: " + spawn_room_id)
+				continue
+			var room_geometry: Dictionary = geometry_rooms[spawn_room_id]
+			var sx: float = float(spawn.get("x", -1.0))
+			var sy: float = float(spawn.get("y", -1.0))
+			if sx < float(room_geometry.get("x", 0.0)) or sx > float(room_geometry.get("x", 0.0)) + float(room_geometry.get("width", 0.0)) or sy < float(room_geometry.get("y", 0.0)) or sy > float(room_geometry.get("y", 0.0)) + float(room_geometry.get("height", 0.0)):
+				failures.append("character starting position is outside its authored room: " + character_id)
+	if spawn_ids_seen.is_empty():
+		failures.append("character starting-position file contains no characters")
 	if _baseline_fingerprint() != baseline_hash or manifest != baseline_snapshot:
 		failures.append("complete authored baseline fingerprint/snapshot mismatch")
 	var status: String = "PASS" if failures.is_empty() else "FAIL"
