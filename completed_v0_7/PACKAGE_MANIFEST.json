@@ -18,12 +18,14 @@
   "preservation_targets": {
     "catalogue_objects": 130,
     "baseline_instances": 757,
-    "rooms": 95,
+    "rooms": 110,
     "template_room_counts": [
       30,
       36,
       29
-    ]
+    ],
+    "furnishing_instances": 787,
+    "corridor_furnishing_instances": 32
   },
   "tactical_grid": {
     "square_size_feet": 2,
@@ -34,7 +36,7 @@
   "geometry_units": "abstract_feet; uncalibrated; do not convert to tactical grid",
   "probabilities": "v0.6 inherited values retained as historical evidence only; v0.7 owner approval required",
   "validation_report": "VALIDATION_REPORT.md",
-  "change_report": "CHANGE_REPORT_v0_7.md",
+  "change_report": "CHANGE_REPORT_v0_7.md Added 32 authored corridor/open-use-area wall fixture records across the three fixed maps and runtime rendering support. Room geometry and the 787 room furnishing instances are unchanged.",
   "source_zip_found": false,
   "source_files_copied": 37,
   "generation_profiles": "object_generation_profiles.json",
