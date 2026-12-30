@@ -3510,20 +3510,187 @@
         {
           "room_id": "administration_office_101",
           "room_name": "Administration Office 101",
-          "source_room_type": "unclassified",
-          "furnishing_profile_id": "unassigned_pending_source_review",
-          "objects": [],
-          "object_count": 0,
-          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+          "source_room_type": "office",
+          "furnishing_profile_id": "office",
+          "objects": [
+            {
+              "instance_id": "administration_office_101__office_desk__1",
+              "object_id": "office_desk",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.28,
+                "y": 0.28
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "administration_office_101__task_chair__2",
+              "object_id": "task_chair",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.28,
+                "y": 0.48
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.08,
+                "height": 0.08
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "administration_office_101__filing_cabinet__3",
+              "object_id": "filing_cabinet",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.78,
+                "y": 0.2
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "administration_office_101__general_waste_bin__4",
+              "object_id": "general_waste_bin",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.78,
+                "y": 0.78
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.07,
+                "height": 0.07
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "administration_office_101__visitor_seating__5",
+              "object_id": "visitor_seating",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.65,
+                "y": 0.5
+              },
+              "rotation_deg": 90,
+              "footprint_normalized": {
+                "width": 0.15,
+                "height": 0.08
+              },
+              "placement_class": "interior"
+            }
+          ],
+          "object_count": 5,
+          "design_rationale": "Administrative workroom with a primary desk, staff seating, filing and waste collection."
         },
         {
           "room_id": "ultrasound_603",
           "room_name": "Ultrasound 603",
-          "source_room_type": "unclassified",
-          "furnishing_profile_id": "unassigned_pending_source_review",
-          "objects": [],
-          "object_count": 0,
-          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+          "source_room_type": "ultrasound_room",
+          "furnishing_profile_id": "ultrasound_room",
+          "objects": [
+            {
+              "instance_id": "ultrasound_603__examination_couch__1",
+              "object_id": "examination_couch",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.5,
+                "y": 0.48
+              },
+              "rotation_deg": 90,
+              "footprint_normalized": {
+                "width": 0.14,
+                "height": 0.38
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "ultrasound_603__ultrasound_machine__2",
+              "object_id": "ultrasound_machine",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.27,
+                "y": 0.48
+              },
+              "rotation_deg": 90,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.24
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "ultrasound_603__clinician_stool__3",
+              "object_id": "clinician_stool",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.27,
+                "y": 0.75
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.08,
+                "height": 0.08
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "ultrasound_603__storage_cabinet__4",
+              "object_id": "storage_cabinet",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.78,
+                "y": 0.2
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "ultrasound_603__general_waste_bin__5",
+              "object_id": "general_waste_bin",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.78,
+                "y": 0.78
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.07,
+                "height": 0.07
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "ultrasound_603__hand_hygiene_dispenser__6",
+              "object_id": "hand_hygiene_dispenser",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.5,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.07,
+                "height": 0.07
+              },
+              "placement_class": "wall_adjacent"
+            }
+          ],
+          "object_count": 6,
+          "design_rationale": "Diagnostic ultrasound room with patient couch, machine, operator stool and support storage."
         },
         {
           "room_id": "x_ray_601",
@@ -3537,47 +3704,487 @@
         {
           "room_id": "exam_304",
           "room_name": "Exam 304",
-          "source_room_type": "unclassified",
-          "furnishing_profile_id": "unassigned_pending_source_review",
-          "objects": [],
-          "object_count": 0,
-          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+          "source_room_type": "exam_room",
+          "furnishing_profile_id": "exam_room",
+          "objects": [
+            {
+              "instance_id": "exam_304__examination_couch__1",
+              "object_id": "examination_couch",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.5,
+                "y": 0.48
+              },
+              "rotation_deg": 90,
+              "footprint_normalized": {
+                "width": 0.14,
+                "height": 0.38
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "exam_304__clinician_stool__2",
+              "object_id": "clinician_stool",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.28,
+                "y": 0.48
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.08,
+                "height": 0.08
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "exam_304__diagnostic_wall_set__3",
+              "object_id": "diagnostic_wall_set",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.5,
+                "y": 0.08
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.07,
+                "height": 0.07
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "exam_304__clinical_sink_counter__4",
+              "object_id": "clinical_sink_counter",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.8,
+                "y": 0.2
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.18,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "exam_304__storage_cabinet__5",
+              "object_id": "storage_cabinet",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.8,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.18,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "exam_304__sharps_container__6",
+              "object_id": "sharps_container",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.8,
+                "y": 0.8
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.07,
+                "height": 0.07
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "exam_304__glove_dispenser__7",
+              "object_id": "glove_dispenser",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.5,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.07,
+                "height": 0.07
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "exam_304__general_waste_bin__8",
+              "object_id": "general_waste_bin",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.28,
+                "y": 0.8
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.07,
+                "height": 0.07
+              },
+              "placement_class": "interior"
+            }
+          ],
+          "object_count": 8,
+          "design_rationale": "Medical examination room with couch, clinician position, diagnostics, handwashing and clinical supplies."
         },
         {
           "room_id": "male_changing_303",
           "room_name": "Male Changing 303",
-          "source_room_type": "unclassified",
-          "furnishing_profile_id": "unassigned_pending_source_review",
-          "objects": [],
-          "object_count": 0,
-          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+          "source_room_type": "changing_room",
+          "furnishing_profile_id": "storage",
+          "objects": [
+            {
+              "instance_id": "male_changing_303__changing_cubicle__1",
+              "object_id": "changing_cubicle",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.28,
+                "y": 0.3
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.2
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "male_changing_303__coat_locker__2",
+              "object_id": "coat_locker",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.72,
+                "y": 0.22
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "male_changing_303__coat_locker__3",
+              "object_id": "coat_locker",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.72,
+                "y": 0.42
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "male_changing_303__general_waste_bin__4",
+              "object_id": "general_waste_bin",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.28,
+                "y": 0.78
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.07,
+                "height": 0.07
+              },
+              "placement_class": "interior"
+            }
+          ],
+          "object_count": 4,
+          "design_rationale": "Staff changing room with private changing cubicle, lockers, lighting and waste collection."
         },
         {
           "room_id": "nurse_station_316",
           "room_name": "Nurse Station 316",
-          "source_room_type": "unclassified",
-          "furnishing_profile_id": "unassigned_pending_source_review",
-          "objects": [],
-          "object_count": 0,
-          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+          "source_room_type": "nurse_station",
+          "furnishing_profile_id": "nurse_station",
+          "objects": [
+            {
+              "instance_id": "nurse_station_316__nurse_station_counter__1",
+              "object_id": "nurse_station_counter",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.5,
+                "y": 0.2
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.34,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "nurse_station_316__task_chair__2",
+              "object_id": "task_chair",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.5,
+                "y": 0.43
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.08,
+                "height": 0.08
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "nurse_station_316__status_whiteboard__3",
+              "object_id": "status_whiteboard",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.5,
+                "y": 0.08
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.14,
+                "height": 0.1
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "nurse_station_316__filing_cabinet__4",
+              "object_id": "filing_cabinet",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.8,
+                "y": 0.7
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "nurse_station_316__general_waste_bin__5",
+              "object_id": "general_waste_bin",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.2,
+                "y": 0.75
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.07,
+                "height": 0.07
+              },
+              "placement_class": "interior"
+            }
+          ],
+          "object_count": 5,
+          "design_rationale": "Nursing station with work counter, staff chair, status board and records storage."
         },
         {
           "room_id": "female_changing_301",
           "room_name": "Female Changing 301",
-          "source_room_type": "unclassified",
-          "furnishing_profile_id": "unassigned_pending_source_review",
-          "objects": [],
-          "object_count": 0,
-          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+          "source_room_type": "changing_room",
+          "furnishing_profile_id": "storage",
+          "objects": [
+            {
+              "instance_id": "female_changing_301__changing_cubicle__1",
+              "object_id": "changing_cubicle",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.28,
+                "y": 0.3
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.2,
+                "height": 0.2
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "female_changing_301__coat_locker__2",
+              "object_id": "coat_locker",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.72,
+                "y": 0.22
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "female_changing_301__coat_locker__3",
+              "object_id": "coat_locker",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.72,
+                "y": 0.42
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.1,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "female_changing_301__general_waste_bin__4",
+              "object_id": "general_waste_bin",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.28,
+                "y": 0.78
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.07,
+                "height": 0.07
+              },
+              "placement_class": "interior"
+            }
+          ],
+          "object_count": 4,
+          "design_rationale": "Staff changing room with private changing cubicle, lockers, lighting and waste collection."
         },
         {
           "room_id": "exam_302",
           "room_name": "Exam 302",
-          "source_room_type": "unclassified",
-          "furnishing_profile_id": "unassigned_pending_source_review",
-          "objects": [],
-          "object_count": 0,
-          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+          "source_room_type": "exam_room",
+          "furnishing_profile_id": "exam_room",
+          "objects": [
+            {
+              "instance_id": "exam_302__examination_couch__1",
+              "object_id": "examination_couch",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.5,
+                "y": 0.48
+              },
+              "rotation_deg": 90,
+              "footprint_normalized": {
+                "width": 0.14,
+                "height": 0.38
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "exam_302__clinician_stool__2",
+              "object_id": "clinician_stool",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.28,
+                "y": 0.48
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.08,
+                "height": 0.08
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "exam_302__diagnostic_wall_set__3",
+              "object_id": "diagnostic_wall_set",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.5,
+                "y": 0.08
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.07,
+                "height": 0.07
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "exam_302__clinical_sink_counter__4",
+              "object_id": "clinical_sink_counter",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.8,
+                "y": 0.2
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.18,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "exam_302__storage_cabinet__5",
+              "object_id": "storage_cabinet",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.8,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.18,
+                "height": 0.1
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "exam_302__sharps_container__6",
+              "object_id": "sharps_container",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.8,
+                "y": 0.8
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.07,
+                "height": 0.07
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "exam_302__glove_dispenser__7",
+              "object_id": "glove_dispenser",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.5,
+                "y": 0.92
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.07,
+                "height": 0.07
+              },
+              "placement_class": "wall_adjacent"
+            },
+            {
+              "instance_id": "exam_302__general_waste_bin__8",
+              "object_id": "general_waste_bin",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.28,
+                "y": 0.8
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.07,
+                "height": 0.07
+              },
+              "placement_class": "interior"
+            }
+          ],
+          "object_count": 8,
+          "design_rationale": "Medical examination room with couch, clinician position, diagnostics, handwashing and clinical supplies."
         }
       ],
       "object_instance_count": 214,
@@ -13312,5 +13919,5 @@
     }
   },
   "room_count": 110,
-  "object_instance_count": 787
+  "object_instance_count": 827
 }
