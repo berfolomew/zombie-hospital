@@ -57,7 +57,11 @@ The authored furnishing baseline remains unchanged at 730 instances.
 
 ## 5. Automated validation
 
-The static validator and Godot 4.8 import/scene/smoke tests have passed on several intermediate revisions. CI is running against the latest synchronized map and viewer changes; the exact current-head result should be taken from the newest branch workflow run, not from older intermediate commits.
+The latest map implementation revision passed both checks:
+- [Static validator — passed](https://github.com/berfolomew/zombie-hospital/actions/runs/52676356868)
+- [Godot 4.8 import, scene launch, and smoke test — passed](https://github.com/berfolomew/zombie-hospital/actions/runs/52676356832)
+
+These runs include the corridor-aligned room positions, wall gaps, Tiled architecture layers, validator additions, and Godot wall rendering. Later commits only refreshed documentation.
 
 ## 6. Procedural generation boundary
 
