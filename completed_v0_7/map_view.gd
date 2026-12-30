@@ -259,16 +259,23 @@ func _draw() -> void:
 		if not item_variant is Dictionary:
 			continue
 		var item: Dictionary = item_variant
-		var room_data: Dictionary = _geometry_room(String(item.get("room_id", "")))
-		if room_data.is_empty():
-			continue
-		var pos_data: Dictionary = item.get("position", {})
-		var nx: float = float(pos_data.get("x", 0.5))
-		var ny: float = float(pos_data.get("y", 0.5))
-		var room_width: float = float(room_data.get("width", 0.0))
-		var room_height: float = float(room_data.get("height", 0.0))
-		var world_x: float = float(room_data.get("x", 0.0)) + nx * room_width
-		var world_y: float = float(room_data.get("y", 0.0)) + ny * room_height
+		var world_x: float = 0.0
+		var world_y: float = 0.0
+		if item.get("world_position", null) is Dictionary:
+			var world_position: Dictionary = item.get("world_position", {})
+			world_x = float(world_position.get("x", 0.0))
+			world_y = float(world_position.get("y", 0.0))
+		else:
+			var room_data: Dictionary = _geometry_room(String(item.get("room_id", "")))
+			if room_data.is_empty():
+				continue
+			var pos_data: Dictionary = item.get("position", {})
+			var nx: float = float(pos_data.get("x", 0.5))
+			var ny: float = float(pos_data.get("y", 0.5))
+			var room_width: float = float(room_data.get("width", 0.0))
+			var room_height: float = float(room_data.get("height", 0.0))
+			world_x = float(room_data.get("x", 0.0)) + nx * room_width
+			world_y = float(room_data.get("y", 0.0)) + ny * room_height
 		var center: Vector2 = _world_point(world_x, world_y)
 		var is_prototype: bool = bool(item.get("prototype_only", false))
 		var placement: String = String(item.get("placement_class", "interior"))
