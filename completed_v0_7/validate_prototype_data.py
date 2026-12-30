@@ -50,6 +50,7 @@ class Validator:
         components_doc = self.load_json("component_library.json")
         profiles_doc = self.load_json("object_generation_profiles.json")
         manifest_doc = self.load_json("room_furnishing_manifest.json")
+        floor_templates_doc = self.load_json("floor_templates.json")
 
         objects = objects_doc.get("objects", [])
         components = components_doc.get("components", [])
@@ -90,6 +91,14 @@ class Validator:
 
         if set(templates) != set(TEMPLATES):
             self.fail(f"manifest template IDs differ: {sorted(set(templates)^set(TEMPLATES))}")
+        floor_template_rows = floor_templates_doc.get("templates", [])
+        floor_template_map = {
+            str(row.get("id", "")): row
+            for row in floor_template_rows
+            if isinstance(row, dict)
+        }
+        if set(floor_template_map) != set(TEMPLATES):
+            self.fail("floor_templates.json IDs do not match the three prototype templates")
 
         global_room_ids: set[str] = set()
         global_instance_ids: set[str] = set()
@@ -105,6 +114,18 @@ class Validator:
             geometry_rooms = geometry.get("rooms", [])
             geometry_ids = [str(r.get("id", "")) for r in geometry_rooms if isinstance(r, dict)]
             self._unique_nonempty(f"{template_id} geometry room", geometry_ids)
+            if geometry.get("units") != "abstract_feet":
+                self.fail(f"{geometry_name}: expected abstract_feet units")
+            for geometry_room in geometry_rooms:
+                if not isinstance(geometry_room, dict):
+                    self.fail(f"{geometry_name}: non-object room geometry record")
+                    continue
+                for dimension in ("x", "y", "width", "height"):
+                    if not self.finite_number(geometry_room.get(dimension)):
+                        self.fail(f"{geometry_name}: {geometry_room.get('id')} has invalid {dimension}")
+                if self.finite_number(geometry_room.get("width")) and self.finite_number(geometry_room.get("height")):
+                    if float(geometry_room["width"]) <= 0.0 or float(geometry_room["height"]) <= 0.0:
+                        self.fail(f"{geometry_name}: {geometry_room.get('id')} has non-positive room dimensions")
             manifest_ids: list[str] = []
             instance_count = 0
             for room in rooms:
@@ -159,6 +180,12 @@ class Validator:
 
             tmj = self.load_json(tmj_name)
             width, height = tmj.get("width"), tmj.get("height")
+            floor_row = floor_template_map.get(template_id, {})
+            if floor_row:
+                if floor_row.get("width_tiles") != width or floor_row.get("height_tiles") != height:
+                    self.fail(f"{template_id}: floor_templates dimensions disagree with {tmj_name}")
+                if floor_row.get("tile_pixels") != tmj.get("tilewidth") or tmj.get("tilewidth") != tmj.get("tileheight"):
+                    self.fail(f"{template_id}: floor_templates tile pixel size disagrees with {tmj_name}")
             if not isinstance(width, int) or not isinstance(height, int):
                 self.fail(f"{tmj_name}: map width/height must be integers")
             else:
