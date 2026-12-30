@@ -387,10 +387,6 @@
         {
           "center": 9.28,
           "width": 1.5
-        },
-        {
-          "center": 9.28,
-          "width": 1.5
         }
       ]
     },
@@ -404,10 +400,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 6.83,
-          "width": 1.5
-        },
         {
           "center": 6.83,
           "width": 1.5
@@ -465,10 +457,6 @@
         {
           "center": 6.83,
           "width": 1.5
-        },
-        {
-          "center": 6.83,
-          "width": 1.5
         }
       ]
     },
@@ -482,10 +470,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 6.83,
-          "width": 1.5
-        },
         {
           "center": 6.83,
           "width": 1.5
@@ -538,10 +522,6 @@
         {
           "center": 6.83,
           "width": 1.5
-        },
-        {
-          "center": 6.83,
-          "width": 1.5
         }
       ]
     },
@@ -577,10 +557,6 @@
         },
         {
           "center": 43.3,
-          "width": 1.5
-        },
-        {
-          "center": 50.03,
           "width": 1.5
         }
       ]
@@ -645,10 +621,6 @@
         {
           "center": 25.23,
           "width": 1.5
-        },
-        {
-          "center": 18.08,
-          "width": 1.5
         }
       ]
     },
@@ -676,10 +648,6 @@
         {
           "center": 15.48,
           "width": 1.5
-        },
-        {
-          "center": 15.48,
-          "width": 1.5
         }
       ]
     },
@@ -693,10 +661,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 9.28,
-          "width": 1.5
-        },
         {
           "center": 9.28,
           "width": 1.5
@@ -724,10 +688,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 15.48,
-          "width": 1.5
-        },
         {
           "center": 15.48,
           "width": 1.5
@@ -774,10 +734,6 @@
         {
           "center": 9.28,
           "width": 1.5
-        },
-        {
-          "center": 9.28,
-          "width": 1.5
         }
       ]
     },
@@ -791,10 +747,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 25.19,
-          "width": 1.5
-        },
         {
           "center": 25.19,
           "width": 1.5
@@ -830,10 +782,6 @@
         {
           "center": 9.28,
           "width": 1.5
-        },
-        {
-          "center": 9.28,
-          "width": 1.5
         }
       ]
     },
@@ -850,10 +798,6 @@
         {
           "center": 9.28,
           "width": 1.5
-        },
-        {
-          "center": 9.28,
-          "width": 1.5
         }
       ]
     },
@@ -867,10 +811,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 33.46,
-          "width": 1.5
-        },
         {
           "center": 33.46,
           "width": 1.5
@@ -901,10 +841,6 @@
         {
           "center": 9.28,
           "width": 1.5
-        },
-        {
-          "center": 9.28,
-          "width": 1.5
         }
       ]
     },
@@ -921,10 +857,6 @@
         {
           "center": 9.28,
           "width": 1.5
-        },
-        {
-          "center": 9.28,
-          "width": 1.5
         }
       ]
     },
@@ -938,10 +870,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 40.56,
-          "width": 1.5
-        },
         {
           "center": 40.56,
           "width": 1.5
@@ -972,10 +900,6 @@
         {
           "center": 9.28,
           "width": 1.5
-        },
-        {
-          "center": 9.28,
-          "width": 1.5
         }
       ]
     },
@@ -992,10 +916,6 @@
         {
           "center": 9.28,
           "width": 1.5
-        },
-        {
-          "center": 9.28,
-          "width": 1.5
         }
       ]
     },
@@ -1009,10 +929,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 48.2,
-          "width": 1.5
-        },
         {
           "center": 48.2,
           "width": 1.5
@@ -1064,10 +980,6 @@
         {
           "center": 26.35,
           "width": 1.5
-        },
-        {
-          "center": 26.35,
-          "width": 1.5
         }
       ]
     },
@@ -1097,10 +1009,6 @@
           "width": 1.5
         },
         {
-          "center": 25.13,
-          "width": 1.5
-        },
-        {
           "center": 32.29,
           "width": 1.5
         }
@@ -1116,10 +1024,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 26.35,
-          "width": 1.5
-        },
         {
           "center": 26.35,
           "width": 1.5
@@ -1175,10 +1079,6 @@
         {
           "center": 39.6,
           "width": 1.5
-        },
-        {
-          "center": 47.4,
-          "width": 1.5
         }
       ]
     },
@@ -1192,10 +1092,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 18.08,
-          "width": 1.5
-        },
         {
           "center": 18.08,
           "width": 1.5
@@ -1215,10 +1111,6 @@
         {
           "center": 18.08,
           "width": 1.5
-        },
-        {
-          "center": 18.08,
-          "width": 1.5
         }
       ]
     },
@@ -1232,10 +1124,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 25.13,
-          "width": 1.5
-        },
         {
           "center": 25.13,
           "width": 1.5
@@ -1255,10 +1143,6 @@
         {
           "center": 25.19,
           "width": 1.5
-        },
-        {
-          "center": 25.19,
-          "width": 1.5
         }
       ]
     },
@@ -1275,10 +1159,6 @@
         {
           "center": 18.08,
           "width": 1.5
-        },
-        {
-          "center": 18.08,
-          "width": 1.5
         }
       ]
     },
@@ -1292,10 +1172,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 18.08,
-          "width": 1.5
-        },
         {
           "center": 18.08,
           "width": 1.5
@@ -1331,10 +1207,6 @@
         {
           "center": 33.46,
           "width": 1.5
-        },
-        {
-          "center": 33.46,
-          "width": 1.5
         }
       ]
     },
@@ -1351,10 +1223,6 @@
         {
           "center": 18.08,
           "width": 1.5
-        },
-        {
-          "center": 18.08,
-          "width": 1.5
         }
       ]
     },
@@ -1368,10 +1236,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 18.08,
-          "width": 1.5
-        },
         {
           "center": 18.08,
           "width": 1.5
@@ -1407,10 +1271,6 @@
         {
           "center": 40.56,
           "width": 1.5
-        },
-        {
-          "center": 40.56,
-          "width": 1.5
         }
       ]
     },
@@ -1424,10 +1284,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 18.08,
-          "width": 1.5
-        },
         {
           "center": 18.08,
           "width": 1.5
@@ -1458,10 +1314,6 @@
         {
           "center": 47.4,
           "width": 1.5
-        },
-        {
-          "center": 47.4,
-          "width": 1.5
         }
       ]
     },
@@ -1475,10 +1327,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 48.2,
-          "width": 1.5
-        },
         {
           "center": 48.2,
           "width": 1.5
@@ -1514,10 +1362,6 @@
         {
           "center": 40.31,
           "width": 1.5
-        },
-        {
-          "center": 40.31,
-          "width": 1.5
         }
       ]
     },
@@ -1531,10 +1375,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 28.72,
-          "width": 1.5
-        },
         {
           "center": 28.72,
           "width": 1.5
@@ -1565,10 +1405,6 @@
         {
           "center": 40.31,
           "width": 1.5
-        },
-        {
-          "center": 40.31,
-          "width": 1.5
         }
       ]
     },
@@ -1585,10 +1421,6 @@
         {
           "center": 40.31,
           "width": 1.5
-        },
-        {
-          "center": 40.31,
-          "width": 1.5
         }
       ]
     },
@@ -1602,10 +1434,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 39.66,
-          "width": 1.5
-        },
         {
           "center": 39.66,
           "width": 1.5
@@ -1641,10 +1469,6 @@
         {
           "center": 40.31,
           "width": 1.5
-        },
-        {
-          "center": 40.31,
-          "width": 1.5
         }
       ]
     },
@@ -1669,10 +1493,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 47.55,
-          "width": 1.5
-        },
         {
           "center": 47.55,
           "width": 1.5
@@ -1703,10 +1523,6 @@
         {
           "center": 50.03,
           "width": 1.5
-        },
-        {
-          "center": 50.03,
-          "width": 1.5
         }
       ]
     },
@@ -1720,10 +1536,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 52.91,
-          "width": 1.5
-        },
         {
           "center": 52.91,
           "width": 1.5
@@ -1754,10 +1566,6 @@
         {
           "center": 28.72,
           "width": 1.5
-        },
-        {
-          "center": 28.72,
-          "width": 1.5
         }
       ]
     },
@@ -1774,10 +1582,6 @@
         {
           "center": 52.91,
           "width": 1.5
-        },
-        {
-          "center": 52.91,
-          "width": 1.5
         }
       ]
     },
@@ -1791,10 +1595,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 52.91,
-          "width": 1.5
-        },
         {
           "center": 52.91,
           "width": 1.5
@@ -1830,10 +1630,6 @@
         {
           "center": 39.66,
           "width": 1.5
-        },
-        {
-          "center": 39.66,
-          "width": 1.5
         }
       ]
     },
@@ -1847,10 +1643,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 52.91,
-          "width": 1.5
-        },
         {
           "center": 52.91,
           "width": 1.5
@@ -1892,10 +1684,6 @@
         {
           "center": 47.55,
           "width": 1.5
-        },
-        {
-          "center": 47.55,
-          "width": 1.5
         }
       ]
     },
@@ -1920,10 +1708,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 70.94,
-          "width": 1.5
-        },
         {
           "center": 70.94,
           "width": 1.5
@@ -1965,10 +1749,6 @@
         {
           "center": 70.94,
           "width": 1.5
-        },
-        {
-          "center": 70.94,
-          "width": 1.5
         }
       ]
     },
@@ -1982,10 +1762,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 70.94,
-          "width": 1.5
-        },
         {
           "center": 70.94,
           "width": 1.5
@@ -2037,10 +1813,6 @@
         {
           "center": 70.94,
           "width": 1.5
-        },
-        {
-          "center": 70.94,
-          "width": 1.5
         }
       ]
     },
@@ -2054,10 +1826,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 70.94,
-          "width": 1.5
-        },
         {
           "center": 70.94,
           "width": 1.5
@@ -2096,10 +1864,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 70.94,
-          "width": 1.5
-        },
         {
           "center": 70.94,
           "width": 1.5
@@ -2148,12 +1912,7 @@
       "y2": 13.45,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 84.38,
-          "width": 1.8
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_nurse_station_east_28_s",
@@ -2164,12 +1923,7 @@
       "y2": 21.56,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 84.38,
-          "width": 1.8
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_nurse_station_east_28_e",
@@ -2182,12 +1936,8 @@
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 15.48,
-          "width": 1.5
-        },
-        {
-          "center": 15.48,
-          "width": 1.5
+          "center": 17.5,
+          "width": 1.8
         }
       ]
     },
@@ -2253,10 +2003,6 @@
         {
           "center": 6.83,
           "width": 1.5
-        },
-        {
-          "center": 6.83,
-          "width": 1.5
         }
       ]
     },
@@ -2295,10 +2041,6 @@
         {
           "center": 6.83,
           "width": 1.5
-        },
-        {
-          "center": 6.83,
-          "width": 1.5
         }
       ]
     },
@@ -2322,7 +2064,12 @@
       "y2": 10.46,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 85.395,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_exam_east_side_31_s",
@@ -2366,7 +2113,12 @@
       "y2": 21.67,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 85.395,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_doctor_s_office_east_mid_32_s",
@@ -2410,7 +2162,12 @@
       "y2": 31.06,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 85.395,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_exam_east_mid_33_s",
@@ -2454,7 +2211,12 @@
       "y2": 37.9,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 85.395,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_exam_east_lower_1_34_s",
@@ -2498,7 +2260,12 @@
       "y2": 44.94,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 85.395,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_exam_east_lower_2_35_s",
@@ -2542,7 +2309,12 @@
       "y2": 54.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 9.335,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_doctor_s_office_south_36_s",
@@ -2586,7 +2358,12 @@
       "y2": 54.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 18.185,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_exam_south_37_s",
@@ -2630,7 +2407,12 @@
       "y2": 54.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 25.445,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_exam_south_38_s",
@@ -2674,7 +2456,12 @@
       "y2": 54.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 32.705,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_exam_south_39_s",
@@ -2718,7 +2505,12 @@
       "y2": 54.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 40.445,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_doctor_s_office_south_40_s",
@@ -2762,7 +2554,12 @@
       "y2": 54.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 50.69,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_doctor_s_office_south_41_s",
@@ -2806,7 +2603,12 @@
       "y2": 54.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 60.83,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_exam_south_42_s",
@@ -2850,7 +2652,12 @@
       "y2": 54.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 68.89,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_exam_south_43_s",
@@ -2894,7 +2701,12 @@
       "y2": 54.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 76.95,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_exam_south_44_s",
@@ -2938,7 +2750,12 @@
       "y2": 54.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 85.27,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_doctor_s_office_south_45_s",
@@ -3733,26 +3550,6 @@
       "y": 44.94,
       "width": 1.5,
       "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "exterior_nurse_station_east_28_n",
-      "room_a": "nurse_station_east_28",
-      "room_b": null,
-      "x": 84.38,
-      "y": 13.45,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
-      "status": "closed"
-    },
-    {
-      "id": "exterior_nurse_station_east_28_s",
-      "room_a": "nurse_station_east_28",
-      "room_b": null,
-      "x": 84.38,
-      "y": 21.56,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
       "status": "closed"
     },
     {
