@@ -248,12 +248,7 @@
       "y2": 5.11,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 11.95,
-          "width": 1.8
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_nw_1_s",
@@ -264,12 +259,7 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 11.95,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_nw_1_e",
@@ -296,12 +286,7 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 10.71,
-          "width": 1.8
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_single_patient_room_n1_2_n",
@@ -323,7 +308,12 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 23.415,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_single_patient_room_n1_2_e",
@@ -334,12 +324,7 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 10.71,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_single_patient_room_n1_2_w",
@@ -377,7 +362,12 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 30.715,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_single_patient_room_n2_3_e",
@@ -388,12 +378,7 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 10.71,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_single_patient_room_n2_3_w",
@@ -404,12 +389,7 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 10.71,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_single_patient_room_n3_4_n",
@@ -420,12 +400,7 @@
       "y2": 5.11,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 37.97,
-          "width": 1.8
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_single_patient_room_n3_4_s",
@@ -440,6 +415,10 @@
         {
           "center": 37.97,
           "width": 1.8
+        },
+        {
+          "center": 37.970000000000006,
+          "width": 1.5
         }
       ]
     },
@@ -452,12 +431,7 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 10.71,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_single_patient_room_n3_4_w",
@@ -468,12 +442,7 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 10.71,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_n2_5_n",
@@ -495,7 +464,12 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 48.535000000000004,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_four_patient_room_n2_5_e",
@@ -506,12 +480,7 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 10.71,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_n2_5_w",
@@ -522,12 +491,7 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 10.71,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_n3_6_n",
@@ -549,7 +513,12 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 62.555,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_four_patient_room_n3_6_e",
@@ -560,12 +529,7 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 10.71,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_n3_6_w",
@@ -576,12 +540,7 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 10.71,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_n4_7_n",
@@ -592,12 +551,7 @@
       "y2": 5.11,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 76.64,
-          "width": 1.8
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_n4_7_s",
@@ -612,6 +566,10 @@
         {
           "center": 76.64,
           "width": 1.8
+        },
+        {
+          "center": 76.635,
+          "width": 1.5
         }
       ]
     },
@@ -624,12 +582,7 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 10.71,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_n4_7_w",
@@ -640,12 +593,7 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 10.71,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_two_patient_room_ne1_8_n",
@@ -667,12 +615,7 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 85.5640380549683,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_two_patient_room_ne1_8_e",
@@ -699,12 +642,7 @@
       "y2": 16.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 10.71,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_west_2_10_n",
@@ -715,12 +653,7 @@
       "y2": 16.41,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 11.95,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_west_2_10_s",
@@ -731,12 +664,7 @@
       "y2": 27.810000000000002,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 11.95,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_west_2_10_e",
@@ -763,12 +691,7 @@
       "y2": 27.810000000000002,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 22.11,
-          "width": 1.8
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_west_3_11_n",
@@ -779,12 +702,7 @@
       "y2": 27.92,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 11.95,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_west_3_11_s",
@@ -795,12 +713,7 @@
       "y2": 39.43,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 11.95,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_west_3_11_e",
@@ -838,12 +751,7 @@
       "y2": 39.53,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 11.95,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_four_patient_room_west_4_12_s",
@@ -895,7 +803,7 @@
       "openings": [
         {
           "center": 23.52,
-          "width": 1.8
+          "width": 1.5
         }
       ]
     },
@@ -908,12 +816,7 @@
       "y2": 29.189999999999998,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 23.52,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_toilet_room_west_13_e",
@@ -924,12 +827,7 @@
       "y2": 29.189999999999998,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 24.88,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_toilet_room_west_13_w",
@@ -978,7 +876,12 @@
       "y2": 29.189999999999998,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 24.875,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_shower_room_west_14_w",
@@ -989,12 +892,7 @@
       "y2": 29.189999999999998,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 24.88,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_mechanical_room_west_15_n",
@@ -1005,12 +903,7 @@
       "y2": 29.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 23.52,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_mechanical_room_west_15_s",
@@ -1032,7 +925,12 @@
       "y2": 33.67,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 31.485,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_mechanical_room_west_15_w",
@@ -1061,8 +959,8 @@
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 27.15,
-          "width": 1.8
+          "center": 27.145,
+          "width": 1.5
         }
       ]
     },
@@ -1075,12 +973,7 @@
       "y2": 50.82,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 27.15,
-          "width": 1.8
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_quiet_room_16_e",
@@ -1091,12 +984,7 @@
       "y2": 50.82,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 45.17,
-          "width": 1.8
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_quiet_room_16_w",
@@ -1145,12 +1033,7 @@
       "y2": 35.589999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 32.02,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_medical_storage_records_17_w",
@@ -1161,7 +1044,12 @@
       "y2": 35.589999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 32.019999999999996,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_office_1_18_n",
@@ -1183,7 +1071,12 @@
       "y2": 35.589999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 48.37,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_office_1_18_e",
@@ -1194,12 +1087,7 @@
       "y2": 35.589999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 32.02,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_office_1_18_w",
@@ -1210,12 +1098,7 @@
       "y2": 35.589999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 32.02,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_office_2_19_n",
@@ -1241,6 +1124,10 @@
         {
           "center": 54.56,
           "width": 1.8
+        },
+        {
+          "center": 54.56,
+          "width": 1.5
         }
       ]
     },
@@ -1253,12 +1140,7 @@
       "y2": 35.589999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 32.02,
-          "width": 1.8
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_office_2_19_w",
@@ -1269,12 +1151,7 @@
       "y2": 35.589999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 32.02,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_counseling_20_n",
@@ -1285,7 +1162,12 @@
       "y2": 20.56,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 69.07,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_counseling_20_s",
@@ -1307,12 +1189,7 @@
       "y2": 29.189999999999998,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 24.88,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_counseling_20_w",
@@ -1334,7 +1211,12 @@
       "y2": 20.56,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 79.89,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_intake_21_s",
@@ -1345,12 +1227,7 @@
       "y2": 29.189999999999998,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 79.89,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_intake_21_e",
@@ -1361,12 +1238,7 @@
       "y2": 29.189999999999998,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 22.8,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_intake_21_w",
@@ -1377,12 +1249,7 @@
       "y2": 29.189999999999998,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 24.88,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_mechanical_room_east_22_n",
@@ -1396,10 +1263,6 @@
       "openings": [
         {
           "center": 87.2,
-          "width": 1.5
-        },
-        {
-          "center": 85.5640380549683,
           "width": 1.5
         }
       ]
@@ -1435,8 +1298,8 @@
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 20.73,
-          "width": 1.8
+          "center": 20.725,
+          "width": 1.5
         }
       ]
     },
@@ -1449,12 +1312,7 @@
       "y2": 25.04,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 22.8,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_men_s_toilet_23_n",
@@ -1465,12 +1323,7 @@
       "y2": 29.3,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 79.89,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_men_s_toilet_23_s",
@@ -1481,7 +1334,12 @@
       "y2": 35.69,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 79.89,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_men_s_toilet_23_e",
@@ -1493,10 +1351,6 @@
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
-        {
-          "center": 31.48,
-          "width": 1.5
-        },
         {
           "center": 34.73,
           "width": 1.5
@@ -1543,10 +1397,6 @@
         {
           "center": 87.92,
           "width": 1.5
-        },
-        {
-          "center": 86.2088888888889,
-          "width": 1.5
         }
       ]
     },
@@ -1570,12 +1420,7 @@
       "y2": 33.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 31.48,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_women_s_toilet_25_n",
@@ -1590,10 +1435,6 @@
         {
           "center": 87.92,
           "width": 1.5
-        },
-        {
-          "center": 86.2088888888889,
-          "width": 1.5
         }
       ]
     },
@@ -1606,12 +1447,7 @@
       "y2": 39.43,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 87.92,
-          "width": 1.8
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_women_s_toilet_25_e",
@@ -1622,12 +1458,7 @@
       "y2": 39.43,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 36.61,
-          "width": 1.8
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_women_s_toilet_25_w",
@@ -1640,7 +1471,7 @@
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 34.73,
+          "center": 36.605000000000004,
           "width": 1.5
         }
       ]
@@ -1654,7 +1485,12 @@
       "y2": 39.53,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 43.519999999999996,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_study_library_26_s",
@@ -1676,12 +1512,7 @@
       "y2": 50.82,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 45.17,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_study_library_26_w",
@@ -1703,7 +1534,12 @@
       "y2": 39.53,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 55.735,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_group_patient_room_27_s",
@@ -1725,12 +1561,7 @@
       "y2": 50.82,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 45.17,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_group_patient_room_27_w",
@@ -1741,12 +1572,7 @@
       "y2": 50.82,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 45.17,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_activity_room_28_n",
@@ -1761,6 +1587,10 @@
         {
           "center": 69.71,
           "width": 1.8
+        },
+        {
+          "center": 69.71,
+          "width": 1.5
         }
       ]
     },
@@ -1773,12 +1603,7 @@
       "y2": 50.82,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 69.71,
-          "width": 1.8
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_activity_room_28_e",
@@ -1789,12 +1614,7 @@
       "y2": 50.82,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 48.05,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_activity_room_28_w",
@@ -1805,12 +1625,7 @@
       "y2": 50.82,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 45.17,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_storage_east_29_n",
@@ -1821,7 +1636,12 @@
       "y2": 45.28,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 83.84,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_storage_east_29_s",
@@ -1854,12 +1674,7 @@
       "y2": 50.82,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 48.05,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_expl_rm_30_n",
@@ -1903,45 +1718,10 @@
       "y2": 26.5,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 24.349999999999998,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     }
   ],
   "doors": [
-    {
-      "id": "exterior_four_patient_room_nw_1_n",
-      "room_a": "four_patient_room_nw_1",
-      "room_b": null,
-      "x": 11.95,
-      "y": 5.11,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
-      "status": "closed"
-    },
-    {
-      "id": "door_four_patient_room_nw_1_four_patient_room_west_2_10",
-      "room_a": "four_patient_room_nw_1",
-      "room_b": "four_patient_room_west_2_10",
-      "x": 11.95,
-      "y": 16.3,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "exterior_four_patient_room_nw_1_w",
-      "room_a": "four_patient_room_nw_1",
-      "room_b": null,
-      "x": 4.16,
-      "y": 10.71,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
-      "status": "closed"
-    },
     {
       "id": "door_four_patient_room_nw_1_single_patient_room_n1_2",
       "room_a": "four_patient_room_nw_1",
@@ -1963,46 +1743,6 @@
       "status": "closed"
     },
     {
-      "id": "door_single_patient_room_n1_2_single_patient_room_n2_3",
-      "room_a": "single_patient_room_n1_2",
-      "room_b": "single_patient_room_n2_3",
-      "x": 26.99,
-      "y": 10.71,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_single_patient_room_n2_3_single_patient_room_n1_2",
-      "room_a": "single_patient_room_n2_3",
-      "room_b": "single_patient_room_n1_2",
-      "x": 27.09,
-      "y": 10.71,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_single_patient_room_n2_3_single_patient_room_n3_4",
-      "room_a": "single_patient_room_n2_3",
-      "room_b": "single_patient_room_n3_4",
-      "x": 34.34,
-      "y": 10.71,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "exterior_single_patient_room_n3_4_n",
-      "room_a": "single_patient_room_n3_4",
-      "room_b": null,
-      "x": 37.97,
-      "y": 5.11,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
-      "status": "closed"
-    },
-    {
       "id": "exterior_single_patient_room_n3_4_s",
       "room_a": "single_patient_room_n3_4",
       "room_b": null,
@@ -2012,76 +1752,6 @@
       "type": "exterior_or_stair_connection",
       "status": "closed",
       "corridor_id": "north_patient_corridor"
-    },
-    {
-      "id": "door_single_patient_room_n3_4_single_patient_room_n2_3",
-      "room_a": "single_patient_room_n3_4",
-      "room_b": "single_patient_room_n2_3",
-      "x": 34.45,
-      "y": 10.71,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_single_patient_room_n3_4_four_patient_room_n2_5",
-      "room_a": "single_patient_room_n3_4",
-      "room_b": "four_patient_room_n2_5",
-      "x": 41.49,
-      "y": 10.71,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_four_patient_room_n2_5_single_patient_room_n3_4",
-      "room_a": "four_patient_room_n2_5",
-      "room_b": "single_patient_room_n3_4",
-      "x": 41.6,
-      "y": 10.71,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_four_patient_room_n2_5_four_patient_room_n3_6",
-      "room_a": "four_patient_room_n2_5",
-      "room_b": "four_patient_room_n3_6",
-      "x": 55.47,
-      "y": 10.71,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_four_patient_room_n3_6_four_patient_room_n2_5",
-      "room_a": "four_patient_room_n3_6",
-      "room_b": "four_patient_room_n2_5",
-      "x": 55.57,
-      "y": 10.71,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_four_patient_room_n3_6_four_patient_room_n4_7",
-      "room_a": "four_patient_room_n3_6",
-      "room_b": "four_patient_room_n4_7",
-      "x": 69.54,
-      "y": 10.71,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "exterior_four_patient_room_n4_7_n",
-      "room_a": "four_patient_room_n4_7",
-      "room_b": null,
-      "x": 76.64,
-      "y": 5.11,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
-      "status": "closed"
     },
     {
       "id": "exterior_four_patient_room_n4_7_s",
@@ -2095,101 +1765,11 @@
       "corridor_id": "north_patient_corridor"
     },
     {
-      "id": "door_four_patient_room_n4_7_four_patient_room_n3_6",
-      "room_a": "four_patient_room_n4_7",
-      "room_b": "four_patient_room_n3_6",
-      "x": 69.65,
-      "y": 10.71,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_four_patient_room_n4_7_two_patient_room_ne1_8",
-      "room_a": "four_patient_room_n4_7",
-      "room_b": "two_patient_room_ne1_8",
-      "x": 83.67186046511628,
-      "y": 10.71,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_two_patient_room_ne1_8_mechanical_room_east_22",
-      "room_a": "two_patient_room_ne1_8",
-      "room_b": "mechanical_room_east_22",
-      "x": 85.5640380549683,
-      "y": 16.3,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_two_patient_room_ne1_8_four_patient_room_n4_7",
-      "room_a": "two_patient_room_ne1_8",
-      "room_b": "four_patient_room_n4_7",
-      "x": 83.73,
-      "y": 10.71,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_four_patient_room_west_2_10_four_patient_room_nw_1",
-      "room_a": "four_patient_room_west_2_10",
-      "room_b": "four_patient_room_nw_1",
-      "x": 11.95,
-      "y": 16.41,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_four_patient_room_west_2_10_four_patient_room_west_3_11",
-      "room_a": "four_patient_room_west_2_10",
-      "room_b": "four_patient_room_west_3_11",
-      "x": 11.95,
-      "y": 27.81,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "exterior_four_patient_room_west_2_10_w",
-      "room_a": "four_patient_room_west_2_10",
-      "room_b": null,
-      "x": 4.16,
-      "y": 22.11,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
-      "status": "closed"
-    },
-    {
       "id": "door_four_patient_room_west_2_10_toilet_room_west_13",
       "room_a": "four_patient_room_west_2_10",
       "room_b": "toilet_room_west_13",
       "x": 19.73,
       "y": 24.19,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_four_patient_room_west_3_11_four_patient_room_west_2_10",
-      "room_a": "four_patient_room_west_3_11",
-      "room_b": "four_patient_room_west_2_10",
-      "x": 11.95,
-      "y": 27.92,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_four_patient_room_west_3_11_four_patient_room_west_4_12",
-      "room_a": "four_patient_room_west_3_11",
-      "room_b": "four_patient_room_west_4_12",
-      "x": 11.95,
-      "y": 39.43,
       "width": 1.5,
       "type": "interior",
       "status": "closed"
@@ -2205,41 +1785,11 @@
       "status": "closed"
     },
     {
-      "id": "door_four_patient_room_west_4_12_four_patient_room_west_3_11",
-      "room_a": "four_patient_room_west_4_12",
-      "room_b": "four_patient_room_west_3_11",
-      "x": 11.95,
-      "y": 39.53,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
       "id": "door_four_patient_room_west_4_12_quiet_room_16",
       "room_a": "four_patient_room_west_4_12",
       "room_b": "quiet_room_16",
       "x": 19.73,
       "y": 45.17,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "exterior_toilet_room_west_13_n",
-      "room_a": "toilet_room_west_13",
-      "room_b": null,
-      "x": 23.52,
-      "y": 20.56,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
-      "status": "closed"
-    },
-    {
-      "id": "door_toilet_room_west_13_mechanical_room_west_15",
-      "room_a": "toilet_room_west_13",
-      "room_b": "mechanical_room_west_15",
-      "x": 23.52,
-      "y": 29.19,
       "width": 1.5,
       "type": "interior",
       "status": "closed"
@@ -2255,36 +1805,6 @@
       "status": "closed"
     },
     {
-      "id": "door_toilet_room_west_13_shower_room_west_14",
-      "room_a": "toilet_room_west_13",
-      "room_b": "shower_room_west_14",
-      "x": 27.2,
-      "y": 24.88,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_shower_room_west_14_toilet_room_west_13",
-      "room_a": "shower_room_west_14",
-      "room_b": "toilet_room_west_13",
-      "x": 27.31,
-      "y": 24.88,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_mechanical_room_west_15_toilet_room_west_13",
-      "room_a": "mechanical_room_west_15",
-      "room_b": "toilet_room_west_13",
-      "x": 23.52,
-      "y": 29.3,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
       "id": "door_mechanical_room_west_15_four_patient_room_west_3_11",
       "room_a": "mechanical_room_west_15",
       "room_b": "four_patient_room_west_3_11",
@@ -2295,71 +1815,11 @@
       "status": "closed"
     },
     {
-      "id": "exterior_quiet_room_16_n",
-      "room_a": "quiet_room_16",
-      "room_b": null,
-      "x": 27.15,
-      "y": 39.53,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
-      "status": "closed"
-    },
-    {
-      "id": "exterior_quiet_room_16_s",
-      "room_a": "quiet_room_16",
-      "room_b": null,
-      "x": 27.15,
-      "y": 50.82,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
-      "status": "closed"
-    },
-    {
       "id": "door_quiet_room_16_four_patient_room_west_4_12",
       "room_a": "quiet_room_16",
       "room_b": "four_patient_room_west_4_12",
       "x": 19.84,
       "y": 45.17,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "exterior_quiet_room_16_e",
-      "room_a": "quiet_room_16",
-      "room_b": null,
-      "x": 34.45,
-      "y": 45.17,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
-      "status": "closed"
-    },
-    {
-      "id": "door_medical_storage_records_17_office_1_18",
-      "room_a": "medical_storage_records_17",
-      "room_b": "office_1_18",
-      "x": 45.23,
-      "y": 32.02,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_office_1_18_medical_storage_records_17",
-      "room_a": "office_1_18",
-      "room_b": "medical_storage_records_17",
-      "x": 45.33,
-      "y": 32.02,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_office_1_18_office_2_19",
-      "room_a": "office_1_18",
-      "room_b": "office_2_19",
-      "x": 51.41,
-      "y": 32.02,
       "width": 1.5,
       "type": "interior",
       "status": "closed"
@@ -2376,76 +1836,6 @@
       "corridor_id": "central_staff_corridor"
     },
     {
-      "id": "door_office_2_19_office_1_18",
-      "room_a": "office_2_19",
-      "room_b": "office_1_18",
-      "x": 51.52,
-      "y": 32.02,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "exterior_office_2_19_e",
-      "room_a": "office_2_19",
-      "room_b": null,
-      "x": 57.6,
-      "y": 32.02,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
-      "status": "closed"
-    },
-    {
-      "id": "door_counseling_20_intake_21",
-      "room_a": "counseling_20",
-      "room_b": "intake_21",
-      "x": 76.27,
-      "y": 24.88,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_intake_21_men_s_toilet_23",
-      "room_a": "intake_21",
-      "room_b": "men_s_toilet_23",
-      "x": 79.89,
-      "y": 29.19,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_intake_21_counseling_20",
-      "room_a": "intake_21",
-      "room_b": "counseling_20",
-      "x": 76.37,
-      "y": 24.88,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_intake_21_mechanical_room_east_22",
-      "room_a": "intake_21",
-      "room_b": "mechanical_room_east_22",
-      "x": 83.41,
-      "y": 22.8,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_mechanical_room_east_22_two_patient_room_ne1_8",
-      "room_a": "mechanical_room_east_22",
-      "room_b": "two_patient_room_ne1_8",
-      "x": 85.5640380549683,
-      "y": 16.41,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
       "id": "door_mechanical_room_east_22_women_s_shower_24",
       "room_a": "mechanical_room_east_22",
       "room_b": "women_s_shower_24",
@@ -2456,141 +1846,11 @@
       "status": "closed"
     },
     {
-      "id": "door_mechanical_room_east_22_intake_21",
-      "room_a": "mechanical_room_east_22",
-      "room_b": "intake_21",
-      "x": 83.52,
-      "y": 22.8,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "exterior_mechanical_room_east_22_e",
-      "room_a": "mechanical_room_east_22",
-      "room_b": null,
-      "x": 90.67,
-      "y": 20.73,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
-      "status": "closed"
-    },
-    {
-      "id": "door_men_s_toilet_23_intake_21",
-      "room_a": "men_s_toilet_23",
-      "room_b": "intake_21",
-      "x": 79.89,
-      "y": 29.3,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_men_s_toilet_23_women_s_shower_24",
-      "room_a": "men_s_toilet_23",
-      "room_b": "women_s_shower_24",
-      "x": 83.45277777777777,
-      "y": 31.48,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
       "id": "door_women_s_shower_24_mechanical_room_east_22",
       "room_a": "women_s_shower_24",
       "room_b": "mechanical_room_east_22",
       "x": 85.70166666666667,
       "y": 25.14,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_women_s_shower_24_women_s_toilet_25",
-      "room_a": "women_s_shower_24",
-      "room_b": "women_s_toilet_25",
-      "x": 86.2088888888889,
-      "y": 33.66,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_women_s_shower_24_men_s_toilet_23",
-      "room_a": "women_s_shower_24",
-      "room_b": "men_s_toilet_23",
-      "x": 83.52,
-      "y": 31.48,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_women_s_toilet_25_women_s_shower_24",
-      "room_a": "women_s_toilet_25",
-      "room_b": "women_s_shower_24",
-      "x": 86.2088888888889,
-      "y": 33.78,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "exterior_women_s_toilet_25_s",
-      "room_a": "women_s_toilet_25",
-      "room_b": null,
-      "x": 87.92,
-      "y": 39.43,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
-      "status": "closed"
-    },
-    {
-      "id": "door_women_s_toilet_25_men_s_toilet_23",
-      "room_a": "women_s_toilet_25",
-      "room_b": "men_s_toilet_23",
-      "x": 83.52,
-      "y": 34.73,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "exterior_women_s_toilet_25_e",
-      "room_a": "women_s_toilet_25",
-      "room_b": null,
-      "x": 92.32,
-      "y": 36.61,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
-      "status": "closed"
-    },
-    {
-      "id": "door_study_library_26_group_patient_room_27",
-      "room_a": "study_library_26",
-      "room_b": "group_patient_room_27",
-      "x": 48.64,
-      "y": 45.17,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_group_patient_room_27_study_library_26",
-      "room_a": "group_patient_room_27",
-      "room_b": "study_library_26",
-      "x": 48.75,
-      "y": 45.17,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_group_patient_room_27_activity_room_28",
-      "room_a": "group_patient_room_27",
-      "room_b": "activity_room_28",
-      "x": 62.72,
-      "y": 45.17,
       "width": 1.5,
       "type": "interior",
       "status": "closed"
@@ -2607,54 +1867,234 @@
       "corridor_id": "central_staff_corridor"
     },
     {
-      "id": "exterior_activity_room_28_s",
+      "id": "door_single_patient_room_n1_2_hallway",
+      "room_a": "single_patient_room_n1_2",
+      "room_b": null,
+      "x": 23.415,
+      "y": 16.3,
+      "width": 1.5,
+      "type": "hallway_access"
+    },
+    {
+      "id": "door_single_patient_room_n2_3_hallway",
+      "room_a": "single_patient_room_n2_3",
+      "room_b": null,
+      "x": 30.715,
+      "y": 16.3,
+      "width": 1.5,
+      "type": "hallway_access"
+    },
+    {
+      "id": "door_single_patient_room_n3_4_hallway",
+      "room_a": "single_patient_room_n3_4",
+      "room_b": null,
+      "x": 37.970000000000006,
+      "y": 16.3,
+      "width": 1.5,
+      "type": "hallway_access",
+      "corridor_id": "north_patient_corridor"
+    },
+    {
+      "id": "door_four_patient_room_n2_5_hallway",
+      "room_a": "four_patient_room_n2_5",
+      "room_b": null,
+      "x": 48.535000000000004,
+      "y": 16.3,
+      "width": 1.5,
+      "type": "hallway_access",
+      "corridor_id": "north_patient_corridor"
+    },
+    {
+      "id": "door_four_patient_room_n3_6_hallway",
+      "room_a": "four_patient_room_n3_6",
+      "room_b": null,
+      "x": 62.555,
+      "y": 16.3,
+      "width": 1.5,
+      "type": "hallway_access",
+      "corridor_id": "north_patient_corridor"
+    },
+    {
+      "id": "door_four_patient_room_n4_7_hallway",
+      "room_a": "four_patient_room_n4_7",
+      "room_b": null,
+      "x": 76.635,
+      "y": 16.3,
+      "width": 1.5,
+      "type": "hallway_access",
+      "corridor_id": "north_patient_corridor"
+    },
+    {
+      "id": "door_two_patient_room_ne1_8_hallway",
+      "room_a": "two_patient_room_ne1_8",
+      "room_b": null,
+      "x": 91.23,
+      "y": 10.705,
+      "width": 1.5,
+      "type": "hallway_access"
+    },
+    {
+      "id": "door_toilet_room_west_13_hallway",
+      "room_a": "toilet_room_west_13",
+      "room_b": null,
+      "x": 23.52,
+      "y": 20.56,
+      "width": 1.5,
+      "type": "hallway_access"
+    },
+    {
+      "id": "door_shower_room_west_14_hallway",
+      "room_a": "shower_room_west_14",
+      "room_b": null,
+      "x": 34.46,
+      "y": 24.875,
+      "width": 1.5,
+      "type": "hallway_access",
+      "corridor_id": "west_rehabilitation_connector"
+    },
+    {
+      "id": "door_mechanical_room_west_15_hallway",
+      "room_a": "mechanical_room_west_15",
+      "room_b": null,
+      "x": 27.2,
+      "y": 31.485,
+      "width": 1.5,
+      "type": "hallway_access"
+    },
+    {
+      "id": "door_quiet_room_16_hallway",
+      "room_a": "quiet_room_16",
+      "room_b": null,
+      "x": 27.145,
+      "y": 39.53,
+      "width": 1.5,
+      "type": "hallway_access"
+    },
+    {
+      "id": "door_medical_storage_records_17_hallway",
+      "room_a": "medical_storage_records_17",
+      "room_b": null,
+      "x": 38.4,
+      "y": 32.019999999999996,
+      "width": 1.5,
+      "type": "hallway_access",
+      "corridor_id": "west_rehabilitation_connector"
+    },
+    {
+      "id": "door_office_1_18_hallway",
+      "room_a": "office_1_18",
+      "room_b": null,
+      "x": 48.37,
+      "y": 35.589999999999996,
+      "width": 1.5,
+      "type": "hallway_access",
+      "corridor_id": "central_staff_corridor"
+    },
+    {
+      "id": "door_office_2_19_hallway",
+      "room_a": "office_2_19",
+      "room_b": null,
+      "x": 54.56,
+      "y": 35.589999999999996,
+      "width": 1.5,
+      "type": "hallway_access",
+      "corridor_id": "central_staff_corridor"
+    },
+    {
+      "id": "door_counseling_20_hallway",
+      "room_a": "counseling_20",
+      "room_b": null,
+      "x": 69.07,
+      "y": 20.56,
+      "width": 1.5,
+      "type": "hallway_access",
+      "corridor_id": "north_patient_corridor"
+    },
+    {
+      "id": "door_intake_21_hallway",
+      "room_a": "intake_21",
+      "room_b": null,
+      "x": 79.89,
+      "y": 20.56,
+      "width": 1.5,
+      "type": "hallway_access",
+      "corridor_id": "north_patient_corridor"
+    },
+    {
+      "id": "door_mechanical_room_east_22_hallway",
+      "room_a": "mechanical_room_east_22",
+      "room_b": null,
+      "x": 90.67,
+      "y": 20.725,
+      "width": 1.5,
+      "type": "hallway_access"
+    },
+    {
+      "id": "door_men_s_toilet_23_hallway",
+      "room_a": "men_s_toilet_23",
+      "room_b": null,
+      "x": 79.89,
+      "y": 35.69,
+      "width": 1.5,
+      "type": "hallway_access",
+      "corridor_id": "central_staff_corridor"
+    },
+    {
+      "id": "door_women_s_toilet_25_hallway",
+      "room_a": "women_s_toilet_25",
+      "room_b": null,
+      "x": 83.52,
+      "y": 36.605000000000004,
+      "width": 1.5,
+      "type": "hallway_access"
+    },
+    {
+      "id": "door_study_library_26_hallway",
+      "room_a": "study_library_26",
+      "room_b": null,
+      "x": 43.519999999999996,
+      "y": 39.53,
+      "width": 1.5,
+      "type": "hallway_access",
+      "corridor_id": "central_staff_corridor"
+    },
+    {
+      "id": "door_group_patient_room_27_hallway",
+      "room_a": "group_patient_room_27",
+      "room_b": null,
+      "x": 55.735,
+      "y": 39.53,
+      "width": 1.5,
+      "type": "hallway_access",
+      "corridor_id": "central_staff_corridor"
+    },
+    {
+      "id": "door_activity_room_28_hallway",
       "room_a": "activity_room_28",
       "room_b": null,
       "x": 69.71,
-      "y": 50.82,
-      "width": 1.8,
-      "type": "exterior_or_stair_connection",
-      "status": "closed"
-    },
-    {
-      "id": "door_activity_room_28_group_patient_room_27",
-      "room_a": "activity_room_28",
-      "room_b": "group_patient_room_27",
-      "x": 62.83,
-      "y": 45.17,
+      "y": 39.53,
       "width": 1.5,
-      "type": "interior",
-      "status": "closed"
+      "type": "hallway_access",
+      "corridor_id": "central_staff_corridor"
     },
     {
-      "id": "door_activity_room_28_storage_east_29",
-      "room_a": "activity_room_28",
-      "room_b": "storage_east_29",
-      "x": 76.62264248704663,
-      "y": 48.05,
-      "width": 1.5,
-      "type": "interior",
-      "status": "closed"
-    },
-    {
-      "id": "door_storage_east_29_activity_room_28",
+      "id": "door_storage_east_29_hallway",
       "room_a": "storage_east_29",
-      "room_b": "activity_room_28",
-      "x": 76.69,
-      "y": 48.05,
+      "room_b": null,
+      "x": 83.84,
+      "y": 45.28,
       "width": 1.5,
-      "type": "interior",
-      "status": "closed"
+      "type": "hallway_access"
     },
     {
-      "id": "door_expl_rm_30_open_floor",
+      "id": "door_expl_rm_30_hallway",
       "room_a": "expl_rm_30",
       "room_b": null,
       "x": 50.5,
       "y": 24.349999999999998,
       "width": 1.5,
-      "type": "interior_to_open_floor",
-      "status": "closed"
+      "type": "hallway_access"
     }
   ],
   "corridors": [
@@ -2695,101 +2135,71 @@
     {
       "room_id": "four_patient_room_nw_1",
       "connected_room_ids": [
-        "four_patient_room_west_2_10",
         "single_patient_room_n1_2"
       ]
     },
     {
       "room_id": "single_patient_room_n1_2",
       "connected_room_ids": [
-        "four_patient_room_nw_1",
-        "single_patient_room_n2_3"
+        "four_patient_room_nw_1"
       ]
     },
     {
       "room_id": "single_patient_room_n2_3",
-      "connected_room_ids": [
-        "single_patient_room_n1_2",
-        "single_patient_room_n3_4"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "single_patient_room_n3_4",
-      "connected_room_ids": [
-        "single_patient_room_n2_3",
-        "four_patient_room_n2_5"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "four_patient_room_n2_5",
-      "connected_room_ids": [
-        "single_patient_room_n3_4",
-        "four_patient_room_n3_6"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "four_patient_room_n3_6",
-      "connected_room_ids": [
-        "four_patient_room_n2_5",
-        "four_patient_room_n4_7"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "four_patient_room_n4_7",
-      "connected_room_ids": [
-        "four_patient_room_n3_6",
-        "two_patient_room_ne1_8"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "two_patient_room_ne1_8",
-      "connected_room_ids": [
-        "four_patient_room_n4_7",
-        "mechanical_room_east_22"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "four_patient_room_west_2_10",
       "connected_room_ids": [
-        "four_patient_room_nw_1",
-        "four_patient_room_west_3_11",
         "toilet_room_west_13"
       ]
     },
     {
       "room_id": "four_patient_room_west_3_11",
       "connected_room_ids": [
-        "four_patient_room_west_2_10",
-        "four_patient_room_west_4_12",
         "mechanical_room_west_15"
       ]
     },
     {
       "room_id": "four_patient_room_west_4_12",
       "connected_room_ids": [
-        "four_patient_room_west_3_11",
         "quiet_room_16"
       ]
     },
     {
       "room_id": "toilet_room_west_13",
       "connected_room_ids": [
-        "four_patient_room_west_2_10",
-        "mechanical_room_west_15",
-        "shower_room_west_14"
+        "four_patient_room_west_2_10"
       ]
     },
     {
       "room_id": "shower_room_west_14",
-      "connected_room_ids": [
-        "toilet_room_west_13"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "mechanical_room_west_15",
       "connected_room_ids": [
-        "four_patient_room_west_3_11",
-        "toilet_room_west_13"
+        "four_patient_room_west_3_11"
       ]
     },
     {
@@ -2800,93 +2210,59 @@
     },
     {
       "room_id": "medical_storage_records_17",
-      "connected_room_ids": [
-        "office_1_18"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "office_1_18",
-      "connected_room_ids": [
-        "medical_storage_records_17",
-        "office_2_19"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "office_2_19",
-      "connected_room_ids": [
-        "office_1_18"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "counseling_20",
-      "connected_room_ids": [
-        "intake_21"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "intake_21",
-      "connected_room_ids": [
-        "counseling_20",
-        "men_s_toilet_23",
-        "mechanical_room_east_22"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "mechanical_room_east_22",
       "connected_room_ids": [
-        "two_patient_room_ne1_8",
-        "intake_21",
         "women_s_shower_24"
       ]
     },
     {
       "room_id": "men_s_toilet_23",
-      "connected_room_ids": [
-        "intake_21",
-        "women_s_shower_24",
-        "women_s_toilet_25"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "women_s_shower_24",
       "connected_room_ids": [
-        "mechanical_room_east_22",
-        "men_s_toilet_23",
-        "women_s_toilet_25"
+        "mechanical_room_east_22"
       ]
     },
     {
       "room_id": "women_s_toilet_25",
-      "connected_room_ids": [
-        "women_s_shower_24",
-        "men_s_toilet_23"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "study_library_26",
-      "connected_room_ids": [
-        "group_patient_room_27"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "group_patient_room_27",
-      "connected_room_ids": [
-        "study_library_26",
-        "activity_room_28"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "activity_room_28",
-      "connected_room_ids": [
-        "group_patient_room_27",
-        "storage_east_29"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "storage_east_29",
-      "connected_room_ids": [
-        "activity_room_28"
-      ]
+      "connected_room_ids": []
     },
     {
       "room_id": "expl_rm_30",
@@ -2894,9 +2270,9 @@
     }
   ],
   "map_bounds": {
-    "x": 0,
-    "y": 0,
-    "width": 96,
-    "height": 63
+    "x": 4.16,
+    "y": 5.11,
+    "width": 88.16,
+    "height": 45.96
   }
 }
