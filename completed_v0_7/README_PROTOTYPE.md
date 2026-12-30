@@ -33,11 +33,11 @@ A further 32 wall-adjacent fixtures are authored for corridors and open-use area
 - Wall and door rendering with multiple openings per wall.
 - Furnishing footprints and placement-class markers.
 - Zoom, pan, fit-to-view, and tablet touch support.
-- Seed entry with explicit blocked-generation reporting.
+- Authored baseline export; no generation or random spawning controls.
 - Baseline-preserving JSON and machine-readable report export.
 
 ## Validation limits
 
 The static validator checks data consistency, door openings, room coverage, map bounds, and expected furnishing counts. Godot smoke tests check project import/runtime startup. Neither certifies a calibrated navigation mesh, collision-safe tactical pathfinding, physical accessibility, or real-world dimensions. Geometry remains uncalibrated `abstract_feet`.
 
-Procedural furnishing generation remains blocked until owner-approved per-object eligibility, population, placement, condition, and relocation rules are supplied.
+The map is fixed and authored. Future randomized runs may only change/rearrange the objects already present in the selected map. Every catalogue object is eligible for every map square; room labels and room zones do not restrict placement.
