@@ -46,7 +46,15 @@ const EXTERNAL_ASSETS := [
 	{"id":"bookshelf", "url":"https://mint.gg/free-3d-models/download/wooden-bookshelf.glb", "cache":"bookshelf.glb", "fit":Vector3(0.9, 1.8, 0.45)},
 	{"id":"sink", "url":"https://mint.gg/free-3d-models/download/pedestal-bathroom-sink.glb", "cache":"sink.glb", "fit":Vector3(0.9, 1.0, 0.8)},
 	{"id":"toilet", "url":"https://mint.gg/free-3d-models/download/white-porcelain-toilet.glb", "cache":"toilet.glb", "fit":Vector3(0.9, 1.0, 1.0)},
-	{"id":"refrigerator", "url":"https://mint.gg/free-3d-models/download/white-top-freezer-refrigerator.glb", "cache":"refrigerator.glb", "fit":Vector3(0.85, 1.9, 0.9)}
+	{"id":"refrigerator", "url":"https://mint.gg/free-3d-models/download/white-top-freezer-refrigerator.glb", "cache":"refrigerator.glb", "fit":Vector3(0.85, 1.9, 0.9)},
+	{"id":"surgical_light", "url":"https://mint.gg/free-3d-models/download/surgical-operating-light.glb", "cache":"surgical_light.glb", "fit":Vector3(1.0, 1.25, 1.0)},
+	{"id":"sanitizer", "url":"https://mint.gg/free-3d-models/download/hand-sanitizer-dispenser-stand.glb", "cache":"sanitizer.glb", "fit":Vector3(0.55, 1.9, 0.6)},
+	{"id":"washer", "url":"https://mint.gg/free-3d-models/download/front-load-washing-machine.glb", "cache":"washer.glb", "fit":Vector3(1.0, 1.9, 1.0)},
+	{"id":"dryer", "url":"https://mint.gg/free-3d-models/download/clothes-dryer.glb", "cache":"dryer.glb", "fit":Vector3(0.85, 1.0, 0.85)},
+	{"id":"dishwasher", "url":"https://mint.gg/free-3d-models/download/built-in-dishwasher.glb", "cache":"dishwasher.glb", "fit":Vector3(1.0, 1.9, 1.0)},
+	{"id":"oven", "url":"https://mint.gg/free-3d-models/download/built-in-wall-oven.glb", "cache":"oven.glb", "fit":Vector3(1.0, 1.9, 1.0)},
+	{"id":"range", "url":"https://mint.gg/free-3d-models/download/kitchen-gas-stove.glb", "cache":"range.glb", "fit":Vector3(1.0, 1.9, 1.0)},
+	{"id":"whiteboard", "url":"https://mint.gg/free-3d-models/download/wall-mounted-whiteboard.glb", "cache":"whiteboard.glb", "fit":Vector3(1.9, 1.45, 0.3)}
 ]
 var asset_targets: Dictionary = {}
 var asset_load_status: Dictionary = {}
@@ -493,6 +501,22 @@ func _asset_category_for_object(object_id: String) -> String:
 		return "refrigerator"
 	if kind.contains("fire_extinguisher"):
 		return "fire_extinguisher"
+	if kind.contains("surgical_light") or kind.contains("dental_operating_light"):
+		return "surgical_light"
+	if kind == "hand_hygiene_dispenser":
+		return "sanitizer"
+	if kind == "commercial_laundry_washer":
+		return "washer"
+	if kind == "commercial_laundry_dryer":
+		return "dryer"
+	if kind == "dishwasher":
+		return "dishwasher"
+	if kind == "commercial_oven":
+		return "oven"
+	if kind == "commercial_range":
+		return "range"
+	if kind == "whiteboard" or kind == "status_whiteboard":
+		return "whiteboard"
 	if kind.contains("bookshelf") or kind.contains("literature_rack"):
 		return "bookshelf"
 	if kind.contains("sink") or kind.contains("washbasin"):
