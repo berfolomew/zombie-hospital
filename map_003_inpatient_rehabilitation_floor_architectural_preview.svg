@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="646" viewBox="0 0 1380 646">
+<rect width="100%" height="100%" fill="#f4f1e9"/>
+<rect x="49.92" y="61.32000000000001" width="186.84" height="134.28" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="143.34" y="128.46" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Four-Patient Room NW</text>
+<rect x="238.07999999999998" y="61.32000000000001" width="85.80000000000001" height="134.28" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="280.98" y="128.46" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Single Patient Room N1</text>
+<rect x="325.08" y="61.32000000000001" width="87.0" height="134.28" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="368.58" y="128.46" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Single Patient Room N2</text>
+<rect x="413.40000000000003" y="61.32000000000001" width="84.48" height="134.28" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="455.64000000000004" y="128.46" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Single Patient Room N3</text>
+<rect x="499.20000000000005" y="61.32000000000001" width="166.44" height="134.28" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="582.4200000000001" y="128.46" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Four-Patient Room N2</text>
+<rect x="666.84" y="61.32000000000001" width="167.64000000000001" height="134.28" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="750.6600000000001" y="128.46" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Four-Patient Room N3</text>
+<rect x="835.8000000000001" y="61.32000000000001" width="167.64000000000001" height="134.28" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="919.6200000000001" y="128.46" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Four-Patient Room N4</text>
+<rect x="1004.76" y="61.32000000000001" width="170.28" height="134.28" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="1089.9" y="128.46" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Two-Patient Room NE1</text>
+<rect x="1176.3600000000001" y="61.32000000000001" width="167.64000000000001" height="134.28" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="1260.18" y="128.46" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Two-Patient Room NE2</text>
+<rect x="49.92" y="196.92000000000002" width="186.84" height="136.8" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="143.34" y="265.32000000000005" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Four-Patient Room West 2</text>
+<rect x="49.92" y="335.04" width="186.84" height="138.12" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="143.34" y="404.1" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Four-Patient Room West 3</text>
+<rect x="49.92" y="474.36" width="186.84" height="135.48" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="143.34" y="542.1" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Four-Patient Room West 4</text>
+<rect x="238.07999999999998" y="246.71999999999997" width="88.32000000000001" height="103.56" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="282.24" y="298.5" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Toilet Room West</text>
+<rect x="327.71999999999997" y="246.71999999999997" width="85.80000000000001" height="103.56" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="370.62" y="298.5" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Shower Room West</text>
+<rect x="238.07999999999998" y="351.6" width="88.32000000000001" height="52.44" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="282.24" y="377.82000000000005" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="8.3904" fill="#23313d">Mechanical Room West</text>
+<rect x="238.07999999999998" y="474.36" width="175.32" height="135.48" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="325.74" y="542.1" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Quiet Room</text>
+<rect x="460.79999999999995" y="341.4" width="81.96000000000001" height="85.67999999999999" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="501.78" y="384.23999999999995" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Medical Storage / Records</text>
+<rect x="543.96" y="341.4" width="72.96000000000001" height="85.67999999999999" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="580.44" y="384.23999999999995" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="11.673600000000002" fill="#23313d">Office 1</text>
+<rect x="618.24" y="341.4" width="72.96000000000001" height="85.67999999999999" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="654.72" y="384.23999999999995" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="11.673600000000002" fill="#23313d">Office 2</text>
+<rect x="742.4399999999999" y="246.71999999999997" width="172.8" height="103.56" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="828.8399999999999" y="298.5" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Counseling</text>
+<rect x="916.44" y="246.71999999999997" width="84.48" height="103.56" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="958.6800000000001" y="298.5" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Intake</text>
+<rect x="1002.24" y="196.92000000000002" width="85.80000000000001" height="103.56" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="1045.14" y="248.70000000000002" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Mechanical Room East</text>
+<rect x="916.44" y="351.6" width="84.48" height="76.67999999999999" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="958.6800000000001" y="389.94" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="12.268799999999999" fill="#23313d">Men's Toilet</text>
+<rect x="1002.24" y="301.68" width="172.8" height="102.24" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="1088.64" y="352.8" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Women's Shower</text>
+<rect x="1002.24" y="405.36" width="172.8" height="67.80000000000001" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="1088.64" y="439.26" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="10.848000000000003" fill="#23313d">Women's Toilet</text>
+<rect x="460.79999999999995" y="474.36" width="122.88" height="135.48" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="522.24" y="542.1" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Study / Library</text>
+<rect x="585.0" y="474.36" width="167.64000000000001" height="135.48" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="668.82" y="542.1" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Group Patient Room</text>
+<rect x="753.96" y="474.36" width="165.12" height="135.48" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="836.52" y="542.1" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="13" fill="#23313d">Activity Room</text>
+<rect x="920.28" y="543.36" width="254.76" height="66.48" fill="#fff" stroke="#263442" stroke-width="2.4"/>
+<text x="1047.6599999999999" y="576.6" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="10.636800000000001" fill="#23313d">Storage East</text>
+<circle cx="143.39999999999998" cy="61.32000000000001" r="3.2" fill="#b75b35"/>
+<circle cx="143.39999999999998" cy="195.60000000000002" r="3.2" fill="#b75b35"/>
+<circle cx="49.92" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="236.76" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="238.07999999999998" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="323.88" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="325.08" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="412.08000000000004" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="455.64" cy="61.32000000000001" r="3.2" fill="#b75b35"/>
+<circle cx="455.64" cy="195.60000000000002" r="3.2" fill="#b75b35"/>
+<circle cx="413.40000000000003" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="497.88" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="499.20000000000005" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="665.64" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="666.84" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="834.48" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="919.6800000000001" cy="61.32000000000001" r="3.2" fill="#b75b35"/>
+<circle cx="919.6800000000001" cy="195.60000000000002" r="3.2" fill="#b75b35"/>
+<circle cx="835.8000000000001" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="1003.44" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="1046.4" cy="195.60000000000002" r="3.2" fill="#b75b35"/>
+<circle cx="1004.76" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="1175.04" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="1176.3600000000001" cy="128.52" r="3.2" fill="#b75b35"/>
+<circle cx="143.39999999999998" cy="196.92000000000002" r="3.2" fill="#b75b35"/>
+<circle cx="143.39999999999998" cy="333.71999999999997" r="3.2" fill="#b75b35"/>
+<circle cx="49.92" cy="265.32" r="3.2" fill="#b75b35"/>
+<circle cx="236.76" cy="290.28000000000003" r="3.2" fill="#b75b35"/>
+<circle cx="143.39999999999998" cy="335.04" r="3.2" fill="#b75b35"/>
+<circle cx="143.39999999999998" cy="473.15999999999997" r="3.2" fill="#b75b35"/>
+<circle cx="236.76" cy="377.76" r="3.2" fill="#b75b35"/>
+<circle cx="143.39999999999998" cy="474.36" r="3.2" fill="#b75b35"/>
+<circle cx="236.76" cy="542.04" r="3.2" fill="#b75b35"/>
+<circle cx="282.24" cy="246.71999999999997" r="3.2" fill="#b75b35"/>
+<circle cx="282.24" cy="350.28000000000003" r="3.2" fill="#b75b35"/>
+<circle cx="238.07999999999998" cy="290.28000000000003" r="3.2" fill="#b75b35"/>
+<circle cx="326.4" cy="298.56" r="3.2" fill="#b75b35"/>
+<circle cx="327.71999999999997" cy="298.56" r="3.2" fill="#b75b35"/>
+<circle cx="282.24" cy="351.6" r="3.2" fill="#b75b35"/>
+<circle cx="238.07999999999998" cy="377.76" r="3.2" fill="#b75b35"/>
+<circle cx="325.79999999999995" cy="474.36" r="3.2" fill="#b75b35"/>
+<circle cx="325.79999999999995" cy="609.84" r="3.2" fill="#b75b35"/>
+<circle cx="238.07999999999998" cy="542.04" r="3.2" fill="#b75b35"/>
+<circle cx="413.40000000000003" cy="542.04" r="3.2" fill="#b75b35"/>
+<circle cx="542.76" cy="384.24" r="3.2" fill="#b75b35"/>
+<circle cx="543.96" cy="384.24" r="3.2" fill="#b75b35"/>
+<circle cx="616.92" cy="384.24" r="3.2" fill="#b75b35"/>
+<circle cx="654.72" cy="427.08000000000004" r="3.2" fill="#b75b35"/>
+<circle cx="618.24" cy="384.24" r="3.2" fill="#b75b35"/>
+<circle cx="691.2" cy="384.24" r="3.2" fill="#b75b35"/>
+<circle cx="915.24" cy="298.56" r="3.2" fill="#b75b35"/>
+<circle cx="958.6800000000001" cy="350.28000000000003" r="3.2" fill="#b75b35"/>
+<circle cx="916.44" cy="298.56" r="3.2" fill="#b75b35"/>
+<circle cx="1000.92" cy="273.6" r="3.2" fill="#b75b35"/>
+<circle cx="1046.4" cy="196.92000000000002" r="3.2" fill="#b75b35"/>
+<circle cx="1045.08" cy="300.48" r="3.2" fill="#b75b35"/>
+<circle cx="1002.24" cy="273.6" r="3.2" fill="#b75b35"/>
+<circle cx="1088.04" cy="248.76" r="3.2" fill="#b75b35"/>
+<circle cx="958.6800000000001" cy="351.6" r="3.2" fill="#b75b35"/>
+<circle cx="1000.92" cy="377.76" r="3.2" fill="#b75b35"/>
+<circle cx="1045.08" cy="301.68" r="3.2" fill="#b75b35"/>
+<circle cx="1088.6399999999999" cy="403.91999999999996" r="3.2" fill="#b75b35"/>
+<circle cx="1002.24" cy="377.76" r="3.2" fill="#b75b35"/>
+<circle cx="1088.6399999999999" cy="405.36" r="3.2" fill="#b75b35"/>
+<circle cx="1088.6399999999999" cy="473.15999999999997" r="3.2" fill="#b75b35"/>
+<circle cx="1002.24" cy="416.76" r="3.2" fill="#b75b35"/>
+<circle cx="1175.04" cy="439.32" r="3.2" fill="#b75b35"/>
+<circle cx="583.6800000000001" cy="542.04" r="3.2" fill="#b75b35"/>
+<circle cx="585.0" cy="542.04" r="3.2" fill="#b75b35"/>
+<circle cx="752.64" cy="542.04" r="3.2" fill="#b75b35"/>
+<circle cx="836.52" cy="474.36" r="3.2" fill="#b75b35"/>
+<circle cx="836.52" cy="609.84" r="3.2" fill="#b75b35"/>
+<circle cx="753.96" cy="542.04" r="3.2" fill="#b75b35"/>
+<circle cx="919.08" cy="576.5999999999999" r="3.2" fill="#b75b35"/>
+<circle cx="920.28" cy="576.5999999999999" r="3.2" fill="#b75b35"/>
+</svg>

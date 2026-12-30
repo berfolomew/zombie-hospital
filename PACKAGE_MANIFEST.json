@@ -1,0 +1,36 @@
+{
+  "package_id": "zombie_hospital_floor_generator",
+  "version": "0.6",
+  "previous_version": "0.5",
+  "added_in_v0_4": [
+    "objects.json: grid_width, grid_depth, footprint_status on every catalogue object",
+    "Documented tactical-grid scale (1 square = 2 ft × 2 ft)",
+    "Clarified separation of normalized placement footprints vs tactical-grid object footprints"
+  ],
+  "authoritative_baseline": "room_furnishing_manifest.json",
+  "component_assignments": "objects.json: component_parts and component_ids",
+  "tactical_grid": {
+    "square_size_feet": 2,
+    "standing_unit_squares": "1x1",
+    "standard_hospital_bed_squares": "2x4",
+    "rotation_supported": true,
+    "rounding_rule": "physical dimensions convert by rounding each axis UP to the next whole square"
+  },
+  "notes": "Randomization probabilities other than the mounted and architectural rules are inherited and not finalized. Room calibration remains unresolved.",
+  "added_in_v0_4_1": [
+    "objects.json: footprint audit; placement_type, floor_occupancy, footprint_basis",
+    "Consolidated GENERATOR_SPEC.md and ZIVA_IMPLEMENTATION_PROMPT.md",
+    "CHANGE_REPORT_v0_4_1.md and FOOTPRINT_AUDIT.md"
+  ],
+  "implementation_status": "on_hold_pending_randomization_correction",
+  "added_in_v0_5": [
+    "16 rooms refurnished to match recorded room type",
+    "Patient-length items set to 2 x 4",
+    "Footprints for mounted and architectural objects",
+    "9 tabletop objects removed",
+    "Lower relocation rate for mounted objects; architectural objects locked"
+  ],
+  "added_in_v0_6": [
+    "Removed the 16 objects with undefined dimensions and all their instances"
+  ]
+}

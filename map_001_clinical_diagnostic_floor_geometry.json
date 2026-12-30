@@ -1,0 +1,3071 @@
+{
+  "template_id": "map_001_clinical_diagnostic_floor",
+  "geometry_version": "1.0",
+  "units": "abstract_feet",
+  "design_note": "Finished orthogonal architectural interpretation based on the supplied reference plan. Room footprints, continuous walls, door openings, corridor links and exterior connections are explicit game geometry; dimensions are normalized design units, not construction documents. Creative adjustments preserve room adjacency and functional zoning.",
+  "rooms": [
+    {
+      "id": "normal_ward_804_1",
+      "name": "Normal Ward 804",
+      "x": 82.88,
+      "y": 0.0,
+      "width": 13.01,
+      "height": 13.03
+    },
+    {
+      "id": "pediatric_ward_805_2",
+      "name": "Pediatric Ward 805",
+      "x": 82.88,
+      "y": 13.14,
+      "width": 13.01,
+      "height": 13.67
+    },
+    {
+      "id": "special_ward_803_3",
+      "name": "Special Ward 803",
+      "x": 69.65,
+      "y": 0.0,
+      "width": 13.12,
+      "height": 13.03
+    },
+    {
+      "id": "orthopedic_ward_802_4",
+      "name": "Orthopedic Ward 802",
+      "x": 56.64,
+      "y": 0.0,
+      "width": 12.91,
+      "height": 13.03
+    },
+    {
+      "id": "ward_801_5",
+      "name": "Ward 801",
+      "x": 43.31,
+      "y": 0.0,
+      "width": 13.23,
+      "height": 13.03
+    },
+    {
+      "id": "ward_800_6",
+      "name": "Ward 800",
+      "x": 30.08,
+      "y": 0.0,
+      "width": 13.12,
+      "height": 13.03
+    },
+    {
+      "id": "operating_room_1_305_7",
+      "name": "Operating Room 1 (305)",
+      "x": 48.11,
+      "y": 18.16,
+      "width": 16.43,
+      "height": 12.82
+    },
+    {
+      "id": "operating_room_2_306_8",
+      "name": "Operating Room 2 (306)",
+      "x": 64.53,
+      "y": 18.16,
+      "width": 16.0,
+      "height": 12.82
+    },
+    {
+      "id": "delivery_labor_310_9",
+      "name": "Delivery Labor 310",
+      "x": 69.55,
+      "y": 18.26,
+      "width": 7.89,
+      "height": 6.19
+    },
+    {
+      "id": "delivery_labor_309_10",
+      "name": "Delivery Labor 309",
+      "x": 77.44,
+      "y": 18.26,
+      "width": 7.89,
+      "height": 6.19
+    },
+    {
+      "id": "delivery_labor_308_11",
+      "name": "Delivery Labor 308",
+      "x": 85.33,
+      "y": 18.26,
+      "width": 7.89,
+      "height": 6.19
+    },
+    {
+      "id": "sterile_storage_307_12",
+      "name": "Sterile Storage 307",
+      "x": 85.33,
+      "y": 24.46,
+      "width": 8.0,
+      "height": 6.41
+    },
+    {
+      "id": "laboratory_office_202_13",
+      "name": "Laboratory Office 202",
+      "x": 29.97,
+      "y": 28.3,
+      "width": 13.33,
+      "height": 9.61
+    },
+    {
+      "id": "laboratory_204_14",
+      "name": "Laboratory 204",
+      "x": 21.76,
+      "y": 37.91,
+      "width": 21.44,
+      "height": 10.47
+    },
+    {
+      "id": "dental_clinic_201_15",
+      "name": "Dental Clinic 201",
+      "x": 43.2,
+      "y": 37.81,
+      "width": 6.93,
+      "height": 7.05
+    },
+    {
+      "id": "dental_exam_200_16",
+      "name": "Dental Exam 200",
+      "x": 50.13,
+      "y": 37.81,
+      "width": 6.93,
+      "height": 7.05
+    },
+    {
+      "id": "examination_office_208_17",
+      "name": "Examination Office 208",
+      "x": 43.31,
+      "y": 30.87,
+      "width": 6.83,
+      "height": 6.94
+    },
+    {
+      "id": "pharmacy_400_18",
+      "name": "Pharmacy 400",
+      "x": 0.0,
+      "y": 57.25,
+      "width": 16.96,
+      "height": 8.12
+    },
+    {
+      "id": "kitchen_500_19",
+      "name": "Kitchen 500",
+      "x": 8.53,
+      "y": 48.49,
+      "width": 8.43,
+      "height": 8.65
+    },
+    {
+      "id": "laundry_501_20",
+      "name": "Laundry 501",
+      "x": 0.0,
+      "y": 48.49,
+      "width": 8.43,
+      "height": 8.65
+    },
+    {
+      "id": "ct_scanner_604_21",
+      "name": "CT Scanner 604",
+      "x": 0.0,
+      "y": 39.41,
+      "width": 11.84,
+      "height": 8.86
+    },
+    {
+      "id": "imaging_waiting_606_22",
+      "name": "Imaging Waiting 606",
+      "x": 0.0,
+      "y": 31.4,
+      "width": 16.96,
+      "height": 7.9
+    },
+    {
+      "id": "adult_emergency_room_702_23",
+      "name": "Adult Emergency Room 702",
+      "x": 0.0,
+      "y": 13.14,
+      "width": 16.96,
+      "height": 15.06
+    },
+    {
+      "id": "pediatric_emergency_room_703_24",
+      "name": "Pediatric Emergency Room 703",
+      "x": 0.0,
+      "y": 0.0,
+      "width": 16.96,
+      "height": 13.03
+    },
+    {
+      "id": "main_entrance_25",
+      "name": "Main Entrance",
+      "x": 17.07,
+      "y": 65.36,
+      "width": 12.8,
+      "height": 13.03
+    },
+    {
+      "id": "exam_office_109_26",
+      "name": "Exam Office 109",
+      "x": 30.08,
+      "y": 52.97,
+      "width": 6.61,
+      "height": 12.18
+    },
+    {
+      "id": "exam_office_108_27",
+      "name": "Exam Office 108",
+      "x": 36.69,
+      "y": 52.97,
+      "width": 6.61,
+      "height": 12.18
+    },
+    {
+      "id": "exam_office_107_28",
+      "name": "Exam Office 107",
+      "x": 43.31,
+      "y": 52.97,
+      "width": 6.61,
+      "height": 12.18
+    },
+    {
+      "id": "exam_office_106_29",
+      "name": "Exam Office 106",
+      "x": 49.92,
+      "y": 52.97,
+      "width": 6.61,
+      "height": 12.18
+    },
+    {
+      "id": "exam_office_105_30",
+      "name": "Exam Office 105",
+      "x": 56.53,
+      "y": 52.97,
+      "width": 6.61,
+      "height": 12.18
+    }
+  ],
+  "walls": [
+    {
+      "id": "wall_normal_ward_804_1_n",
+      "room_id": "normal_ward_804_1",
+      "x1": 82.88,
+      "y1": 0.0,
+      "x2": 95.89,
+      "y2": 0.0,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 89.38,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_normal_ward_804_1_s",
+      "room_id": "normal_ward_804_1",
+      "x1": 82.88,
+      "y1": 13.03,
+      "x2": 95.89,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 89.38,
+          "width": 1.5
+        },
+        {
+          "center": 89.38,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_normal_ward_804_1_e",
+      "room_id": "normal_ward_804_1",
+      "x1": 95.89,
+      "y1": 0.0,
+      "x2": 95.89,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 6.51,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_normal_ward_804_1_w",
+      "room_id": "normal_ward_804_1",
+      "x1": 82.88,
+      "y1": 0.0,
+      "x2": 82.88,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 6.51,
+          "width": 1.5
+        },
+        {
+          "center": 6.51,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_pediatric_ward_805_2_n",
+      "room_id": "pediatric_ward_805_2",
+      "x1": 82.88,
+      "y1": 13.14,
+      "x2": 95.89,
+      "y2": 13.14,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 89.38,
+          "width": 1.5
+        },
+        {
+          "center": 89.38,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_pediatric_ward_805_2_s",
+      "room_id": "pediatric_ward_805_2",
+      "x1": 82.88,
+      "y1": 26.810000000000002,
+      "x2": 95.89,
+      "y2": 26.810000000000002,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_pediatric_ward_805_2_e",
+      "room_id": "pediatric_ward_805_2",
+      "x1": 95.89,
+      "y1": 13.14,
+      "x2": 95.89,
+      "y2": 26.810000000000002,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_pediatric_ward_805_2_w",
+      "room_id": "pediatric_ward_805_2",
+      "x1": 82.88,
+      "y1": 13.14,
+      "x2": 82.88,
+      "y2": 26.810000000000002,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_special_ward_803_3_n",
+      "room_id": "special_ward_803_3",
+      "x1": 69.65,
+      "y1": 0.0,
+      "x2": 82.77000000000001,
+      "y2": 0.0,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_special_ward_803_3_s",
+      "room_id": "special_ward_803_3",
+      "x1": 69.65,
+      "y1": 13.03,
+      "x2": 82.77000000000001,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_special_ward_803_3_e",
+      "room_id": "special_ward_803_3",
+      "x1": 82.77000000000001,
+      "y1": 0.0,
+      "x2": 82.77000000000001,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 6.51,
+          "width": 1.5
+        },
+        {
+          "center": 6.51,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_special_ward_803_3_w",
+      "room_id": "special_ward_803_3",
+      "x1": 69.65,
+      "y1": 0.0,
+      "x2": 69.65,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 6.51,
+          "width": 1.5
+        },
+        {
+          "center": 6.51,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_orthopedic_ward_802_4_n",
+      "room_id": "orthopedic_ward_802_4",
+      "x1": 56.64,
+      "y1": 0.0,
+      "x2": 69.55,
+      "y2": 0.0,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 63.09,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_orthopedic_ward_802_4_s",
+      "room_id": "orthopedic_ward_802_4",
+      "x1": 56.64,
+      "y1": 13.03,
+      "x2": 69.55,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 63.09,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_orthopedic_ward_802_4_e",
+      "room_id": "orthopedic_ward_802_4",
+      "x1": 69.55,
+      "y1": 0.0,
+      "x2": 69.55,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 6.51,
+          "width": 1.5
+        },
+        {
+          "center": 6.51,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_orthopedic_ward_802_4_w",
+      "room_id": "orthopedic_ward_802_4",
+      "x1": 56.64,
+      "y1": 0.0,
+      "x2": 56.64,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 6.51,
+          "width": 1.5
+        },
+        {
+          "center": 6.51,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_ward_801_5_n",
+      "room_id": "ward_801_5",
+      "x1": 43.31,
+      "y1": 0.0,
+      "x2": 56.540000000000006,
+      "y2": 0.0,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_ward_801_5_s",
+      "room_id": "ward_801_5",
+      "x1": 43.31,
+      "y1": 13.03,
+      "x2": 56.540000000000006,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_ward_801_5_e",
+      "room_id": "ward_801_5",
+      "x1": 56.540000000000006,
+      "y1": 0.0,
+      "x2": 56.540000000000006,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 6.51,
+          "width": 1.5
+        },
+        {
+          "center": 6.51,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_ward_801_5_w",
+      "room_id": "ward_801_5",
+      "x1": 43.31,
+      "y1": 0.0,
+      "x2": 43.31,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 6.51,
+          "width": 1.5
+        },
+        {
+          "center": 6.51,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_ward_800_6_n",
+      "room_id": "ward_800_6",
+      "x1": 30.08,
+      "y1": 0.0,
+      "x2": 43.199999999999996,
+      "y2": 0.0,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_ward_800_6_s",
+      "room_id": "ward_800_6",
+      "x1": 30.08,
+      "y1": 13.03,
+      "x2": 43.199999999999996,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_ward_800_6_e",
+      "room_id": "ward_800_6",
+      "x1": 43.199999999999996,
+      "y1": 0.0,
+      "x2": 43.199999999999996,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 6.51,
+          "width": 1.5
+        },
+        {
+          "center": 6.51,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_ward_800_6_w",
+      "room_id": "ward_800_6",
+      "x1": 30.08,
+      "y1": 0.0,
+      "x2": 30.08,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_operating_room_1_305_7_n",
+      "room_id": "operating_room_1_305_7",
+      "x1": 48.11,
+      "y1": 18.16,
+      "x2": 64.53999999999999,
+      "y2": 18.16,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 56.32,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_operating_room_1_305_7_s",
+      "room_id": "operating_room_1_305_7",
+      "x1": 48.11,
+      "y1": 30.98,
+      "x2": 64.53999999999999,
+      "y2": 30.98,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 49.12,
+          "width": 1.5
+        },
+        {
+          "center": 49.12,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_operating_room_1_305_7_e",
+      "room_id": "operating_room_1_305_7",
+      "x1": 64.53999999999999,
+      "y1": 18.16,
+      "x2": 64.53999999999999,
+      "y2": 30.98,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 24.57,
+          "width": 1.5
+        },
+        {
+          "center": 24.57,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_operating_room_1_305_7_w",
+      "room_id": "operating_room_1_305_7",
+      "x1": 48.11,
+      "y1": 18.16,
+      "x2": 48.11,
+      "y2": 30.98,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 24.57,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_operating_room_2_306_8_n",
+      "room_id": "operating_room_2_306_8",
+      "x1": 64.53,
+      "y1": 18.16,
+      "x2": 80.53,
+      "y2": 18.16,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_operating_room_2_306_8_s",
+      "room_id": "operating_room_2_306_8",
+      "x1": 64.53,
+      "y1": 30.98,
+      "x2": 80.53,
+      "y2": 30.98,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_operating_room_2_306_8_e",
+      "room_id": "operating_room_2_306_8",
+      "x1": 80.53,
+      "y1": 18.16,
+      "x2": 80.53,
+      "y2": 30.98,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_operating_room_2_306_8_w",
+      "room_id": "operating_room_2_306_8",
+      "x1": 64.53,
+      "y1": 18.16,
+      "x2": 64.53,
+      "y2": 30.98,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 24.57,
+          "width": 1.5
+        },
+        {
+          "center": 24.57,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_delivery_labor_310_9_n",
+      "room_id": "delivery_labor_310_9",
+      "x1": 69.55,
+      "y1": 18.26,
+      "x2": 77.44,
+      "y2": 18.26,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_delivery_labor_310_9_s",
+      "room_id": "delivery_labor_310_9",
+      "x1": 69.55,
+      "y1": 24.450000000000003,
+      "x2": 77.44,
+      "y2": 24.450000000000003,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_delivery_labor_310_9_e",
+      "room_id": "delivery_labor_310_9",
+      "x1": 77.44,
+      "y1": 18.26,
+      "x2": 77.44,
+      "y2": 24.450000000000003,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 21.36,
+          "width": 1.5
+        },
+        {
+          "center": 21.36,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_delivery_labor_310_9_w",
+      "room_id": "delivery_labor_310_9",
+      "x1": 69.55,
+      "y1": 18.26,
+      "x2": 69.55,
+      "y2": 24.450000000000003,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_delivery_labor_309_10_n",
+      "room_id": "delivery_labor_309_10",
+      "x1": 77.44,
+      "y1": 18.26,
+      "x2": 85.33,
+      "y2": 18.26,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 81.38,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_delivery_labor_309_10_s",
+      "room_id": "delivery_labor_309_10",
+      "x1": 77.44,
+      "y1": 24.450000000000003,
+      "x2": 85.33,
+      "y2": 24.450000000000003,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 81.38,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_delivery_labor_309_10_e",
+      "room_id": "delivery_labor_309_10",
+      "x1": 85.33,
+      "y1": 18.26,
+      "x2": 85.33,
+      "y2": 24.450000000000003,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 21.36,
+          "width": 1.5
+        },
+        {
+          "center": 21.36,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_delivery_labor_309_10_w",
+      "room_id": "delivery_labor_309_10",
+      "x1": 77.44,
+      "y1": 18.26,
+      "x2": 77.44,
+      "y2": 24.450000000000003,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 21.36,
+          "width": 1.5
+        },
+        {
+          "center": 21.36,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_delivery_labor_308_11_n",
+      "room_id": "delivery_labor_308_11",
+      "x1": 85.33,
+      "y1": 18.26,
+      "x2": 93.22,
+      "y2": 18.26,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_delivery_labor_308_11_s",
+      "room_id": "delivery_labor_308_11",
+      "x1": 85.33,
+      "y1": 24.450000000000003,
+      "x2": 93.22,
+      "y2": 24.450000000000003,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 89.28,
+          "width": 1.5
+        },
+        {
+          "center": 89.28,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_delivery_labor_308_11_e",
+      "room_id": "delivery_labor_308_11",
+      "x1": 93.22,
+      "y1": 18.26,
+      "x2": 93.22,
+      "y2": 24.450000000000003,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_delivery_labor_308_11_w",
+      "room_id": "delivery_labor_308_11",
+      "x1": 85.33,
+      "y1": 18.26,
+      "x2": 85.33,
+      "y2": 24.450000000000003,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 21.36,
+          "width": 1.5
+        },
+        {
+          "center": 21.36,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_sterile_storage_307_12_n",
+      "room_id": "sterile_storage_307_12",
+      "x1": 85.33,
+      "y1": 24.46,
+      "x2": 93.33,
+      "y2": 24.46,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 89.28,
+          "width": 1.5
+        },
+        {
+          "center": 89.28,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_sterile_storage_307_12_s",
+      "room_id": "sterile_storage_307_12",
+      "x1": 85.33,
+      "y1": 30.87,
+      "x2": 93.33,
+      "y2": 30.87,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_sterile_storage_307_12_e",
+      "room_id": "sterile_storage_307_12",
+      "x1": 93.33,
+      "y1": 24.46,
+      "x2": 93.33,
+      "y2": 30.87,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_sterile_storage_307_12_w",
+      "room_id": "sterile_storage_307_12",
+      "x1": 85.33,
+      "y1": 24.46,
+      "x2": 85.33,
+      "y2": 30.87,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_laboratory_office_202_13_n",
+      "room_id": "laboratory_office_202_13",
+      "x1": 29.97,
+      "y1": 28.3,
+      "x2": 43.3,
+      "y2": 28.3,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 36.63,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_laboratory_office_202_13_s",
+      "room_id": "laboratory_office_202_13",
+      "x1": 29.97,
+      "y1": 37.91,
+      "x2": 43.3,
+      "y2": 37.91,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 36.59,
+          "width": 1.5
+        },
+        {
+          "center": 36.59,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_laboratory_office_202_13_e",
+      "room_id": "laboratory_office_202_13",
+      "x1": 43.3,
+      "y1": 28.3,
+      "x2": 43.3,
+      "y2": 37.91,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 34.34,
+          "width": 1.5
+        },
+        {
+          "center": 34.34,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_laboratory_office_202_13_w",
+      "room_id": "laboratory_office_202_13",
+      "x1": 29.97,
+      "y1": 28.3,
+      "x2": 29.97,
+      "y2": 37.91,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 33.1,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_laboratory_204_14_n",
+      "room_id": "laboratory_204_14",
+      "x1": 21.76,
+      "y1": 37.91,
+      "x2": 43.2,
+      "y2": 37.91,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 36.59,
+          "width": 1.5
+        },
+        {
+          "center": 36.59,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_laboratory_204_14_s",
+      "room_id": "laboratory_204_14",
+      "x1": 21.76,
+      "y1": 48.379999999999995,
+      "x2": 43.2,
+      "y2": 48.379999999999995,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_laboratory_204_14_e",
+      "room_id": "laboratory_204_14",
+      "x1": 43.2,
+      "y1": 37.91,
+      "x2": 43.2,
+      "y2": 48.379999999999995,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 41.38,
+          "width": 1.5
+        },
+        {
+          "center": 41.38,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_laboratory_204_14_w",
+      "room_id": "laboratory_204_14",
+      "x1": 21.76,
+      "y1": 37.91,
+      "x2": 21.76,
+      "y2": 48.379999999999995,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_dental_clinic_201_15_n",
+      "room_id": "dental_clinic_201_15",
+      "x1": 43.2,
+      "y1": 37.81,
+      "x2": 50.13,
+      "y2": 37.81,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 46.72,
+          "width": 1.5
+        },
+        {
+          "center": 46.72,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_dental_clinic_201_15_s",
+      "room_id": "dental_clinic_201_15",
+      "x1": 43.2,
+      "y1": 44.86,
+      "x2": 50.13,
+      "y2": 44.86,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_dental_clinic_201_15_e",
+      "room_id": "dental_clinic_201_15",
+      "x1": 50.13,
+      "y1": 37.81,
+      "x2": 50.13,
+      "y2": 44.86,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 41.34,
+          "width": 1.5
+        },
+        {
+          "center": 41.34,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_dental_clinic_201_15_w",
+      "room_id": "dental_clinic_201_15",
+      "x1": 43.2,
+      "y1": 37.81,
+      "x2": 43.2,
+      "y2": 44.86,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 41.38,
+          "width": 1.5
+        },
+        {
+          "center": 41.38,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_dental_exam_200_16_n",
+      "room_id": "dental_exam_200_16",
+      "x1": 50.13,
+      "y1": 37.81,
+      "x2": 57.06,
+      "y2": 37.81,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 53.59,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_dental_exam_200_16_s",
+      "room_id": "dental_exam_200_16",
+      "x1": 50.13,
+      "y1": 44.86,
+      "x2": 57.06,
+      "y2": 44.86,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 53.59,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_dental_exam_200_16_e",
+      "room_id": "dental_exam_200_16",
+      "x1": 57.06,
+      "y1": 37.81,
+      "x2": 57.06,
+      "y2": 44.86,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 41.34,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_dental_exam_200_16_w",
+      "room_id": "dental_exam_200_16",
+      "x1": 50.13,
+      "y1": 37.81,
+      "x2": 50.13,
+      "y2": 44.86,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 41.34,
+          "width": 1.5
+        },
+        {
+          "center": 41.34,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_examination_office_208_17_n",
+      "room_id": "examination_office_208_17",
+      "x1": 43.31,
+      "y1": 30.87,
+      "x2": 50.14,
+      "y2": 30.87,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 49.12,
+          "width": 1.5
+        },
+        {
+          "center": 49.12,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_examination_office_208_17_s",
+      "room_id": "examination_office_208_17",
+      "x1": 43.31,
+      "y1": 37.81,
+      "x2": 50.14,
+      "y2": 37.81,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 46.72,
+          "width": 1.5
+        },
+        {
+          "center": 46.72,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_examination_office_208_17_e",
+      "room_id": "examination_office_208_17",
+      "x1": 50.14,
+      "y1": 30.87,
+      "x2": 50.14,
+      "y2": 37.81,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_examination_office_208_17_w",
+      "room_id": "examination_office_208_17",
+      "x1": 43.31,
+      "y1": 30.87,
+      "x2": 43.31,
+      "y2": 37.81,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 34.34,
+          "width": 1.5
+        },
+        {
+          "center": 34.34,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_pharmacy_400_18_n",
+      "room_id": "pharmacy_400_18",
+      "x1": 0.0,
+      "y1": 57.25,
+      "x2": 16.96,
+      "y2": 57.25,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 12.75,
+          "width": 1.5
+        },
+        {
+          "center": 12.75,
+          "width": 1.5
+        },
+        {
+          "center": 4.21,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_pharmacy_400_18_s",
+      "room_id": "pharmacy_400_18",
+      "x1": 0.0,
+      "y1": 65.37,
+      "x2": 16.96,
+      "y2": 65.37,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_pharmacy_400_18_e",
+      "room_id": "pharmacy_400_18",
+      "x1": 16.96,
+      "y1": 57.25,
+      "x2": 16.96,
+      "y2": 65.37,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_pharmacy_400_18_w",
+      "room_id": "pharmacy_400_18",
+      "x1": 0.0,
+      "y1": 57.25,
+      "x2": 0.0,
+      "y2": 65.37,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_kitchen_500_19_n",
+      "room_id": "kitchen_500_19",
+      "x1": 8.53,
+      "y1": 48.49,
+      "x2": 16.96,
+      "y2": 48.49,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 10.18,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_kitchen_500_19_s",
+      "room_id": "kitchen_500_19",
+      "x1": 8.53,
+      "y1": 57.14,
+      "x2": 16.96,
+      "y2": 57.14,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 12.75,
+          "width": 1.5
+        },
+        {
+          "center": 12.75,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_kitchen_500_19_e",
+      "room_id": "kitchen_500_19",
+      "x1": 16.96,
+      "y1": 48.49,
+      "x2": 16.96,
+      "y2": 57.14,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 52.81,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_kitchen_500_19_w",
+      "room_id": "kitchen_500_19",
+      "x1": 8.53,
+      "y1": 48.49,
+      "x2": 8.53,
+      "y2": 57.14,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 52.81,
+          "width": 1.5
+        },
+        {
+          "center": 52.81,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_laundry_501_20_n",
+      "room_id": "laundry_501_20",
+      "x1": 0.0,
+      "y1": 48.49,
+      "x2": 8.43,
+      "y2": 48.49,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 4.21,
+          "width": 1.5
+        },
+        {
+          "center": 4.21,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_laundry_501_20_s",
+      "room_id": "laundry_501_20",
+      "x1": 0.0,
+      "y1": 57.14,
+      "x2": 8.43,
+      "y2": 57.14,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 4.21,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_laundry_501_20_e",
+      "room_id": "laundry_501_20",
+      "x1": 8.43,
+      "y1": 48.49,
+      "x2": 8.43,
+      "y2": 57.14,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 52.81,
+          "width": 1.5
+        },
+        {
+          "center": 52.81,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_laundry_501_20_w",
+      "room_id": "laundry_501_20",
+      "x1": 0.0,
+      "y1": 48.49,
+      "x2": 0.0,
+      "y2": 57.14,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_ct_scanner_604_21_n",
+      "room_id": "ct_scanner_604_21",
+      "x1": 0.0,
+      "y1": 39.41,
+      "x2": 11.84,
+      "y2": 39.41,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 5.92,
+          "width": 1.5
+        },
+        {
+          "center": 5.92,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_ct_scanner_604_21_s",
+      "room_id": "ct_scanner_604_21",
+      "x1": 0.0,
+      "y1": 48.269999999999996,
+      "x2": 11.84,
+      "y2": 48.269999999999996,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 10.18,
+          "width": 1.5
+        },
+        {
+          "center": 4.21,
+          "width": 1.5
+        },
+        {
+          "center": 4.21,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_ct_scanner_604_21_e",
+      "room_id": "ct_scanner_604_21",
+      "x1": 11.84,
+      "y1": 39.41,
+      "x2": 11.84,
+      "y2": 48.269999999999996,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_ct_scanner_604_21_w",
+      "room_id": "ct_scanner_604_21",
+      "x1": 0.0,
+      "y1": 39.41,
+      "x2": 0.0,
+      "y2": 48.269999999999996,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_imaging_waiting_606_22_n",
+      "room_id": "imaging_waiting_606_22",
+      "x1": 0.0,
+      "y1": 31.4,
+      "x2": 16.96,
+      "y2": 31.4,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 8.48,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_imaging_waiting_606_22_s",
+      "room_id": "imaging_waiting_606_22",
+      "x1": 0.0,
+      "y1": 39.3,
+      "x2": 16.96,
+      "y2": 39.3,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 5.92,
+          "width": 1.5
+        },
+        {
+          "center": 5.92,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_imaging_waiting_606_22_e",
+      "room_id": "imaging_waiting_606_22",
+      "x1": 16.96,
+      "y1": 31.4,
+      "x2": 16.96,
+      "y2": 39.3,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 35.35,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_imaging_waiting_606_22_w",
+      "room_id": "imaging_waiting_606_22",
+      "x1": 0.0,
+      "y1": 31.4,
+      "x2": 0.0,
+      "y2": 39.3,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 35.35,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_adult_emergency_room_702_23_n",
+      "room_id": "adult_emergency_room_702_23",
+      "x1": 0.0,
+      "y1": 13.14,
+      "x2": 16.96,
+      "y2": 13.14,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 8.48,
+          "width": 1.5
+        },
+        {
+          "center": 8.48,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_adult_emergency_room_702_23_s",
+      "room_id": "adult_emergency_room_702_23",
+      "x1": 0.0,
+      "y1": 28.200000000000003,
+      "x2": 16.96,
+      "y2": 28.200000000000003,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_adult_emergency_room_702_23_e",
+      "room_id": "adult_emergency_room_702_23",
+      "x1": 16.96,
+      "y1": 13.14,
+      "x2": 16.96,
+      "y2": 28.200000000000003,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_adult_emergency_room_702_23_w",
+      "room_id": "adult_emergency_room_702_23",
+      "x1": 0.0,
+      "y1": 13.14,
+      "x2": 0.0,
+      "y2": 28.200000000000003,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_pediatric_emergency_room_703_24_n",
+      "room_id": "pediatric_emergency_room_703_24",
+      "x1": 0.0,
+      "y1": 0.0,
+      "x2": 16.96,
+      "y2": 0.0,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_pediatric_emergency_room_703_24_s",
+      "room_id": "pediatric_emergency_room_703_24",
+      "x1": 0.0,
+      "y1": 13.03,
+      "x2": 16.96,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 8.48,
+          "width": 1.5
+        },
+        {
+          "center": 8.48,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_pediatric_emergency_room_703_24_e",
+      "room_id": "pediatric_emergency_room_703_24",
+      "x1": 16.96,
+      "y1": 0.0,
+      "x2": 16.96,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_pediatric_emergency_room_703_24_w",
+      "room_id": "pediatric_emergency_room_703_24",
+      "x1": 0.0,
+      "y1": 0.0,
+      "x2": 0.0,
+      "y2": 13.03,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_main_entrance_25_n",
+      "room_id": "main_entrance_25",
+      "x1": 17.07,
+      "y1": 65.36,
+      "x2": 29.87,
+      "y2": 65.36,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 23.47,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_main_entrance_25_s",
+      "room_id": "main_entrance_25",
+      "x1": 17.07,
+      "y1": 78.39,
+      "x2": 29.87,
+      "y2": 78.39,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 23.47,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_main_entrance_25_e",
+      "room_id": "main_entrance_25",
+      "x1": 29.87,
+      "y1": 65.36,
+      "x2": 29.87,
+      "y2": 78.39,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 71.88,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_main_entrance_25_w",
+      "room_id": "main_entrance_25",
+      "x1": 17.07,
+      "y1": 65.36,
+      "x2": 17.07,
+      "y2": 78.39,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 71.88,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_office_109_26_n",
+      "room_id": "exam_office_109_26",
+      "x1": 30.08,
+      "y1": 52.97,
+      "x2": 36.69,
+      "y2": 52.97,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_exam_office_109_26_s",
+      "room_id": "exam_office_109_26",
+      "x1": 30.08,
+      "y1": 65.15,
+      "x2": 36.69,
+      "y2": 65.15,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_exam_office_109_26_e",
+      "room_id": "exam_office_109_26",
+      "x1": 36.69,
+      "y1": 52.97,
+      "x2": 36.69,
+      "y2": 65.15,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 59.06,
+          "width": 1.5
+        },
+        {
+          "center": 59.06,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_office_109_26_w",
+      "room_id": "exam_office_109_26",
+      "x1": 30.08,
+      "y1": 52.97,
+      "x2": 30.08,
+      "y2": 65.15,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_exam_office_108_27_n",
+      "room_id": "exam_office_108_27",
+      "x1": 36.69,
+      "y1": 52.97,
+      "x2": 43.3,
+      "y2": 52.97,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_exam_office_108_27_s",
+      "room_id": "exam_office_108_27",
+      "x1": 36.69,
+      "y1": 65.15,
+      "x2": 43.3,
+      "y2": 65.15,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_exam_office_108_27_e",
+      "room_id": "exam_office_108_27",
+      "x1": 43.3,
+      "y1": 52.97,
+      "x2": 43.3,
+      "y2": 65.15,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 59.06,
+          "width": 1.5
+        },
+        {
+          "center": 59.06,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_office_108_27_w",
+      "room_id": "exam_office_108_27",
+      "x1": 36.69,
+      "y1": 52.97,
+      "x2": 36.69,
+      "y2": 65.15,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 59.06,
+          "width": 1.5
+        },
+        {
+          "center": 59.06,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_office_107_28_n",
+      "room_id": "exam_office_107_28",
+      "x1": 43.31,
+      "y1": 52.97,
+      "x2": 49.92,
+      "y2": 52.97,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 46.62,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_office_107_28_s",
+      "room_id": "exam_office_107_28",
+      "x1": 43.31,
+      "y1": 65.15,
+      "x2": 49.92,
+      "y2": 65.15,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 46.62,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_office_107_28_e",
+      "room_id": "exam_office_107_28",
+      "x1": 49.92,
+      "y1": 52.97,
+      "x2": 49.92,
+      "y2": 65.15,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 59.06,
+          "width": 1.5
+        },
+        {
+          "center": 59.06,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_office_107_28_w",
+      "room_id": "exam_office_107_28",
+      "x1": 43.31,
+      "y1": 52.97,
+      "x2": 43.31,
+      "y2": 65.15,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 59.06,
+          "width": 1.5
+        },
+        {
+          "center": 59.06,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_office_106_29_n",
+      "room_id": "exam_office_106_29",
+      "x1": 49.92,
+      "y1": 52.97,
+      "x2": 56.53,
+      "y2": 52.97,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_exam_office_106_29_s",
+      "room_id": "exam_office_106_29",
+      "x1": 49.92,
+      "y1": 65.15,
+      "x2": 56.53,
+      "y2": 65.15,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_exam_office_106_29_e",
+      "room_id": "exam_office_106_29",
+      "x1": 56.53,
+      "y1": 52.97,
+      "x2": 56.53,
+      "y2": 65.15,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 59.06,
+          "width": 1.5
+        },
+        {
+          "center": 59.06,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_office_106_29_w",
+      "room_id": "exam_office_106_29",
+      "x1": 49.92,
+      "y1": 52.97,
+      "x2": 49.92,
+      "y2": 65.15,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 59.06,
+          "width": 1.5
+        },
+        {
+          "center": 59.06,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_office_105_30_n",
+      "room_id": "exam_office_105_30",
+      "x1": 56.53,
+      "y1": 52.97,
+      "x2": 63.14,
+      "y2": 52.97,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_exam_office_105_30_s",
+      "room_id": "exam_office_105_30",
+      "x1": 56.53,
+      "y1": 65.15,
+      "x2": 63.14,
+      "y2": 65.15,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_exam_office_105_30_e",
+      "room_id": "exam_office_105_30",
+      "x1": 63.14,
+      "y1": 52.97,
+      "x2": 63.14,
+      "y2": 65.15,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_exam_office_105_30_w",
+      "room_id": "exam_office_105_30",
+      "x1": 56.53,
+      "y1": 52.97,
+      "x2": 56.53,
+      "y2": 65.15,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 59.06,
+          "width": 1.5
+        },
+        {
+          "center": 59.06,
+          "width": 1.5
+        }
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "exterior_normal_ward_804_1_n",
+      "room_a": "normal_ward_804_1",
+      "room_b": null,
+      "x": 89.38,
+      "y": 0.0,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_normal_ward_804_1_pediatric_ward_805_2",
+      "room_a": "normal_ward_804_1",
+      "room_b": "pediatric_ward_805_2",
+      "x": 89.38,
+      "y": 13.03,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_normal_ward_804_1_special_ward_803_3",
+      "room_a": "normal_ward_804_1",
+      "room_b": "special_ward_803_3",
+      "x": 82.88,
+      "y": 6.51,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_normal_ward_804_1_e",
+      "room_a": "normal_ward_804_1",
+      "room_b": null,
+      "x": 95.89,
+      "y": 6.51,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_pediatric_ward_805_2_normal_ward_804_1",
+      "room_a": "pediatric_ward_805_2",
+      "room_b": "normal_ward_804_1",
+      "x": 89.38,
+      "y": 13.14,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_special_ward_803_3_orthopedic_ward_802_4",
+      "room_a": "special_ward_803_3",
+      "room_b": "orthopedic_ward_802_4",
+      "x": 69.65,
+      "y": 6.51,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_special_ward_803_3_normal_ward_804_1",
+      "room_a": "special_ward_803_3",
+      "room_b": "normal_ward_804_1",
+      "x": 82.77,
+      "y": 6.51,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_orthopedic_ward_802_4_n",
+      "room_a": "orthopedic_ward_802_4",
+      "room_b": null,
+      "x": 63.09,
+      "y": 0.0,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_orthopedic_ward_802_4_s",
+      "room_a": "orthopedic_ward_802_4",
+      "room_b": null,
+      "x": 63.09,
+      "y": 13.03,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_orthopedic_ward_802_4_ward_801_5",
+      "room_a": "orthopedic_ward_802_4",
+      "room_b": "ward_801_5",
+      "x": 56.64,
+      "y": 6.51,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_orthopedic_ward_802_4_special_ward_803_3",
+      "room_a": "orthopedic_ward_802_4",
+      "room_b": "special_ward_803_3",
+      "x": 69.55,
+      "y": 6.51,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_ward_801_5_ward_800_6",
+      "room_a": "ward_801_5",
+      "room_b": "ward_800_6",
+      "x": 43.31,
+      "y": 6.51,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_ward_801_5_orthopedic_ward_802_4",
+      "room_a": "ward_801_5",
+      "room_b": "orthopedic_ward_802_4",
+      "x": 56.54,
+      "y": 6.51,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_ward_800_6_ward_801_5",
+      "room_a": "ward_800_6",
+      "room_b": "ward_801_5",
+      "x": 43.2,
+      "y": 6.51,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_operating_room_1_305_7_n",
+      "room_a": "operating_room_1_305_7",
+      "room_b": null,
+      "x": 56.32,
+      "y": 18.16,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_operating_room_1_305_7_examination_office_208_17",
+      "room_a": "operating_room_1_305_7",
+      "room_b": "examination_office_208_17",
+      "x": 49.12,
+      "y": 30.98,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_operating_room_1_305_7_w",
+      "room_a": "operating_room_1_305_7",
+      "room_b": null,
+      "x": 48.11,
+      "y": 24.57,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_operating_room_1_305_7_operating_room_2_306_8",
+      "room_a": "operating_room_1_305_7",
+      "room_b": "operating_room_2_306_8",
+      "x": 64.54,
+      "y": 24.57,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_operating_room_2_306_8_operating_room_1_305_7",
+      "room_a": "operating_room_2_306_8",
+      "room_b": "operating_room_1_305_7",
+      "x": 64.53,
+      "y": 24.57,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_delivery_labor_310_9_delivery_labor_309_10",
+      "room_a": "delivery_labor_310_9",
+      "room_b": "delivery_labor_309_10",
+      "x": 77.44,
+      "y": 21.36,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_delivery_labor_309_10_n",
+      "room_a": "delivery_labor_309_10",
+      "room_b": null,
+      "x": 81.38,
+      "y": 18.26,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_delivery_labor_309_10_s",
+      "room_a": "delivery_labor_309_10",
+      "room_b": null,
+      "x": 81.38,
+      "y": 24.45,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_delivery_labor_309_10_delivery_labor_310_9",
+      "room_a": "delivery_labor_309_10",
+      "room_b": "delivery_labor_310_9",
+      "x": 77.44,
+      "y": 21.36,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_delivery_labor_309_10_delivery_labor_308_11",
+      "room_a": "delivery_labor_309_10",
+      "room_b": "delivery_labor_308_11",
+      "x": 85.33,
+      "y": 21.36,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_delivery_labor_308_11_sterile_storage_307_12",
+      "room_a": "delivery_labor_308_11",
+      "room_b": "sterile_storage_307_12",
+      "x": 89.28,
+      "y": 24.45,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_delivery_labor_308_11_delivery_labor_309_10",
+      "room_a": "delivery_labor_308_11",
+      "room_b": "delivery_labor_309_10",
+      "x": 85.33,
+      "y": 21.36,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_sterile_storage_307_12_delivery_labor_308_11",
+      "room_a": "sterile_storage_307_12",
+      "room_b": "delivery_labor_308_11",
+      "x": 89.28,
+      "y": 24.46,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_laboratory_office_202_13_n",
+      "room_a": "laboratory_office_202_13",
+      "room_b": null,
+      "x": 36.63,
+      "y": 28.3,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_laboratory_office_202_13_laboratory_204_14",
+      "room_a": "laboratory_office_202_13",
+      "room_b": "laboratory_204_14",
+      "x": 36.59,
+      "y": 37.91,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_laboratory_office_202_13_w",
+      "room_a": "laboratory_office_202_13",
+      "room_b": null,
+      "x": 29.97,
+      "y": 33.1,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_laboratory_office_202_13_examination_office_208_17",
+      "room_a": "laboratory_office_202_13",
+      "room_b": "examination_office_208_17",
+      "x": 43.3,
+      "y": 34.34,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_laboratory_204_14_laboratory_office_202_13",
+      "room_a": "laboratory_204_14",
+      "room_b": "laboratory_office_202_13",
+      "x": 36.59,
+      "y": 37.91,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_laboratory_204_14_dental_clinic_201_15",
+      "room_a": "laboratory_204_14",
+      "room_b": "dental_clinic_201_15",
+      "x": 43.2,
+      "y": 41.38,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_dental_clinic_201_15_examination_office_208_17",
+      "room_a": "dental_clinic_201_15",
+      "room_b": "examination_office_208_17",
+      "x": 46.72,
+      "y": 37.81,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_dental_clinic_201_15_laboratory_204_14",
+      "room_a": "dental_clinic_201_15",
+      "room_b": "laboratory_204_14",
+      "x": 43.2,
+      "y": 41.38,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_dental_clinic_201_15_dental_exam_200_16",
+      "room_a": "dental_clinic_201_15",
+      "room_b": "dental_exam_200_16",
+      "x": 50.13,
+      "y": 41.34,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_dental_exam_200_16_n",
+      "room_a": "dental_exam_200_16",
+      "room_b": null,
+      "x": 53.59,
+      "y": 37.81,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_dental_exam_200_16_s",
+      "room_a": "dental_exam_200_16",
+      "room_b": null,
+      "x": 53.59,
+      "y": 44.86,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_dental_exam_200_16_dental_clinic_201_15",
+      "room_a": "dental_exam_200_16",
+      "room_b": "dental_clinic_201_15",
+      "x": 50.13,
+      "y": 41.34,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_dental_exam_200_16_e",
+      "room_a": "dental_exam_200_16",
+      "room_b": null,
+      "x": 57.06,
+      "y": 41.34,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_examination_office_208_17_operating_room_1_305_7",
+      "room_a": "examination_office_208_17",
+      "room_b": "operating_room_1_305_7",
+      "x": 49.12,
+      "y": 30.87,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_examination_office_208_17_dental_clinic_201_15",
+      "room_a": "examination_office_208_17",
+      "room_b": "dental_clinic_201_15",
+      "x": 46.72,
+      "y": 37.81,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_examination_office_208_17_laboratory_office_202_13",
+      "room_a": "examination_office_208_17",
+      "room_b": "laboratory_office_202_13",
+      "x": 43.31,
+      "y": 34.34,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_pharmacy_400_18_kitchen_500_19",
+      "room_a": "pharmacy_400_18",
+      "room_b": "kitchen_500_19",
+      "x": 12.75,
+      "y": 57.25,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_kitchen_500_19_ct_scanner_604_21",
+      "room_a": "kitchen_500_19",
+      "room_b": "ct_scanner_604_21",
+      "x": 10.18,
+      "y": 48.49,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_kitchen_500_19_pharmacy_400_18",
+      "room_a": "kitchen_500_19",
+      "room_b": "pharmacy_400_18",
+      "x": 12.75,
+      "y": 57.14,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_kitchen_500_19_laundry_501_20",
+      "room_a": "kitchen_500_19",
+      "room_b": "laundry_501_20",
+      "x": 8.53,
+      "y": 52.81,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_kitchen_500_19_e",
+      "room_a": "kitchen_500_19",
+      "room_b": null,
+      "x": 16.96,
+      "y": 52.81,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_laundry_501_20_ct_scanner_604_21",
+      "room_a": "laundry_501_20",
+      "room_b": "ct_scanner_604_21",
+      "x": 4.21,
+      "y": 48.49,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_laundry_501_20_pharmacy_400_18",
+      "room_a": "laundry_501_20",
+      "room_b": "pharmacy_400_18",
+      "x": 4.21,
+      "y": 57.14,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_laundry_501_20_kitchen_500_19",
+      "room_a": "laundry_501_20",
+      "room_b": "kitchen_500_19",
+      "x": 8.43,
+      "y": 52.81,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_ct_scanner_604_21_imaging_waiting_606_22",
+      "room_a": "ct_scanner_604_21",
+      "room_b": "imaging_waiting_606_22",
+      "x": 5.92,
+      "y": 39.41,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_ct_scanner_604_21_laundry_501_20",
+      "room_a": "ct_scanner_604_21",
+      "room_b": "laundry_501_20",
+      "x": 4.21,
+      "y": 48.27,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_imaging_waiting_606_22_n",
+      "room_a": "imaging_waiting_606_22",
+      "room_b": null,
+      "x": 8.48,
+      "y": 31.4,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_imaging_waiting_606_22_ct_scanner_604_21",
+      "room_a": "imaging_waiting_606_22",
+      "room_b": "ct_scanner_604_21",
+      "x": 5.92,
+      "y": 39.3,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_imaging_waiting_606_22_w",
+      "room_a": "imaging_waiting_606_22",
+      "room_b": null,
+      "x": 0.0,
+      "y": 35.35,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_imaging_waiting_606_22_e",
+      "room_a": "imaging_waiting_606_22",
+      "room_b": null,
+      "x": 16.96,
+      "y": 35.35,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_adult_emergency_room_702_23_pediatric_emergency_room_703_24",
+      "room_a": "adult_emergency_room_702_23",
+      "room_b": "pediatric_emergency_room_703_24",
+      "x": 8.48,
+      "y": 13.14,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_pediatric_emergency_room_703_24_adult_emergency_room_702_23",
+      "room_a": "pediatric_emergency_room_703_24",
+      "room_b": "adult_emergency_room_702_23",
+      "x": 8.48,
+      "y": 13.03,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_main_entrance_25_n",
+      "room_a": "main_entrance_25",
+      "room_b": null,
+      "x": 23.47,
+      "y": 65.36,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_main_entrance_25_s",
+      "room_a": "main_entrance_25",
+      "room_b": null,
+      "x": 23.47,
+      "y": 78.39,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_main_entrance_25_w",
+      "room_a": "main_entrance_25",
+      "room_b": null,
+      "x": 17.07,
+      "y": 71.88,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_main_entrance_25_e",
+      "room_a": "main_entrance_25",
+      "room_b": null,
+      "x": 29.87,
+      "y": 71.88,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_office_109_26_exam_office_108_27",
+      "room_a": "exam_office_109_26",
+      "room_b": "exam_office_108_27",
+      "x": 36.69,
+      "y": 59.06,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_office_108_27_exam_office_109_26",
+      "room_a": "exam_office_108_27",
+      "room_b": "exam_office_109_26",
+      "x": 36.69,
+      "y": 59.06,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_office_108_27_exam_office_107_28",
+      "room_a": "exam_office_108_27",
+      "room_b": "exam_office_107_28",
+      "x": 43.3,
+      "y": 59.06,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_exam_office_107_28_n",
+      "room_a": "exam_office_107_28",
+      "room_b": null,
+      "x": 46.62,
+      "y": 52.97,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_exam_office_107_28_s",
+      "room_a": "exam_office_107_28",
+      "room_b": null,
+      "x": 46.62,
+      "y": 65.15,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_office_107_28_exam_office_108_27",
+      "room_a": "exam_office_107_28",
+      "room_b": "exam_office_108_27",
+      "x": 43.31,
+      "y": 59.06,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_office_107_28_exam_office_106_29",
+      "room_a": "exam_office_107_28",
+      "room_b": "exam_office_106_29",
+      "x": 49.92,
+      "y": 59.06,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_office_106_29_exam_office_107_28",
+      "room_a": "exam_office_106_29",
+      "room_b": "exam_office_107_28",
+      "x": 49.92,
+      "y": 59.06,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_office_106_29_exam_office_105_30",
+      "room_a": "exam_office_106_29",
+      "room_b": "exam_office_105_30",
+      "x": 56.53,
+      "y": 59.06,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_office_105_30_exam_office_106_29",
+      "room_a": "exam_office_105_30",
+      "room_b": "exam_office_106_29",
+      "x": 56.53,
+      "y": 59.06,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    }
+  ],
+  "corridors": [],
+  "connections": [
+    {
+      "room_id": "normal_ward_804_1",
+      "connected_room_ids": [
+        "pediatric_ward_805_2",
+        "special_ward_803_3"
+      ]
+    },
+    {
+      "room_id": "pediatric_ward_805_2",
+      "connected_room_ids": [
+        "normal_ward_804_1"
+      ]
+    },
+    {
+      "room_id": "special_ward_803_3",
+      "connected_room_ids": [
+        "normal_ward_804_1",
+        "orthopedic_ward_802_4"
+      ]
+    },
+    {
+      "room_id": "orthopedic_ward_802_4",
+      "connected_room_ids": [
+        "special_ward_803_3",
+        "ward_801_5"
+      ]
+    },
+    {
+      "room_id": "ward_801_5",
+      "connected_room_ids": [
+        "orthopedic_ward_802_4",
+        "ward_800_6"
+      ]
+    },
+    {
+      "room_id": "ward_800_6",
+      "connected_room_ids": [
+        "ward_801_5"
+      ]
+    },
+    {
+      "room_id": "operating_room_1_305_7",
+      "connected_room_ids": [
+        "examination_office_208_17",
+        "operating_room_2_306_8"
+      ]
+    },
+    {
+      "room_id": "operating_room_2_306_8",
+      "connected_room_ids": [
+        "operating_room_1_305_7"
+      ]
+    },
+    {
+      "room_id": "delivery_labor_310_9",
+      "connected_room_ids": [
+        "delivery_labor_309_10"
+      ]
+    },
+    {
+      "room_id": "delivery_labor_309_10",
+      "connected_room_ids": [
+        "delivery_labor_310_9",
+        "delivery_labor_308_11"
+      ]
+    },
+    {
+      "room_id": "delivery_labor_308_11",
+      "connected_room_ids": [
+        "delivery_labor_309_10",
+        "sterile_storage_307_12"
+      ]
+    },
+    {
+      "room_id": "sterile_storage_307_12",
+      "connected_room_ids": [
+        "delivery_labor_308_11"
+      ]
+    },
+    {
+      "room_id": "laboratory_office_202_13",
+      "connected_room_ids": [
+        "laboratory_204_14",
+        "examination_office_208_17"
+      ]
+    },
+    {
+      "room_id": "laboratory_204_14",
+      "connected_room_ids": [
+        "laboratory_office_202_13",
+        "dental_clinic_201_15"
+      ]
+    },
+    {
+      "room_id": "dental_clinic_201_15",
+      "connected_room_ids": [
+        "laboratory_204_14",
+        "examination_office_208_17",
+        "dental_exam_200_16"
+      ]
+    },
+    {
+      "room_id": "dental_exam_200_16",
+      "connected_room_ids": [
+        "dental_clinic_201_15"
+      ]
+    },
+    {
+      "room_id": "examination_office_208_17",
+      "connected_room_ids": [
+        "operating_room_1_305_7",
+        "laboratory_office_202_13",
+        "dental_clinic_201_15"
+      ]
+    },
+    {
+      "room_id": "pharmacy_400_18",
+      "connected_room_ids": [
+        "kitchen_500_19",
+        "laundry_501_20"
+      ]
+    },
+    {
+      "room_id": "kitchen_500_19",
+      "connected_room_ids": [
+        "pharmacy_400_18",
+        "ct_scanner_604_21",
+        "laundry_501_20"
+      ]
+    },
+    {
+      "room_id": "laundry_501_20",
+      "connected_room_ids": [
+        "kitchen_500_19",
+        "ct_scanner_604_21",
+        "pharmacy_400_18"
+      ]
+    },
+    {
+      "room_id": "ct_scanner_604_21",
+      "connected_room_ids": [
+        "kitchen_500_19",
+        "laundry_501_20",
+        "imaging_waiting_606_22"
+      ]
+    },
+    {
+      "room_id": "imaging_waiting_606_22",
+      "connected_room_ids": [
+        "ct_scanner_604_21"
+      ]
+    },
+    {
+      "room_id": "adult_emergency_room_702_23",
+      "connected_room_ids": [
+        "pediatric_emergency_room_703_24"
+      ]
+    },
+    {
+      "room_id": "pediatric_emergency_room_703_24",
+      "connected_room_ids": [
+        "adult_emergency_room_702_23"
+      ]
+    },
+    {
+      "room_id": "main_entrance_25",
+      "connected_room_ids": []
+    },
+    {
+      "room_id": "exam_office_109_26",
+      "connected_room_ids": [
+        "exam_office_108_27"
+      ]
+    },
+    {
+      "room_id": "exam_office_108_27",
+      "connected_room_ids": [
+        "exam_office_109_26",
+        "exam_office_107_28"
+      ]
+    },
+    {
+      "room_id": "exam_office_107_28",
+      "connected_room_ids": [
+        "exam_office_108_27",
+        "exam_office_106_29"
+      ]
+    },
+    {
+      "room_id": "exam_office_106_29",
+      "connected_room_ids": [
+        "exam_office_107_28",
+        "exam_office_105_30"
+      ]
+    },
+    {
+      "room_id": "exam_office_105_30",
+      "connected_room_ids": [
+        "exam_office_106_29"
+      ]
+    }
+  ]
+}
