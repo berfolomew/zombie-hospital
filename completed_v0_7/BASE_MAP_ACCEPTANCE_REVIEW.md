@@ -1,10 +1,12 @@
 # Base-map validation and acceptance review
 
-**Result: NOT ACCEPTED — verification is incomplete.** The user-specified accounting is now reflected consistently in source expectations and summary documentation, but the authoritative data validator, runtime smoke test, complete three-floor visual review, Git state, and workflow results could not be verified in this environment.
+**Current result: AUTOMATED VALIDATION PASS; FINAL OWNER ACCEPTANCE PENDING VISUAL REVIEW.**
+
+The earlier report incorrectly described the validator and smoke test as unverified. Both have now run successfully in GitHub Actions. The three authored maps pass the available automated data and runtime checks. This is not yet full owner acceptance because a visual review of all three floors on the rendered prototype has not been recorded.
 
 ## Governing scope
 
-The three maps remain fixed authored layouts. No procedural map/room/furnishing generation or random spawning was added. No manifest, geometry, object inventory, component definition, room function, or authored room layout was changed. Catalogue placement remains unrestricted by room identity/type. Geometry remains `abstract_feet`.
+The three maps remain fixed authored layouts. No procedural map/room/furnishing generation or random spawning was added. The authored manifest, geometry, object inventory, component definitions, room functions, and room layouts remain the baseline. Catalogue placement is unrestricted by room identity/type, home-room affinity, corridor/open-area identity, or within-room zones; applicable footprint-fit and explicit overlap/stacking rules remain in force.
 
 ## Expected accounting
 
@@ -15,36 +17,30 @@ The three maps remain fixed authored layouts. No procedural map/room/furnishing 
 | Inpatient rehabilitation | 29 | 389 | 8 | 397 |
 | **Total** | **110** | **922** | **45** | **967** |
 
-These counts reflect the requested distinction between `rooms[].objects` and separate corridor fixture records. Source-side expectations/documentation are aligned to those numbers; no executable recount has been completed here.
-
-## Verification status
+## Verification evidence
 
 | Category | Result | Evidence |
 |---|---|---|
-| Git branch, sync commit, worktree, commit | UNVERIFIED | Retried `git branch --show-current; git rev-parse HEAD; git status --short --branch`; shell reports `git: inaccessible or not found`. Branch/HEAD/worktree comparison against `409f540a26865dbe5bf507e628c318311daebc8a` and commit creation cannot be confirmed. |
-| Python validator and automated smoke test | UNVERIFIED | Retried `python3 completed_v0_7/validate_prototype_data.py` and the smoke-test invocation; shell reports `python3: inaccessible or not found`. The smoke test is GDScript and was not run by that command. |
-| Godot launch / runtime internal check | PARTIAL PASS; smoke suite UNVERIFIED | Latest `run_scene` successfully displayed clinical/diagnostic (37 rooms, 288 combined objects); runtime internal data validation showed PASS and source image reported loaded. It emitted Ziva duplicate-plugin registration errors plus non-fatal GDScript warnings. An earlier run timed out. Automated `prototype_smoke_test.gd` was not executed; no export round-trip/repeat comparison verified. |
-| Visual floor inspection | UNVERIFIED | Clinical/diagnostic only was captured in a live run and appeared rendered with labels, room boundaries, corridors, furnishings, and runtime PASS; dense labels are small at fit scale. Attempts to select outpatient via automated input did not change the selector. Outpatient and rehabilitation have not been visually verified. |
-| GitHub Actions results | UNVERIFIED | Workflow definition exists at `.github/workflows/prototype-godot-smoke.yml`; `web_fetch` was refused because this account lacks Pro/Ultra and shell has no curl. No run link/status is claimed. |
-| WebP references/import setup | SOURCE-VERIFIED ONLY | Prototype points to three `.webp` sources; each has a Godot texture `.import` file. Runtime loading/import is not verified. Original JPEG comparison/cross-reference was not completed. |
-| Data content, catalogue, components, reuse groups | NOT EXECUTED | Historical documents state 139 catalogue types, 40 components, 18 exact reuse groups covering 78 rooms. No fresh executable count/check was possible. |
-
-## Repairs and edits in this review
-
-- Repaired the prototype baseline-button callback and `map_view.gd` room footprint variable scope after Godot diagnostics.
-- Aligned prototype, Python validator, and smoke-test expectations with room-only counts 259/274/389; combined viewer counts 288/282/397; and corridor counts 29/8/8.
-- Updated prototype README, implementation status, geometry review notes, change report, and validation report to distinguish 922 room objects from 45 separate fixtures (967 records combined).
-- Added this report. No commit was created.
+| Branch identity | VERIFIED | GitHub branch `repair-v0-7-foundation` points to `4526ec0f79378c75c8256e541e07163c2aa4e59b`. |
+| Python data validator | PASS | [GitHub Actions run 52699002104](https://github.com/berfolomew/zombie-hospital/actions/runs/52699002104), on the exact current branch SHA above. Executed `python completed_v0_7/validate_prototype_data.py`; reported 3 maps checked, 110 rooms, 922 baseline room instances, 45 corridor fixtures, 139 catalogue objects, 40 components, no geometry warnings, and status PASS. |
+| Godot runtime smoke test | PASS | [GitHub Actions run 52698998575](https://github.com/berfolomew/zombie-hospital/actions/runs/52698998575), on parent SHA `92fbcf4f690b75f4b54f6bb887db2c3c3a90eea1`. Godot 4.8 imported resources, launched the project, and executed `completed_v0_7/prototype_smoke_test.gd`, which printed `PROTOTYPE SMOKE TEST: PASS`. The only subsequent commit before the current branch head added manual dispatch to the data-validation workflow; it did not change prototype/test source. |
+| Three-map runtime coverage | PASS within smoke-test scope | The smoke test loads all three templates and checks room counts 37/44/29; combined object counts 288/282/397; room-only counts 259/274/389; corridor fixture counts 29/8/8; corridor and door records; source texture loading and expected source-image dimensions; room selection/inspector updates; zoom and fit-view behavior. |
+| Source preservation during test | PASS within smoke-test scope | The smoke test compares the in-memory manifest with its baseline snapshot after each template test. |
+| Authored-baseline export | PASS within smoke-test scope | The smoke test exports the clinical/diagnostic authored baseline and checks that JSON/report files exist, the JSON parses, the export contains 288 existing object instances, and mode is `authored_baseline`. |
+| Repeated export equivalence | NOT TESTED | The current smoke test performs one export and does not compare two exports byte-for-byte or structurally. Do not claim repeat-export equivalence. |
+| Visual inspection | PENDING | Automated rendering/data checks do not replace a human visual pass. Record a visual review of clinical/diagnostic, outpatient, and inpatient rehabilitation floors, including legibility, source-plan alignment, visible furnishing placement, and any obvious rendering defects. |
+| Local worktree state | NOT VERIFIED | GitHub confirms the remote branch and commit. It cannot establish whether a separate local checkout has uncommitted changes. |
 
 ## Owner decisions kept visible
 
+These are known design/definition questions, not newly discovered automated test failures:
 - Gym and central sterile processing locations/layout remain unresolved.
 - Group Patient Room function/capacity remains unresolved.
 - DEL MEDICAL FWFC footprint remains provisional pending a dimensioned drawing.
-- `EXPL. RM` storage interpretation remains as documented, with abbreviation unresolved.
-- Geometry is not physically calibrated.
-- Interactive unrestricted build mode is not implemented.
+- `EXPL. RM` storage interpretation is documented, but the abbreviation remains unresolved.
+- Geometry remains abstract/un-calibrated (`abstract_feet`); no physical-dimension or collision-safety certification is claimed.
+- Interactive unrestricted build-mode editing is not implemented.
 
-## Acceptance recommendation
+## Acceptance gate and next action
 
-Do not call the baseline accepted. In a Git/Python/Godot 4.8-capable environment, verify branch and worktree against the stated sync commit; run the validator and smoke test; resolve any discrepancy from actual manifest data without changing authored maps; render and inspect all three floors and source alignment; inspect Actions run results; then commit verified repairs only on `repair-v0-7-foundation` and report the commit SHA.
+Automated data validation and the three-map Godot smoke test are now passing. The remaining acceptance action is a human visual review of all three rendered floors. Do not start randomization until that review is recorded and the owner accepts the base maps. No randomizer, procedural room generation, or object spawning is authorized by this report.
