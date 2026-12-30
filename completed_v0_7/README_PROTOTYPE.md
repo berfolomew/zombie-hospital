@@ -7,7 +7,7 @@ Open `res://completed_v0_7/prototype.tscn` or run the project main scene in Godo
 The prototype is an inspection and baseline-export tool for the three authored floor templates. It now includes:
 
 - A template selector for clinical/diagnostic, outpatient, and inpatient rehabilitation floors.
-- Source-plan display toggle, room-label toggle, and normalized furnishing-footprint toggle.
+- Source-plan display toggle, room-label toggle, and normalized furnishing-footprint toggle. Source plans are stored as WebP images with matching `.webp` extensions; the viewer aligns them to the TMJ image-layer origin and preserves the rehabilitation plan's unused right-side canvas instead of centering or stretching the image.
 - Mouse-wheel zoom, middle/right-button drag panning, click-to-select room, and a Fit Map control.
 - A room inspector showing room identity, source room type, furnishing profile, and the room's baseline object inventory.
 - Authored baseline display and baseline-preserving JSON/report export.
