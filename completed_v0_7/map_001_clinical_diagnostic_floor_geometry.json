@@ -2870,8 +2870,8 @@
       "name": "Central clinical walkway",
       "x": 16.96,
       "y": 28.35,
-      "width": 78.9,
-      "height": 2.45
+      "width": 4.8,
+      "height": 11
     },
     {
       "id": "diagnostic_connector",
