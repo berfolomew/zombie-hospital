@@ -65,3 +65,9 @@ godot --headless --path . --script res://completed_v0_7/prototype_smoke_test.gd
 ## 6. Git scope
 
 Continue work only on `repair-v0-7-foundation`. Do not merge, rebase onto, or push changes to `main` without explicit owner approval. Do not commit `.godot/`, generated import cache, temporary exports, or machine-specific absolute paths.
+
+## 7. Owner visual-review follow-up
+
+Based on the first tablet screenshots, this branch now renders authored corridor overlays and doorway markers, separates the clinical delivery/sterile-service room footprints that overlapped, and removes the out-of-place top-right `Two-Patient Room NE2` from rehabilitation together with its 15 baseline furnishings. The revised prototype totals are 94 rooms and 742 baseline instances (clinical 30/221, outpatient 36/222, rehabilitation 28/299).
+
+Still outstanding from the owner's review: trace and add the rooms missing from the three reference plans; complete the outpatient east-side and south-row room reconstruction; and review the corridor/doorway paths against each source plan. Current corridor rectangles are first-pass visual annotations, not certified navigation or collision geometry. Do not treat this branch as final floor-plan acceptance until those remaining items are completed and visually reviewed.
