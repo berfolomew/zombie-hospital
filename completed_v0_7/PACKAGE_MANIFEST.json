@@ -26,7 +26,7 @@
       29
     ],
     "furnishing_instances": 832,
-    "corridor_furnishing_instances": 32,
+    "corridor_furnishing_instances": 45,
     "template_furnishing_counts": [
       259,
       274,
@@ -41,7 +41,7 @@
   },
   "geometry_units": "abstract_feet; uncalibrated; do not convert to tactical grid",
   "validation_report": "VALIDATION_REPORT.md",
-  "change_report": "32 authored corridor/open-use-area fixtures; seven authored room layouts; fixed-map architecture reaffirmed; map-wide free placement approved; procedural map generation and random object spawning removed. Added dedicated dental treatment, commercial laundry, and radiography catalogue equipment and authored layouts for Dental Clinic 201, Laundry 501, and X-Ray 601.",
+  "change_report": "32 authored corridor/open-use-area fixtures; seven authored room layouts; fixed-map architecture reaffirmed; map-wide free placement approved; procedural map generation and random object spawning removed. Added dedicated dental treatment, commercial laundry, and radiography catalogue equipment and authored layouts for Dental Clinic 201, Laundry 501, and X-Ray 601. Added 13 floor-level furnishings to the three waiting open-use areas and the children's play area.",
   "source_zip_found": false,
   "source_files_copied": 37,
   "source_file_count_status": "unreconciled; prior reports conflict (32 vs 37); do not treat either as verified",
