@@ -22,7 +22,7 @@
       "opacity": 0.55,
       "x": 0,
       "y": 0,
-      "image": "map_002_outpatient_clinic_floor_source.jpg",
+      "image": "map_002_outpatient_clinic_floor_source.webp",
       "imagewidth": 1536,
       "imageheight": 1006
     },
@@ -7336,7 +7336,7 @@
     {
       "name": "source",
       "type": "string",
-      "value": "User-provided floorplan image 5627.jpg"
+      "value": "User-provided floorplan image 5627.webp"
     },
     {
       "name": "description",

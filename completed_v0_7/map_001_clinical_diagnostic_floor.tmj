@@ -22,7 +22,7 @@
       "opacity": 0.55,
       "x": 0,
       "y": 0,
-      "image": "map_001_clinical_diagnostic_floor_source.jpg",
+      "image": "map_001_clinical_diagnostic_floor_source.webp",
       "imagewidth": 1536,
       "imageheight": 1256
     },
@@ -8668,7 +8668,7 @@
     {
       "name": "source",
       "type": "string",
-      "value": "User-provided floorplan image 5628.jpg"
+      "value": "User-provided floorplan image 5628.webp"
     },
     {
       "name": "description",
