@@ -12,7 +12,7 @@ The maps are fixed and fully authored. The system does not generate map geometry
 - Added nine dedicated catalogue objects for dental treatment, commercial laundry, and general radiography.
 - Selected representative real-world models and recorded manufacturer dimensions for all nine dedicated equipment objects in `EQUIPMENT_MODEL_REFERENCE.md` and `objects.json`. The DEL MEDICAL FWFC tube-stand footprint remains provisional because the public manufacturer page does not provide a complete rail/base plan dimension.
 - Authored room-specific inventories for Dental Clinic 201, Laundry 501, and X-Ray 601.
-- Added `ROOM_LAYOUT_REUSE_INDEX.json`, recording 16 groups of repeated rooms whose object types, normalized anchors, rotations, footprints, and placement classes already match exactly. Each room retains unique instance IDs; this index is a design reference, not a generator.
+- Added `ROOM_LAYOUT_REUSE_INDEX.json`, recording 17 groups of repeated rooms whose object types, normalized anchors, rotations, footprints, and placement classes already match exactly. Each room retains unique instance IDs; this index is a design reference, not a generator.
 - Added map-wide placement policy: every catalogue object is eligible for every map square. Room identity, room type, home-room affinity, and room-local zones are not placement restrictions.
 - Removed the old random placer configuration, object-generation profiles, and object-generation specification.
 - Removed the seed/check-generation UI and changed prototype export to emit authored baselines only.
@@ -21,9 +21,15 @@ The maps are fixed and fully authored. The system does not generate map geometry
 
 - 139 catalogue object types.
 - 110 rooms.
-- 832 room furnishing instances.
+- 916 room furnishing instances.
 - 45 corridor/open-use-area fixture instances (32 wall-adjacent and 13 floor-level).
-- Template room furnishing counts: 259, 274, and 299.
+- Template room furnishing counts: 259, 274, and 383.
+
+## Patient-room redesign
+
+- Replaced the generic two-bed inventory in the seven four-patient rooms with a shared 30-object, four-station layout.
+- Replaced the two-bed inventory in the three single-patient rooms with a shared eight-object, single-station layout.
+- The seven four-patient rooms and three single-patient rooms now have exact matching designs within their respective room types. Their instance IDs remain unique.
 
 ## Remaining furnishing work
 
