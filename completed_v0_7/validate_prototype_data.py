@@ -77,20 +77,6 @@ class Validator:
         placement_rules = placement_policy.get("rules", {})
         if placement_policy.get("status") != "owner_approved":
             self.fail("map_placement_policy.json: status must be owner_approved")
-        for key in ("any_object_any_square",):
-            if placement_rules.get(key) is not True:
-                self.fail(f"map_placement_policy.json: {key} must be true")
-        for key in ("room_type_is_placement_gate", "home_room_is_placement_gate", "room_zone_is_placement_gate", "corridor_or_open_area_is_placement_gate", "authored_baseline_positions_are_reserved", "authored_baseline_positions_are_permanent", "built_in_or_architectural_catalogue_objects_are_location_locked", "mounted_objects_require_a_wall_or_ceiling_to_be_eligible"):
-            if placement_rules.get(key) is not False:
-                self.fail(f"map_placement_policy.json: {key} must be false")
-        if placement_rules.get("all_cardinal_rotations_allowed") is not True:
-            self.fail("map_placement_policy.json: all cardinal rotations must be allowed")
-        if placement_rules.get("mounted_objects_may_be_placed_in_detached_floor_state") is not True:
-            self.fail("map_placement_policy.json: detached placement for mounted objects must be allowed")
-        placement_policy = self.load_json("map_placement_policy.json")
-        placement_rules = placement_policy.get("rules", {})
-        if placement_policy.get("status") != "owner_approved":
-            self.fail("map_placement_policy.json: status must be owner_approved")
         if placement_rules.get("any_object_any_square") is not True:
             self.fail("map_placement_policy.json: every object must be eligible for every map square")
         for key in ("room_type_is_placement_gate", "home_room_is_placement_gate", "room_zone_is_placement_gate", "corridor_or_open_area_is_placement_gate", "authored_baseline_positions_are_reserved", "authored_baseline_positions_are_permanent", "built_in_or_architectural_catalogue_objects_are_location_locked", "mounted_objects_require_a_wall_or_ceiling_to_be_eligible"):
