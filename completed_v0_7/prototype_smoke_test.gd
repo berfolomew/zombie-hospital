@@ -32,8 +32,8 @@ func _run() -> void:
 	app._run_internal_validation()
 	_check(app.output.text.contains("PASS"), "Internal data validation did not pass: " + app.output.text)
 
-	var expected_rooms: Array[int] = [30, 36, 28]
-	var expected_items: Array[int] = [221, 222, 299]
+	var expected_rooms: Array[int] = [30, 44, 28]
+	var expected_items: Array[int] = [221, 210, 299]
 	var expected_image_sizes: Array[Vector2] = [Vector2(1536.0, 1256.0), Vector2(1536.0, 1006.0), Vector2(1536.0, 895.0)]
 	for index: int in range(3):
 		app._load_template(index)
@@ -42,6 +42,12 @@ func _run() -> void:
 		_check(app.map_view.furnishings.size() == expected_items[index], "Template %d baseline instance count mismatch." % index)
 		_check(not app.map_view.corridors.is_empty(), "Template %d has no circulation corridors." % index)
 		_check(not app.map_view.doors.is_empty(), "Template %d has no rendered doorway records." % index)
+		if index == 1:
+			for room_variant: Variant in app.map_view.rooms:
+				if room_variant is Dictionary:
+					var room: Dictionary = room_variant
+					_check(float(room.get("width", 0.0)) > 1.0, "Outpatient room has collapsed width: " + String(room.get("name", "")))
+					_check(float(room.get("width", 0.0)) < 20.0, "Outpatient room spans multiple rooms: " + String(room.get("name", "")))
 		if index == 2:
 			_check(app.map_view._geometry_room("two_patient_room_ne2_9").is_empty(), "Removed top-right rehabilitation room is still present.")
 		_check(app.map_view.source_texture != null, "Template %d source plan did not load." % index)
