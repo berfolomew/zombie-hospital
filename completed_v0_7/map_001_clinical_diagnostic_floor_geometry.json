@@ -2904,6 +2904,30 @@
       "y": 30.98,
       "width": 31.36,
       "height": 1.02
+    },
+    {
+      "id": "north_clinical_walkway",
+      "name": "North clinical walkway",
+      "x": 16.96,
+      "y": 13.14,
+      "width": 78.93,
+      "height": 4.8
+    },
+    {
+      "id": "central_diagnostic_connector",
+      "name": "Central diagnostic connector",
+      "x": 16.96,
+      "y": 28.3,
+      "width": 13.01,
+      "height": 20.2
+    },
+    {
+      "id": "lower_entrance_connector",
+      "name": "Lower entrance connector",
+      "x": 16.96,
+      "y": 52.97,
+      "width": 13.12,
+      "height": 12.18
     }
   ],
   "connections": [
