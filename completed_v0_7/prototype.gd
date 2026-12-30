@@ -5,22 +5,18 @@ const TEMPLATE_LABELS: Array[String] = ["Clinical / Diagnostic — 37 rooms", "O
 const GEOMETRY_FILES: Array[String] = ["map_001_clinical_diagnostic_floor_geometry.json", "map_002_outpatient_clinic_floor_geometry.json", "map_003_inpatient_rehabilitation_floor_geometry.json"]
 const IMAGE_FILES: Array[String] = ["map_001_clinical_diagnostic_floor_source.webp", "map_002_outpatient_clinic_floor_source.webp", "map_003_inpatient_rehabilitation_floor_source.webp"]
 const PACKAGE: String = "res://completed_v0_7/"
-const PROVISIONAL_NOTICE: String = "GENERATION BLOCKED — owner-approved eligibility, population and placement rules are missing. Canonical profile nulls are unchanged. Geometry is abstract and cannot certify collision-safe placement."
+const PLACEMENT_NOTICE: String = "Authored maps only. Every catalogue object may be placed on any map square; room identity and room zones never restrict placement. Physical footprint and overlap remain separate checks."
 
 var objects_by_id: Dictionary = {}
 var geometry_by_template: Dictionary = {}
 var manifest: Dictionary = {}
-var profile_by_id: Dictionary = {}
-var generated_additions: Array = []
 var current_template_index: int = 0
-var is_generated_view: bool = false
 var baseline_hash: String = ""
 var baseline_snapshot: Dictionary = {}
 var data_load_errors: Array[String] = []
 var output: RichTextLabel
 var map_view: HospitalMapView
 var template_select: OptionButton
-var seed_edit: LineEdit
 var mode_label: Label
 var warning_label: Label
 var room_detail: RichTextLabel
@@ -61,7 +57,7 @@ func _build_ui() -> void:
 	title.add_theme_font_size_override("font_size", 20)
 	outer.add_child(title)
 	var subtitle := Label.new()
-	subtitle.text = "Authored baseline inspection • deterministic export shell • procedural stages safely gated"
+	subtitle.text = "Fixed authored maps • inspect and export existing object inventories"
 	subtitle.add_theme_color_override("font_color", Color("#9eb4c2"))
 	outer.add_child(subtitle)
 
@@ -75,20 +71,10 @@ func _build_ui() -> void:
 	template_select.item_selected.connect(_on_template_selected)
 	template_select.custom_minimum_size.x = 255.0
 	controls.add_child(template_select)
-	seed_edit = LineEdit.new()
-	seed_edit.placeholder_text = "Integer seed"
-	seed_edit.text = "314159"
-	seed_edit.custom_minimum_size.x = 125.0
-	controls.add_child(seed_edit)
 	var baseline_button := Button.new()
 	baseline_button.text = "Show baseline"
 	baseline_button.pressed.connect(_show_baseline)
 	controls.add_child(baseline_button)
-	var generation_button := Button.new()
-	generation_button.text = "Check generation"
-	generation_button.tooltip_text = "Checks the seed and reports which procedural stages are blocked. Does not invent objects."
-	generation_button.pressed.connect(_generate)
-	controls.add_child(generation_button)
 	var export_button := Button.new()
 	export_button.text = "Export JSON + report"
 	export_button.pressed.connect(_export_result)
@@ -158,7 +144,7 @@ func _build_ui() -> void:
 	legend.add_theme_color_override("font_color", Color("#b6c6d0"))
 	side.add_child(legend)
 	warning_label = Label.new()
-	warning_label.text = PROVISIONAL_NOTICE
+	warning_label.text = PLACEMENT_NOTICE
 	warning_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	warning_label.add_theme_color_override("font_color", Color("#ffcb73"))
 	side.add_child(warning_label)
@@ -184,7 +170,6 @@ func _build_ui() -> void:
 func _load_data() -> void:
 	objects_by_id.clear()
 	geometry_by_template.clear()
-	profile_by_id.clear()
 	data_load_errors.clear()
 	var object_data: Dictionary = _read_json(PACKAGE + "objects.json")
 	for object_variant: Variant in object_data.get("objects", []):
@@ -196,15 +181,6 @@ func _load_data() -> void:
 			else:
 				objects_by_id[object_id] = object_record
 	manifest = _read_json(PACKAGE + "room_furnishing_manifest.json")
-	var profiles: Dictionary = _read_json(PACKAGE + "object_generation_profiles.json")
-	for profile_variant: Variant in profiles.get("profiles", []):
-		if profile_variant is Dictionary:
-			var profile: Dictionary = profile_variant
-			var profile_id: String = String(profile.get("object_id", ""))
-			if profile_id.is_empty() or profile_by_id.has(profile_id):
-				data_load_errors.append("Invalid or duplicate generation profile ID: " + profile_id)
-			else:
-				profile_by_id[profile_id] = profile
 	for index: int in range(TEMPLATE_IDS.size()):
 		geometry_by_template[TEMPLATE_IDS[index]] = _read_json(PACKAGE + GEOMETRY_FILES[index])
 		if geometry_by_template[TEMPLATE_IDS[index]].is_empty():
@@ -223,8 +199,6 @@ func _load_template(index: int) -> void:
 	var source_image := Image.new()
 	var image_error: Error = source_image.load(image_file)
 	var texture: Texture2D = ImageTexture.create_from_image(source_image) if image_error == OK and not source_image.is_empty() else null
-	generated_additions.clear()
-	is_generated_view = false
 	map_view.configure(geometry, template_data, texture, image_toggle.button_pressed)
 	map_view.show_footprints = footprint_toggle.button_pressed
 	map_view.show_room_labels = labels_toggle.button_pressed
@@ -250,68 +224,58 @@ func _items_for_template(template_data: Dictionary) -> Array:
 			items.append((corridor_item_variant as Dictionary).duplicate(true))
 	return items
 
-func _generate() -> void:
-	var seed_text: String = seed_edit.text.strip_edges()
-	if not seed_text.is_valid_int():
-		output.text = "ERROR: Seed must be a signed integer."
-		return
-	if manifest != baseline_snapshot or _baseline_fingerprint() != baseline_hash:
-		output.text = "ERROR: authored baseline changed in memory. Generation cancelled."
-		return
-	var template_id: String = TEMPLATE_IDS[current_template_index]
-	var template_data: Dictionary = manifest.get("templates", {}).get(template_id, {})
-	generated_additions.clear()
-	map_view.furnishings = _items_for_template(template_data)
-	map_view.queue_redraw()
-	is_generated_view = true
-	mode_label.text = "GENERATION BLOCKED — BASELINE ONLY\n%s\nBaseline: %d  |  additions: 0\nSeed: %d" % [String(template_data.get("title", template_id)), map_view.furnishings.size(), seed_text.to_int()]
-	output.text = "Seed accepted: %d\nNo additions generated. Canonical eligibility, population, placement, condition and relocation parameters remain unresolved. The authored baseline is displayed unchanged.\n\n%s" % [seed_text.to_int(), PROVISIONAL_NOTICE]
-
-func _show_baseline() -> void:
-	_load_template(current_template_index)
-	_run_internal_validation()
-
 func _export_result() -> void:
-	var seed_text: String = seed_edit.text.strip_edges()
-	if not seed_text.is_valid_int():
-		output.text = "ERROR: enter an integer seed before export."
-		return
 	if manifest != baseline_snapshot or _baseline_fingerprint() != baseline_hash:
-		output.text = "ERROR: baseline integrity check failed; export cancelled."
+		output.text = "ERROR: authored baseline integrity check failed; export cancelled."
 		return
 	var template_id: String = TEMPLATE_IDS[current_template_index]
 	var template_data: Dictionary = manifest.get("templates", {}).get(template_id, {})
 	var baseline: Array = _items_for_template(template_data)
-	var report: Dictionary = _report_for_export(template_data, seed_text.to_int())
-	var contents: Dictionary = {"schema": "prototype_export_v1", "template_id": template_id, "seed": seed_text.to_int(), "mode": "generation_blocked_baseline" if is_generated_view else "authored_baseline", "geometry_units": String(geometry_by_template[template_id].get("units", "unknown")), "baseline_fingerprint": baseline_hash, "baseline_instances": baseline, "generated_additions": generated_additions.duplicate(true), "report": report}
+	var geometry: Dictionary = geometry_by_template[template_id]
+	var report: Dictionary = {
+		"status": "authored_baseline_export",
+		"template_id": template_id,
+		"rooms": int(template_data.get("room_count", 0)),
+		"existing_object_instances": baseline.size(),
+		"random_map_generation": false,
+		"random_spawning": false,
+		"randomization_scope": "future changes may only transform/rearrange instances already present in this authored map",
+		"placement_rule": "any catalogue object may be placed on any map square; room identity and room zones are not placement restrictions",
+		"geometry_units": String(geometry.get("units", "unknown")),
+		"baseline_fingerprint": baseline_hash
+	}
+	var contents: Dictionary = {
+		"schema": "authored_map_baseline_v2",
+		"template_id": template_id,
+		"mode": "authored_baseline",
+		"geometry_units": String(geometry.get("units", "unknown")),
+		"baseline_fingerprint": baseline_hash,
+		"existing_object_instances": baseline,
+		"report": report
+	}
 	var base: String = "user://prototype_exports"
 	var directory_error: Error = DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(base))
 	if directory_error != OK and directory_error != ERR_ALREADY_EXISTS:
 		output.text = "ERROR: could not create export directory (code %d)." % directory_error
 		return
-	var stem: String = "%s_seed_%d" % [template_id, seed_text.to_int()]
+	var stem: String = "%s_authored_baseline" % template_id
 	var json_path: String = base + "/" + stem + ".json"
 	var report_path: String = base + "/" + stem + "_report.json"
 	var result_file: FileAccess = FileAccess.open(json_path, FileAccess.WRITE)
 	if result_file == null:
 		output.text = "ERROR: could not open result export path. Error code: %d" % FileAccess.get_open_error()
 		return
-	result_file.store_string(JSON.stringify(contents, "\t"))
+	result_file.store_string(JSON.stringify(contents, "\\t"))
 	result_file.flush()
 	result_file.close()
 	var report_file: FileAccess = FileAccess.open(report_path, FileAccess.WRITE)
 	if report_file == null:
-		output.text = "PARTIAL EXPORT: result JSON saved, but report file could not be opened. Error code: %d" % FileAccess.get_open_error()
+		output.text = "PARTIAL EXPORT: baseline JSON saved, but report file could not be opened. Error code: %d" % FileAccess.get_open_error()
 		return
-	report_file.store_string(JSON.stringify(report, "\t"))
+	report_file.store_string(JSON.stringify(report, "\\t"))
 	report_file.flush()
 	report_file.close()
-	output.text = "EXPORT COMPLETE\n%s\n%s\n\nBaseline fingerprint: %s\nMode: %s" % [json_path, report_path, baseline_hash, String(report.get("status", "unknown"))]
-
-func _report_for_export(template_data: Dictionary, seed_value: int) -> Dictionary:
-	var template_id: String = TEMPLATE_IDS[current_template_index]
-	var geometry: Dictionary = geometry_by_template[template_id]
-	return {"status": "generation_blocked_baseline_only" if is_generated_view else "baseline_only", "template_id": template_id, "seed": seed_value, "rooms": int(template_data.get("room_count", 0)), "baseline_instances": _items_for_template(template_data).size(), "generated_additions": generated_additions.size(), "generation_note": "No procedural additions are emitted because owner-approved eligibility, population and placement parameters are absent.", "blocked_stages": ["eligibility and population weights are unresolved in canonical profiles", "condition distributions and room/event modifiers are unapproved", "placement zones and collision policies are incomplete", "relocation probabilities and destinations are unapproved", "geometry is abstract and cannot certify collision-safe placement"], "geometry_units": String(geometry.get("units", "unknown")), "baseline_fingerprint": baseline_hash, "room_type_mapping": "unclassified source room types are preserved; no inferred room eligibility used"}
+	output.text = "AUTHORED BASELINE EXPORT COMPLETE\\n%s\\n%s\\n\\nBaseline fingerprint: %s" % [json_path, report_path, baseline_hash]
 
 func _run_internal_validation() -> void:
 	var failures: Array[String] = data_load_errors.duplicate()
@@ -344,14 +308,6 @@ func _run_internal_validation() -> void:
 					failures.append("unknown component part reference: %s -> %s" % [object_id, String(part_variant.get("component_id", ""))])
 	if objects_by_id.size() != 130:
 		failures.append("catalogue size %d != 130" % objects_by_id.size())
-	if profile_by_id.size() != objects_by_id.size():
-		failures.append("generation profile/catalogue ID count mismatch")
-	for profile_id_variant: Variant in profile_by_id.keys():
-		if not objects_by_id.has(String(profile_id_variant)):
-			failures.append("extra profile without catalogue object: " + String(profile_id_variant))
-	for object_id_variant: Variant in objects_by_id.keys():
-		if not profile_by_id.has(String(object_id_variant)):
-			failures.append("missing profile for catalogue object: " + String(object_id_variant))
 
 	var instance_ids_seen: Dictionary = {}
 	var geometry_room_ids_seen: Dictionary = {}
@@ -437,7 +393,7 @@ func _run_internal_validation() -> void:
 	if _baseline_fingerprint() != baseline_hash or manifest != baseline_snapshot:
 		failures.append("complete authored baseline fingerprint/snapshot mismatch")
 	var status: String = "PASS" if failures.is_empty() else "FAIL"
-	output.text = "Runtime data validation: %s\nCatalogue: %d/130 | Profiles: %d/130 | Components: %d/40\nBaseline: %d instances / %d rooms\nFingerprint: %s" % [status, objects_by_id.size(), profile_by_id.size(), component_ids.size(), global_objects, global_rooms, baseline_hash]
+	output.text = "Runtime data validation: %s\\nCatalogue: %d/130 | Components: %d/40\\nBaseline: %d instances / %d rooms\\n%s\\nFingerprint: %s" % [status, objects_by_id.size(), component_ids.size(), global_objects, global_rooms, PLACEMENT_NOTICE, baseline_hash]
 	if not failures.is_empty():
 		output.text += "\n\n" + "\n".join(failures)
 
