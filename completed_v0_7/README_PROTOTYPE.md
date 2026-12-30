@@ -59,6 +59,10 @@ The smoke test loads the scene, checks all three templates and source images, te
 
 The static validator checks catalogue/profile/component references, unique IDs, baseline counts, room/geometry correspondence, doorway-to-wall-opening correspondence, reciprocal room connections, matching interior-door records, corridor dimensions and corridor/room separation, TMJ dimensions, and source-image references/signatures. These are **internal consistency checks**, not certification of architectural correctness, physical dimensions, or collision safety.
 
+## Source-plan coverage audit
+
+See [`SOURCE_PLAN_COVERAGE_AUDIT.md`](SOURCE_PLAN_COVERAGE_AUDIT.md) for the first direct comparison of all three source drawings with the current geometry. That audit identifies clearly visible missing clinical/diagnostic rooms (including Administration Office 101, Waiting 110–113, Office 701, Ultrasound 603, X-Ray 601, Male Changing 303, Female Changing 301, and Exam 304), plus source labels that remain unresolved. It also records the remaining outpatient circulation checks and the ambiguous rehabilitation “EXPL. RM” label. These are documented gaps, not completed geometry changes.
+
 ## Geometry and owner-review status
 
 The current room and circulation annotations are still approximate first-pass traces of the source plans. The second correction pass reconstructed outpatient east-side and south-row room extents, removed a phantom overlapping annotation, added circulation annotations, corrected rehabilitation east-wing bounds, and removed the previously overextended top-right rehabilitation room. New outpatient room annotations were not assigned invented baseline furnishings.
