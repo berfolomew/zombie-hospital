@@ -251,7 +251,7 @@
       "y": 52.97,
       "width": 12.8,
       "height": 12.18,
-      "source_trace_status": "approximate_label_and_enclosure_trace_pending_door_review"
+      "source_trace_status": "enclosure_preserved_door_added_to_open_floor"
     },
     {
       "id": "office_701",
@@ -260,7 +260,7 @@
       "y": 18.16,
       "width": 13.01,
       "height": 10.14,
-      "source_trace_status": "approximate_label_and_enclosure_trace_pending_door_review"
+      "source_trace_status": "enclosure_preserved_door_added_to_open_floor"
     },
     {
       "id": "ultrasound_603",
@@ -269,7 +269,7 @@
       "y": 28.35,
       "width": 8.43,
       "height": 3.05,
-      "source_trace_status": "approximate_label_and_enclosure_trace_pending_door_review"
+      "source_trace_status": "enclosure_preserved_door_added_to_adjacent_room"
     },
     {
       "id": "x_ray_601",
@@ -278,7 +278,7 @@
       "y": 28.35,
       "width": 8.43,
       "height": 3.05,
-      "source_trace_status": "approximate_label_and_enclosure_trace_pending_door_review"
+      "source_trace_status": "enclosure_preserved_door_added_to_open_floor"
     },
     {
       "id": "exam_304",
@@ -287,7 +287,7 @@
       "y": 30.98,
       "width": 3.88,
       "height": 7.41,
-      "source_trace_status": "approximate_label_and_enclosure_trace_pending_door_review"
+      "source_trace_status": "enclosure_preserved_door_added_to_adjacent_room"
     },
     {
       "id": "male_changing_303",
@@ -296,7 +296,7 @@
       "y": 30.98,
       "width": 3.88,
       "height": 7.41,
-      "source_trace_status": "approximate_label_and_enclosure_trace_pending_door_review"
+      "source_trace_status": "enclosure_preserved_door_added_to_adjacent_room"
     },
     {
       "id": "nurse_station_316",
@@ -305,7 +305,7 @@
       "y": 30.98,
       "width": 3.88,
       "height": 7.41,
-      "source_trace_status": "approximate_label_and_enclosure_trace_pending_door_review"
+      "source_trace_status": "enclosure_preserved_door_added_to_open_floor"
     },
     {
       "id": "female_changing_301",
@@ -314,7 +314,7 @@
       "y": 30.98,
       "width": 3.88,
       "height": 7.41,
-      "source_trace_status": "approximate_label_and_enclosure_trace_pending_door_review"
+      "source_trace_status": "enclosure_preserved_door_added_to_open_floor"
     },
     {
       "id": "exam_302",
@@ -323,7 +323,7 @@
       "y": 30.98,
       "width": 3.88,
       "height": 7.41,
-      "source_trace_status": "approximate_label_and_enclosure_trace_pending_door_review"
+      "source_trace_status": "enclosure_preserved_door_added_to_open_floor"
     }
   ],
   "walls": [
@@ -2029,7 +2029,12 @@
       "y2": 52.97,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 23.47,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_administration_office_101_e",
@@ -2073,7 +2078,12 @@
       "y2": 18.16,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 23.465,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_office_701_e",
@@ -2128,7 +2138,12 @@
       "y2": 31.400000000000002,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 29.875,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_ultrasound_603_s",
@@ -2172,7 +2187,12 @@
       "y2": 31.400000000000002,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 29.875,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_x_ray_601_s",
@@ -2194,7 +2214,12 @@
       "y2": 31.400000000000002,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 29.875,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_exam_304_n",
@@ -2216,7 +2241,12 @@
       "y2": 38.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 34.685,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_exam_304_s",
@@ -2260,7 +2290,12 @@
       "y2": 38.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 34.685,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_male_changing_303_s",
@@ -2282,7 +2317,12 @@
       "y2": 38.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 34.685,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_nurse_station_316_n",
@@ -2315,7 +2355,12 @@
       "y2": 38.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 59.839999999999996,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_nurse_station_316_w",
@@ -2326,7 +2371,12 @@
       "y2": 38.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 34.685,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_female_changing_301_n",
@@ -2359,7 +2409,12 @@
       "y2": 38.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 63.72,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_female_changing_301_w",
@@ -2403,7 +2458,12 @@
       "y2": 38.39,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 67.6,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_exam_302_w",
@@ -3152,6 +3212,96 @@
       "width": 1.5,
       "type": "interior",
       "status": "closed"
+    },
+    {
+      "id": "door_administration_office_101_open_floor",
+      "room_a": "administration_office_101",
+      "room_b": null,
+      "x": 23.47,
+      "y": 52.97,
+      "width": 1.5,
+      "type": "interior_to_open_floor",
+      "status": "closed"
+    },
+    {
+      "id": "door_office_701_open_floor",
+      "room_a": "office_701",
+      "room_b": null,
+      "x": 23.465,
+      "y": 18.16,
+      "width": 1.5,
+      "type": "interior_to_open_floor",
+      "status": "closed"
+    },
+    {
+      "id": "door_ultrasound_603_open_floor",
+      "room_a": "ultrasound_603",
+      "room_b": "x_ray_601",
+      "x": 8.43,
+      "y": 29.875,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_x_ray_601_open_floor",
+      "room_a": "x_ray_601",
+      "room_b": null,
+      "x": 16.96,
+      "y": 29.875,
+      "width": 1.5,
+      "type": "interior_to_open_floor",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_304_open_floor",
+      "room_a": "exam_304",
+      "room_b": "male_changing_303",
+      "x": 54.02,
+      "y": 34.685,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_male_changing_303_open_floor",
+      "room_a": "male_changing_303",
+      "room_b": "nurse_station_316",
+      "x": 57.900000000000006,
+      "y": 34.685,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_nurse_station_316_open_floor",
+      "room_a": "nurse_station_316",
+      "room_b": null,
+      "x": 59.839999999999996,
+      "y": 38.39,
+      "width": 1.5,
+      "type": "interior_to_open_floor",
+      "status": "closed"
+    },
+    {
+      "id": "door_female_changing_301_open_floor",
+      "room_a": "female_changing_301",
+      "room_b": null,
+      "x": 63.72,
+      "y": 38.39,
+      "width": 1.5,
+      "type": "interior_to_open_floor",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_302_open_floor",
+      "room_a": "exam_302",
+      "room_b": null,
+      "x": 67.6,
+      "y": 38.39,
+      "width": 1.5,
+      "type": "interior_to_open_floor",
+      "status": "closed"
     }
   ],
   "corridors": [
@@ -3482,5 +3632,11 @@
       "room_id": "exam_302",
       "connected_room_ids": []
     }
-  ]
+  ],
+  "map_bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 96,
+    "height": 79
+  }
 }
