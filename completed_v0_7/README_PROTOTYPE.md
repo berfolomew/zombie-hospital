@@ -1,9 +1,51 @@
 # Zombie Hospital prototype
 
-Open `res://completed_v0_7/prototype.tscn` or run it as the configured project main scene. Select a floor, enter an integer seed, choose **Show authored baseline** or **Generate seeded variant**, and use **Export JSON + report** to save under `user://prototype_exports/`.
+## What is in the prototype
 
-The viewer displays abstract geometry room outlines and authored item anchor markers. Source-image display depends on successful Godot image loading/import. Geometry is not calibrated; markers are authored normalized anchors, not physical footprints or collision guarantees.
+Open `res://completed_v0_7/prototype.tscn` or run the project main scene in Godot 4.8.
 
-**Procedural population is currently blocked intentionally.** The canonical object profiles still contain owner-decision-required nulls for eligibility, population weights, placement zones and condition distributions. The prototype accepts a seed and exports a clearly labelled blocked-baseline result, but it does not invent additions or reinterpret catalogue `home_room` affinity as room eligibility. The authored baseline remains unchanged.
+The prototype is an inspection and baseline-export tool for the three authored floor templates. It now includes:
 
-The map preview distinguishes prototype-only markers if any are ever supplied by a future supported generation stage. No condition or relocation simulation is currently claimed.
+- A template selector for clinical/diagnostic, outpatient, and inpatient rehabilitation floors.
+- Source-plan display toggle, room-label toggle, and normalized furnishing-footprint toggle.
+- Mouse-wheel zoom, middle/right-button drag panning, click-to-select room, and a Fit Map control.
+- A room inspector showing room identity, source room type, furnishing profile, and the room's baseline object inventory.
+- Authored baseline display and baseline-preserving JSON/report export.
+- Runtime integrity validation for catalogue/profile/component references, room correspondence, unique IDs, normalized anchors, rotations, footprints, and baseline counts.
+
+## Controls
+
+- **Select a floor** with the template dropdown.
+- **Select a room** by clicking its room outline.
+- **Zoom** with the mouse wheel or the + / − buttons.
+- **Pan** by dragging with the middle or right mouse button.
+- **Fit Map** resets zoom and pan.
+- Toggle source plan, room labels, and object footprints independently.
+- Enter an integer seed and choose **Check generation** to see the current generation gate.
+- Choose **Export JSON + report** to write files under `user://prototype_exports/`.
+
+The footprint overlays are a visualization of the authored normalized footprint and rotation fields. They are not calibrated physical dimensions and do not prove collision-free placement. Wall-adjacent and ceiling placements remain marker-only in this view.
+
+## Generation status
+
+**Procedural population is intentionally blocked.** Canonical per-object profiles still contain owner-decision-required nulls for eligibility, population weights, placement zones, condition distributions, and relocation. The prototype accepts a seed and exports a clearly labelled baseline-only or generation-blocked result. It does not invent additions or reinterpret catalogue `home_room` affinity as room eligibility.
+
+The authored baseline is read-only in the prototype. No baseline item is moved or overwritten to make a layout look cleaner.
+
+## Validation
+
+Run the repository-level static validator:
+
+```bash
+python completed_v0_7/validate_prototype_data.py
+```
+
+Run the Godot runtime smoke test from the project root after a successful Godot 4.8 editor import:
+
+```bash
+godot --headless --path . --script res://completed_v0_7/prototype_smoke_test.gd
+```
+
+The smoke test loads the scene, checks all three templates and baseline counts, repeats the blocked seed path, checks baseline immutability, and verifies JSON/report export. It has been authored but still requires execution in Godot.
+
+The Python static validator runs automatically in GitHub Actions when relevant data files change. A successful static check is not a substitute for Godot import, scene launch, or visual inspection.
