@@ -1,54 +1,54 @@
-# Ziva AI Agent – The S-Tier AI Coding Assistant for Godot
+# Zombie Hospital — v0.7 Data Foundation Review Package
 
-[![Godot 4.2+](https://img.shields.io/badge/Godot-4.2%2B-blue)](https://godotengine.org/)
-[![License](https://img.shields.io/badge/license-Custom-green)](https://ziva.sh/terms)
-[![Discord](https://img.shields.io/badge/Discord-join-7289da?logo=discord&logoColor=white)](https://ziva.sh/discord)
-[![Website](https://img.shields.io/badge/Website-ziva.sh-success)](https://ziva.sh/)
+## Purpose
 
-**Ziva is not just another plugin. It is currently the single most powerful AI coding companion ever created for Godot.**
+This directory contains a non-destructive review package for the Zombie Hospital project. It documents the proposed object-generation architecture and preserves copies of project source material for review. It is **not** a completed generator, playable game, or owner-approved set of generation parameters.
 
-You speak. Ziva builds.  
-You dream. Ziva codes it - intelligently, efficiently, effortlessly.
+## Project foundation
 
-This is **your personal game dev assistant living inside Godot**.
+The project includes a hospital object catalogue, component classifications, authored room-furnishing baseline, floor/room geometry, floor templates, and map/reference assets. The canonical source files and their meanings are identified in the package documentation.
 
-### [Website - https://ziva.sh](https://ziva.sh)
+The current design separates four operations:
 
-## Why Ziva Wins Over Every Other Godot AI Tool
+1. **Population** — whether and how many additional instances of an object may be generated in a room.
+2. **Placement** — legal zones, anchors, rotations, footprints, and spatial constraints.
+3. **Condition and pose** — object-specific physical condition and displaced-pose distributions.
+4. **Relocation** — movement of existing instances, with distinct rules for freestanding, mounted, built-in, and architectural objects.
 
-- **Insane Project Awareness** - Ziva doesn’t just read one file. It understands your **entire game** - every scene, script, resource, texture, animation, signal connection. Context game over.
-- **Next-Level Scene & Code Creation** - Players, inventories, procedural dungeons, shaders, UI systems, dialogue trees, save/load, multiplayer sync - described once, built perfectly.
-- **Instant Debugging Superpower** - Crashes? Weird physics? Null instances? Ziva reads the console, the stack trace, your code - then **fixes it** while explaining why it was broken.
-- **Refactors Like a Senior Architect** - Turns spaghetti into clean, signal-based, ECS-ready architecture on command.
-- **Privacy on Steroids** - Your game, data stored locally on your machine, your IP - never used to train anything. Ever. (Deep technical proof → [AI coding tools and code privacy](https://ziva.sh/blogs/ai-coding-tools-and-code-privacy))
-- **Works with the Best Brains** - Claude, GPT, Gemini, Kimi, Grok whatever you throw at it - watch magic happen.
-- **Windows • macOS • Linux** - Godot 4.2+ - zero excuses.
+The authored baseline is distinct from generated population and must remain unchanged.
 
-## Install in 30 Seconds for free!
+## Current known project constraints
 
-Just One-liner installer:
+- The catalogue is documented as containing 130 objects.
+- The authored furnishing baseline is documented as containing 757 instances across 95 rooms.
+- The three floor templates are documented as containing 30, 36, and 29 rooms.
+- The tactical grid is 2 ft × 2 ft per square. A standing character occupies 1×1 squares; a standard hospital bed occupies 2×4 squares.
+- Geometry values marked `abstract_feet` are uncalibrated design units and must not be converted to tactical squares by dividing by two.
+- Mounted objects occupy no floor squares while mounted. If an allowed relocation detaches one, it becomes a floor object and must never remount. Architectural objects never relocate.
+- Unapproved probabilities and owner decisions must remain explicitly unresolved. No defaults may be fabricated.
 
-**Linux / macOS (terminal)**
-```bash
-curl -fsSL https://ziva.sh/install.sh | bash
-```
+These counts are inherited project declarations and are not presented here as independently verified validator results.
 
-**Windows (Powershell)**
-```bash
-irm https://ziva.sh/install.ps1 | iex
-```
+## Files to read first
 
-## Documentation & Blog
+- `OBJECT_GENERATION_SPEC.md` — normative design proposal for the four generation stages and their constraints.
+- `object_generation_profiles.json` — one explicit, fail-closed profile placeholder for each catalogue object. Source-derived fields are populated; unresolved generation parameters remain null.
+- `DATA_SCHEMA_REFERENCE.md` — core source-file relationships and key fields.
+- `GENERATOR_SPEC.md` — inherited generator specification, subject to the v0.7 review status.
+- `COMPONENT_SYSTEM.md` — component classification system.
+- `FOOTPRINT_AUDIT.md` — footprint assumptions and audit notes.
+- `PACKAGE_MANIFEST.json` — package status and preservation targets.
+- `CHANGE_REPORT_v0_7.md` — changes and unresolved owner decisions.
+- `VALIDATION_REPORT.md` — validation evidence and outstanding acceptance gates.
 
-- [Docs - Installation, prompting tips, model setup](https://ziva.sh/docs)
-- [Blogs - In-depth articles on AI + Godot development, privacy architecture, Claude-powered workflows for complex plugins, and more.](https://ziva.sh/blogs)
+## Status and limitations
 
-## Community & Support
+**Status: review only; not accepted; implementation hold remains.**
 
-- [Discord - Tips, showcases, updates](https://ziva.sh/discord)
-- [GitHub Issues - Bug reports, feature requests](https://github.com/ziva-sh/ziva-agent-plugin-godot/issues)
-- [Email: hello@ziva.sh](mailto:hello@ziva.sh)
+The presence of a profile record for every catalogue object does not mean that generation is ready. Room eligibility, spawn weights, quantities, legal placement zones, condition distributions, modifiers, and relocation parameters remain owner decisions where not established by authoritative source data. Null fields intentionally block generation.
 
+Automated parsing, cross-file reconciliation, exact preservation verification, and runtime validation must be reported only after they have actually been executed. See `VALIDATION_REPORT.md` for the current evidence and remaining work.
 
-##### [Privacy Policy](https://ziva.sh/privacy) | [Terms of Service](https://ziva.sh/terms)
-##### Copyright &copy; 2025-present Zivash Inc
+## Preservation
+
+This package is intended to remain separate from the original project source. Do not overwrite the v0.6 source files while reviewing or repairing this package. Any later approved implementation should be a separate, explicitly authorized phase.
