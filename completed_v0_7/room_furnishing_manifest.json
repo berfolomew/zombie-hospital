@@ -2116,97 +2116,103 @@
           "room_id": "dental_clinic_201_15",
           "room_name": "Dental Clinic 201",
           "source_room_type": "unclassified",
-          "furnishing_profile_id": "storage",
+          "furnishing_profile_id": "dental_clinic",
           "objects": [
             {
-              "instance_id": "dental_clinic_201_15__food_storage_shelving__1",
-              "object_id": "food_storage_shelving",
+              "instance_id": "dental_clinic_201_15__dental_treatment_chair__1",
+              "object_id": "dental_treatment_chair",
               "quantity_index": 1,
               "position": {
-                "x": 0.14,
-                "y": 0.14
+                "x": 0.5,
+                "y": 0.48
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.16,
-                "height": 0.12
+                "width": 0.38,
+                "height": 0.42
               },
-              "placement_class": "interior"
+              "placement_class": "interior",
+              "authored_note": "Authored room-specific baseline furnishing."
             },
             {
-              "instance_id": "dental_clinic_201_15__food_storage_shelving__2",
-              "object_id": "food_storage_shelving",
+              "instance_id": "dental_clinic_201_15__dental_operating_light__2",
+              "object_id": "dental_operating_light",
               "quantity_index": 2,
               "position": {
-                "x": 0.5,
-                "y": 0.14
+                "x": 0.2,
+                "y": 0.48
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.16,
-                "height": 0.12
+                "width": 0.12,
+                "height": 0.3
               },
-              "placement_class": "interior"
+              "placement_class": "interior",
+              "authored_note": "Authored room-specific baseline furnishing."
             },
             {
-              "instance_id": "dental_clinic_201_15__food_storage_shelving__3",
-              "object_id": "food_storage_shelving",
+              "instance_id": "dental_clinic_201_15__dental_instrument_delivery_unit__3",
+              "object_id": "dental_instrument_delivery_unit",
               "quantity_index": 3,
               "position": {
-                "x": 0.86,
-                "y": 0.14
+                "x": 0.8,
+                "y": 0.48
               },
-              "rotation_deg": 180,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.16,
-                "height": 0.12
+                "width": 0.14,
+                "height": 0.3
               },
-              "placement_class": "interior"
+              "placement_class": "interior",
+              "authored_note": "Authored room-specific baseline furnishing."
             },
             {
-              "instance_id": "dental_clinic_201_15__storage_cabinet__1",
-              "object_id": "storage_cabinet",
-              "quantity_index": 1,
+              "instance_id": "dental_clinic_201_15__clinician_stool__4",
+              "object_id": "clinician_stool",
+              "quantity_index": 4,
               "position": {
-                "x": 0.14,
-                "y": 0.86
+                "x": 0.2,
+                "y": 0.82
               },
-              "rotation_deg": 270,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.16,
+                "width": 0.12,
                 "height": 0.12
               },
-              "placement_class": "interior"
+              "placement_class": "interior",
+              "authored_note": "Authored room-specific baseline furnishing."
             },
             {
-              "instance_id": "dental_clinic_201_15__storage_cabinet__2",
-              "object_id": "storage_cabinet",
-              "quantity_index": 2,
+              "instance_id": "dental_clinic_201_15__clinical_sink_counter__5",
+              "object_id": "clinical_sink_counter",
+              "quantity_index": 5,
+              "position": {
+                "x": 0.8,
+                "y": 0.16
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.26,
+                "height": 0.12
+              },
+              "placement_class": "wall_adjacent",
+              "authored_note": "Authored room-specific baseline furnishing."
+            },
+            {
+              "instance_id": "dental_clinic_201_15__clinical_waste_bin__6",
+              "object_id": "clinical_waste_bin",
+              "quantity_index": 6,
               "position": {
                 "x": 0.5,
-                "y": 0.86
+                "y": 0.84
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.16,
+                "width": 0.12,
                 "height": 0.12
               },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "dental_clinic_201_15__general_waste_bin__1",
-              "object_id": "general_waste_bin",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.86,
-                "y": 0.86
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
-              },
-              "placement_class": "interior"
+              "placement_class": "interior",
+              "authored_note": "Authored room-specific baseline furnishing."
             }
           ],
           "object_count": 6,
@@ -2691,97 +2697,103 @@
           "room_id": "laundry_501_20",
           "room_name": "Laundry 501",
           "source_room_type": "unclassified",
-          "furnishing_profile_id": "storage",
+          "furnishing_profile_id": "laundry",
           "objects": [
             {
-              "instance_id": "laundry_501_20__food_storage_shelving__1",
-              "object_id": "food_storage_shelving",
+              "instance_id": "laundry_501_20__commercial_laundry_washer__1",
+              "object_id": "commercial_laundry_washer",
               "quantity_index": 1,
               "position": {
-                "x": 0.14,
-                "y": 0.14
+                "x": 0.2,
+                "y": 0.22
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.16,
-                "height": 0.12
+                "width": 0.25,
+                "height": 0.25
               },
-              "placement_class": "interior"
+              "placement_class": "interior",
+              "authored_note": "Authored room-specific baseline furnishing."
             },
             {
-              "instance_id": "laundry_501_20__food_storage_shelving__2",
-              "object_id": "food_storage_shelving",
+              "instance_id": "laundry_501_20__commercial_laundry_dryer__2",
+              "object_id": "commercial_laundry_dryer",
               "quantity_index": 2,
               "position": {
-                "x": 0.5,
-                "y": 0.14
+                "x": 0.55,
+                "y": 0.22
               },
-              "rotation_deg": 90,
+              "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.16,
-                "height": 0.12
+                "width": 0.25,
+                "height": 0.25
               },
-              "placement_class": "interior"
+              "placement_class": "interior",
+              "authored_note": "Authored room-specific baseline furnishing."
             },
             {
-              "instance_id": "laundry_501_20__food_storage_shelving__3",
-              "object_id": "food_storage_shelving",
+              "instance_id": "laundry_501_20__linen_sorting_table__3",
+              "object_id": "linen_sorting_table",
               "quantity_index": 3,
               "position": {
-                "x": 0.86,
-                "y": 0.14
-              },
-              "rotation_deg": 180,
-              "footprint_normalized": {
-                "width": 0.16,
-                "height": 0.12
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "laundry_501_20__storage_cabinet__1",
-              "object_id": "storage_cabinet",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.14,
-                "y": 0.86
-              },
-              "rotation_deg": 270,
-              "footprint_normalized": {
-                "width": 0.16,
-                "height": 0.12
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "laundry_501_20__storage_cabinet__2",
-              "object_id": "storage_cabinet",
-              "quantity_index": 2,
-              "position": {
                 "x": 0.5,
-                "y": 0.86
+                "y": 0.72
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.42,
+                "height": 0.16
+              },
+              "placement_class": "interior",
+              "authored_note": "Authored room-specific baseline furnishing."
+            },
+            {
+              "instance_id": "laundry_501_20__linen_hamper__4",
+              "object_id": "linen_hamper",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.15,
+                "y": 0.78
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.14,
+                "height": 0.14
+              },
+              "placement_class": "interior",
+              "authored_note": "Authored room-specific baseline furnishing."
+            },
+            {
+              "instance_id": "laundry_501_20__linen_cart__5",
+              "object_id": "linen_cart",
+              "quantity_index": 5,
+              "position": {
+                "x": 0.82,
+                "y": 0.72
               },
               "rotation_deg": 0,
               "footprint_normalized": {
                 "width": 0.16,
-                "height": 0.12
+                "height": 0.22
               },
-              "placement_class": "interior"
+              "placement_class": "interior",
+              "authored_note": "Authored room-specific baseline furnishing."
             },
             {
-              "instance_id": "laundry_501_20__general_waste_bin__1",
+              "instance_id": "laundry_501_20__general_waste_bin__6",
               "object_id": "general_waste_bin",
-              "quantity_index": 1,
+              "quantity_index": 6,
               "position": {
-                "x": 0.86,
-                "y": 0.86
+                "x": 0.85,
+                "y": 0.18
               },
               "rotation_deg": 0,
               "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
+                "width": 0.12,
+                "height": 0.12
               },
-              "placement_class": "interior"
+              "placement_class": "interior",
+              "authored_note": "Authored room-specific baseline furnishing."
             }
           ],
           "object_count": 6,
@@ -3696,9 +3708,90 @@
           "room_id": "x_ray_601",
           "room_name": "X-Ray 601",
           "source_room_type": "unclassified",
-          "furnishing_profile_id": "unassigned_pending_source_review",
-          "objects": [],
-          "object_count": 0,
+          "furnishing_profile_id": "xray_room",
+          "objects": [
+            {
+              "instance_id": "x_ray_601__xray_imaging_system__1",
+              "object_id": "xray_imaging_system",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.22,
+                "y": 0.42
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.24,
+                "height": 0.3
+              },
+              "placement_class": "interior",
+              "authored_note": "Authored room-specific baseline furnishing."
+            },
+            {
+              "instance_id": "x_ray_601__radiographic_patient_table__2",
+              "object_id": "radiographic_patient_table",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.5,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.32,
+                "height": 0.4
+              },
+              "placement_class": "interior",
+              "authored_note": "Authored room-specific baseline furnishing."
+            },
+            {
+              "instance_id": "x_ray_601__radiographic_wall_detector_stand__3",
+              "object_id": "radiographic_wall_detector_stand",
+              "quantity_index": 3,
+              "position": {
+                "x": 0.82,
+                "y": 0.2
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.14,
+                "height": 0.16
+              },
+              "placement_class": "wall_adjacent",
+              "authored_note": "Authored room-specific baseline furnishing."
+            },
+            {
+              "instance_id": "x_ray_601__mobile_lead_screen__4",
+              "object_id": "mobile_lead_screen",
+              "quantity_index": 4,
+              "position": {
+                "x": 0.82,
+                "y": 0.75
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.14,
+                "height": 0.28
+              },
+              "placement_class": "interior",
+              "authored_note": "Authored room-specific baseline furnishing."
+            },
+            {
+              "instance_id": "x_ray_601__changing_cubicle__5",
+              "object_id": "changing_cubicle",
+              "quantity_index": 5,
+              "position": {
+                "x": 0.16,
+                "y": 0.82
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.22,
+                "height": 0.24
+              },
+              "placement_class": "interior",
+              "authored_note": "Authored room-specific baseline furnishing."
+            }
+          ],
+          "object_count": 5,
           "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
         },
         {
