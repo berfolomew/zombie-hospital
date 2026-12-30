@@ -3627,7 +3627,7 @@
     },
     "map_002_outpatient_clinic_floor": {
       "title": "Outpatient Clinic Floor",
-      "room_count": 36,
+      "room_count": 45,
       "rooms": [
         {
           "room_id": "doctor_s_office_nw_1",
@@ -4702,136 +4702,6 @@
             },
             {
               "instance_id": "exam_west_lower_2_10__general_waste_bin__1",
-              "object_id": "general_waste_bin",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.86,
-                "y": 0.86
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
-              },
-              "placement_class": "interior"
-            }
-          ],
-          "object_count": 8,
-          "design_rationale": "Baseline exam room layout: functional equipment and furniture appropriate to this room use; random displacement and condition changes are applied later."
-        },
-        {
-          "room_id": "exam_west_lower_3_11",
-          "room_name": "Exam West Lower 3",
-          "source_room_type": "unclassified",
-          "furnishing_profile_id": "exam_room",
-          "objects": [
-            {
-              "instance_id": "exam_west_lower_3_11__examination_couch__1",
-              "object_id": "examination_couch",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.14,
-                "y": 0.14
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "exam_west_lower_3_11__clinician_stool__1",
-              "object_id": "clinician_stool",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.38,
-                "y": 0.14
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "exam_west_lower_3_11__diagnostic_wall_set__1",
-              "object_id": "diagnostic_wall_set",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.5,
-                "y": 0.92
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
-              },
-              "placement_class": "wall_adjacent"
-            },
-            {
-              "instance_id": "exam_west_lower_3_11__clinical_sink_counter__1",
-              "object_id": "clinical_sink_counter",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.86,
-                "y": 0.14
-              },
-              "rotation_deg": 270,
-              "footprint_normalized": {
-                "width": 0.16,
-                "height": 0.12
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "exam_west_lower_3_11__storage_cabinet__1",
-              "object_id": "storage_cabinet",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.14,
-                "y": 0.86
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.16,
-                "height": 0.12
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "exam_west_lower_3_11__sharps_container__1",
-              "object_id": "sharps_container",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.38,
-                "y": 0.86
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
-              },
-              "placement_class": "wall_adjacent"
-            },
-            {
-              "instance_id": "exam_west_lower_3_11__glove_dispenser__1",
-              "object_id": "glove_dispenser",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.5,
-                "y": 0.92
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
-              },
-              "placement_class": "wall_adjacent"
-            },
-            {
-              "instance_id": "exam_west_lower_3_11__general_waste_bin__1",
               "object_id": "general_waste_bin",
               "quantity_index": 1,
               "position": {
@@ -7318,9 +7188,99 @@
           ],
           "object_count": 4,
           "design_rationale": "Baseline office layout matched to the room's recorded type (corrected in v0.5)."
+        },
+        {
+          "room_id": "doctor_s_office_south_36",
+          "room_name": "Doctor's Office South West",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": null,
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Room boundary reconstructed from the source floor plan; baseline furnishings are intentionally not inferred."
+        },
+        {
+          "room_id": "exam_south_37",
+          "room_name": "Exam South 1",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": null,
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Room boundary reconstructed from the source floor plan; baseline furnishings are intentionally not inferred."
+        },
+        {
+          "room_id": "exam_south_38",
+          "room_name": "Exam South 2",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": null,
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Room boundary reconstructed from the source floor plan; baseline furnishings are intentionally not inferred."
+        },
+        {
+          "room_id": "exam_south_39",
+          "room_name": "Exam South 3",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": null,
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Room boundary reconstructed from the source floor plan; baseline furnishings are intentionally not inferred."
+        },
+        {
+          "room_id": "doctor_s_office_south_40",
+          "room_name": "Doctor's Office South 2",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": null,
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Room boundary reconstructed from the source floor plan; baseline furnishings are intentionally not inferred."
+        },
+        {
+          "room_id": "doctor_s_office_south_41",
+          "room_name": "Doctor's Office South 3",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": null,
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Room boundary reconstructed from the source floor plan; baseline furnishings are intentionally not inferred."
+        },
+        {
+          "room_id": "exam_south_42",
+          "room_name": "Exam South 4",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": null,
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Room boundary reconstructed from the source floor plan; baseline furnishings are intentionally not inferred."
+        },
+        {
+          "room_id": "exam_south_43",
+          "room_name": "Exam South 5",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": null,
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Room boundary reconstructed from the source floor plan; baseline furnishings are intentionally not inferred."
+        },
+        {
+          "room_id": "exam_south_44",
+          "room_name": "Exam South 6",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": null,
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Room boundary reconstructed from the source floor plan; baseline furnishings are intentionally not inferred."
+        },
+        {
+          "room_id": "doctor_s_office_south_45",
+          "room_name": "Doctor's Office South East",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": null,
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Room boundary reconstructed from the source floor plan; baseline furnishings are intentionally not inferred."
         }
       ],
-      "object_instance_count": 222
+      "object_instance_count": 214
     },
     "map_003_inpatient_rehabilitation_floor": {
       "title": "Inpatient Rehabilitation Floor",
