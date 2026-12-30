@@ -1,6 +1,7 @@
 name: Godot prototype smoke test
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - repair-v0-7-foundation
