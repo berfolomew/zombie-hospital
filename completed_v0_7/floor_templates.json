@@ -276,17 +276,6 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "main_entrance_25",
-          "name": "Main Entrance",
-          "room_type": "entrance",
-          "x": 273.12,
-          "y": 1045.76,
-          "width": 204.8,
-          "height": 208.48,
-          "source_room_type": "entrance",
-          "geometry_status": "approximate_first_pass"
-        },
-        {
           "id": "exam_office_109_26",
           "name": "Exam Office 109",
           "room_type": "clinic",
@@ -349,17 +338,6 @@
           "y": 847.52,
           "width": 204.8,
           "height": 194.88,
-          "source_room_type": "unclassified",
-          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
-        },
-        {
-          "id": "office_701",
-          "name": "Office 701",
-          "room_type": "unclassified",
-          "x": 271.36,
-          "y": 290.56,
-          "width": 208.16,
-          "height": 162.24,
           "source_room_type": "unclassified",
           "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
         },
@@ -440,7 +418,8 @@
           "source_room_type": "unclassified",
           "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
         }
-      ]
+      ],
+      "room_count": 37
     },
     {
       "id": "map_002_outpatient_clinic_floor",
