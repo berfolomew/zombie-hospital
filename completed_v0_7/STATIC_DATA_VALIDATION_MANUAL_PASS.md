@@ -17,6 +17,9 @@
 | Manifest rooms | 95 |
 | Baseline furnishing instances | 757 |
 | Duplicate baseline instance IDs | 0 |
+| Missing / invalid normalized anchors | 0 |
+| Missing / non-finite rotation_deg values | 0 |
+| Missing / invalid normalized footprints | 0 |
 | Manifest room IDs missing from matching geometry | 0 |
 | Duplicate geometry room IDs | 0 |
 
@@ -34,9 +37,13 @@
 1. Removed the provisional population sampler because its use of home_room versus furnishing_profile_id was not an approved eligibility rule and its 0.12 sampling rate was invented.
 2. Generation now reports a blocked baseline-only result until eligibility, population and placement rules are approved.
 3. Baseline integrity now uses a SHA-256 digest of the complete parsed manifest and a deep snapshot comparison before generation.
-4. Runtime validation now checks duplicate catalogue IDs, profile ID correspondence, component references, duplicate baseline instance IDs, baseline object references, room/geometry correspondence, room object counts and aggregate totals.
+4. Runtime validation now checks duplicate catalogue IDs, profile ID correspondence, component references, duplicate or empty baseline instance IDs, normalized anchor bounds, numeric finite rotations, positive normalized footprints, placement class presence, baseline object references, room/geometry correspondence, room object counts and aggregate totals.
 5. Export labels distinguish a blocked baseline from an actual generated variant.
 6. The map viewer distinguishes any explicitly tagged prototype-only marker from authored baseline markers.
+
+## Additional baseline-field inspection
+
+All 757 baseline instances have normalized x/y anchors within [0, 1], a finite `rotation_deg`, and positive numeric normalized footprint width/height. Rotation values currently present are 0° (582), 90° (72), 180° (48), and 270° (55). These are static source-data checks; the viewer currently renders anchor markers rather than rotated footprint shapes.
 
 ## Remaining work
 
