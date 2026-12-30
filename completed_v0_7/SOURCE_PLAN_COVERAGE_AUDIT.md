@@ -12,7 +12,7 @@ Do not add a guessed room type, furnishing eligibility, spawn weight, placement 
 
 ## 1. Clinical and diagnostic floor
 
-Current geometry: 30 room annotations.
+Current geometry: 30 room annotations. The source image directly confirms at least 15 additional labelled spaces or distinct open-use areas that are not represented by current room annotations; several of the waiting areas may need to be modelled as shared circulation rather than enclosed rooms.
 
 ### Clearly visible source spaces not represented by a current room annotation
 
@@ -31,8 +31,6 @@ Current geometry: 30 room annotations.
 | Nurse Station 316 | Missing | Clearly labelled nurse station beside the operating-room suite. |
 | Female Changing 301 | Missing | Adjacent to the operating-room suite. |
 | Exam 304 | Missing | Small room adjacent to the operating-room suite. |
-| Exam 302 | Missing | A distinct exam room is visible beside the operating-room suite; not represented by a current room annotation. |
-| Nurse Station 316 | Missing | Clearly visible beside the operating-room suite; not represented by a current room annotation. |
 | Medical storage (number unclear) | Unresolved | Visible adjacent to imaging rooms; label is not sufficiently legible to assert an exact room identity. |
 
 ### Represented source spaces
