@@ -1,0 +1,75 @@
+extends SceneTree
+
+var failures: Array[String] = []
+
+func _initialize() -> void:
+	call_deferred("_run")
+
+func _check(condition: bool, message: String) -> void:
+	if not condition:
+		failures.append(message)
+		push_error(message)
+
+func _run() -> void:
+	var packed: PackedScene = load("res://completed_v0_7/prototype.tscn") as PackedScene
+	_check(packed != null, "Prototype scene failed to load.")
+	if packed == null:
+		quit(1)
+		return
+	var app: Control = packed.instantiate() as Control
+	_check(app != null, "Prototype scene did not instantiate a Control.")
+	if app == null:
+		quit(1)
+		return
+	root.add_child(app)
+	await process_frame
+	_check(app.map_view != null, "Map view was not created.")
+	_check(app.output != null, "Output panel was not created.")
+	app._run_internal_validation()
+	_check(app.output.text.contains("PASS"), "Internal data validation did not pass: " + app.output.text)
+
+	var expected_rooms: Array[int] = [30, 36, 29]
+	var expected_items: Array[int] = [221, 222, 314]
+	for index: int in range(3):
+		app._load_template(index)
+		_check(app.map_view.rooms.size() == expected_rooms[index], "Template %d room count mismatch." % index)
+		_check(app.map_view.furnishings.size() == expected_items[index], "Template %d baseline instance count mismatch." % index)
+		app.seed_edit.text = "8675309"
+		app._generate()
+		_check(app.generated_additions.is_empty(), "Blocked generation unexpectedly emitted additions.")
+		_check(app.map_view.furnishings.size() == expected_items[index], "Blocked generation changed baseline instance count.")
+		var first_output: String = JSON.stringify(app.map_view.furnishings)
+		app._generate()
+		var second_output: String = JSON.stringify(app.map_view.furnishings)
+		_check(first_output == second_output, "Repeated blocked-seed output differs for template %d." % index)
+		_check(app.manifest == app.baseline_snapshot, "Authored manifest changed during template %d test." % index)
+
+	app._load_template(0)
+	app.seed_edit.text = "8675309"
+	app._generate()
+	app._export_result()
+	var export_base: String = "user://prototype_exports/map_001_clinical_diagnostic_floor_seed_8675309"
+	var result_path: String = export_base + ".json"
+	var report_path: String = export_base + "_report.json"
+	_check(FileAccess.file_exists(result_path), "Result export file was not created.")
+	_check(FileAccess.file_exists(report_path), "Report export file was not created.")
+	if FileAccess.file_exists(result_path):
+		var result_data: Variant = JSON.parse_string(FileAccess.get_file_as_string(result_path))
+		_check(result_data is Dictionary, "Result export is not valid JSON object data.")
+		if result_data is Dictionary:
+			_check(result_data.get("baseline_instances", []).size() == 221, "Result export baseline count mismatch.")
+			_check(result_data.get("generated_additions", []).is_empty(), "Result export contains unsupported additions.")
+	if FileAccess.file_exists(report_path):
+		var report_data: Variant = JSON.parse_string(FileAccess.get_file_as_string(report_path))
+		_check(report_data is Dictionary, "Report export is not valid JSON object data.")
+		if report_data is Dictionary:
+			_check(String(report_data.get("status", "")).contains("blocked"), "Export report does not state blocked generation.")
+
+	app.queue_free()
+	await process_frame
+	if failures.is_empty():
+		print("PROTOTYPE SMOKE TEST: PASS")
+		quit(0)
+	else:
+		print("PROTOTYPE SMOKE TEST: FAIL (%d issues)" % failures.size())
+		quit(1)
