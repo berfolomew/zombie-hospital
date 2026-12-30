@@ -279,7 +279,7 @@ class Validator:
                             else:
                                 if len(signature) < 12 or signature[:4] != b"RIFF" or signature[8:12] != b"WEBP":
                                     self.fail(f"{tmj_name}: {image_ref} does not contain a WebP RIFF signature")
-                        if floor_row and str(floor_row.get("source_image", "")) != image_ref:
+                        if floor_row and Path(str(floor_row.get("source_image", ""))).name != image_ref:
                             self.fail(f"{template_id}: floor_templates source_image disagrees with {tmj_name}")
 
         if total_rooms != 95:
