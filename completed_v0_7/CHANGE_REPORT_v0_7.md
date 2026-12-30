@@ -1,54 +1,34 @@
-# Change report — v0.6 source to v0.7 review package
+# v0.7 Authored Map Change Report
 
-## Package strategy
+## Governing design
 
-Non-destructive separate directory `completed_v0_7/`. Root source files were not edited. The earlier report stated that 32 source files were copied, while `PACKAGE_MANIFEST.json` stated 37. Those claims conflict and neither is currently verified. The manifest now marks the count as unreconciled rather than presenting either number as fact. A recursive inventory and exact reconciliation remain outstanding. Original source ZIP was not found in the project inventory and was not modified or recreated.
+The maps are fixed and fully authored. The system does not generate map geometry, rooms, room contents, or new object instances. Randomized runs may only change/rearrange instances already present in the selected map.
 
-## New/updated specifications
+## Current package changes
 
-- Added `OBJECT_GENERATION_SPEC.md`: distinct population, placement, condition, pose, relocation stages; per-object profile contract; deterministic stage-specific seed streams; modifier normalization; mounted/architectural semantics; fail-closed treatment for unapproved numbers.
-- Added `DATA_SCHEMA_REFERENCE.md`, `VALIDATION_REPORT.md`, this report, and `object_generation_profiles.json` containing one explicit profile placeholder for each of the 130 catalogue IDs.
-- Added package-local README and updated generator/footprint/component documentation to align with preservation and uncertainty rules.
-- Retained the implementation hold.
+- Preserved three fixed floor maps and their authored room geometry.
+- Added 32 authored corridor/open-use-area fixture records with runtime rendering support.
+- Reworked seven previously empty, identified room inventories.
+- Added dedicated dental treatment, commercial laundry, and general radiography equipment to the catalogue.
+- Authored room-specific inventories for Dental Clinic 201, Laundry 501, and X-Ray 601.
+- Added map-wide placement policy: every catalogue object is eligible for every map square. Room identity, room type, home-room affinity, and room-local zones are not placement restrictions.
+- Removed the old random placer configuration, object-generation profiles, and object-generation specification.
+- Removed the seed/check-generation UI and changed prototype export to emit authored baselines only.
 
-## Data changes
+## Current totals
 
-No source catalogue, component library, manifest, baseline, geometry, map, or image data was changed. Inherited v0.6 randomizer numeric values are preserved only as historical source data and explicitly not approved as v0.7 defaults. No invented per-object probabilities were written because that would fabricate owner decisions.
+- 139 catalogue object types.
+- 110 rooms.
+- 832 room furnishing instances.
+- 32 corridor/open-use-area fixture instances.
+- Template room furnishing counts: 259, 274, and 299.
 
-## Preservation assertions (not yet machine-proven)
+## Remaining furnishing work
 
-Existing documented counts remain 130 objects, 757 baseline instances, 95 rooms, and floor counts 30/36/29. Source copies are byte-for-byte copied by shell `cp`; no content transformation was applied to those copied files. Automated hash comparison/count reconciliation is still required for formal acceptance.
+- Redesign repetitive or placeholder-like room inventories across all three maps.
+- Identify and assign the physical rehabilitation gym and central sterile processing department to the two intended large spaces only after matching those spaces to the source plan.
+- Resolve the meaning of `EXPL. RM` and the intended capacity/function of Group Patient Room.
+- Complete floor-level furnishing for corridors and open-use areas.
+- Confirm provisional equipment footprints against selected models and calibrate the geometry before claiming square-level collision fit.
 
-## Remaining owner decisions
-
-1. Approve or author per-object room eligibility, spawn weights and quantity ranges.
-2. Approve object placement zones, constraints, and required geometry confidence per profile.
-3. Approve per-object condition and displaced-pose distributions, room/event modifiers, and events.
-4. Approve movable-floor and mounted relocation numeric probabilities/destination policy; mounted must be lower. Confirm fixed floor/building systems stay fixed.
-5. Resolve room-type authority when manifest source type is `unclassified` but furnishing profile is classified.
-6. Calibrate geometry or explicitly accept approximate geometry limits; resolve source/index asset paths.
-7. Confirm whether/where the v0.6 ZIP must be included, because it was absent from the inventoried directory.
-
-## Verification status
-
-JSON parsing, schema tests, exact preservation hashes/counts, visual image inspection, and automated cross-file tests were not available/executed in this environment. See `VALIDATION_REPORT.md`. This is a specification-complete proposal for review, not an accepted or runtime-ready package.
-
-## Repair pass — 2026-12-29
-
-- Replaced the package README, which contained unrelated Ziva product marketing/install instructions, with a Zombie Hospital project README.
-- Added `object_generation_profiles.json`: 130 profile records, each keyed to a catalogue object ID. Catalogue-derived name, home-room affinity, placement classification, floor occupancy, footprint dimensions, and footprint status are copied where present. Eligibility, population, placement constraints, condition distributions, and relocation parameters remain explicitly unresolved/null; no owner decisions were fabricated.
-- Updated `PACKAGE_MANIFEST.json` to register the profile file and mark the conflicting source-file counts and total package count as unverified.
-- These documentation/data-structure repairs do not constitute automated JSON/TMJ validation, exact package inventory reconciliation, baseline verification, or runtime acceptance.
-
-
-## Limited prototype build — 2026-12-30
-
-A limited Godot 4.8 map/furnishing inspection and baseline-export prototype was added on `repair-v0-7-foundation`. It does not change the canonical generation profile nulls or claim to implement procedural population.
-
-- Added a three-template viewer, source-plan display, room selection and inventory inspector, normalized footprint overlays, zoom/pan/fit, touch input, and responsive layout.
-- Added baseline integrity checks and JSON/report export with explicit blocked-generation status.
-- Corrected the source-plan file extensions from `.jpg` to `.webp` because the stored image bytes were WebP data; updated prototype, floor-template, template-index, and TMJ references.
-- Added Python static validation and Godot 4.8 headless CI workflows. Both have passed.
-- Added `GEOMETRY_REVIEW_NOTES.md` documenting duplicate opening records and 12 outpatient opening spans extending beyond short wall segments. Source geometry was preserved unchanged.
-
-The current prototype is a verified baseline inspection/export tool, not an accepted procedural generator. Human visual/device review and owner decisions on generation rules remain outstanding.
+No map geometry was procedurally generated or altered by these furnishing changes.
