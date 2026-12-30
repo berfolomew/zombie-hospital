@@ -6,7 +6,7 @@
 - Generation is explicitly blocked and preserves the authored baseline.
 - Added complete-manifest SHA-256 fingerprinting and deep snapshot checks.
 - Expanded baseline validation to cover IDs, catalogue references, normalized anchors, finite rotations, positive normalized footprints, placement classes, room/geometry correspondence, per-template totals, and aggregate totals.
-- Expanded the map viewer with zoom, pan, fit-to-view, room selection, source-plan toggle, room labels, and normalized rotated footprint overlays.
+- Expanded the map viewer with zoom, pan, fit-to-view, room selection, touch tap/drag/magnify handling, source-plan toggle, room labels, and normalized rotated footprint overlays.\n- Added responsive side-by-side/stacked layout switching for wide and narrow viewports.
 - Added a room inspector that reports the selected room's source classification, furnishing profile, and baseline inventory.
 - Improved export error handling and made the result/report writes explicit and independently checked.
 - Added a reusable Python static validator for JSON, baseline, cross-reference, geometry structure, TMJ layer dimensions, and image-layer file references.
