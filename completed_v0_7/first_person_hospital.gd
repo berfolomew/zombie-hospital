@@ -62,7 +62,6 @@ func _load_and_build_world() -> void:
 	floor_bounds = Rect2(float(bounds.get("x", 0.0)), float(bounds.get("y", 0.0)), float(bounds.get("width", 96.0)), float(bounds.get("height", 65.37)))
 	_build_floor()
 	_build_walls(geometry.get("walls", []))
-	_build_perimeter(geometry.get("doors", []))
 	_build_doors(geometry.get("doors", []), geometry.get("walls", []))
 	var template: Dictionary = manifest.get("templates", {}).get(TEMPLATE_ID, {})
 	var room_by_id: Dictionary = {}
@@ -244,8 +243,11 @@ func _build_doors(door_records: Array, wall_records: Array) -> void:
 			if d < nearest:
 				nearest = d
 				horizontal = h
-		var panel_size := Vector3(width, 2.35, 0.12) if horizontal else Vector3(0.12, 2.35, width)
-		var panel_pos := Vector3(x, 1.18, z)
+		# Show each door leaf swung open beside its authored opening so the
+		# first-person prototype can traverse the hospital without inventing
+		# a door-interaction system at this stage.
+		var panel_size := Vector3(0.12, 2.35, width) if horizontal else Vector3(width, 2.35, 0.12)
+		var panel_pos := Vector3(x - width * 0.5, 1.18, z + width * 0.5) if horizontal else Vector3(x + width * 0.5, 1.18, z - width * 0.5)
 		_static_box(self, panel_pos, panel_size, Color("#8b684d"), true).name = "Door_" + id
 
 func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> void:
