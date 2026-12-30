@@ -162,7 +162,7 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 			room_states[rid] = {"event_id": String(selected.id), "tags": selected.tags.duplicate(), "effect": String(selected.effect)}
 			events.append(event_record)
 			var next_rooms: Array = adjacency.get(rid, []).duplicate()
-			next_rooms.shuffle()
+			_shuffle_array(next_rooms)
 			for next_variant in next_rooms:
 				var next_id := String(next_variant)
 				if unvisited.has(next_id) and not queue.has(next_id):
@@ -186,6 +186,14 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 			"Infected characters do not become zombies immediately; infection progression is a separate future system."]
 	}
 	return result
+
+
+func _shuffle_array(values: Array) -> void:
+	for i in range(values.size() - 1, 0, -1):
+		var j := rng.randi_range(0, i)
+		var temporary: Variant = values[i]
+		values[i] = values[j]
+		values[j] = temporary
 
 func _add_edge(adjacency: Dictionary, a: String, b: String) -> void:
 	if not adjacency[a].has(b):
