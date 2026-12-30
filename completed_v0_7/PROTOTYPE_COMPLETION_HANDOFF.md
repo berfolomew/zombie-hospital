@@ -29,7 +29,7 @@ Every catalogue object may be placed on every square of every map. Room identity
 - Authored Dental Clinic 201, Laundry 501, and X-Ray 601 layouts.
 - Redesigned all seven four-patient rooms to share one four-station layout and all three single-patient rooms to share one single-station layout.
 - Selected representative models and recorded manufacturer dimensions for the nine dedicated equipment catalogue objects. See `EQUIPMENT_MODEL_REFERENCE.md`.
-- Added `ROOM_LAYOUT_REUSE_INDEX.json` for 17 exact repeated-room layout groups. The rooms share object types and normalized placements but retain unique instance IDs.
+- Added `ROOM_LAYOUT_REUSE_INDEX.json` for 18 exact repeated-room layout groups covering 78 rooms. The rooms share object types and normalized placements but retain unique instance IDs.
 
 ## Remaining work
 
