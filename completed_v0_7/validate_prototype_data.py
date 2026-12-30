@@ -356,6 +356,48 @@ class Validator:
             template_summary[template_id] = {"rooms": len(rooms), "baseline_instances": instance_count}
 
             tmj = self.load_json(tmj_name)
+            room_layers = [
+                layer for layer in tmj.get("layers", [])
+                if isinstance(layer, dict) and layer.get("type") == "objectgroup"
+            ]
+            if len(room_layers) != 1:
+                self.fail(f"{tmj_name}: expected exactly one room annotation object layer")
+            else:
+                tmj_rooms = room_layers[0].get("objects", [])
+                tmj_by_id: dict[str, dict[str, Any]] = {}
+                for obj in tmj_rooms:
+                    if not isinstance(obj, dict):
+                        self.fail(f"{tmj_name}: non-object room annotation")
+                        continue
+                    props = {
+                        str(prop.get("name", "")): prop.get("value")
+                        for prop in obj.get("properties", [])
+                        if isinstance(prop, dict)
+                    }
+                    rid = str(props.get("room_id", ""))
+                    if not rid or rid in tmj_by_id:
+                        self.fail(f"{tmj_name}: empty or duplicate Tiled room_id {rid}")
+                    tmj_by_id[rid] = obj
+                if set(tmj_by_id) != room_id_set:
+                    self.fail(
+                        f"{tmj_name}: Tiled/geometry room IDs differ: "
+                        f"missing Tiled={sorted(room_id_set-set(tmj_by_id))}, "
+                        f"extra Tiled={sorted(set(tmj_by_id)-room_id_set)}"
+                    )
+                for geometry_room in geometry_rooms:
+                    if not isinstance(geometry_room, dict):
+                        continue
+                    rid = str(geometry_room.get("id", ""))
+                    obj = tmj_by_id.get(rid)
+                    if obj is None:
+                        continue
+                    if str(obj.get("name", "")) != str(geometry_room.get("name", "")):
+                        self.fail(f"{tmj_name}: Tiled room {rid} name differs from geometry")
+                    for tmj_key, geometry_key in (("x", "x"), ("y", "y"), ("width", "width"), ("height", "height")):
+                        expected = float(geometry_room.get(geometry_key, 0.0)) * 16.0
+                        actual = obj.get(tmj_key)
+                        if not self.finite_number(actual) or abs(float(actual) - expected) > 0.02:
+                            self.fail(f"{tmj_name}: Tiled room {rid} {tmj_key} is not synchronized with geometry")
             width, height = tmj.get("width"), tmj.get("height")
             floor_row = floor_template_map.get(template_id, {})
             index_row = template_index_map.get(template_id, {})
