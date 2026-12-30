@@ -385,6 +385,38 @@ class Validator:
                         self.fail(f"{iid}: normalized footprint must be positive")
                     if not str(item.get("placement_class", "")):
                         self.fail(f"{iid}: placement_class is missing")
+            corridor_records = template.get("corridor_furnishings", [])
+            if not isinstance(corridor_records, list):
+                self.fail(f"{template_id}: corridor_furnishings must be an array")
+                corridor_records = []
+            corridor_by_id = {
+                str(row.get("id", "")): row
+                for row in geometry.get("corridors", [])
+                if isinstance(row, dict)
+            }
+            for item in corridor_records:
+                if not isinstance(item, dict):
+                    self.fail(f"{template_id}: non-object corridor furnishing record")
+                    continue
+                iid = str(item.get("instance_id", ""))
+                if not iid or iid in global_instance_ids:
+                    self.fail(f"empty or duplicate baseline instance ID: {iid}")
+                global_instance_ids.add(iid)
+                if str(item.get("object_id", "")) not in object_set:
+                    self.fail(f"{iid}: unresolved corridor catalogue object {item.get('object_id')}")
+                corridor_id = str(item.get("corridor_id", ""))
+                corridor = corridor_by_id.get(corridor_id)
+                position = item.get("world_position")
+                if corridor is None:
+                    self.fail(f"{iid}: unresolved geometry corridor {corridor_id}")
+                elif not isinstance(position, dict) or not self.finite_number(position.get("x")) or not self.finite_number(position.get("y")):
+                    self.fail(f"{iid}: missing or non-numeric world_position")
+                else:
+                    px, py = float(position["x"]), float(position["y"])
+                    if not (float(corridor.get("x", 0.0)) <= px <= float(corridor.get("x", 0.0)) + float(corridor.get("width", 0.0)) and float(corridor.get("y", 0.0)) <= py <= float(corridor.get("y", 0.0)) + float(corridor.get("height", 0.0))):
+                        self.fail(f"{iid}: world_position lies outside corridor/open-use area {corridor_id}")
+                if str(item.get("placement_class", "")) not in {"wall_adjacent", "ceiling"}:
+                    self.fail(f"{iid}: corridor fixture must be wall_adjacent or ceiling mounted")
             if set(manifest_ids) != set(geometry_ids):
                 self.fail(f"{template_id}: manifest/geometry room IDs differ: missing geometry={sorted(set(manifest_ids)-set(geometry_ids))}, extra geometry={sorted(set(geometry_ids)-set(manifest_ids))}")
             if len(rooms) != expected_rooms:
@@ -393,7 +425,7 @@ class Validator:
                 self.fail(f"{template_id}: baseline instance count {instance_count} != {expected_instances}")
             total_rooms += len(rooms)
             total_instances += instance_count
-            template_summary[template_id] = {"rooms": len(rooms), "baseline_instances": instance_count}
+            template_summary[template_id] = {"rooms": len(rooms), "baseline_instances": instance_count, "corridor_furnishings": len(corridor_records)}
 
             tmj = self.load_json(tmj_name)
             room_layers = [
@@ -507,6 +539,7 @@ class Validator:
             "generation_profiles": len(profiles),
             "rooms": total_rooms,
             "baseline_instances": total_instances,
+            "corridor_furnishing_instances": sum(int(row.get("corridor_furnishings", 0)) for row in template_summary.values()),
             "templates": template_summary,
             "tmj_maps_checked": len(TEMPLATES),
             "geometry_warnings": self.warnings,
