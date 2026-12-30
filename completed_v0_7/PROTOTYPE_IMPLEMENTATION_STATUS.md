@@ -11,7 +11,7 @@
 - Improved export error handling and made the result/report writes explicit and independently checked.
 - Added a reusable Python static validator for JSON, baseline, cross-reference, TMJ layer dimensions, and image-layer file references.
 - Added a GitHub Actions workflow for the static validator.
-- Added a Godot runtime smoke-test script for scene loading, all three templates, blocked-seed repeatability, baseline immutability, and export verification.
+- Added a Godot runtime smoke-test script for scene loading, all three templates, blocked-seed repeatability, baseline immutability, and export verification.\n- Corrected the source-plan file extensions: the three binary assets contain WebP data, not JPEG data. Renamed them to `.webp` and updated the prototype, floor-template metadata, and TMJ references.\n- Changed the viewer to preserve the TMJ image-layer top-left origin and 16-pixel-per-map-unit visual alignment, leaving the rehabilitation map's right-side unused canvas visible rather than centering or stretching its narrower source plan.
 
 ## Verified outside Godot
 
