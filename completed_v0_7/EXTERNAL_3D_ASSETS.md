@@ -1,6 +1,6 @@
 # First-person hospital GLB asset replacement
 
-The first-person prototype can replace procedural prop placeholders with a reusable library of cached, textured GLB models. The current multi-family pass uses 22 CC0 model families. The troublesome Stainless Instrument Trolley download is deliberately excluded.
+The first-person prototype can replace procedural prop placeholders with a reusable library of cached, textured GLB models. The current multi-family pass uses 30 CC0 model families. The troublesome Stainless Instrument Trolley download is deliberately excluded.
 
 ## Model library and licenses
 
@@ -31,6 +31,15 @@ The model pages below identify the downloads as CC0 1.0, allowing modification a
 | Toilets | White Porcelain Toilet | https://mint.gg/free-3d-models/white-porcelain-toilet |
 | Refrigerators | Refrigerator | https://mint.gg/free-3d-models/white-top-freezer-refrigerator |
 
+| Surgical / dental operating lights | Surgical Operating Light | https://mint.gg/free-3d-models/surgical-operating-light |
+| Hand-hygiene dispenser | Hand Sanitizer Dispenser Stand | https://mint.gg/free-3d-models/hand-sanitizer-dispenser-stand |
+| Commercial laundry washer | Front Load Washing Machine | https://mint.gg/free-3d-models/front-load-washing-machine |
+| Commercial laundry dryer | Clothes Dryer | https://mint.gg/free-3d-models/clothes-dryer |
+| Dishwasher | Built-In Dishwasher | https://mint.gg/free-3d-models/built-in-dishwasher |
+| Commercial oven | Built-In Wall Oven | https://mint.gg/free-3d-models/built-in-wall-oven |
+| Commercial range | Gas Stove | https://mint.gg/free-3d-models/kitchen-gas-stove |
+| Whiteboards | Wall Mounted Whiteboard | https://mint.gg/free-3d-models/wall-mounted-whiteboard |
+
 License reference: https://creativecommons.org/publicdomain/zero/1.0/
 
 ## Runtime behavior
@@ -47,7 +56,7 @@ License reference: https://creativecommons.org/publicdomain/zero/1.0/
 
 ## Coverage and deliberate limits
 
-The current mapping covers 58 of the 92 distinct object IDs used by the authored furnishing manifests, representing 680 of 967 placed instances (70.3%). The remaining 34 specialized object IDs retain their procedural placeholders because no sufficiently appropriate replacement has been selected in this pass. This is intentional: a visibly unrelated model should not be substituted merely to force every catalogue entry to use a GLB.
+The current mapping covers 68 of the 92 distinct object IDs used by the authored furnishing manifests, representing 720 of 967 placed instances (74.5%). The remaining 24 specialized object IDs retain their procedural placeholders because no sufficiently appropriate replacement has been selected in this pass. This is intentional: a visibly unrelated model should not be substituted merely to force every catalogue entry to use a GLB.
 
 The loader does not download the former Stainless Instrument Trolley model. Instrument trolley and other cart-like targets use the separate Medical Crash Cart model family instead. No trolley GLB is requested.
 
