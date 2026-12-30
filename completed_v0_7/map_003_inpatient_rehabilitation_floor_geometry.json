@@ -628,7 +628,7 @@
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 10.71,
+          "center": 10.705,
           "width": 1.5
         }
       ]
@@ -1011,7 +1011,12 @@
       "y2": 28.45,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 41.815,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_medical_storage_records_17_s",
@@ -1044,12 +1049,7 @@
       "y2": 35.589999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 32.019999999999996,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_office_1_18_n",
@@ -1060,7 +1060,12 @@
       "y2": 28.45,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 48.37,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_office_1_18_s",
@@ -1071,12 +1076,7 @@
       "y2": 35.589999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 48.37,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_office_1_18_e",
@@ -1124,10 +1124,6 @@
         {
           "center": 54.56,
           "width": 1.8
-        },
-        {
-          "center": 54.56,
-          "width": 1.5
         }
       ]
     },
@@ -1140,7 +1136,12 @@
       "y2": 35.589999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 32.019999999999996,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_office_2_19_w",
@@ -1162,12 +1163,7 @@
       "y2": 20.56,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 69.07,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_counseling_20_s",
@@ -1178,7 +1174,12 @@
       "y2": 29.189999999999998,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 69.07,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_counseling_20_e",
@@ -1334,12 +1335,7 @@
       "y2": 35.69,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 79.89,
-          "width": 1.5
-        }
-      ]
+      "openings": []
     },
     {
       "id": "wall_men_s_toilet_23_e",
@@ -1366,7 +1362,12 @@
       "y2": 35.69,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 32.495,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_women_s_shower_24_n",
@@ -1718,7 +1719,12 @@
       "y2": 26.5,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 24.349999999999998,
+          "width": 1.5
+        }
+      ]
     }
   ],
   "doors": [
@@ -1891,8 +1897,7 @@
       "x": 37.970000000000006,
       "y": 16.3,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "north_patient_corridor"
+      "type": "hallway_access"
     },
     {
       "id": "door_four_patient_room_n2_5_hallway",
@@ -1901,8 +1906,7 @@
       "x": 48.535000000000004,
       "y": 16.3,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "north_patient_corridor"
+      "type": "hallway_access"
     },
     {
       "id": "door_four_patient_room_n3_6_hallway",
@@ -1911,8 +1915,7 @@
       "x": 62.555,
       "y": 16.3,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "north_patient_corridor"
+      "type": "hallway_access"
     },
     {
       "id": "door_four_patient_room_n4_7_hallway",
@@ -1921,8 +1924,7 @@
       "x": 76.635,
       "y": 16.3,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "north_patient_corridor"
+      "type": "hallway_access"
     },
     {
       "id": "door_two_patient_room_ne1_8_hallway",
@@ -1949,8 +1951,7 @@
       "x": 34.46,
       "y": 24.875,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "west_rehabilitation_connector"
+      "type": "hallway_access"
     },
     {
       "id": "door_mechanical_room_west_15_hallway",
@@ -1974,41 +1975,37 @@
       "id": "door_medical_storage_records_17_hallway",
       "room_a": "medical_storage_records_17",
       "room_b": null,
-      "x": 38.4,
-      "y": 32.019999999999996,
+      "x": 41.815,
+      "y": 28.45,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "west_rehabilitation_connector"
+      "type": "hallway_access"
     },
     {
       "id": "door_office_1_18_hallway",
       "room_a": "office_1_18",
       "room_b": null,
       "x": 48.37,
-      "y": 35.589999999999996,
+      "y": 28.45,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "central_staff_corridor"
+      "type": "hallway_access"
     },
     {
       "id": "door_office_2_19_hallway",
       "room_a": "office_2_19",
       "room_b": null,
-      "x": 54.56,
-      "y": 35.589999999999996,
+      "x": 57.6,
+      "y": 32.019999999999996,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "central_staff_corridor"
+      "type": "hallway_access"
     },
     {
       "id": "door_counseling_20_hallway",
       "room_a": "counseling_20",
       "room_b": null,
       "x": 69.07,
-      "y": 20.56,
+      "y": 29.189999999999998,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "north_patient_corridor"
+      "type": "hallway_access"
     },
     {
       "id": "door_intake_21_hallway",
@@ -2017,8 +2014,7 @@
       "x": 79.89,
       "y": 20.56,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "north_patient_corridor"
+      "type": "hallway_access"
     },
     {
       "id": "door_mechanical_room_east_22_hallway",
@@ -2033,11 +2029,10 @@
       "id": "door_men_s_toilet_23_hallway",
       "room_a": "men_s_toilet_23",
       "room_b": null,
-      "x": 79.89,
-      "y": 35.69,
+      "x": 76.37,
+      "y": 32.495,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "central_staff_corridor"
+      "type": "hallway_access"
     },
     {
       "id": "door_women_s_toilet_25_hallway",
@@ -2055,8 +2050,7 @@
       "x": 43.519999999999996,
       "y": 39.53,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "central_staff_corridor"
+      "type": "hallway_access"
     },
     {
       "id": "door_group_patient_room_27_hallway",
@@ -2065,8 +2059,7 @@
       "x": 55.735,
       "y": 39.53,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "central_staff_corridor"
+      "type": "hallway_access"
     },
     {
       "id": "door_activity_room_28_hallway",
@@ -2075,8 +2068,7 @@
       "x": 69.71,
       "y": 39.53,
       "width": 1.5,
-      "type": "hallway_access",
-      "corridor_id": "central_staff_corridor"
+      "type": "hallway_access"
     },
     {
       "id": "door_storage_east_29_hallway",
