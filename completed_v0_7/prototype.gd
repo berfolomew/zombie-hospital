@@ -245,6 +245,9 @@ func _items_for_template(template_data: Dictionary) -> Array:
 					var copy: Dictionary = (item_variant as Dictionary).duplicate(true)
 					copy["room_id"] = String(room.get("room_id", ""))
 					items.append(copy)
+	for corridor_item_variant: Variant in template_data.get("corridor_furnishings", []):
+		if corridor_item_variant is Dictionary:
+			items.append((corridor_item_variant as Dictionary).duplicate(true))
 	return items
 
 func _generate() -> void:
