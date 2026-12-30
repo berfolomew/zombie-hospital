@@ -321,7 +321,7 @@ func _generate_outbreak() -> void:
 	outbreak_running = true
 	outbreak_button.disabled = true
 	template_select.disabled = true
-	output.text = "GENERATING OUTBREAK\\nSeed: %d\\nPreparing room graph, character placements, and event propagation...\\nThe interface remains responsive while the simulation runs." % seed_value
+	output.text = "GENERATING OUTBREAK\nSeed: %d\nPreparing room graph, character placements, and event propagation...\nThe interface remains responsive while the simulation runs." % seed_value
 	var start_error: Error = outbreak_thread.start(Callable(self, "_generate_outbreak_worker").bind(template_id, template_data.duplicate(true), geometry.duplicate(true), spawn_data.duplicate(true), seed_value))
 	if start_error != OK:
 		outbreak_running = false
@@ -365,7 +365,7 @@ func _finish_outbreak(result: Dictionary) -> void:
 	if file == null:
 		output.text = "ERROR: simulation completed, but export could not be opened (code %d)." % FileAccess.get_open_error()
 		return
-	file.store_string(JSON.stringify(result, "\\t"))
+	file.store_string(JSON.stringify(result, "\t"))
 	file.flush()
 	file.close()
 	var infected := 0
@@ -378,7 +378,7 @@ func _finish_outbreak(result: Dictionary) -> void:
 			infected += 1
 		elif character.get("state", "") == "victim":
 			victims += 1
-	output.text = "OUTBREAK SIMULATION COMPLETE\\nSeed: %d\\nPatient zero: %s\\nRooms processed: %d\\nCharacters: %d (infected: %d, victims: %d)\\nObject overlays: %d\\n\\nExport: %s\\n\\nThe authored map and its 967-instance display inventory (922 room + 45 corridor) remain unchanged." % [seed_value, result.get("patient_zero_room_id", ""), result.get("event_count", 0), result.get("character_count", 0), infected, victims, result.get("object_overlays", {}).size(), path]
+	output.text = "OUTBREAK SIMULATION COMPLETE\nSeed: %d\nPatient zero: %s\nRooms processed: %d\nCharacters: %d (infected: %d, victims: %d)\nObject overlays: %d\n\nExport: %s\n\nThe authored map and its 967-instance display inventory (922 room + 45 corridor) remain unchanged." % [seed_value, result.get("patient_zero_room_id", ""), result.get("event_count", 0), result.get("character_count", 0), infected, victims, result.get("object_overlays", {}).size(), path]
 
 func _exit_tree() -> void:
 	if outbreak_thread != null:
