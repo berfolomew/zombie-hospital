@@ -279,7 +279,7 @@ class Validator:
                     continue
                 source_id = str(connection.get("room_id", ""))
                 targets = connection.get("connected_room_ids", [])
-                if source_id not in room_ids:
+                if source_id not in set(geometry_ids):
                     self.fail(f"{geometry_name}: connection references unknown source room {source_id}")
                     continue
                 if not isinstance(targets, list):
@@ -296,7 +296,7 @@ class Validator:
             }
             for source_id, targets in connection_map.items():
                 for target_id in targets:
-                    if target_id not in room_ids:
+                    if target_id not in set(geometry_ids):
                         self.fail(f"{geometry_name}: connection {source_id} references unknown room {target_id}")
                         continue
                     if source_id not in connection_map.get(target_id, set()):
