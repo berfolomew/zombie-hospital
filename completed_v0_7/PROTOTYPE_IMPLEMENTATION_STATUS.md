@@ -53,3 +53,7 @@ The prototype is not yet an automatic procedural map generator. Population, plac
 ## Acceptance status
 
 **Repository implementation and automated headless checks pass; human visual/device review remains.** No changes were made to `main`.
+
+## Owner screenshot follow-up
+
+Implemented in the current review branch: corridor and doorway visualization in the prototype; no-overlap correction for the clinical delivery/sterile-service room group; removal of the top-right rehabilitation `Two-Patient Room NE2` annotation and its 15 baseline furnishing instances. Current totals: 94 rooms / 742 instances. Remaining: source-traced missing room annotations across the three floors, outpatient east-side/south-row geometry reconstruction, and owner visual review of all circulation/doorway placements. Current corridors are visual annotations only and do not certify pathfinding or collision safety.
