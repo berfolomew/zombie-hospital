@@ -57,3 +57,13 @@ The prototype is not yet an automatic procedural map generator. Population, plac
 ## Owner screenshot follow-up
 
 Implemented in the current review branch: corridor and doorway visualization in the prototype; no-overlap correction for the clinical delivery/sterile-service room group; removal of the top-right rehabilitation `Two-Patient Room NE2` annotation and its 15 baseline furnishing instances. Current totals: 94 rooms / 742 instances. Remaining: source-traced missing room annotations across the three floors, outpatient east-side/south-row geometry reconstruction, and owner visual review of all circulation/doorway placements. Current corridors are visual annotations only and do not certify pathfinding or collision safety.
+
+## Second owner-review correction pass
+
+- Reconstructed the outpatient east-side rooms that had collapsed to near-zero width.
+- Replaced the single oversized south outpatient room with ten separate source-plan room annotations and removed one phantom overlapping west-lower annotation.
+- Preserved existing furnishing inventories only where the prior room remained; new room annotations have empty baseline inventories rather than invented furniture. Outpatient now has 44 rooms / 210 instances.
+- Added north and south outpatient corridor annotations; expanded clinical north/central/lower circulation and rehabilitation west connector annotations.
+- Corrected rehabilitation east-wing room widths and synchronized the floor-template metadata.
+
+Current aggregate prototype baseline: 102 rooms / 730 instances (clinical 30/221, outpatient 44/210, rehabilitation 28/299). Remaining work: compare every room and corridor against the reference plans, identify any additional omitted rooms, and verify each doorway/corridor connection visually. Geometry remains approximate and not collision-certified.
