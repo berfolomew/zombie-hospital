@@ -32,6 +32,6 @@ Dedicated equipment and layouts are present for Dental Clinic 201, Laundry 501, 
 
 ## Verification limits
 
-Static source-side consistency checks were performed after the catalogue and manifest updates: 139 catalogue objects, 110 rooms, 832 room furnishings, 45 corridor fixtures, unique instance IDs, and valid catalogue/component references. This was a model-side static inspection, not an executed Python validator or Godot runtime test in this work session.
+Static source-side consistency checks were performed after the catalogue and manifest updates: 139 catalogue objects, 110 rooms, 916 room furnishings, 45 corridor fixtures, unique instance IDs, and valid catalogue/component references. This was a model-side static inspection, not an executed Python validator or Godot runtime test in this work session.
 
 Geometry remains uncalibrated `abstract_feet`. No physical collision safety, exact square-level fit, or real-world room-dimension certification is claimed. Human visual/device review remains outstanding. The interactive unrestricted build-mode editor has not yet been implemented.
