@@ -306,8 +306,8 @@ func _run_internal_validation() -> void:
 			for part_variant: Variant in object_record.get("component_parts", []):
 				if part_variant is Dictionary and not component_ids.has(String(part_variant.get("component_id", ""))):
 					failures.append("unknown component part reference: %s -> %s" % [object_id, String(part_variant.get("component_id", ""))])
-	if objects_by_id.size() != 130:
-		failures.append("catalogue size %d != 130" % objects_by_id.size())
+	if objects_by_id.size() != 139:
+		failures.append("catalogue size %d != 139" % objects_by_id.size())
 
 	var instance_ids_seen: Dictionary = {}
 	var geometry_room_ids_seen: Dictionary = {}
@@ -383,17 +383,17 @@ func _run_internal_validation() -> void:
 		if geometry_ids.size() != manifest_room_ids.size():
 			failures.append("manifest/geometry room count mismatch for " + template_id)
 		global_objects += count
-		var expected_count: int = [254, 274, 299][TEMPLATE_IDS.find(template_id)]
+		var expected_count: int = [259, 274, 299][TEMPLATE_IDS.find(template_id)]
 		if count != expected_count:
 			failures.append("baseline instance count mismatch for %s: %d != %d" % [template_id, count, expected_count])
 	if global_rooms != 110:
 		failures.append("manifest rooms %d != 110" % global_rooms)
-	if global_objects != 827:
-		failures.append("baseline instances %d != 827" % global_objects)
+	if global_objects != 832:
+		failures.append("baseline instances %d != 832" % global_objects)
 	if _baseline_fingerprint() != baseline_hash or manifest != baseline_snapshot:
 		failures.append("complete authored baseline fingerprint/snapshot mismatch")
 	var status: String = "PASS" if failures.is_empty() else "FAIL"
-	output.text = "Runtime data validation: %s\\nCatalogue: %d/130 | Components: %d/40\\nBaseline: %d instances / %d rooms\\n%s\\nFingerprint: %s" % [status, objects_by_id.size(), component_ids.size(), global_objects, global_rooms, PLACEMENT_NOTICE, baseline_hash]
+	output.text = "Runtime data validation: %s\\nCatalogue: %d/139 | Components: %d/40\\nBaseline: %d instances / %d rooms\\n%s\\nFingerprint: %s" % [status, objects_by_id.size(), component_ids.size(), global_objects, global_rooms, PLACEMENT_NOTICE, baseline_hash]
 	if not failures.is_empty():
 		output.text += "\n\n" + "\n".join(failures)
 
