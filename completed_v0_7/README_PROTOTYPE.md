@@ -10,8 +10,8 @@ The active floors are deliberately authored connected gameplay layouts. The supp
 |---|---:|---:|
 | Clinical and diagnostic | 37 | 259 |
 | Outpatient clinic | 44 | 274 |
-| Inpatient rehabilitation | 29 | 299 |
-| **Total** | **110** | **832** |
+| Inpatient rehabilitation | 29 | 383 |
+| **Total** | **110** | **916** |
 
 The clinical map no longer includes Main Entrance (the isolated bottom-row room) or Office 701, as requested. The outpatient south row has furnishings in all ten rooms, using authored office and examination-room layouts.
 
@@ -22,6 +22,8 @@ Dental Clinic 201, Laundry 501, and X-Ray 601 have dedicated equipment inventori
 `ROOM_LAYOUT_REUSE_INDEX.json` records 16 groups of rooms whose authored object types, normalized anchors, rotations, footprints, and placement classes match exactly. The same design can be reused for rooms of the same intended type/function; unique object-instance IDs remain assigned per room.
 
 A total of 45 corridor/open-use-area fixtures are authored: 32 wall-adjacent fixtures and 13 floor-level furnishings in the clinical-floor waiting/play areas. Open-use-area furnishing remains incomplete on the other floors.
+
+The seven Four-Patient Rooms now share one exact 30-object four-station layout. The three Single Patient Rooms now share one exact eight-object single-station layout. Group Patient Room remains unchanged pending clarification of its function/capacity.
 
 ## Prototype features
 
