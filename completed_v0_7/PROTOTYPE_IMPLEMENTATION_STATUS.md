@@ -10,7 +10,7 @@
 - The former seed/check-generation controls have been removed.
 - The old random placer configuration, object-generation profiles, and object-generation specifications have been removed.
 - Nine dedicated dental/laundry/radiography catalogue objects now have selected representative models and manufacturer dimension references. The FWFC tube-stand floor footprint remains provisional.
-- Sixteen exact repeated-room layout groups are indexed in `ROOM_LAYOUT_REUSE_INDEX.json`.
+- Eighteen exact repeated-room layout groups are indexed in `ROOM_LAYOUT_REUSE_INDEX.json`.
 
 ## Governing design boundary
 
@@ -20,7 +20,7 @@ Every catalogue object may be placed on every square of every map. Room type, ro
 
 ## Room design reuse
 
-Where multiple rooms have the same intended type/function, one authored baseline design may be copied exactly to the other rooms of that same type. The current exact-match groups are documented in `ROOM_LAYOUT_REUSE_INDEX.json`. Each copy keeps its own instance IDs. This is manual authored-data reuse, not procedural room population.
+Where multiple rooms have the same intended type/function, one authored baseline design may be copied exactly to the other rooms of that same type. The current exact-match groups (covering 78 rooms) are documented in `ROOM_LAYOUT_REUSE_INDEX.json`. Each copy keeps its own instance IDs. This is manual authored-data reuse, not procedural room population.
 
 ## Patient-room baseline redesign
 
