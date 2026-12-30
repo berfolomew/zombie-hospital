@@ -43,7 +43,7 @@ Static validation reports:
 - 56 duplicate opening records in rehabilitation.
 - 12 outpatient opening spans extending beyond very short wall segments.
 
-These source geometry records have not been modified. They require owner review and must not be treated as verified door/wall collision geometry.
+These source geometry records have not been modified. They require owner review and must not be treated as verified door/wall collision geometry. Detailed wall IDs and all 12 outpatient out-of-wall opening records are listed in `GEOMETRY_REVIEW_NOTES.md`.
 
 ## 5. Remaining human review
 
