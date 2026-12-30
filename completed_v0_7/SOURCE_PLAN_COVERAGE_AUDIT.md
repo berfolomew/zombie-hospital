@@ -60,7 +60,7 @@ Do not infer a room merely from furniture symbols in an open circulation area.
 
 ## 3. Inpatient rehabilitation floor
 
-Current geometry: 28 room annotations.
+Current geometry: 29 room annotations (including the newly traced “EXPL. RM” enclosure).
 
 The visible source plan appears to contain the patient rooms and support spaces currently represented, including the north patient-room row, west patient rooms, toilet/shower/mechanical rooms, quiet room, medical storage/records, offices, counselling, intake, east-side washrooms, study/library, group patient room, activity room, and storage.
 
@@ -68,7 +68,7 @@ The visible source plan appears to contain the patient rooms and support spaces 
 
 | Visible source label / space | Audit status | Notes |
 |---|---|---|
-| “EXPL. RM” | Missing | A distinct enclosed room is clearly labelled near the central/east staff-support area. Preserve the source abbreviation until its intended expansion is confirmed; do not infer its room type or furnishing profile. |
+| “EXPL. RM” | Geometry added; access unresolved | A distinct enclosure is labelled near the central/east staff-support area. Its footprint is now annotated approximately and retains the exact abbreviation. Room type and furnishing profile remain unclassified; no baseline items were added. The source doorway is not sufficiently clear to assert a door/connection, so access is intentionally left unresolved. |
 
 The large central open area is not automatically a missing room; it may be common circulation or shared patient/staff space. It must be traced as circulation/open area where appropriate, not filled with invented room rectangles.
 
@@ -99,3 +99,8 @@ The floor-plan work is not ready for owner acceptance until:
 - Static validation and Godot 4.8 smoke tests pass after the final geometry changes.
 
 The existing validator's pass means the checked data is internally consistent. It does not establish source-plan completeness or architectural correctness.
+
+
+### Follow-up geometry change
+
+The “EXPL. RM” enclosure has been added to rehabilitation geometry, the floor template, Tiled annotation layer, and manifest as an unclassified, non-populating room. Its approximate footprint follows the visible enclosure; no doorway or room connection was invented. The validator's expected room count was updated to 29 for this floor (103 total). This is a source-coverage improvement, not full floor acceptance.
