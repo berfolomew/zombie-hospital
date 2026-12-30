@@ -3175,19 +3175,11 @@
       "height": 4.2
     },
     {
-      "id": "main_entrance_walkway",
-      "name": "Main entrance walkway",
-      "x": 16.96,
-      "y": 62,
-      "width": 13.12,
-      "height": 3.2
-    },
-    {
       "id": "delivery_connector",
       "name": "Delivery and sterile-services corridor",
-      "x": 64.53,
+      "x": 69.55,
       "y": 30.98,
-      "width": 31.36,
+      "width": 26.34,
       "height": 1.02
     },
     {
@@ -3205,14 +3197,6 @@
       "y": 28.3,
       "width": 4.7,
       "height": 20.2
-    },
-    {
-      "id": "lower_entrance_connector",
-      "name": "Lower entrance connector",
-      "x": 16.96,
-      "y": 52.97,
-      "width": 13.12,
-      "height": 12.18
     },
     {
       "id": "waiting_110",
