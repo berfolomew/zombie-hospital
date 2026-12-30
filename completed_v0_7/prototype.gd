@@ -76,9 +76,17 @@ func _build_ui() -> void:
 	baseline_button.pressed.connect(_on_template_selected.bind(current_template_index))
 	controls.add_child(baseline_button)
 	var export_button := Button.new()
-	export_button.text = "Export JSON + report"
+	export_button.text = "Export baseline JSON + report"
 	export_button.pressed.connect(_export_result)
 	controls.add_child(export_button)
+	seed_input = LineEdit.new()
+	seed_input.placeholder_text = "Seed (blank = new run)"
+	seed_input.custom_minimum_size.x = 150.0
+	controls.add_child(seed_input)
+	var outbreak_button := Button.new()
+	outbreak_button.text = "Generate outbreak"
+	outbreak_button.pressed.connect(_generate_outbreak)
+	controls.add_child(outbreak_button)
 
 	var view_controls := HFlowContainer.new()
 	view_controls.add_theme_constant_override("h_separation", 12)
