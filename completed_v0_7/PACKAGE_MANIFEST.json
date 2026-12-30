@@ -65,8 +65,8 @@
     "randomization_scope": "changes/rearranges existing instances only; no map/room/object generation"
   },
   "automated_validation": {
-    "static_data_validation": "passed",
-    "godot_4_8_headless_import_and_smoke_test": "passed",
+    "static_data_validation": "not_run_on_current_revision_after_equipment_model_updates",
+    "godot_4_8_headless_import_and_smoke_test": "not_run_on_current_revision_after_equipment_model_updates",
     "human_visual_inspection": "pending",
     "physical_device_usability": "pending",
     "geometry_warnings": "see GEOMETRY_REVIEW_NOTES.md"
