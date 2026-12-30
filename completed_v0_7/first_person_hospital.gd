@@ -52,9 +52,10 @@ func _ready() -> void:
 		active_floor_id = String(get_tree().root.get_meta("zombie_hospital_active_floor"))
 	_configure_input()
 	_load_and_build_world()
-	_start_asset_downloads()
 	_build_player()
 	_build_interface()
+	# Start optional external models only after the playable scene and UI exist.
+	_start_asset_downloads.call_deferred()
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 func _configure_input() -> void:
@@ -510,10 +511,9 @@ func _start_asset_downloads() -> void:
 		if not asset_targets.has(kind) or (asset_targets[kind] as Array).is_empty():
 			continue
 		var cache_path := EXTERNAL_ASSET_CACHE_DIR + "/" + kind + ".glb"
-		if FileAccess.file_exists(cache_path):
-			_load_external_asset(kind, cache_path)
-		else:
-			asset_download_queue.append(kind)
+		# Do not parse cached GLBs during scene startup. Re-fetching is safer
+		# than blocking the main thread before the player can enter the scene.
+		asset_download_queue.append(kind)
 	_start_next_asset_download()
 
 # Download one model at a time. This avoids competing requests to external
