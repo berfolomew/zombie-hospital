@@ -6,9 +6,11 @@
 
 - `objects.json` is the authority for stable object identity, source description, original component-part descriptions, component assignments, placement classification, and provisional tactical footprint.
 - `component_library.json` supplies generalized component classes only. It must not replace or erase each object's authored `component_parts` descriptions.
-- `room_furnishing_manifest.json` is the exact authored baseline: its 757 records and authored positions/rotations are not generated population.
+- `room_furnishing_manifest.json` is the exact authored baseline: its 827 room records and authored positions/rotations are not generated population.
 - `*_geometry.json` is the current room/relationship geometry source, using abstract design units. `floor_templates.json`, `template_index.json`, and TMJ annotations are cross-check/reference assets, not replacements for geometry or baseline.
 - `random_placer_config.json` is retained as v0.6 source evidence only. Its inherited numeric tuning is not approved. This package's normative rules are below; old numeric probabilities must not be consumed as defaults.
+
+Corridor and open-use-area furnishing records are separately authored using `corridor_id` and absolute `world_position` anchors. They are not room-local population and are not altered by future room-local generation unless a separate corridor policy is explicitly approved.
 
 ## Four independent stages
 
