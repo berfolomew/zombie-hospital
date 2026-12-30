@@ -1,8 +1,8 @@
-# Static Data Validation — Manual Prototype Correction Pass
+# Static and Automated Validation — Prototype Build Pass
 
-**Scope:** Static inspection of the current repair-v0-7-foundation data files and manual review of prototype scripts. This report does not claim Godot runtime or Tiled visual validation.
+**Scope:** Independent static checks of authored data plus automated Godot 4.8 headless import and smoke tests. These checks do not replace human visual inspection or physical-device testing.
 
-## Results
+## Static data results
 
 | Check | Result |
 |---|---:|
@@ -13,18 +13,16 @@
 | Generation profiles | 130 |
 | Unique profile IDs | 130 |
 | Catalogue/profile ID correspondence | Exact |
-| Missing component references (component_ids and component_parts) | 0 |
+| Missing component references | 0 |
 | Manifest rooms | 95 |
 | Baseline furnishing instances | 757 |
 | Duplicate baseline instance IDs | 0 |
-| Missing / invalid normalized anchors | 0 |
-| Missing / non-finite rotation_deg values | 0 |
-| Missing / invalid normalized footprints | 0 |
-| Manifest room IDs missing from matching geometry | 0 |
-| Duplicate geometry room IDs | 0 |
 | Invalid normalized anchors | 0 |
-| Missing / non-finite rotations | 0 |
-| Missing / invalid normalized footprints | 0 |
+| Missing/non-finite rotations | 0 |
+| Invalid normalized footprints | 0 |
+| Manifest room IDs missing from geometry | 0 |
+| Duplicate geometry room IDs | 0 |
+| TMJ maps checked | 3 |
 
 ## Per-template totals
 
@@ -35,32 +33,48 @@
 | Inpatient Rehabilitation | 29 | 314 |
 | **Total** | **95** | **757** |
 
-## Manual code corrections
+## Geometry warnings retained for owner review
 
-1. Removed the provisional population sampler because its use of home_room versus furnishing_profile_id was not an approved eligibility rule and its 0.12 sampling rate was invented.
-2. Generation now reports a blocked baseline-only result until eligibility, population and placement rules are approved.
-3. Baseline integrity now uses a SHA-256 digest of the complete parsed manifest and a deep snapshot comparison before generation.
-4. Runtime validation now checks duplicate catalogue IDs, profile ID correspondence, component references, duplicate or empty baseline instance IDs, normalized anchor bounds, numeric finite rotations, positive normalized footprints, placement class presence, baseline object references, room/geometry correspondence, room object counts and aggregate totals.
-5. Export labels distinguish a blocked baseline from an actual generated variant.
-6. The map viewer distinguishes any explicitly tagged prototype-only marker from authored baseline markers.
+The validator found the following source-data issues. They were not edited because source geometry preservation is required:
 
-## Additional baseline-field inspection
+- Clinical/diagnostic: 48 exact duplicate opening records.
+- Outpatient: 67 exact duplicate opening records.
+- Rehabilitation: 56 exact duplicate opening records.
+- Outpatient: 12 opening spans extend beyond their very short wall segments. The affected wall segments are approximately 0.06 abstract units long while the openings are 1.8 units wide.
 
-All 757 baseline instances have normalized x/y anchors within [0, 1], a finite `rotation_deg`, and positive numeric normalized footprint width/height. Rotation values currently present are 0° (582), 90° (72), 180° (48), and 270° (55). These are static source-data checks; the viewer currently renders anchor markers rather than rotated footprint shapes.
+These warnings do not invalidate catalogue, baseline, room-reference, or TMJ structural checks, but they mean the current geometry must not be treated as verified door/wall collision geometry.
 
-## Automated static validation
+## Source image correction
 
-Added `validate_prototype_data.py` and `.github/workflows/prototype-data-validation.yml`. The GitHub Actions run completed successfully with status **PASS**. The validator also reports non-fatal geometry warnings: 48 duplicate opening records in clinical/diagnostic, 67 in outpatient, and 56 in rehabilitation; outpatient has 12 opening spans extending beyond short wall segments. These warnings are preserved for owner review; source geometry was not changed. It parsed the catalogue, component library, profiles, manifest, three geometry files, and three TMJ maps; checked object/component/profile references, room and instance IDs, normalized placement fields, template counts, tile-layer dimensions, and TMJ image-layer file references. The run reported 130 catalogue objects, 40 components, 130 profiles, 95 rooms, 757 baseline instances, and 3 TMJ maps checked.
+The three source-plan files contained WebP data despite having `.jpg` extensions. They were renamed to `.webp`; the prototype script, floor-template metadata, and TMJ image-layer references were updated. Old `.jpg` files and stale `.jpg.import` metadata were removed.
+
+The map viewer aligns each source image to the TMJ image-layer origin using the established 16 source pixels per map unit. It preserves the rehabilitation plan's 1536-pixel source width within the 1792-pixel map canvas instead of centering or stretching it. Human visual confirmation is still recommended.
+
+## Automated validation
+
+Two GitHub Actions workflows are now configured on `repair-v0-7-foundation`:
+
+1. `prototype-data-validation.yml` runs the Python validator against JSON data, catalogue/profile/component references, baseline fields, geometry records, TMJ dimensions, and image-layer file references/signatures.
+2. `prototype-godot-smoke.yml` installs Godot 4.8, performs a headless editor import, and runs `prototype_smoke_test.gd`.
+
+The static validator completed with **PASS** and reported the geometry warnings above.
+
+The Godot 4.8 headless smoke test completed with **PASS**. It verified:
+- Scene load and UI construction.
+- All three templates and their room/instance counts.
+- Successful loading of all three WebP source plans.
+- Programmatic room selection and room-inspector update.
+- Zoom and Fit Map reset behavior.
+- Repeatable blocked-seed output and unchanged baseline.
+- JSON result and report export.
+
+The CI workflow temporarily moves the optional Ziva GDExtension descriptor files outside the project because their compiled binaries are not part of the repository checkout. This does not modify the user's local Ziva installation.
 
 ## Remaining work
 
-- Godot 4.8 import/runtime verification is not available through the GitHub repository interface used for this correction pass.
-- The three source-plan assets were WebP data stored under misleading `.jpg` names. They have been renamed to `.webp`, and all prototype, floor-template, and TMJ references were updated. Godot 4.8 headless import is now part of CI; visual alignment still needs human inspection.
-- The rehabilitation TMJ tile layer has 112 × 56 dimensions in the current branch, but visual Tiled verification remains outstanding.
-- The rehabilitation canvas/source image width discrepancy remains unresolved pending inspection of source-image alignment and intended canvas extent.
-- No procedural additions are generated. This is intentional until the owner-approved generation rules exist.
-- The map viewer now supports room selection, zoom/pan/fit, source-plan and label toggles, and normalized rotated footprint overlays. Footprint overlays remain provisional visualization only, not collision proof.
-- A Godot runtime smoke-test script has been added but has not been run in Godot.
-- Export, all-template runtime display, and runtime regression tests remain unverified.
+- Human visual inspection of the map at normal display sizes, including footprint overlays and source-plan alignment.
+- Physical tablet/device usability check.
+- Owner review of duplicate and out-of-wall opening warnings.
+- Procedural population, placement, condition, pose, and relocation remain blocked until the missing owner-approved rules and geometry confidence are supplied.
 
-**Assessment:** Static data integrity checks pass for the listed checks. The prototype is safer and has stronger baseline validation, but it is not yet accepted as a functioning procedural generator.
+**Assessment:** The repository-side prototype and automated headless checks pass. This is not yet a fully approved procedural generator, and the geometry warnings remain visible rather than silently repaired.
