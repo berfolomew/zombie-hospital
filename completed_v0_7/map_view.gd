@@ -184,18 +184,18 @@ func _select_room_at(pointer: Vector2) -> void:
 	if map_scale <= 0.0:
 		return
 	var world_point: Vector2 = (pointer - map_offset) / map_scale + Vector2(min_x, min_y)
+	var best_room: Dictionary = {}
+	var best_area: float = INF
 	for room_variant: Variant in rooms:
 		if not room_variant is Dictionary:
 			continue
 		var room: Dictionary = room_variant
 		var rect := Rect2(Vector2(float(room.get("x", 0.0)), float(room.get("y", 0.0))), Vector2(float(room.get("width", 0.0)), float(room.get("height", 0.0))))
-		if rect.has_point(world_point):
-			selected_room_id = String(room.get("id", ""))
-			room_selected.emit(room)
-			queue_redraw()
-			return
-	selected_room_id = ""
-	room_selected.emit({})
+		if rect.has_point(world_point) and rect.get_area() < best_area:
+			best_room = room
+			best_area = rect.get_area()
+	selected_room_id = String(best_room.get("id", ""))
+	room_selected.emit(best_room)
 	queue_redraw()
 
 func _world_rect(x: float, y: float, width: float, height: float) -> Rect2:
