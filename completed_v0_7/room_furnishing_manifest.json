@@ -4473,6 +4473,162 @@
           "rotation_deg": 0,
           "placement_class": "wall_adjacent",
           "authored_note": "Open-use-area wayfinding/display fixture; final seating and floor layout remains to be authored."
+        },
+        {
+          "instance_id": "waiting_110__waiting_bench__1",
+          "object_id": "waiting_bench",
+          "corridor_id": "waiting_110",
+          "world_position": {
+            "x": 67.325,
+            "y": 68.45
+          },
+          "rotation_deg": 0,
+          "placement_class": "interior",
+          "authored_note": "Individually authored open-use-area furnishing; it belongs to the fixed baseline inventory and may later be rearranged anywhere on the map."
+        },
+        {
+          "instance_id": "waiting_110__literature_rack__2",
+          "object_id": "literature_rack",
+          "corridor_id": "waiting_110",
+          "world_position": {
+            "x": 64.554,
+            "y": 75.08
+          },
+          "rotation_deg": 0,
+          "placement_class": "interior",
+          "authored_note": "Individually authored open-use-area furnishing; it belongs to the fixed baseline inventory and may later be rearranged anywhere on the map."
+        },
+        {
+          "instance_id": "waiting_110__water_dispenser__3",
+          "object_id": "water_dispenser",
+          "corridor_id": "waiting_110",
+          "world_position": {
+            "x": 70.096,
+            "y": 75.08
+          },
+          "rotation_deg": 0,
+          "placement_class": "interior",
+          "authored_note": "Individually authored open-use-area furnishing; it belongs to the fixed baseline inventory and may later be rearranged anywhere on the map."
+        },
+        {
+          "instance_id": "waiting_111__waiting_bench__4",
+          "object_id": "waiting_bench",
+          "corridor_id": "waiting_111",
+          "world_position": {
+            "x": 75.475,
+            "y": 68.45
+          },
+          "rotation_deg": 0,
+          "placement_class": "interior",
+          "authored_note": "Individually authored open-use-area furnishing; it belongs to the fixed baseline inventory and may later be rearranged anywhere on the map."
+        },
+        {
+          "instance_id": "waiting_111__literature_rack__5",
+          "object_id": "literature_rack",
+          "corridor_id": "waiting_111",
+          "world_position": {
+            "x": 72.704,
+            "y": 75.08
+          },
+          "rotation_deg": 0,
+          "placement_class": "interior",
+          "authored_note": "Individually authored open-use-area furnishing; it belongs to the fixed baseline inventory and may later be rearranged anywhere on the map."
+        },
+        {
+          "instance_id": "waiting_111__water_dispenser__6",
+          "object_id": "water_dispenser",
+          "corridor_id": "waiting_111",
+          "world_position": {
+            "x": 78.246,
+            "y": 75.08
+          },
+          "rotation_deg": 0,
+          "placement_class": "interior",
+          "authored_note": "Individually authored open-use-area furnishing; it belongs to the fixed baseline inventory and may later be rearranged anywhere on the map."
+        },
+        {
+          "instance_id": "waiting_113__waiting_bench__7",
+          "object_id": "waiting_bench",
+          "corridor_id": "waiting_113",
+          "world_position": {
+            "x": 91.85,
+            "y": 68.45
+          },
+          "rotation_deg": 0,
+          "placement_class": "interior",
+          "authored_note": "Individually authored open-use-area furnishing; it belongs to the fixed baseline inventory and may later be rearranged anywhere on the map."
+        },
+        {
+          "instance_id": "waiting_113__literature_rack__8",
+          "object_id": "literature_rack",
+          "corridor_id": "waiting_113",
+          "world_position": {
+            "x": 89.028,
+            "y": 75.08
+          },
+          "rotation_deg": 0,
+          "placement_class": "interior",
+          "authored_note": "Individually authored open-use-area furnishing; it belongs to the fixed baseline inventory and may later be rearranged anywhere on the map."
+        },
+        {
+          "instance_id": "waiting_113__water_dispenser__9",
+          "object_id": "water_dispenser",
+          "corridor_id": "waiting_113",
+          "world_position": {
+            "x": 94.672,
+            "y": 75.08
+          },
+          "rotation_deg": 0,
+          "placement_class": "interior",
+          "authored_note": "Individually authored open-use-area furnishing; it belongs to the fixed baseline inventory and may later be rearranged anywhere on the map."
+        },
+        {
+          "instance_id": "children_play_area_112__activity_storage_cabinet__10",
+          "object_id": "activity_storage_cabinet",
+          "corridor_id": "children_play_area_112",
+          "world_position": {
+            "x": 81.18,
+            "y": 67.8
+          },
+          "rotation_deg": 0,
+          "placement_class": "interior",
+          "authored_note": "Individually authored open-use-area furnishing; it belongs to the fixed baseline inventory and may later be rearranged anywhere on the map."
+        },
+        {
+          "instance_id": "children_play_area_112__round_table__11",
+          "object_id": "round_table",
+          "corridor_id": "children_play_area_112",
+          "world_position": {
+            "x": 84.929,
+            "y": 69.88
+          },
+          "rotation_deg": 0,
+          "placement_class": "interior",
+          "authored_note": "Individually authored open-use-area furnishing; it belongs to the fixed baseline inventory and may later be rearranged anywhere on the map."
+        },
+        {
+          "instance_id": "children_play_area_112__stackable_chair__12",
+          "object_id": "stackable_chair",
+          "corridor_id": "children_play_area_112",
+          "world_position": {
+            "x": 81.587,
+            "y": 75.08
+          },
+          "rotation_deg": 0,
+          "placement_class": "interior",
+          "authored_note": "Individually authored open-use-area furnishing; it belongs to the fixed baseline inventory and may later be rearranged anywhere on the map."
+        },
+        {
+          "instance_id": "children_play_area_112__stackable_chair__13",
+          "object_id": "stackable_chair",
+          "corridor_id": "children_play_area_112",
+          "world_position": {
+            "x": 85.418,
+            "y": 75.08
+          },
+          "rotation_deg": 0,
+          "placement_class": "interior",
+          "authored_note": "Individually authored open-use-area furnishing; it belongs to the fixed baseline inventory and may later be rearranged anywhere on the map."
         }
       ]
     },
