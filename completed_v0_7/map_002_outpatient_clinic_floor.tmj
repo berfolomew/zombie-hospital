@@ -3,7 +3,7 @@
   "height": 63,
   "infinite": false,
   "nextlayerid": 4,
-  "nextobjectid": 37,
+  "nextobjectid": 45,
   "orientation": "orthogonal",
   "renderorder": "right-down",
   "tiledversion": "1.11.0",
@@ -6100,9 +6100,9 @@
           "name": "Doctor's Office NW",
           "type": "rectangle",
           "x": 66.56,
-          "y": 54.66,
-          "width": 165.55,
-          "height": 109.31,
+          "y": 54.72,
+          "width": 165.6,
+          "height": 109.28,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6110,17 +6110,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_001"
+              "value": "doctor_s_office_nw_1"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "doctor_office"
+              "value": "office"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6133,10 +6133,10 @@
           "id": 2,
           "name": "Exam NW 1",
           "type": "rectangle",
-          "x": 233.81,
-          "y": 54.66,
-          "width": 114.35,
-          "height": 109.31,
+          "x": 233.76,
+          "y": 54.72,
+          "width": 114.4,
+          "height": 109.28,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6144,7 +6144,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_002"
+              "value": "exam_nw_1_2"
             },
             {
               "name": "room_type",
@@ -6154,7 +6154,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6167,10 +6167,10 @@
           "id": 3,
           "name": "Exam NW 2",
           "type": "rectangle",
-          "x": 349.87,
-          "y": 54.66,
-          "width": 109.23,
-          "height": 109.31,
+          "x": 349.92,
+          "y": 54.72,
+          "width": 109.28,
+          "height": 109.28,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6178,7 +6178,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_003"
+              "value": "exam_nw_2_3"
             },
             {
               "name": "room_type",
@@ -6188,7 +6188,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6201,10 +6201,10 @@
           "id": 4,
           "name": "Reception",
           "type": "rectangle",
-          "x": 641.71,
-          "y": 208.37,
-          "width": 211.63,
-          "height": 134.93,
+          "x": 641.76,
+          "y": 208.32,
+          "width": 211.68,
+          "height": 134.88,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6212,7 +6212,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_004"
+              "value": "reception_4"
             },
             {
               "name": "room_type",
@@ -6222,7 +6222,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6236,9 +6236,9 @@
           "name": "Nurse Station NW",
           "type": "rectangle",
           "x": 230.4,
-          "y": 215.21,
-          "width": 226.99,
-          "height": 129.81,
+          "y": 215.2,
+          "width": 227.04,
+          "height": 129.76,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6246,7 +6246,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_005"
+              "value": "nurse_station_nw_5"
             },
             {
               "name": "room_type",
@@ -6256,7 +6256,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6270,9 +6270,9 @@
           "name": "Exam West Upper",
           "type": "rectangle",
           "x": 66.56,
-          "y": 167.38,
+          "y": 167.36,
           "width": 163.84,
-          "height": 112.73,
+          "height": 112.8,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6280,7 +6280,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_006"
+              "value": "exam_west_upper_6"
             },
             {
               "name": "room_type",
@@ -6290,7 +6290,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6306,7 +6306,7 @@
           "x": 66.56,
           "y": 346.72,
           "width": 163.84,
-          "height": 146.89,
+          "height": 146.88,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6314,17 +6314,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_007"
+              "value": "doctor_s_office_west_mid_7"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "doctor_office"
+              "value": "office"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6338,9 +6338,9 @@
           "name": "Exam West Mid",
           "type": "rectangle",
           "x": 66.56,
-          "y": 497.02,
+          "y": 496.96,
           "width": 163.84,
-          "height": 105.89,
+          "height": 105.92,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6348,7 +6348,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_008"
+              "value": "exam_west_mid_8"
             },
             {
               "name": "room_type",
@@ -6358,7 +6358,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6372,9 +6372,9 @@
           "name": "Exam West Lower 1",
           "type": "rectangle",
           "x": 66.56,
-          "y": 606.33,
+          "y": 606.4,
           "width": 163.84,
-          "height": 111.02,
+          "height": 111.04,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6382,7 +6382,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_009"
+              "value": "exam_west_lower_1_9"
             },
             {
               "name": "room_type",
@@ -6392,7 +6392,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6406,9 +6406,9 @@
           "name": "Exam West Lower 2",
           "type": "rectangle",
           "x": 66.56,
-          "y": 719.06,
+          "y": 719.04,
           "width": 163.84,
-          "height": 107.6,
+          "height": 107.52,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6416,7 +6416,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_010"
+              "value": "exam_west_lower_2_10"
             },
             {
               "name": "room_type",
@@ -6426,7 +6426,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6437,12 +6437,12 @@
         },
         {
           "id": 11,
-          "name": "Exam West Lower 3",
+          "name": "Treatment West 1",
           "type": "rectangle",
-          "x": 66.56,
-          "y": 828.37,
-          "width": 163.84,
-          "height": 107.6,
+          "x": 349.92,
+          "y": 344.96,
+          "width": 143.36,
+          "height": 227.2,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6450,17 +6450,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_011"
+              "value": "treatment_west_1_12"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "exam_room"
+              "value": "treatment_room"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6471,12 +6471,12 @@
         },
         {
           "id": 12,
-          "name": "Treatment West 1",
+          "name": "Treatment West 2",
           "type": "rectangle",
-          "x": 349.87,
-          "y": 345.01,
+          "x": 349.92,
+          "y": 573.92,
           "width": 143.36,
-          "height": 227.16,
+          "height": 249.44,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6484,7 +6484,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_012"
+              "value": "treatment_west_2_13"
             },
             {
               "name": "room_type",
@@ -6494,7 +6494,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6505,12 +6505,12 @@
         },
         {
           "id": 13,
-          "name": "Treatment West 2",
+          "name": "Exam West Inner 1",
           "type": "rectangle",
-          "x": 349.87,
-          "y": 573.88,
-          "width": 143.36,
-          "height": 249.37,
+          "x": 230.4,
+          "y": 344.96,
+          "width": 117.76,
+          "height": 114.4,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6518,17 +6518,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_013"
+              "value": "exam_west_inner_1_14"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "treatment_room"
+              "value": "exam_room"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6539,12 +6539,12 @@
         },
         {
           "id": 14,
-          "name": "Exam West Inner 1",
+          "name": "Exam West Inner 2",
           "type": "rectangle",
           "x": 230.4,
-          "y": 345.01,
+          "y": 461.12,
           "width": 117.76,
-          "height": 114.43,
+          "height": 112.8,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6552,7 +6552,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_014"
+              "value": "exam_west_inner_2_15"
             },
             {
               "name": "room_type",
@@ -6562,7 +6562,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6573,12 +6573,12 @@
         },
         {
           "id": 15,
-          "name": "Exam West Inner 2",
+          "name": "Exam West Inner 3",
           "type": "rectangle",
           "x": 230.4,
-          "y": 461.15,
+          "y": 575.52,
           "width": 117.76,
-          "height": 112.73,
+          "height": 116.16,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6586,7 +6586,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_015"
+              "value": "exam_west_inner_3_16"
             },
             {
               "name": "room_type",
@@ -6596,7 +6596,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6607,12 +6607,12 @@
         },
         {
           "id": 16,
-          "name": "Exam West Inner 3",
+          "name": "Nurse Station West",
           "type": "rectangle",
           "x": 230.4,
-          "y": 575.59,
+          "y": 693.44,
           "width": 117.76,
-          "height": 116.14,
+          "height": 129.76,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6620,17 +6620,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_016"
+              "value": "nurse_station_west_17"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "exam_room"
+              "value": "nurse_station"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6641,12 +6641,12 @@
         },
         {
           "id": 17,
-          "name": "Nurse Station West",
+          "name": "Breakroom",
           "type": "rectangle",
-          "x": 230.4,
-          "y": 693.44,
-          "width": 117.76,
-          "height": 129.81,
+          "x": 546.08,
+          "y": 348.48,
+          "width": 197.92,
+          "height": 222.08,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6654,17 +6654,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_017"
+              "value": "breakroom_18"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "nurse_station"
+              "value": "staff_breakroom"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6675,12 +6675,12 @@
         },
         {
           "id": 18,
-          "name": "Breakroom",
+          "name": "Ultrasound West 1",
           "type": "rectangle",
-          "x": 546.13,
-          "y": 348.43,
-          "width": 197.97,
-          "height": 222.04,
+          "x": 546.08,
+          "y": 572.16,
+          "width": 197.92,
+          "height": 124.64,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6688,17 +6688,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_018"
+              "value": "ultrasound_west_1_19"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "staff_breakroom"
+              "value": "imaging"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6709,12 +6709,12 @@
         },
         {
           "id": 19,
-          "name": "Ultrasound West 1",
+          "name": "Ultrasound West 2",
           "type": "rectangle",
-          "x": 546.13,
-          "y": 572.17,
-          "width": 197.97,
-          "height": 124.68,
+          "x": 546.08,
+          "y": 698.56,
+          "width": 197.92,
+          "height": 124.64,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6722,7 +6722,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_019"
+              "value": "ultrasound_west_2_20"
             },
             {
               "name": "room_type",
@@ -6732,7 +6732,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6743,12 +6743,12 @@
         },
         {
           "id": 20,
-          "name": "Ultrasound West 2",
+          "name": "Records",
           "type": "rectangle",
-          "x": 546.13,
-          "y": 698.56,
-          "width": 197.97,
-          "height": 124.68,
+          "x": 747.52,
+          "y": 348.48,
+          "width": 197.92,
+          "height": 222.08,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6756,17 +6756,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_020"
+              "value": "records_21"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "imaging"
+              "value": "records"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6777,12 +6777,12 @@
         },
         {
           "id": 21,
-          "name": "Records",
+          "name": "Laboratory",
           "type": "rectangle",
           "x": 747.52,
-          "y": 348.43,
-          "width": 197.97,
-          "height": 222.04,
+          "y": 572.16,
+          "width": 197.92,
+          "height": 124.64,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6790,17 +6790,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_021"
+              "value": "laboratory_22"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "records"
+              "value": "laboratory"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6811,12 +6811,12 @@
         },
         {
           "id": 22,
-          "name": "Laboratory",
+          "name": "Treatment Central",
           "type": "rectangle",
           "x": 747.52,
-          "y": 572.17,
-          "width": 197.97,
-          "height": 124.68,
+          "y": 698.56,
+          "width": 197.92,
+          "height": 124.64,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6824,17 +6824,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_022"
+              "value": "treatment_central_23"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "laboratory"
+              "value": "treatment_room"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6845,12 +6845,12 @@
         },
         {
           "id": 23,
-          "name": "Treatment Central",
+          "name": "Counseling",
           "type": "rectangle",
-          "x": 747.52,
-          "y": 698.56,
-          "width": 197.97,
-          "height": 124.68,
+          "x": 1000.16,
+          "y": 348.48,
+          "width": 269.6,
+          "height": 138.4,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6858,17 +6858,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_023"
+              "value": "counseling_24"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "treatment_room"
+              "value": "consultation"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6879,12 +6879,12 @@
         },
         {
           "id": 24,
-          "name": "Counseling",
+          "name": "Office East 1",
           "type": "rectangle",
-          "x": 1000.11,
-          "y": 348.43,
-          "width": 269.65,
-          "height": 138.35,
+          "x": 1000.16,
+          "y": 488.48,
+          "width": 269.6,
+          "height": 116.16,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6892,17 +6892,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_024"
+              "value": "office_east_1_25"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "consultation"
+              "value": "office"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6913,12 +6913,12 @@
         },
         {
           "id": 25,
-          "name": "Office East 1",
+          "name": "Office East 2",
           "type": "rectangle",
-          "x": 1000.11,
-          "y": 488.48,
-          "width": 269.65,
-          "height": 116.14,
+          "x": 1000.16,
+          "y": 606.4,
+          "width": 269.6,
+          "height": 111.04,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6926,7 +6926,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_025"
+              "value": "office_east_2_26"
             },
             {
               "name": "room_type",
@@ -6936,7 +6936,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6947,12 +6947,12 @@
         },
         {
           "id": 26,
-          "name": "Office East 2",
+          "name": "Storage and Housekeeping",
           "type": "rectangle",
-          "x": 1000.11,
-          "y": 606.33,
-          "width": 269.65,
-          "height": 111.02,
+          "x": 1000.16,
+          "y": 719.04,
+          "width": 269.6,
+          "height": 107.52,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6960,17 +6960,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_026"
+              "value": "storage_and_housekeeping_27"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "office"
+              "value": "storage"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -6981,12 +6981,12 @@
         },
         {
           "id": 27,
-          "name": "Storage and Housekeeping",
+          "name": "Nurse Station East",
           "type": "rectangle",
-          "x": 1000.11,
-          "y": 719.06,
-          "width": 269.65,
-          "height": 107.6,
+          "x": 1114.4,
+          "y": 215.2,
+          "width": 155.36,
+          "height": 129.76,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -6994,17 +6994,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_027"
+              "value": "nurse_station_east_28"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "storage"
+              "value": "nurse_station"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -7015,12 +7015,12 @@
         },
         {
           "id": 28,
-          "name": "Nurse Station East",
+          "name": "Doctor's Office NE",
           "type": "rectangle",
-          "x": 1269.76,
-          "y": 215.21,
-          "width": 160.43,
-          "height": 129.81,
+          "x": 1264.64,
+          "y": 54.72,
+          "width": 167.2,
+          "height": 109.28,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -7028,17 +7028,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_028"
+              "value": "doctor_s_office_ne_29"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "nurse_station"
+              "value": "office"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -7049,12 +7049,12 @@
         },
         {
           "id": 29,
-          "name": "Doctor's Office NE",
+          "name": "Exam East Upper",
           "type": "rectangle",
-          "x": 1264.64,
-          "y": 54.66,
-          "width": 167.25,
-          "height": 109.31,
+          "x": 1036,
+          "y": 54.72,
+          "width": 228.64,
+          "height": 109.28,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -7062,17 +7062,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_029"
+              "value": "exam_east_upper_30"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "doctor_office"
+              "value": "exam_room"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -7083,12 +7083,12 @@
         },
         {
           "id": 30,
-          "name": "Exam East Upper",
+          "name": "Exam East Side",
           "type": "rectangle",
-          "x": 1035.95,
-          "y": 54.66,
-          "width": 228.69,
-          "height": 109.31,
+          "x": 1300.8,
+          "y": 167.36,
+          "width": 131.04,
+          "height": 112.8,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -7096,7 +7096,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_030"
+              "value": "exam_east_side_31"
             },
             {
               "name": "room_type",
@@ -7106,7 +7106,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -7117,12 +7117,12 @@
         },
         {
           "id": 31,
-          "name": "Exam East Side",
+          "name": "Doctor's Office East Mid",
           "type": "rectangle",
-          "x": 1431.89,
-          "y": 167.38,
-          "width": 1,
-          "height": 112.73,
+          "x": 1300.8,
+          "y": 346.72,
+          "width": 131.04,
+          "height": 146.88,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -7130,17 +7130,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_031"
+              "value": "doctor_s_office_east_mid_32"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "exam_room"
+              "value": "office"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -7151,12 +7151,12 @@
         },
         {
           "id": 32,
-          "name": "Doctor's Office East Mid",
+          "name": "Exam East Mid",
           "type": "rectangle",
-          "x": 1431.89,
-          "y": 346.72,
-          "width": 1,
-          "height": 146.89,
+          "x": 1300.8,
+          "y": 496.96,
+          "width": 131.04,
+          "height": 105.92,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -7164,17 +7164,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_032"
+              "value": "exam_east_mid_33"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "doctor_office"
+              "value": "exam_room"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -7185,12 +7185,12 @@
         },
         {
           "id": 33,
-          "name": "Exam East Mid",
+          "name": "Exam East Lower 1",
           "type": "rectangle",
-          "x": 1431.89,
-          "y": 497.02,
-          "width": 1,
-          "height": 105.89,
+          "x": 1300.8,
+          "y": 606.4,
+          "width": 131.04,
+          "height": 111.04,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -7198,7 +7198,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_033"
+              "value": "exam_east_lower_1_34"
             },
             {
               "name": "room_type",
@@ -7208,7 +7208,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -7219,12 +7219,12 @@
         },
         {
           "id": 34,
-          "name": "Exam East Lower 1",
+          "name": "Exam East Lower 2",
           "type": "rectangle",
-          "x": 1431.89,
-          "y": 606.33,
-          "width": 1,
-          "height": 111.02,
+          "x": 1300.8,
+          "y": 719.04,
+          "width": 131.04,
+          "height": 107.52,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -7232,7 +7232,7 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_034"
+              "value": "exam_east_lower_2_35"
             },
             {
               "name": "room_type",
@@ -7242,7 +7242,7 @@
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -7253,12 +7253,12 @@
         },
         {
           "id": 35,
-          "name": "Exam East Lower 2",
+          "name": "Doctor's Office South West",
           "type": "rectangle",
-          "x": 1431.89,
-          "y": 719.06,
-          "width": 1,
-          "height": 107.6,
+          "x": 66.56,
+          "y": 874.56,
+          "width": 165.6,
+          "height": 112.8,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -7266,17 +7266,17 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_035"
+              "value": "doctor_s_office_south_36"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "exam_room"
+              "value": "unclassified"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
@@ -7287,12 +7287,12 @@
         },
         {
           "id": 36,
-          "name": "Doctor's Office South",
+          "name": "Exam South 1",
           "type": "rectangle",
-          "x": 66.56,
-          "y": 874.49,
-          "width": 1365.33,
-          "height": 112.73,
+          "x": 233.76,
+          "y": 874.56,
+          "width": 114.4,
+          "height": 112.8,
           "rotation": 0,
           "visible": true,
           "opacity": 0.28,
@@ -7300,17 +7300,289 @@
             {
               "name": "room_id",
               "type": "string",
-              "value": "room_036"
+              "value": "exam_south_37"
             },
             {
               "name": "room_type",
               "type": "string",
-              "value": "doctor_office"
+              "value": "unclassified"
             },
             {
               "name": "annotation_status",
               "type": "string",
-              "value": "approximate_first_pass"
+              "value": "geometry_synchronized_pending_visual_acceptance"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": 37,
+          "name": "Exam South 2",
+          "type": "rectangle",
+          "x": 349.92,
+          "y": 874.56,
+          "width": 114.4,
+          "height": 112.8,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "exam_south_38"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "geometry_synchronized_pending_visual_acceptance"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": 38,
+          "name": "Exam South 3",
+          "type": "rectangle",
+          "x": 466.08,
+          "y": 874.56,
+          "width": 114.4,
+          "height": 112.8,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "exam_south_39"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "geometry_synchronized_pending_visual_acceptance"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "name": "Doctor's Office South 2",
+          "type": "rectangle",
+          "x": 582.24,
+          "y": 874.56,
+          "width": 129.76,
+          "height": 112.8,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "doctor_s_office_south_40"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "geometry_synchronized_pending_visual_acceptance"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": 40,
+          "name": "Doctor's Office South 3",
+          "type": "rectangle",
+          "x": 713.76,
+          "y": 874.56,
+          "width": 194.56,
+          "height": 112.8,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "doctor_s_office_south_41"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "geometry_synchronized_pending_visual_acceptance"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": 41,
+          "name": "Exam South 4",
+          "type": "rectangle",
+          "x": 909.28,
+          "y": 874.56,
+          "width": 128,
+          "height": 112.8,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "exam_south_42"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "geometry_synchronized_pending_visual_acceptance"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": 42,
+          "name": "Exam South 5",
+          "type": "rectangle",
+          "x": 1039.04,
+          "y": 874.56,
+          "width": 126.4,
+          "height": 112.8,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "exam_south_43"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "geometry_synchronized_pending_visual_acceptance"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": 43,
+          "name": "Exam South 6",
+          "type": "rectangle",
+          "x": 1167.2,
+          "y": 874.56,
+          "width": 128,
+          "height": 112.8,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "exam_south_44"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "geometry_synchronized_pending_visual_acceptance"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": 44,
+          "name": "Doctor's Office South East",
+          "type": "rectangle",
+          "x": 1296.8,
+          "y": 874.56,
+          "width": 135.04,
+          "height": 112.8,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "doctor_s_office_south_45"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "geometry_synchronized_pending_visual_acceptance"
             },
             {
               "name": "population_enabled",
