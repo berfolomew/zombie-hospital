@@ -18,6 +18,10 @@ Randomization may only change or rearrange object instances already present in t
 
 Every catalogue object may be placed on every square of every map. Room type, room identity, home-room affinity, corridor/open-area identity, and within-room zones never restrict placement. Starting coordinates are not reserved. Footprint fit and explicit overlap/stacking rules remain separate. See `MAP_ALTERATION_SPEC.md` and `map_placement_policy.json`.
 
+## Complete room inventory audit
+
+`ROOM_INVENTORY_AUDIT.md` records the review of all 110 rooms: 109 furnished, 916 room objects, 18 exact repeated-layout groups covering 78 rooms, and 31 furnished singleton layouts. `EXPL. RM` remains empty pending confirmation of its intended function. The Group Patient Room and counseling/office distinctions are deliberately not collapsed into assumed equivalents.
+
 ## Room design reuse
 
 Where multiple rooms have the same intended type/function, one authored baseline design may be copied exactly to the other rooms of that same type. The current exact-match groups (covering 78 rooms) are documented in `ROOM_LAYOUT_REUSE_INDEX.json`. Each copy keeps its own instance IDs. This is manual authored-data reuse, not procedural room population.
