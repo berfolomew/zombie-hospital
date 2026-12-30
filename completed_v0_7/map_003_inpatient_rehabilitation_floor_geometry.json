@@ -227,6 +227,14 @@
       "y": 45.28,
       "width": 14.3,
       "height": 5.54
+    },
+    {
+      "id": "expl_rm_30",
+      "name": "EXPL. RM",
+      "x": 50.5,
+      "y": 22.2,
+      "width": 7.9,
+      "height": 4.3
     }
   ],
   "walls": [
@@ -1851,6 +1859,50 @@
           "width": 1.5
         }
       ]
+    },
+    {
+      "id": "wall_expl_rm_30_n",
+      "room_id": "expl_rm_30",
+      "x1": 50.5,
+      "y1": 22.2,
+      "x2": 58.4,
+      "y2": 22.2,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_expl_rm_30_e",
+      "room_id": "expl_rm_30",
+      "x1": 58.4,
+      "y1": 22.2,
+      "x2": 58.4,
+      "y2": 26.5,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_expl_rm_30_s",
+      "room_id": "expl_rm_30",
+      "x1": 50.5,
+      "y1": 26.5,
+      "x2": 58.4,
+      "y2": 26.5,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_expl_rm_30_w",
+      "room_id": "expl_rm_30",
+      "x1": 50.5,
+      "y1": 22.2,
+      "x2": 50.5,
+      "y2": 26.5,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
     }
   ],
   "doors": [
@@ -2815,6 +2867,10 @@
       "connected_room_ids": [
         "activity_room_28"
       ]
+    },
+    {
+      "room_id": "expl_rm_30",
+      "connected_room_ids": []
     }
   ]
 }
