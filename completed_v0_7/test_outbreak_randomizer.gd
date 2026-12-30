@@ -45,6 +45,9 @@ func _run() -> void:
 			for item in room.get("objects", []):
 				baseline_count += 1
 				baseline_ids[String(item.get("instance_id", ""))] = true
+		for corridor_item in template_data.get("corridor_furnishings", []):
+			baseline_count += 1
+			baseline_ids[String(corridor_item.get("instance_id", ""))] = true
 		if int(first.get("baseline_object_instance_count", -1)) != baseline_count:
 			failures.append(template_id + ": baseline inventory count changed.")
 		for instance_id in first.get("object_overlays", {}).keys():
