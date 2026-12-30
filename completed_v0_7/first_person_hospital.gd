@@ -36,7 +36,7 @@ var asset_targets: Dictionary = {}
 var asset_templates: Dictionary = {}
 var asset_requests: Dictionary = {}
 var material_cache: Dictionary = {}
-var asset_status_text := "3D props: checking available assets…"
+var asset_status_text := "ASSET STATUS: checking available 3D models…"
 
 func _exit_tree() -> void:
 	for template_variant in asset_templates.values():
@@ -706,12 +706,23 @@ func _build_interface() -> void:
 		row.add_child(floor_button)
 	var status_panel := PanelContainer.new()
 	status_panel.position = Vector2(12, 66)
-	status_panel.custom_minimum_size = Vector2(360, 48)
+	status_panel.custom_minimum_size = Vector2(390, 58)
+	var status_style := StyleBoxFlat.new()
+	status_style.bg_color = Color("#26343a")
+	status_style.border_color = Color("#d5e1e5")
+	status_style.set_border_width_all(2)
+	status_style.set_corner_radius_all(6)
+	status_style.content_margin_left = 10
+	status_style.content_margin_right = 10
+	status_style.content_margin_top = 6
+	status_style.content_margin_bottom = 6
+	status_panel.add_theme_stylebox_override("panel", status_style)
 	layer.add_child(status_panel)
 	status_label = Label.new()
-	status_label.custom_minimum_size = Vector2(340, 40)
+	status_label.custom_minimum_size = Vector2(365, 46)
 	status_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	status_label.add_theme_color_override("font_color", Color("#26343a"))
+	status_label.add_theme_color_override("font_color", Color.WHITE)
+	status_label.add_theme_font_size_override("font_size", 14)
 	status_panel.add_child(status_label)
 	var hint := Label.new()
 	hint.text = "WASD: move  •  Mouse: look  •  Esc: return  •  Touch: drag right side to look"
