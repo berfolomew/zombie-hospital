@@ -112,7 +112,7 @@ func _build_ui() -> void:
 	view_controls.add_child(zoom_in)
 	var fit_button := Button.new()
 	fit_button.text = "Fit map"
-	fit_button.pressed.connect(map_view.fit_view)
+	fit_button.pressed.connect(func() -> void: map_view.fit_view())
 	view_controls.add_child(fit_button)
 
 	var content := HBoxContainer.new()
