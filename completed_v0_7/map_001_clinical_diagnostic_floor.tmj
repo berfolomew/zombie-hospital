@@ -8650,6 +8650,312 @@
               "value": true
             }
           ]
+        },
+        {
+          "id": 31,
+          "name": "Administration Office 101",
+          "type": "rectangle",
+          "x": 273.12,
+          "y": 847.52,
+          "width": 204.8,
+          "height": 194.88,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "administration_office_101"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "approximate_label_and_enclosure_trace_pending_door_review"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "name": "Office 701",
+          "type": "rectangle",
+          "x": 271.36,
+          "y": 290.56,
+          "width": 208.16,
+          "height": 162.24,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "office_701"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "approximate_label_and_enclosure_trace_pending_door_review"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 33,
+          "name": "Ultrasound 603",
+          "type": "rectangle",
+          "x": 0,
+          "y": 453.6,
+          "width": 134.88,
+          "height": 48.8,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "ultrasound_603"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "approximate_label_and_enclosure_trace_pending_door_review"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 34,
+          "name": "X-Ray 601",
+          "type": "rectangle",
+          "x": 136.48,
+          "y": 453.6,
+          "width": 134.88,
+          "height": 48.8,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "x_ray_601"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "approximate_label_and_enclosure_trace_pending_door_review"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 35,
+          "name": "Exam 304",
+          "type": "rectangle",
+          "x": 802.24,
+          "y": 495.68,
+          "width": 62.08,
+          "height": 118.56,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "exam_304"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "approximate_label_and_enclosure_trace_pending_door_review"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 36,
+          "name": "Male Changing 303",
+          "type": "rectangle",
+          "x": 864.32,
+          "y": 495.68,
+          "width": 62.08,
+          "height": 118.56,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "male_changing_303"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "approximate_label_and_enclosure_trace_pending_door_review"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 37,
+          "name": "Nurse Station 316",
+          "type": "rectangle",
+          "x": 926.4,
+          "y": 495.68,
+          "width": 62.08,
+          "height": 118.56,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "nurse_station_316"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "approximate_label_and_enclosure_trace_pending_door_review"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 38,
+          "name": "Female Changing 301",
+          "type": "rectangle",
+          "x": 988.48,
+          "y": 495.68,
+          "width": 62.08,
+          "height": 118.56,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "female_changing_301"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "approximate_label_and_enclosure_trace_pending_door_review"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "name": "Exam 302",
+          "type": "rectangle",
+          "x": 1050.56,
+          "y": 495.68,
+          "width": 62.08,
+          "height": 118.56,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "exam_302"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "approximate_label_and_enclosure_trace_pending_door_review"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": false
+            }
+          ]
         }
       ]
     }
