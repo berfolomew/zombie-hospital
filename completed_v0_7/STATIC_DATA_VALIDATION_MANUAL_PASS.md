@@ -50,7 +50,7 @@ All 757 baseline instances have normalized x/y anchors within [0, 1], a finite `
 
 ## Automated static validation
 
-Added `validate_prototype_data.py` and `.github/workflows/prototype-data-validation.yml`. The first GitHub Actions run completed successfully with status **PASS**. It parsed the catalogue, component library, profiles, manifest, three geometry files, and three TMJ maps; checked object/component/profile references, room and instance IDs, normalized placement fields, template counts, tile-layer dimensions, and TMJ image-layer file references. The run reported 130 catalogue objects, 40 components, 130 profiles, 95 rooms, 757 baseline instances, and 3 TMJ maps checked.
+Added `validate_prototype_data.py` and `.github/workflows/prototype-data-validation.yml`. The GitHub Actions run completed successfully with status **PASS**. The validator also reports non-fatal geometry warnings: 48 duplicate opening records in clinical/diagnostic, 67 in outpatient, and 56 in rehabilitation; outpatient has 12 opening spans extending beyond short wall segments. These warnings are preserved for owner review; source geometry was not changed. It parsed the catalogue, component library, profiles, manifest, three geometry files, and three TMJ maps; checked object/component/profile references, room and instance IDs, normalized placement fields, template counts, tile-layer dimensions, and TMJ image-layer file references. The run reported 130 catalogue objects, 40 components, 130 profiles, 95 rooms, 757 baseline instances, and 3 TMJ maps checked.
 
 ## Remaining work
 
