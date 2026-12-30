@@ -14,8 +14,8 @@ from pathlib import Path
 from typing import Any
 
 TEMPLATES = {
-    "map_001_clinical_diagnostic_floor": (39, 221, "map_001_clinical_diagnostic_floor_geometry.json", "map_001_clinical_diagnostic_floor.tmj"),
-    "map_002_outpatient_clinic_floor": (44, 210, "map_002_outpatient_clinic_floor_geometry.json", "map_002_outpatient_clinic_floor.tmj"),
+    "map_001_clinical_diagnostic_floor": (37, 214, "map_001_clinical_diagnostic_floor_geometry.json", "map_001_clinical_diagnostic_floor.tmj"),
+    "map_002_outpatient_clinic_floor": (44, 274, "map_002_outpatient_clinic_floor_geometry.json", "map_002_outpatient_clinic_floor.tmj"),
     "map_003_inpatient_rehabilitation_floor": (29, 299, "map_003_inpatient_rehabilitation_floor_geometry.json", "map_003_inpatient_rehabilitation_floor.tmj"),
 }
 
