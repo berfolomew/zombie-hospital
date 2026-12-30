@@ -15323,8 +15323,8 @@
           "furnishing_profile_id": "equipment_storage",
           "objects": [
             {
-              "instance_id": "expl_rm_30__open_storage_shelving__1",
-              "object_id": "open_storage_shelving",
+              "instance_id": "expl_rm_30__open_shelving__1",
+              "object_id": "open_shelving",
               "quantity_index": 1,
               "position": {
                 "x": 0.18,
@@ -15338,8 +15338,8 @@
               "placement_class": "interior"
             },
             {
-              "instance_id": "expl_rm_30__open_storage_shelving__2",
-              "object_id": "open_storage_shelving",
+              "instance_id": "expl_rm_30__open_shelving__2",
+              "object_id": "open_shelving",
               "quantity_index": 2,
               "position": {
                 "x": 0.82,
