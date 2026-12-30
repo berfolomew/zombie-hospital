@@ -1,30 +1,48 @@
-# Ziva Implementation Assignment — Hospital Floor Generator v0.6
+# Ziva Implementation Assignment — Authored Map Alteration System
 
-> **HOLD: do not start implementing the generator.** Parts of the randomization model still need correction (`GENERATOR_SPEC.md`, section 7). Wait for the corrected specification.
+## Governing architecture
 
-Once the hold is lifted, you are implementing the first bounded playable prototype for Zombie Hospital. Act as a senior game/engine engineer.
+Zombie Hospital uses fixed, complete, authored hospital maps. Every room, corridor, open-use area, and initial object inventory is authored before a run.
+
+Do not build a map generator. Do not generate rooms, choose room contents, populate empty rooms, or spawn new object instances.
+
+Randomization is limited to changing/rearranging object instances already present in the selected authored map. The existing manifest is the complete source inventory for each run. Altered output must preserve traceability to every original instance.
+
+## Required placement rule
+
+Every catalogue object may be placed on every square of every map. No placement restriction may be based on room type or identity, an object's home_room field, corridor/open-use-area identity, a predefined zone or slot within a room, or an object's original authored position.
+
+All four cardinal rotations are available. Built-in, architectural, wall-mounted, ceiling-mounted, and variable-mounted catalogue classifications do not lock an object to its original coordinate. A mounted object may be represented in a detached floor state when appropriate.
+
+A placement may be rejected only for map bounds, physical footprint fit, or an explicit overlap/stacking rule. Current geometry is abstract and uncalibrated, so do not claim exact square-level physical fit or collision safety.
 
 ## Read first
-`GENERATOR_SPEC.md` is authoritative for scope, data authority, grid scale, footprint schema, pipeline and acceptance criteria. Also read `README.md`, `CHANGE_REPORT_v0_6.md` (open data issues), and the JSON files. Use the contents of `zombie_hospital_floor_generator_package_v0_6.zip` as source data. This assignment does not restate the specification.
 
-## Workflow
-1. Inspect the repository, branch, working tree, structure, build system, tests and conventions. Do not assume an engine, language or architecture.
-2. Report the current state and the smallest safe implementation path before changing anything.
-3. Preserve existing work; do not overwrite or broadly refactor unrelated systems.
-4. Create a feature branch if the repository supports it, and record the starting commit.
-5. Implement in small, testable increments. Keep data separate from code, and do not hardcode probabilities.
-6. Run automated tests and the actual application; fix regressions.
-7. Make coherent, descriptive commits. Do not claim tests passed unless you ran them.
-8. Finish with a concise report: files changed, architecture, run instructions, test results, commit hash, limitations, next step.
+- README.md
+- README_PROTOTYPE.md
+- MAP_ALTERATION_SPEC.md
+- map_placement_policy.json
+- room_furnishing_manifest.json
+- objects.json
+- component_library.json
+- the three fixed geometry JSON files
 
-## Data rules
-- Instantiate `room_furnishing_manifest.json` exactly. Do not invent room contents or apply generic profiles in its place.
-- Do not rename object IDs, discard source files or regenerate component mappings. Component mappings are a taxonomy, not proof that a part is recoverable or interchangeable.
-- Take footprints from `objects.json`; honor `floor_occupancy`, the mounted-object detach rule and `null` dimensions.
-- Make the loader tolerant of later calibrated geometry, and state the calibration limitation in the UI or documentation.
+## Implementation workflow
 
-## Parallel agents
-Use them only for genuinely independent tasks with explicit file ownership. Do not have several agents edit the same files. Integrate through Git, review diffs and test after integration.
+1. Inspect the branch and current files before making changes.
+2. Preserve all authored map geometry and baseline inventories.
+3. Implement only a bounded alteration step that operates on existing instance IDs.
+4. Never create additional object instances or change the source manifest.
+5. Keep each changed instance traceable to its original baseline record.
+6. Run the Python validator, Godot import/smoke test, and application where available.
+7. Report exact files changed, test results, commit, and remaining limitations.
 
-## Completion standard
-A small, runnable, inspectable prototype: not a mockup, not design-only, and not a claim that the whole game is built. If the repository cannot support the full assignment safely, deliver the smallest end-to-end vertical slice and report what remains.
+## Acceptance requirements
+
+- No procedural map, room, or room-content generation.
+- No random object spawning.
+- Altered output's instance-ID set exactly matches the selected map's baseline instance-ID set.
+- Any object can be moved to any map square without room/zone restrictions.
+- Baseline source data remains unchanged.
+- All changes are reproducible from the same seed and authored inputs.
+- No claim of calibrated geometry or collision safety without supporting tests.
