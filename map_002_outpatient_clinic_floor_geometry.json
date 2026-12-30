@@ -3585,7 +3585,40 @@
       "status": "closed"
     }
   ],
-  "corridors": [],
+  "corridors": [
+    {
+      "id": "north_public_corridor",
+      "name": "North public corridor",
+      "x": 29,
+      "y": 10.3,
+      "width": 35.5,
+      "height": 10
+    },
+    {
+      "id": "west_cross_corridor",
+      "name": "West cross corridor",
+      "x": 14.4,
+      "y": 17.55,
+      "width": 7.3,
+      "height": 3.8
+    },
+    {
+      "id": "central_south_corridor",
+      "name": "Central south corridor",
+      "x": 30.9,
+      "y": 51.7,
+      "width": 31.4,
+      "height": 2.9
+    },
+    {
+      "id": "east_cross_corridor",
+      "name": "East cross corridor",
+      "x": 79.4,
+      "y": 10.3,
+      "width": 10.1,
+      "height": 3.1
+    }
+  ],
   "connections": [
     {
       "room_id": "doctor_s_office_nw_1",
