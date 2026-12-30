@@ -7,7 +7,7 @@ Randomized runs may only change or rearrange existing object instances. Every ca
 ## Current authored baseline
 
 - 110 rooms across three fixed floor maps.
-- 916 room furnishing instances.
+- 922 room furnishing instances.
 - 45 separately authored corridor/open-use-area fixtures (32 wall-adjacent and 13 floor-level).
 - 139 catalogue object types and 40 component definitions.
 - Dedicated layouts for Dental Clinic 201, Laundry 501, and X-Ray 601.
