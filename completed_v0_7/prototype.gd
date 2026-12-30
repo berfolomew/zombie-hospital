@@ -28,6 +28,10 @@ var image_toggle: CheckButton
 var footprint_toggle: CheckButton
 var labels_toggle: CheckButton
 var content_split: SplitContainer
+var outbreak_button: Button
+var outbreak_thread: Thread
+var outbreak_running: bool = false
+var outbreak_seed_active: int = 0
 
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_RESIZED:
@@ -87,7 +91,7 @@ func _build_ui() -> void:
 	seed_input.placeholder_text = "Seed (blank = new run)"
 	seed_input.custom_minimum_size.x = 150.0
 	controls.add_child(seed_input)
-	var outbreak_button := Button.new()
+	outbreak_button = Button.new()
 	outbreak_button.text = "Generate outbreak"
 	outbreak_button.pressed.connect(_generate_outbreak)
 	controls.add_child(outbreak_button)
@@ -294,6 +298,8 @@ func _export_result() -> void:
 
 
 func _generate_outbreak() -> void:
+	if outbreak_running:
+		return
 	if manifest.is_empty() or spawn_data.is_empty():
 		output.text = "ERROR: authored map or character starting-position data is unavailable."
 		return
@@ -308,32 +314,72 @@ func _generate_outbreak() -> void:
 			output.text = "ERROR: seed must be a whole number."
 			return
 		seed_value = int(seed_input.text.strip_edges())
+	outbreak_thread = Thread.new()
+	outbreak_seed_active = seed_value
+	outbreak_running = true
+	outbreak_button.disabled = true
+	output.text = "GENERATING OUTBREAK\\nSeed: %d\\nPreparing room graph, character placements, and event propagation...\\nThe interface remains responsive while the simulation runs." % seed_value
+	var start_error: Error = outbreak_thread.start(Callable(self, "_generate_outbreak_worker").bind(template_id, template_data.duplicate(true), geometry.duplicate(true), spawn_data.duplicate(true), seed_value))
+	if start_error != OK:
+		outbreak_running = false
+		outbreak_button.disabled = false
+		outbreak_thread = null
+		output.text = "ERROR: could not start background simulation (code %d)." % start_error
+
+func _generate_outbreak_worker(template_id: String, template_data: Dictionary, geometry: Dictionary, worker_spawn_data: Dictionary, seed_value: int) -> Dictionary:
 	var randomizer := OutbreakRandomizer.new()
-	var result: Dictionary = randomizer.generate(template_id, template_data, geometry, spawn_data, seed_value)
-	last_outbreak_result = result.duplicate(true)
+	return randomizer.generate(template_id, template_data, geometry, worker_spawn_data, seed_value)
+
+func _process(_delta: float) -> void:
+	if not outbreak_running or outbreak_thread == null:
+		return
+	if outbreak_thread.is_alive():
+		return
+	var result_variant: Variant = outbreak_thread.wait_to_finish()
+	outbreak_thread = null
+	outbreak_running = false
+	outbreak_button.disabled = false
+	if not result_variant is Dictionary:
+		output.text = "ERROR: background simulation returned an invalid result."
+		return
+	_finish_outbreak(result_variant)
+
+func _finish_outbreak(result: Dictionary) -> void:
+	var template_id: String = TEMPLATE_IDS[current_template_index]
+	var seed_value: int = outbreak_seed_active
+	last_outbreak_result = result
 	if not selected_room_data.is_empty():
 		_on_room_selected(selected_room_data)
 	var base: String = "user://prototype_exports"
 	var directory_error: Error = DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(base))
 	if directory_error != OK and directory_error != ERR_ALREADY_EXISTS:
-		output.text = "ERROR: could not create export directory (code %d)." % directory_error
+		output.text = "ERROR: simulation completed, but export directory creation failed (code %d)." % directory_error
 		return
 	var path: String = base + "/%s_outbreak_seed_%d.json" % [template_id, seed_value]
 	var file := FileAccess.open(path, FileAccess.WRITE)
 	if file == null:
-		output.text = "ERROR: could not write outbreak export (code %d)." % FileAccess.get_open_error()
+		output.text = "ERROR: simulation completed, but export could not be opened (code %d)." % FileAccess.get_open_error()
 		return
 	file.store_string(JSON.stringify(result, "\\t"))
 	file.flush()
 	file.close()
 	var infected := 0
 	var victims := 0
-	for character in result.get("characters", []):
+	for character_variant in result.get("characters", []):
+		if not character_variant is Dictionary:
+			continue
+		var character: Dictionary = character_variant
 		if character.get("state", "") == "infected":
 			infected += 1
 		elif character.get("state", "") == "victim":
 			victims += 1
 	output.text = "OUTBREAK SIMULATION COMPLETE\\nSeed: %d\\nPatient zero: %s\\nRooms processed: %d\\nCharacters: %d (infected: %d, victims: %d)\\nObject overlays: %d\\n\\nExport: %s\\n\\nThe authored map and its 967-instance display inventory (922 room + 45 corridor) remain unchanged." % [seed_value, result.get("patient_zero_room_id", ""), result.get("event_count", 0), result.get("character_count", 0), infected, victims, result.get("object_overlays", {}).size(), path]
+
+func _exit_tree() -> void:
+	if outbreak_thread != null:
+		outbreak_thread.wait_to_finish()
+		outbreak_thread = null
+	outbreak_running = false
 
 func _run_internal_validation() -> void:
 	var failures: Array[String] = data_load_errors.duplicate()
