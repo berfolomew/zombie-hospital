@@ -16,7 +16,7 @@ from typing import Any
 TEMPLATES = {
     "map_001_clinical_diagnostic_floor": (37, 259, "map_001_clinical_diagnostic_floor_geometry.json", "map_001_clinical_diagnostic_floor.tmj"),
     "map_002_outpatient_clinic_floor": (44, 274, "map_002_outpatient_clinic_floor_geometry.json", "map_002_outpatient_clinic_floor.tmj"),
-    "map_003_inpatient_rehabilitation_floor": (29, 383, "map_003_inpatient_rehabilitation_floor_geometry.json", "map_003_inpatient_rehabilitation_floor.tmj"),
+    "map_003_inpatient_rehabilitation_floor": (29, 389, "map_003_inpatient_rehabilitation_floor_geometry.json", "map_003_inpatient_rehabilitation_floor.tmj"),
 }
 
 
