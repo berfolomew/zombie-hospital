@@ -6,6 +6,7 @@ signal room_selected(room_data: Dictionary)
 var rooms: Array = []
 var corridors: Array = []
 var doors: Array = []
+var walls: Array = []
 var furnishings: Array = []
 var room_records: Dictionary = {}
 var selected_room_id: String = ""
@@ -35,6 +36,7 @@ func configure(geometry: Dictionary, manifest_template: Dictionary, texture: Tex
 	rooms = geometry.get("rooms", [])
 	corridors = geometry.get("corridors", [])
 	doors = geometry.get("doors", [])
+	walls = geometry.get("walls", [])
 	furnishings.clear()
 	room_records.clear()
 	for room_variant: Variant in manifest_template.get("rooms", []):
@@ -139,7 +141,32 @@ func _draw() -> void:
 		var door: Dictionary = door_variant
 		var door_point := _world_point(float(door.get("x", 0.0)), float(door.get("y", 0.0)))
 		var half_width: float = maxf(float(door.get("width", 1.0)) * map_scale * 0.5, 2.0)
-		draw_line(door_point - Vector2(half_width, 0.0), door_point + Vector2(half_width, 0.0), Color("#9de2b1"), 2.0, true)
+		var door_is_horizontal: bool = true
+		var nearest_wall_distance: float = INF
+		var door_world_x: float = float(door.get("x", 0.0))
+		var door_world_y: float = float(door.get("y", 0.0))
+		for wall_variant: Variant in walls:
+			if not wall_variant is Dictionary:
+				continue
+			var wall: Dictionary = wall_variant
+			if String(wall.get("room_id", "")) != String(door.get("room_a", "")):
+				continue
+			var wx1: float = float(wall.get("x1", 0.0))
+			var wy1: float = float(wall.get("y1", 0.0))
+			var wx2: float = float(wall.get("x2", 0.0))
+			var wy2: float = float(wall.get("y2", 0.0))
+			if is_equal_approx(wy1, wy2) and door_world_x >= minf(wx1, wx2) - 0.1 and door_world_x <= maxf(wx1, wx2) + 0.1:
+				var distance: float = absf(door_world_y - wy1)
+				if distance < nearest_wall_distance:
+					nearest_wall_distance = distance
+					door_is_horizontal = true
+			elif is_equal_approx(wx1, wx2) and door_world_y >= minf(wy1, wy2) - 0.1 and door_world_y <= maxf(wy1, wy2) + 0.1:
+				var distance: float = absf(door_world_x - wx1)
+				if distance < nearest_wall_distance:
+					nearest_wall_distance = distance
+					door_is_horizontal = false
+		var door_axis: Vector2 = Vector2(half_width, 0.0) if door_is_horizontal else Vector2(0.0, half_width)
+		draw_line(door_point - door_axis, door_point + door_axis, Color("#9de2b1"), 2.0, true)
 		draw_circle(door_point, 2.0, Color("#d7ffe0"))
 	for item_variant: Variant in furnishings:
 		if not item_variant is Dictionary:
