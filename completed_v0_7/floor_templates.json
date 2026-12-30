@@ -756,7 +756,7 @@
       "title": "Inpatient Rehabilitation Floor",
       "tmj_file": "completed_v0_7/map_003_inpatient_rehabilitation_floor.tmj",
       "source_image": "completed_v0_7/map_003_inpatient_rehabilitation_floor_source.jpg",
-      "width_tiles": 96,
+      "width_tiles": 112,
       "height_tiles": 56,
       "tile_pixels": 16,
       "geometry_status": "approximate_first_pass",
