@@ -98,6 +98,11 @@ func _build_ui() -> void:
 	outbreak_button.text = "Generate outbreak"
 	outbreak_button.pressed.connect(_generate_outbreak)
 	controls.add_child(outbreak_button)
+	var first_person_button := Button.new()
+	first_person_button.text = "Enter first-person view"
+	first_person_button.tooltip_text = "Walk through the authored Clinical / Diagnostic floor in 3D."
+	first_person_button.pressed.connect(func() -> void: get_tree().change_scene_to_file("res://completed_v0_7/first_person_hospital.tscn"))
+	controls.add_child(first_person_button)
 
 	var view_controls := HFlowContainer.new()
 	view_controls.add_theme_constant_override("h_separation", 12)
