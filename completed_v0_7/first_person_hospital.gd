@@ -49,21 +49,28 @@ func _exit_tree() -> void:
 	asset_templates.clear()
 
 func _ready() -> void:
-	_set_diagnostic_stage("Scene ready: configuring controls")
-	if get_tree().root.has_meta("zombie_hospital_active_floor"):
-		active_floor_id = String(get_tree().root.get_meta("zombie_hospital_active_floor"))
-	_configure_input()
-	# Make the controls and player available immediately. Build the large
-	# authored hospital over multiple frames so mobile devices can keep drawing.
-	_set_diagnostic_stage("Building player")
-	_build_player()
-	_set_diagnostic_stage("Building interface")
+	# Create the diagnostic UI before parsing map data or constructing 3D nodes.
+	# Yield once so the first-person scene can actually paint this checkpoint.
+	_set_diagnostic_stage("Scene entered: creating diagnostic interface")
 	_build_interface()
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	await get_tree().process_frame
+	_set_diagnostic_stage("Configuring controls")
+	if get_tree().root.has_meta("zombie_hospital_active_floor"):
+		active_floor_id = String(get_tree().root.get_meta("zombie_hospital_active_floor"))
+	_refresh_status_label()
+	_configure_input()
 	_set_diagnostic_stage("Loading authored map data")
-	await _load_and_build_world()
+	var geometry := _load_json(PACKAGE + active_floor_id + "_geometry.json")
+	if geometry.is_empty():
+		_set_diagnostic_stage("ERROR: geometry JSON failed to load")
+		return
+	_set_diagnostic_stage("Building player")
+	_build_player(geometry)
+	await get_tree().process_frame
+	_set_diagnostic_stage("Building authored hospital")
+	await _load_and_build_world(geometry)
 	_set_diagnostic_stage("World construction complete; starting optional model downloads")
-	# Optional model downloads begin only after the authored scene is present.
 	_start_asset_downloads.call_deferred()
 
 func _configure_input() -> void:
@@ -90,9 +97,8 @@ func _load_json(path: String) -> Dictionary:
 	push_error("Invalid JSON world data: " + path)
 	return {}
 
-func _load_and_build_world() -> void:
-	_set_diagnostic_stage("Reading geometry JSON")
-	var geometry := _load_json(PACKAGE + active_floor_id + "_geometry.json")
+func _load_and_build_world(geometry: Dictionary) -> void:
+	_set_diagnostic_stage("Reading furnishing manifest")
 	_set_diagnostic_stage("Reading furnishing manifest")
 	var manifest := _load_json(MANIFEST_PATH)
 	_set_diagnostic_stage("Reading object catalogue")
@@ -698,11 +704,10 @@ func _fit_external_asset(root: Node3D, kind: String) -> void:
 	var center_z := combined.position.z + combined.size.z * 0.5
 	root.position = Vector3(-center_x * scale_factor, -combined.position.y * scale_factor, -center_z * scale_factor)
 
-func _build_player() -> void:
+func _build_player(geometry: Dictionary) -> void:
 	player = CharacterBody3D.new()
 	player.name = "FirstPersonPlayer"
 	var start_room: Dictionary = {}
-	var geometry := _load_json(PACKAGE + active_floor_id + "_geometry.json")
 	if not geometry.get("rooms", []).is_empty():
 		start_room = geometry.rooms[0]
 	player.position = Vector3(float(start_room.get("x", 5.0)) + float(start_room.get("width", 4.0)) * 0.5, 0.0, float(start_room.get("y", 5.0)) + float(start_room.get("height", 4.0)) * 0.5)
