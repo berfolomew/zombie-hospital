@@ -22,10 +22,25 @@ var pitch := 0.0
 var floor_bounds := Rect2(0, 0, 96, 65.37)
 
 func _ready() -> void:
+	_configure_input()
 	_load_and_build_world()
 	_build_player()
 	_build_interface()
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+
+func _configure_input() -> void:
+	_add_key_action("move_forward", [KEY_W, KEY_UP])
+	_add_key_action("move_back", [KEY_S, KEY_DOWN])
+	_add_key_action("move_left", [KEY_A, KEY_LEFT])
+	_add_key_action("move_right", [KEY_D, KEY_RIGHT])
+
+func _add_key_action(action_name: String, key_codes: Array) -> void:
+	if not InputMap.has_action(action_name):
+		InputMap.add_action(action_name)
+	for key_code in key_codes:
+		var key_event := InputEventKey.new()
+		key_event.physical_keycode = int(key_code)
+		InputMap.action_add_event(action_name, key_event)
 
 func _load_json(path: String) -> Dictionary:
 	if not FileAccess.file_exists(path):
@@ -189,18 +204,23 @@ func _build_perimeter(door_records: Array) -> void:
 		_static_box(self, spec[0], spec[1], Color("#c7c5bf"))
 
 func _build_doors(door_records: Array, wall_records: Array) -> void:
-	var seen: Dictionary = {}
+	var seen_positions: Array[Vector2] = []
 	for door_variant in door_records:
 		if not door_variant is Dictionary:
 			continue
 		var door: Dictionary = door_variant
 		var id := String(door.get("id", ""))
-		var key := "%0.2f_%0.2f_%0.2f" % [float(door.get("x", 0.0)), float(door.get("y", 0.0)), float(door.get("width", 1.5))]
-		if seen.has(key):
-			continue
-		seen[key] = true
 		var x := float(door.get("x", 0.0))
 		var z := float(door.get("y", 0.0))
+		var door_position := Vector2(x, z)
+		var duplicate_position := false
+		for existing_position in seen_positions:
+			if existing_position.distance_to(door_position) < 0.25:
+				duplicate_position = true
+				break
+		if duplicate_position:
+			continue
+		seen_positions.append(door_position)
 		var width := maxf(float(door.get("width", 1.5)), 1.0)
 		var horizontal := true
 		var nearest := INF
