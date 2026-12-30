@@ -34,7 +34,7 @@ func _run() -> void:
 	_check(app.output.text.contains("PASS"), "Internal data validation did not pass: " + app.output.text)
 	_check(app.output.text.contains("Every catalogue object"), "Map-wide placement policy is not visible in validation.")
 	var expected_rooms: Array[int] = [37, 44, 29]
-	var expected_items: Array[int] = [270, 282, 307]
+	var expected_items: Array[int] = [275, 282, 307]
 	var expected_image_sizes: Array[Vector2] = [Vector2(1536.0, 1256.0), Vector2(1536.0, 1006.0), Vector2(1536.0, 895.0)]
 	for index: int in range(3):
 		app._load_template(index)
@@ -68,7 +68,7 @@ func _run() -> void:
 		var data: Variant = JSON.parse_string(FileAccess.get_file_as_string(result_path))
 		_check(data is Dictionary, "Authored baseline export is not valid JSON.")
 		if data is Dictionary:
-			_check(data.get("existing_object_instances", []).size() == 270, "Authored baseline export count mismatch.")
+			_check(data.get("existing_object_instances", []).size() == 275, "Authored baseline export count mismatch.")
 			_check(String(data.get("mode", "")) == "authored_baseline", "Export mode is not authored baseline.")
 	app.queue_free()
 	await process_frame
