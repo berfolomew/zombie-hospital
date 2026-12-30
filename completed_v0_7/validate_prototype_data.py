@@ -208,6 +208,28 @@ class Validator:
                 if self.finite_number(geometry_room.get("width")) and self.finite_number(geometry_room.get("height")):
                     if float(geometry_room["width"]) <= 0.0 or float(geometry_room["height"]) <= 0.0:
                         self.fail(f"{geometry_name}: {geometry_room.get('id')} has non-positive room dimensions")
+            corridors = geometry.get("corridors", [])
+            if not isinstance(corridors, list) or not corridors:
+                self.fail(f"{geometry_name}: corridor annotations are missing")
+                corridors = []
+            for corridor in corridors:
+                if not isinstance(corridor, dict):
+                    self.fail(f"{geometry_name}: non-object corridor record")
+                    continue
+                dims = [corridor.get(k) for k in ("x", "y", "width", "height")]
+                if not all(self.finite_number(v) for v in dims) or float(dims[2]) <= 0.0 or float(dims[3]) <= 0.0:
+                    self.fail(f"{geometry_name}: corridor {corridor.get('id')} has invalid dimensions")
+                    continue
+                cx, cy, cw, ch = (float(v) for v in dims)
+                for room in geometry_rooms:
+                    if not isinstance(room, dict):
+                        continue
+                    rx, ry = float(room.get("x", 0.0)), float(room.get("y", 0.0))
+                    rw, rh = float(room.get("width", 0.0)), float(room.get("height", 0.0))
+                    overlap_x = min(cx + cw, rx + rw) - max(cx, rx)
+                    overlap_y = min(cy + ch, ry + rh) - max(cy, ry)
+                    if overlap_x > 0.1 and overlap_y > 0.1:
+                        self.fail(f"{geometry_name}: corridor {corridor.get('id')} overlaps room {room.get('id')}")
             manifest_ids: list[str] = []
             instance_count = 0
             for room in rooms:
