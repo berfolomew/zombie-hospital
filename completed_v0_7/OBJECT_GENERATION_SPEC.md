@@ -12,6 +12,12 @@
 
 Corridor and open-use-area furnishing records are separately authored using `corridor_id` and absolute `world_position` anchors. They are not room-local population and are not altered by future room-local generation unless a separate corridor policy is explicitly approved.
 
+## Owner-approved unrestricted map placement
+
+Every catalogue object is eligible to be placed on every square of every map. No object is restricted by its `home_room`, room type, room identity, corridor/open-use-area identity, or a predefined zone within a room. `home_room` and room labels are descriptive hints only. The baseline furnishing positions are starting arrangements, not reserved slots or permanent placements. All four cardinal rotations are available. Catalogue objects previously classified as built-in, wall-mounted, ceiling-mounted, variable-mounted, or architectural are not location-locked in build mode; they can be placed anywhere as map objects, and mounted items may be placed in a detached floor state when no mounting surface is available.
+
+Placement must enumerate the full map-square domain. The only remaining destination checks are map bounds, whether the object's footprint fits, and explicit overlap/stacking rules. A room-type mismatch or room-local zone mismatch must never block placement. Do not invent random movement or population probabilities. The authoritative policy is `map_placement_policy.json`.
+
 ## Four independent stages
 
 1. **Population** decides whether/how many non-baseline instances are generated in each eligible room. It must not modify baseline records.
@@ -25,9 +31,9 @@ All stages use independent deterministic substreams derived from `(run_seed, tem
 
 The v0.7 generation profile is keyed by every extant `object_id`; no generic fallback is permitted. Each record must provide:
 
-- `eligibility`: explicit allowed room types (or explicit wildcard), exclusions, and restriction rationale.
+- `eligibility`: all objects use an explicit wildcard (`["*"]`). Home-room affinity is descriptive and never restricts placement.
 - `population`: `required|optional|not_generated`, relative room-local spawn weight, integer minimum/maximum, and constraint notes. Weight is relative only among eligible candidates and is not a probability.
-- `placement`: zones and permitted anchor modes; rotation set; floor occupancy behavior; wall/ceiling/architectural boundary requirements; collision/overlap policy; object relationship constraints; and an explicit `geometry_confidence`/blocking limitation.
+- `placement`: `allowed_zones=["any_map_square"]`, `anchor_modes=["any_grid_square"]`, cardinal rotations `[0,90,180,270]`, no room/zone restrictions, and footprint/overlap handling only. Mounting class cannot restrict the object's map location; mounted objects may be placed detached.
 - `condition_profile`: categorical normalized base weights for `normal`, `damaged`, `torn_apart_1`, `torn_apart_2`, `destroyed`; a normalized displaced-pose weight or `not_applicable`; and notes.
 - `relocation`: `never|eligible|mounted_detach_only`, owner-approved probability or `null` (unapproved), destination eligibility, and constraints.
 
@@ -40,11 +46,11 @@ Room-type and event modifiers are multiplicative nonnegative factors keyed by co
 ## Placement semantics
 
 - Freestanding objects use floor occupancy and collision footprints.
-- Built-in objects are fixed in their established position; do not classify them as ordinary movable furniture.
-- Wall-/ceiling-/variable-mounted objects occupy zero floor squares while mounted. If a permitted relocation occurs, detach once, become a floor object, occupy the catalogued footprint, and never remount. Mounted relocation probability must be strictly lower than an approved movable-floor-object probability; both remain unapproved/null until owner approval.
-- Architectural objects never relocate and are handled by architecture, not object floor collision.
+- Built-in and architectural catalogue objects are not location-locked in build mode. Their baseline coordinates are not permanent; they can be repositioned like other map objects.
+- Wall-/ceiling-/variable-mounted objects may be placed anywhere in detached floor state. Mounting is an optional state, never a location eligibility requirement. Their map placement is not restricted to a wall or ceiling.
+- Architectural catalogue objects are not locked to their original map coordinates in build mode. Their placement is subject to the same map-wide destination rule.
 - Fixed floor fixtures/building systems do not relocate unless their actual catalogue mounting classification permits detach-on-relocation.
-- Position must satisfy room boundary, permitted zone, wall/door constraints, footprint, relationships, and non-overlap constraints where the geometry supports those checks. When it does not, report `geometry_insufficient`; do not fabricate coordinates or collision certainty.
+- Position must be any square in the full map-space domain. Do not require room containment, permitted room zone, or a matching room type. Apply only map-boundary, footprint-fit, and explicit overlap/stacking checks. Current abstract geometry does not certify calibrated square-by-square fit.
 
 ## Footprints and geometry
 
