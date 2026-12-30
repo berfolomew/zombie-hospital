@@ -261,6 +261,7 @@ func _draw() -> void:
 		var item: Dictionary = item_variant
 		var world_x: float = 0.0
 		var world_y: float = 0.0
+		var is_world_anchored: bool = item.get("world_position", null) is Dictionary
 		if item.get("world_position", null) is Dictionary:
 			var world_position: Dictionary = item.get("world_position", {})
 			world_x = float(world_position.get("x", 0.0))
@@ -280,7 +281,7 @@ func _draw() -> void:
 		var is_prototype: bool = bool(item.get("prototype_only", false))
 		var placement: String = String(item.get("placement_class", "interior"))
 		var marker_color: Color = Color("#ff8b75") if is_prototype else (Color("#b59aff") if placement == "ceiling" else (Color("#8bc8ff") if placement == "wall_adjacent" else Color("#ffd36a")))
-		if show_footprints and placement == "interior":
+		if show_footprints and placement == "interior" and not is_world_anchored:
 			var footprint: Dictionary = item.get("footprint_normalized", {})
 			var fw: float = float(footprint.get("width", 0.0)) * room_width * map_scale
 			var fh: float = float(footprint.get("height", 0.0)) * room_height * map_scale
