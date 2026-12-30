@@ -1,42 +1,39 @@
-# Zombie Hospital — Hospital Map Templates v1
+# Zombie Hospital — Source-Faithful Hospital Map
 
-This package contains three first-pass Tiled JSON (`.tmj`) map assets derived from the three floorplan images supplied by the project owner.
+This repository contains the Zombie Hospital game project and its hospital-map foundation.
 
-## Included templates
-1. `map_001_clinical_diagnostic_floor.tmj` — clinical/diagnostic floor.
-2. `map_002_outpatient_clinic_floor.tmj` — outpatient clinic floor.
-3. `map_003_inpatient_rehabilitation_floor.tmj` — inpatient rehabilitation floor.
+## Active map work
 
-## Important fidelity status
-These are **reference-backed first-pass conversion assets**, not completed wall-by-wall vector reconstructions.
+The three supplied floor-plan images are the spatial authority for existing rooms. Their positions, proportions, groupings, and broad spatial relationships must be preserved. Missing architectural details—hallways, wall segments, doors, and genuinely missing rooms—may be added in plausible open areas to complete the maps. Do not replace the source layout with a generic rearranged floor plan.
 
-Each `.tmj` includes:
-- A source-image underlay, preserved in `References/`.
-- A grid coordinate system (16 source-image pixels per tile).
-- An editable object layer containing approximate room bounding-box annotations.
-- Room IDs, room-type labels, and metadata.
+The current working map prototype and handoff are documented in:
+- `completed_v0_7/README_PROTOTYPE.md`
+- `completed_v0_7/PROTOTYPE_COMPLETION_HANDOFF.md`
 
-The floorplan images are retained as visual references so the annotations can be corrected in Tiled. The floor/furniture tile layer is intentionally empty. Walls, exact door openings, windows, corridor polygons, and calibrated physical scale have not yet been traced into game geometry.
+The Godot 4.8 prototype supports three-floor inspection, room selection, furnishing inspection, source-plan overlays, corridor/wall/door rendering, zoom/pan, and baseline export. It is not yet the finished procedural generator or playable room.
 
-Do not treat the approximate room rectangles as collision-ready geometry or final room boundaries. In particular, room labels and source-image linework should be checked before using these as authoritative game assets.
+## Current floor inventory
 
-## Open in Tiled
-Open any `.tmj` file in Tiled Map Editor. The source drawing is shown as a semi-transparent image layer. The approximate room annotations are in the `Approximate room annotations` object layer. The empty grid layer is reserved for later tracing.
+| Floor | Rooms | Authored furnishing instances |
+|---|---:|---:|
+| Clinical and diagnostic | 39 | 221 |
+| Outpatient clinic | 44 | 210 |
+| Inpatient rehabilitation | 29 | 299 |
+| **Total** | **112** | **730** |
 
-## Suggested next conversion pass
-1. Calibrate scale or choose a consistent game-grid scale.
-2. Trace external wall and corridor boundaries.
-3. Trace each room boundary and doorway as editable geometry.
-4. Correct room labels/types and adjacency.
-5. Add architectural fixtures and stairs/elevators where shown.
-6. Validate room connectivity and map bounds.
-7. Only then use the maps as authoritative floor templates for generation.
+## Important limits
 
-## Provenance
-The three source images were uploaded by the project owner in this conversation. This package does not claim independent verification of the original hospital names, building locations, or drawing publication rights.
+- Existing room locations and source spatial relationships are authoritative.
+- Corridor and doorway connectivity still requires completion and validation.
+- Geometry uses uncalibrated `abstract_feet`; it is not construction geometry and does not certify tactical collision safety.
+- Procedural furnishing remains blocked until owner-approved per-object population, placement, condition, and relocation rules are supplied.
+- Preserve the 730-instance authored furnishing baseline exactly.
 
+## Validation
 
-## v0.4 tactical-grid note
-The project has finalized a **tactical grid** of 2 feet × 2 feet per square for object occupancy and character placement. This scale is independent of the still-unresolved physical calibration of the existing room geometry (`units: abstract_feet` in the `*_geometry.json` files).
+```bash
+python completed_v0_7/validate_prototype_data.py
+godot --headless --path . --script res://completed_v0_7/prototype_smoke_test.gd
+```
 
-Do not convert abstract_feet values by simply dividing by two. Preserve all existing room identities, wall/door/corridor structure, and reference images. Physical room calibration remains a future task; the tactical-grid scale for objects is already defined in the package root documentation and `objects.json` footprints.
+Continue development on `repair-v0-7-foundation`. Do not merge or push to `main` without explicit owner approval.
