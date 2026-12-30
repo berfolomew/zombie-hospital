@@ -1156,6 +1156,17 @@
           "height": 88.64,
           "source_room_type": "storage",
           "geometry_status": "approximate_first_pass"
+        },
+        {
+          "id": "expl_rm_30",
+          "name": "EXPL. RM",
+          "room_type": "unclassified",
+          "x": 808,
+          "y": 355.2,
+          "width": 126.4,
+          "height": 68.8,
+          "source_room_type": "unclassified",
+          "geometry_status": "source_label_traced_boundary_pending_door_review"
         }
       ]
     }
