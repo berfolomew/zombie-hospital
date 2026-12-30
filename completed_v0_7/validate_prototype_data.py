@@ -268,8 +268,19 @@ class Validator:
                             self.fail(f"{tmj_name}: tile layer {layer.get('name')} dimensions do not match map")
                     if isinstance(layer, dict) and layer.get("type") == "imagelayer":
                         image_ref = str(layer.get("image", ""))
-                        if not image_ref or not (self.package_dir / image_ref).is_file():
+                        image_path = self.package_dir / image_ref
+                        if not image_ref or not image_path.is_file():
                             self.fail(f"{tmj_name}: image layer reference missing: {image_ref}")
+                        elif image_path.suffix.lower() == ".webp":
+                            try:
+                                signature = image_path.read_bytes()[:12]
+                            except OSError as exc:
+                                self.fail(f"{tmj_name}: cannot read image layer {image_ref}: {exc}")
+                            else:
+                                if len(signature) < 12 or signature[:4] != b"RIFF" or signature[8:12] != b"WEBP":
+                                    self.fail(f"{tmj_name}: {image_ref} does not contain a WebP RIFF signature")
+                        if floor_row and str(floor_row.get("source_image", "")) != image_ref:
+                            self.fail(f"{template_id}: floor_templates source_image disagrees with {tmj_name}")
 
         if total_rooms != 95:
             self.fail(f"total room count {total_rooms} != 95")
