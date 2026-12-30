@@ -2,9 +2,7 @@
 
 ## Current direction
 
-The source floor plans remain the authority for existing room locations, proportions, groupings, and broad spatial relationships. The prior freeform connected-layout pass was incorrect because it moved rooms away from those relationships.
-
-The source-derived room coordinates, source-era corridor annotations, wall records, doorway records, and room connection records have been restored as the basis for the next completion pass.
+The source floor plans remain the authority for existing room locations, proportions, groupings, and broad spatial relationships. Existing source-derived room footprints have been preserved.
 
 ## Current room totals
 
@@ -13,16 +11,21 @@ The source-derived room coordinates, source-era corridor annotations, wall recor
 - Inpatient rehabilitation: 29 rooms.
 - Total: 112 rooms and 730 authored baseline furnishing instances.
 
-## Known remaining issue
+## Completed map foundation
 
-The restored source-based connection records are not fully connected. Current connected components show that some room groups still lack a corridor or doorway path to the rest of their floor. This is the intended area for fabrication: add missing hallways, wall sections, doors, and genuinely missing spaces in the open areas between source rooms.
+- Explicit map bounds match the Tiled source canvases: 96 × 79 (clinical/diagnostic) and 96 × 63 (outpatient and rehabilitation).
+- The full enclosed map area is rendered as continuous floor by default.
+- A perimeter wall encloses the map, with gaps retained at authored exterior door locations.
+- Existing room walls and authored door openings remain in place.
+- All 112 rooms now have at least one door record; the 9 missing clinical doors and 1 missing rehabilitation door were added at existing room walls without moving the room footprints.
+- Every door record is checked against a matching opening in its `room_a` wall.
+- Corridor rectangles remain optional visual annotations; they are not the only walkable floor areas.
 
-Do not move or rearrange the source rooms to make a generic corridor pattern. Any added corridor must be placed in a plausible blank/open area and physically meet the relevant door openings.
+## Validation boundary
 
-## Rendering
+The static validator checks room-door coverage, door-to-wall-opening correspondence, explicit map bounds, and existing data integrity. The Godot smoke test checks project import/runtime startup. These checks do not certify a calibrated navigation mesh, collision-safe tactical pathfinding, physical accessibility, or real-world dimensions. Geometry uses uncalibrated `abstract_feet`.
 
-The Godot viewer renders corridors, room walls, and door markers from the geometry files. Wall rendering supports multiple openings per wall. The source-plan overlay remains available for direct comparison.
-
+Procedural furnishing remains blocked until owner-approved per-object rules are supplied. Preserve all authored baseline instances.
 ## Limits
 
 The geometry uses uncalibrated `abstract_feet`. Connectivity and visual alignment do not certify physical scale, collision safety, or tactical pathfinding. Procedural furnishing remains blocked until owner-approved per-object rules are supplied.
