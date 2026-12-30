@@ -55,7 +55,7 @@ Added `validate_prototype_data.py` and `.github/workflows/prototype-data-validat
 ## Remaining work
 
 - Godot 4.8 import/runtime verification is not available through the GitHub repository interface used for this correction pass.
-- JPEG import metadata still needs a real Godot editor reimport and visual inspection.
+- The three source-plan assets were WebP data stored under misleading `.jpg` names. They have been renamed to `.webp`, and all prototype, floor-template, and TMJ references were updated. Godot 4.8 headless import is now part of CI; visual alignment still needs human inspection.
 - The rehabilitation TMJ tile layer has 112 × 56 dimensions in the current branch, but visual Tiled verification remains outstanding.
 - The rehabilitation canvas/source image width discrepancy remains unresolved pending inspection of source-image alignment and intended canvas extent.
 - No procedural additions are generated. This is intentional until the owner-approved generation rules exist.
