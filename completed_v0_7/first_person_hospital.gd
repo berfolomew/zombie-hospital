@@ -35,6 +35,7 @@ var asset_targets: Dictionary = {}
 var asset_templates: Dictionary = {}
 var asset_requests: Dictionary = {}
 var material_cache: Dictionary = {}
+var asset_status_text := "3D props: checking available assets…"
 
 func _ready() -> void:
 	if get_tree().root.has_meta("zombie_hospital_active_floor"):
@@ -450,17 +451,20 @@ func _object_color(kind: String, category: String) -> Color:
 	return Color("#aeb9bc")
 
 func _asset_kind_for_object(kind: String) -> String:
+	# Match the actual authored catalogue IDs, not just generic English labels.
 	if kind.contains("wheelchair"):
 		return "wheelchair"
 	if kind.contains("crash_cart") or kind.contains("crash cart"):
 		return "crash_cart"
-	if kind.contains("bed") and not kind.contains("bedside"):
+	if kind == "hospital_bed" or kind == "birthing_bed":
 		return "bed"
-	if kind.contains("monitor") and not kind.contains("wall"):
+	if kind == "bedside_cabinet":
+		return "cabinet"
+	if kind.contains("monitor") or kind == "digital_information_display":
 		return "monitor"
 	if kind.contains("cabinet") or kind.contains("locker") or kind.contains("cupboard"):
 		return "cabinet"
-	if kind.contains("cart") or kind.contains("trolley") or kind.contains("instrument"):
+	if kind == "instrument_trolley" or kind == "medical_supply_cart" or kind.contains("trolley"):
 		return "trolley"
 	return ""
 
@@ -479,6 +483,12 @@ func _start_asset_downloads() -> void:
 	if dir_error != OK and dir_error != ERR_ALREADY_EXISTS:
 		push_warning("Could not create hospital asset cache: " + error_string(dir_error))
 		return
+	var registered_summary: Array[String] = []
+	for kind_variant in asset_targets.keys():
+		var registered_kind := String(kind_variant)
+		registered_summary.append("%s: %d" % [registered_kind, (asset_targets[registered_kind] as Array).size()])
+	asset_status_text = "3D props: " + (", ".join(registered_summary) if not registered_summary.is_empty() else "no catalogue matches on this floor")
+	_refresh_status_label()
 	for kind_variant in EXTERNAL_ASSET_SOURCES.keys():
 		var kind := String(kind_variant)
 		if not asset_targets.has(kind):
@@ -500,8 +510,11 @@ func _start_asset_downloads() -> void:
 		asset_requests[kind] = request
 		request.request_completed.connect(_on_asset_download_completed.bind(kind, request))
 		var start_error := request.request(String(EXTERNAL_ASSET_SOURCES[kind]))
-		if start_error != OK:
-			push_warning("Could not start download for " + kind + ": " + error_string(start_error))
+			if start_error != OK:
+			var message := "3D prop download could not start (" + kind + "): " + error_string(start_error)
+			push_warning(message)
+			asset_status_text = message
+			_refresh_status_label()
 			asset_requests.erase(kind)
 			request.queue_free()
 
@@ -510,10 +523,14 @@ func _on_asset_download_completed(result: int, response_code: int, _headers: Pac
 	if is_instance_valid(request):
 		request.queue_free()
 	if result != HTTPRequest.RESULT_SUCCESS or response_code < 200 or response_code >= 300 or body.size() < 20:
-		push_warning("Hospital asset download failed for " + kind + " (HTTP " + str(response_code) + "). Keeping the built-in placeholder.")
+		asset_status_text = "3D prop download failed: %s (result %d, HTTP %d)" % [kind, result, response_code]
+		push_warning(asset_status_text)
+		_refresh_status_label()
 		return
 	if body.slice(0, 4) != PackedByteArray([0x67, 0x6c, 0x54, 0x46]):
-		push_warning("Hospital asset response was not a GLB for " + kind + ". Keeping the built-in placeholder.")
+		asset_status_text = "3D prop response was not GLB: %s (%d bytes)" % [kind, body.size()]
+		push_warning(asset_status_text)
+		_refresh_status_label()
 		return
 	var cache_path := EXTERNAL_ASSET_CACHE_DIR + "/" + kind + ".glb"
 	var file := FileAccess.open(cache_path, FileAccess.WRITE)
@@ -537,9 +554,13 @@ func _load_external_asset(kind: String, path: String) -> void:
 		return
 	asset_templates[kind] = template
 	var targets: Array = asset_targets.get(kind, [])
+	var replaced_count := 0
 	for target_variant in targets:
 		if target_variant is Node3D and is_instance_valid(target_variant):
 			_replace_placeholder_with_asset(kind, target_variant)
+			replaced_count += 1
+	asset_status_text = "3D prop loaded: %s (%d placed)" % [kind, replaced_count]
+	_refresh_status_label()
 
 func _replace_placeholder_with_asset(kind: String, target: Node3D) -> void:
 	if not asset_templates.has(kind) or not is_instance_valid(target):
@@ -666,7 +687,7 @@ func _build_interface() -> void:
 	back.pressed.connect(_return_to_editor)
 	row.add_child(back)
 	status_label = Label.new()
-	status_label.text = FLOOR_LABELS[FLOOR_IDS.find(active_floor_id)] + " FLOOR  •  WASD + mouse / touch-look"
+	status_label.text = FLOOR_LABELS[FLOOR_IDS.find(active_floor_id)] + " FLOOR  •  WASD + mouse / touch-look\n" + asset_status_text
 	status_label.add_theme_color_override("font_color", Color("#26343a"))
 	row.add_child(status_label)
 	for i in range(FLOOR_IDS.size()):
@@ -680,6 +701,11 @@ func _build_interface() -> void:
 	hint.add_theme_color_override("font_color", Color.WHITE)
 	layer.add_child(hint)
 	_build_touch_controls(layer)
+	_refresh_status_label()
+
+func _refresh_status_label() -> void:
+	if status_label != null:
+		status_label.text = FLOOR_LABELS[FLOOR_IDS.find(active_floor_id)] + " FLOOR  •  WASD + mouse / touch-look\n" + asset_status_text
 
 func _build_touch_controls(layer: CanvasLayer) -> void:
 	var pad := PanelContainer.new()
