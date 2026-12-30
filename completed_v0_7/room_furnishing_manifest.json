@@ -15319,11 +15319,102 @@
         {
           "room_id": "expl_rm_30",
           "room_name": "EXPL. RM",
-          "source_room_type": "unclassified",
-          "furnishing_profile_id": "unassigned_pending_source_review",
-          "objects": [],
-          "object_count": 0,
-          "design_rationale": "Source label and enclosed footprint added. No furnishing profile or baseline objects assigned; doorway/access remains unresolved pending higher-confidence tracing."
+          "source_room_type": "equipment_storage",
+          "furnishing_profile_id": "equipment_storage",
+          "objects": [
+            {
+              "instance_id": "expl_rm_30__open_storage_shelving__1",
+              "object_id": "open_storage_shelving",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.18,
+                "y": 0.18
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.16,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "expl_rm_30__open_storage_shelving__2",
+              "object_id": "open_storage_shelving",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.82,
+                "y": 0.18
+              },
+              "rotation_deg": 180,
+              "footprint_normalized": {
+                "width": 0.16,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "expl_rm_30__closed_storage_cabinet__1",
+              "object_id": "closed_storage_cabinet",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.18,
+                "y": 0.82
+              },
+              "rotation_deg": 270,
+              "footprint_normalized": {
+                "width": 0.16,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "expl_rm_30__closed_storage_cabinet__2",
+              "object_id": "closed_storage_cabinet",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.82,
+                "y": 0.82
+              },
+              "rotation_deg": 90,
+              "footprint_normalized": {
+                "width": 0.16,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "expl_rm_30__medical_supply_cart__1",
+              "object_id": "medical_supply_cart",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.38,
+                "y": 0.5
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.16
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "expl_rm_30__medical_supply_cart__2",
+              "object_id": "medical_supply_cart",
+              "quantity_index": 2,
+              "position": {
+                "x": 0.62,
+                "y": 0.5
+              },
+              "rotation_deg": 180,
+              "footprint_normalized": {
+                "width": 0.12,
+                "height": 0.16
+              },
+              "placement_class": "interior"
+            }
+          ],
+          "object_count": 6,
+          "design_rationale": "Dedicated equipment-storage room: open shelving and closed cabinets organize stored clinical equipment and supplies, while two medical supply carts provide movable equipment staging. This is a distinct equipment-storage function, not a reuse of general storage or records layouts. The source abbreviation remains unresolved; this is an owner-approved practical room-type assignment."
         }
       ],
       "object_instance_count": 383,
@@ -15428,5 +15519,5 @@
     }
   },
   "room_count": 110,
-  "object_instance_count": 916
+  "object_instance_count": 922
 }
