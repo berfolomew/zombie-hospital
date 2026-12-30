@@ -88,6 +88,31 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 			for j in range(i + 1, ids.size()):
 				_add_edge(adjacency, String(ids[i]), String(ids[j]))
 
+	var corridor_objects_by_room: Dictionary = {}
+	for corridor_item_variant in template_data.get("corridor_furnishings", []):
+		if not corridor_item_variant is Dictionary:
+			continue
+		var corridor_item: Dictionary = corridor_item_variant
+		var world_position: Dictionary = corridor_item.get("world_position", {})
+		var px := float(world_position.get("x", 0.0))
+		var py := float(world_position.get("y", 0.0))
+		var nearest_room := ""
+		var nearest_distance := INF
+		for geometry_room_variant in geometry.get("rooms", []):
+			if not geometry_room_variant is Dictionary:
+				continue
+			var geometry_room: Dictionary = geometry_room_variant
+			var center_x := float(geometry_room.get("x", 0.0)) + float(geometry_room.get("width", 0.0)) * 0.5
+			var center_y := float(geometry_room.get("y", 0.0)) + float(geometry_room.get("height", 0.0)) * 0.5
+			var distance := Vector2(px, py).distance_squared_to(Vector2(center_x, center_y))
+			if distance < nearest_distance:
+				nearest_distance = distance
+				nearest_room = String(geometry_room.get("id", ""))
+		if rooms.has(nearest_room):
+			if not corridor_objects_by_room.has(nearest_room):
+				corridor_objects_by_room[nearest_room] = []
+			corridor_objects_by_room[nearest_room].append(corridor_item)
+
 	var slots: Array = spawn_data.get("templates", {}).get(template_id, {}).get("characters", [])
 	var characters: Array = []
 	var occupants_by_room: Dictionary = {}
@@ -145,7 +170,9 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 			for character in occupants_by_room.get(rid, []):
 				event_record.character_ids.append(character.id)
 				_apply_character_fate(character, String(selected.id))
-			var objects: Array = room.get("objects", [])
+			var objects: Array = room.get("objects", []).duplicate()
+			for corridor_object in corridor_objects_by_room.get(rid, []):
+				objects.append(corridor_object)
 			var change_count := 0
 			if String(selected.effect) != "none" and not objects.is_empty():
 				change_count = mini(objects.size(), rng.randi_range(1, mini(3, objects.size())))
@@ -171,6 +198,8 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 	for room in rooms.values():
 		for item in room.get("objects", []):
 			original_ids[String(item.get("instance_id", ""))] = true
+	for corridor_item in template_data.get("corridor_furnishings", []):
+		original_ids[String(corridor_item.get("instance_id", ""))] = true
 	var result := {
 		"schema": "zombie_hospital_outbreak_run_v1", "seed": seed_value,
 		"template_id": template_id, "title": String(template_data.get("title", template_id)),
