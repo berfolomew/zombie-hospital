@@ -40,6 +40,7 @@ var asset_retry_counts: Dictionary = {}
 var asset_download_active_kind := ""
 var material_cache: Dictionary = {}
 var asset_status_text := "ASSET STATUS: checking available 3D models…"
+var diagnostic_stage := "Entering first-person scene"
 
 func _exit_tree() -> void:
 	for template_variant in asset_templates.values():
@@ -48,15 +49,20 @@ func _exit_tree() -> void:
 	asset_templates.clear()
 
 func _ready() -> void:
+	_set_diagnostic_stage("Scene ready: configuring controls")
 	if get_tree().root.has_meta("zombie_hospital_active_floor"):
 		active_floor_id = String(get_tree().root.get_meta("zombie_hospital_active_floor"))
 	_configure_input()
 	# Make the controls and player available immediately. Build the large
 	# authored hospital over multiple frames so mobile devices can keep drawing.
+	_set_diagnostic_stage("Building player")
 	_build_player()
+	_set_diagnostic_stage("Building interface")
 	_build_interface()
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	_set_diagnostic_stage("Loading authored map data")
 	await _load_and_build_world()
+	_set_diagnostic_stage("World construction complete; starting optional model downloads")
 	# Optional model downloads begin only after the authored scene is present.
 	_start_asset_downloads.call_deferred()
 
@@ -85,19 +91,28 @@ func _load_json(path: String) -> Dictionary:
 	return {}
 
 func _load_and_build_world() -> void:
+	_set_diagnostic_stage("Reading geometry JSON")
 	var geometry := _load_json(PACKAGE + active_floor_id + "_geometry.json")
+	_set_diagnostic_stage("Reading furnishing manifest")
 	var manifest := _load_json(MANIFEST_PATH)
+	_set_diagnostic_stage("Reading object catalogue")
 	var catalogue := _load_json(OBJECTS_PATH)
 	if geometry.is_empty() or manifest.is_empty() or catalogue.is_empty():
 		return
 	var bounds: Dictionary = geometry.get("map_bounds", {})
 	floor_bounds = Rect2(float(bounds.get("x", 0.0)), float(bounds.get("y", 0.0)), float(bounds.get("width", 96.0)), float(bounds.get("height", 65.37)))
+	_set_diagnostic_stage("Building floor")
 	_build_floor()
 	await get_tree().process_frame
+	_set_diagnostic_stage("Building walls")
 	await _build_walls(geometry.get("walls", []))
+	_set_diagnostic_stage("Building doors")
 	await _build_doors(geometry.get("doors", []), geometry.get("walls", []))
+	_set_diagnostic_stage("Building ceiling fixtures")
 	await _build_ceiling_fixtures(geometry.get("rooms", []))
+	_set_diagnostic_stage("Building room lighting")
 	await _build_room_lighting(geometry.get("rooms", []))
+	_set_diagnostic_stage("Building room furnishings")
 	var template: Dictionary = manifest.get("templates", {}).get(active_floor_id, {})
 	var room_by_id: Dictionary = {}
 	for room_variant in geometry.get("rooms", []):
@@ -116,6 +131,7 @@ func _load_and_build_world() -> void:
 				built_items += 1
 				if built_items % 8 == 0:
 					await get_tree().process_frame
+	_set_diagnostic_stage("Building corridor furnishings")
 	# Corridor fixtures are world-positioned in the authored manifest.
 	for item_variant in template.get("corridor_furnishings", []):
 		if item_variant is Dictionary:
@@ -123,6 +139,7 @@ func _load_and_build_world() -> void:
 			built_items += 1
 			if built_items % 8 == 0:
 				await get_tree().process_frame
+	_set_diagnostic_stage("Finishing environment and sunlight")
 	var environment := WorldEnvironment.new()
 	var env := Environment.new()
 	env.background_mode = Environment.BG_SKY
@@ -792,9 +809,14 @@ func _build_interface() -> void:
 	_build_touch_controls(layer)
 	_refresh_status_label()
 
+func _set_diagnostic_stage(stage: String) -> void:
+	diagnostic_stage = stage
+	print("[FIRST_PERSON] ", stage, " @ ", Time.get_ticks_msec(), " ms")
+	_refresh_status_label()
+
 func _refresh_status_label() -> void:
 	if status_label != null:
-		status_label.text = FLOOR_LABELS[FLOOR_IDS.find(active_floor_id)] + " FLOOR  •  WASD + mouse / touch-look\n" + asset_status_text
+		status_label.text = FLOOR_LABELS[FLOOR_IDS.find(active_floor_id)] + " FLOOR  •  WASD + mouse / touch-look\n" + diagnostic_stage + "\n" + asset_status_text
 
 func _build_touch_controls(layer: CanvasLayer) -> void:
 	var pad := PanelContainer.new()
