@@ -69,6 +69,15 @@ func _fit_bounds() -> void:
 			min_y = minf(min_y, y)
 			max_x = maxf(max_x, x + float(room.get("width", 0.0)))
 			max_y = maxf(max_y, y + float(room.get("height", 0.0)))
+	for corridor_variant: Variant in corridors:
+		if corridor_variant is Dictionary:
+			var corridor: Dictionary = corridor_variant
+			var x: float = float(corridor.get("x", 0.0))
+			var y: float = float(corridor.get("y", 0.0))
+			min_x = minf(min_x, x)
+			min_y = minf(min_y, y)
+			max_x = maxf(max_x, x + float(corridor.get("width", 0.0)))
+			max_y = maxf(max_y, y + float(corridor.get("height", 0.0)))
 	if rooms.is_empty():
 		min_x = 0.0
 		min_y = 0.0
@@ -122,6 +131,9 @@ func _draw() -> void:
 		var corridor_rect := _world_rect(float(corridor.get("x", 0.0)), float(corridor.get("y", 0.0)), float(corridor.get("width", 0.0)), float(corridor.get("height", 0.0)))
 		draw_rect(corridor_rect, Color(0.34, 0.48, 0.52, 0.24), true)
 		draw_rect(corridor_rect, Color(0.48, 0.68, 0.72, 0.48), false, 1.0)
+		if corridor_rect.size.x > 100.0 and corridor_rect.size.y > 18.0:
+			var corridor_label: String = String(corridor.get("name", corridor.get("id", "")))
+			draw_string(ThemeDB.fallback_font, corridor_rect.position + Vector2(4.0, 12.0), corridor_label.substr(0, 30), HORIZONTAL_ALIGNMENT_LEFT, minf(corridor_rect.size.x - 8.0, 260.0), 9, Color("#9fc2c8"))
 	for room_variant: Variant in rooms:
 		if not room_variant is Dictionary:
 			continue
