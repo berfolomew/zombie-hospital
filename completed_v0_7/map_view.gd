@@ -155,16 +155,17 @@ func _draw() -> void:
 			var wy1: float = float(wall.get("y1", 0.0))
 			var wx2: float = float(wall.get("x2", 0.0))
 			var wy2: float = float(wall.get("y2", 0.0))
+			var wall_distance: float = INF
+			var wall_is_horizontal: bool = true
 			if is_equal_approx(wy1, wy2) and door_world_x >= minf(wx1, wx2) - 0.1 and door_world_x <= maxf(wx1, wx2) + 0.1:
-				var distance: float = absf(door_world_y - wy1)
-				if distance < nearest_wall_distance:
-					nearest_wall_distance = distance
-					door_is_horizontal = true
+				wall_distance = absf(door_world_y - wy1)
+				wall_is_horizontal = true
 			elif is_equal_approx(wx1, wx2) and door_world_y >= minf(wy1, wy2) - 0.1 and door_world_y <= maxf(wy1, wy2) + 0.1:
-				var distance: float = absf(door_world_x - wx1)
-				if distance < nearest_wall_distance:
-					nearest_wall_distance = distance
-					door_is_horizontal = false
+				wall_distance = absf(door_world_x - wx1)
+				wall_is_horizontal = false
+			if wall_distance < nearest_wall_distance:
+				nearest_wall_distance = wall_distance
+				door_is_horizontal = wall_is_horizontal
 		var door_axis: Vector2 = Vector2(half_width, 0.0) if door_is_horizontal else Vector2(0.0, half_width)
 		draw_line(door_point - door_axis, door_point + door_axis, Color("#9de2b1"), 2.0, true)
 		draw_circle(door_point, 2.0, Color("#d7ffe0"))
