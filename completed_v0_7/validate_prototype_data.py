@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Any
 
 TEMPLATES = {
-    "map_001_clinical_diagnostic_floor": (30, 221, "map_001_clinical_diagnostic_floor_geometry.json", "map_001_clinical_diagnostic_floor.tmj"),
+    "map_001_clinical_diagnostic_floor": (39, 221, "map_001_clinical_diagnostic_floor_geometry.json", "map_001_clinical_diagnostic_floor.tmj"),
     "map_002_outpatient_clinic_floor": (44, 210, "map_002_outpatient_clinic_floor_geometry.json", "map_002_outpatient_clinic_floor.tmj"),
     "map_003_inpatient_rehabilitation_floor": (29, 299, "map_003_inpatient_rehabilitation_floor_geometry.json", "map_003_inpatient_rehabilitation_floor.tmj"),
 }
@@ -456,8 +456,8 @@ class Validator:
                         if floor_row and Path(str(floor_row.get("source_image", ""))).name != image_ref:
                             self.fail(f"{template_id}: floor_templates source_image disagrees with {tmj_name}")
 
-        if total_rooms != 103:
-            self.fail(f"total room count {total_rooms} != 103")
+        if total_rooms != 112:
+            self.fail(f"total room count {total_rooms} != 112")
         if total_instances != 730:
             self.fail(f"total baseline instance count {total_instances} != 730")
 
