@@ -72,7 +72,7 @@
       "id": "delivery_labor_310_9",
       "name": "Delivery Labor 310",
       "x": 69.55,
-      "y": 18.26,
+      "y": 32.2,
       "width": 7.89,
       "height": 6.19
     },
@@ -80,7 +80,7 @@
       "id": "delivery_labor_309_10",
       "name": "Delivery Labor 309",
       "x": 77.44,
-      "y": 18.26,
+      "y": 32.2,
       "width": 7.89,
       "height": 6.19
     },
@@ -88,7 +88,7 @@
       "id": "delivery_labor_308_11",
       "name": "Delivery Labor 308",
       "x": 85.33,
-      "y": 18.26,
+      "y": 32.2,
       "width": 7.89,
       "height": 6.19
     },
@@ -96,7 +96,7 @@
       "id": "sterile_storage_307_12",
       "name": "Sterile Storage 307",
       "x": 85.33,
-      "y": 24.46,
+      "y": 38.5,
       "width": 8,
       "height": 6.41
     },
@@ -749,9 +749,9 @@
       "id": "wall_delivery_labor_310_9_n",
       "room_id": "delivery_labor_310_9",
       "x1": 69.55,
-      "y1": 18.26,
+      "y1": 32.2,
       "x2": 77.44,
-      "y2": 18.26,
+      "y2": 32.2,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -760,9 +760,9 @@
       "id": "wall_delivery_labor_310_9_s",
       "room_id": "delivery_labor_310_9",
       "x1": 69.55,
-      "y1": 24.450000000000003,
+      "y1": 38.39000000000001,
       "x2": 77.44,
-      "y2": 24.450000000000003,
+      "y2": 38.39000000000001,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -771,18 +771,18 @@
       "id": "wall_delivery_labor_310_9_e",
       "room_id": "delivery_labor_310_9",
       "x1": 77.44,
-      "y1": 18.26,
+      "y1": 32.2,
       "x2": 77.44,
-      "y2": 24.450000000000003,
+      "y2": 38.39000000000001,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 21.36,
+          "center": 35.3,
           "width": 1.5
         },
         {
-          "center": 21.36,
+          "center": 35.3,
           "width": 1.5
         }
       ]
@@ -791,9 +791,9 @@
       "id": "wall_delivery_labor_310_9_w",
       "room_id": "delivery_labor_310_9",
       "x1": 69.55,
-      "y1": 18.26,
+      "y1": 32.2,
       "x2": 69.55,
-      "y2": 24.450000000000003,
+      "y2": 38.39000000000001,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -802,9 +802,9 @@
       "id": "wall_delivery_labor_309_10_n",
       "room_id": "delivery_labor_309_10",
       "x1": 77.44,
-      "y1": 18.26,
+      "y1": 32.2,
       "x2": 85.33,
-      "y2": 18.26,
+      "y2": 32.2,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -818,9 +818,9 @@
       "id": "wall_delivery_labor_309_10_s",
       "room_id": "delivery_labor_309_10",
       "x1": 77.44,
-      "y1": 24.450000000000003,
+      "y1": 38.39000000000001,
       "x2": 85.33,
-      "y2": 24.450000000000003,
+      "y2": 38.39000000000001,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -834,18 +834,18 @@
       "id": "wall_delivery_labor_309_10_e",
       "room_id": "delivery_labor_309_10",
       "x1": 85.33,
-      "y1": 18.26,
+      "y1": 32.2,
       "x2": 85.33,
-      "y2": 24.450000000000003,
+      "y2": 38.39000000000001,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 21.36,
+          "center": 35.3,
           "width": 1.5
         },
         {
-          "center": 21.36,
+          "center": 35.3,
           "width": 1.5
         }
       ]
@@ -854,18 +854,18 @@
       "id": "wall_delivery_labor_309_10_w",
       "room_id": "delivery_labor_309_10",
       "x1": 77.44,
-      "y1": 18.26,
+      "y1": 32.2,
       "x2": 77.44,
-      "y2": 24.450000000000003,
+      "y2": 38.39000000000001,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 21.36,
+          "center": 35.3,
           "width": 1.5
         },
         {
-          "center": 21.36,
+          "center": 35.3,
           "width": 1.5
         }
       ]
@@ -874,9 +874,9 @@
       "id": "wall_delivery_labor_308_11_n",
       "room_id": "delivery_labor_308_11",
       "x1": 85.33,
-      "y1": 18.26,
+      "y1": 32.2,
       "x2": 93.22,
-      "y2": 18.26,
+      "y2": 32.2,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -885,9 +885,9 @@
       "id": "wall_delivery_labor_308_11_s",
       "room_id": "delivery_labor_308_11",
       "x1": 85.33,
-      "y1": 24.450000000000003,
+      "y1": 38.39000000000001,
       "x2": 93.22,
-      "y2": 24.450000000000003,
+      "y2": 38.39000000000001,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -905,9 +905,9 @@
       "id": "wall_delivery_labor_308_11_e",
       "room_id": "delivery_labor_308_11",
       "x1": 93.22,
-      "y1": 18.26,
+      "y1": 32.2,
       "x2": 93.22,
-      "y2": 24.450000000000003,
+      "y2": 38.39000000000001,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -916,18 +916,18 @@
       "id": "wall_delivery_labor_308_11_w",
       "room_id": "delivery_labor_308_11",
       "x1": 85.33,
-      "y1": 18.26,
+      "y1": 32.2,
       "x2": 85.33,
-      "y2": 24.450000000000003,
+      "y2": 38.39000000000001,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 21.36,
+          "center": 35.3,
           "width": 1.5
         },
         {
-          "center": 21.36,
+          "center": 35.3,
           "width": 1.5
         }
       ]
@@ -936,9 +936,9 @@
       "id": "wall_sterile_storage_307_12_n",
       "room_id": "sterile_storage_307_12",
       "x1": 85.33,
-      "y1": 24.46,
+      "y1": 38.5,
       "x2": 93.33,
-      "y2": 24.46,
+      "y2": 38.5,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
@@ -956,9 +956,9 @@
       "id": "wall_sterile_storage_307_12_s",
       "room_id": "sterile_storage_307_12",
       "x1": 85.33,
-      "y1": 30.87,
+      "y1": 44.91,
       "x2": 93.33,
-      "y2": 30.87,
+      "y2": 44.91,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -967,9 +967,9 @@
       "id": "wall_sterile_storage_307_12_e",
       "room_id": "sterile_storage_307_12",
       "x1": 93.33,
-      "y1": 24.46,
+      "y1": 38.5,
       "x2": 93.33,
-      "y2": 30.87,
+      "y2": 44.91,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -978,9 +978,9 @@
       "id": "wall_sterile_storage_307_12_w",
       "room_id": "sterile_storage_307_12",
       "x1": 85.33,
-      "y1": 24.46,
+      "y1": 38.5,
       "x2": 85.33,
-      "y2": 30.87,
+      "y2": 44.91,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2328,7 +2328,7 @@
       "room_a": "delivery_labor_310_9",
       "room_b": "delivery_labor_309_10",
       "x": 77.44,
-      "y": 21.36,
+      "y": 35.3,
       "width": 1.5,
       "type": "interior",
       "status": "closed"
@@ -2338,7 +2338,7 @@
       "room_a": "delivery_labor_309_10",
       "room_b": null,
       "x": 81.38,
-      "y": 18.26,
+      "y": 32.2,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
       "status": "closed"
@@ -2348,7 +2348,7 @@
       "room_a": "delivery_labor_309_10",
       "room_b": null,
       "x": 81.38,
-      "y": 24.45,
+      "y": 38.39,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
       "status": "closed"
@@ -2358,7 +2358,7 @@
       "room_a": "delivery_labor_309_10",
       "room_b": "delivery_labor_310_9",
       "x": 77.44,
-      "y": 21.36,
+      "y": 35.3,
       "width": 1.5,
       "type": "interior",
       "status": "closed"
@@ -2368,7 +2368,7 @@
       "room_a": "delivery_labor_309_10",
       "room_b": "delivery_labor_308_11",
       "x": 85.33,
-      "y": 21.36,
+      "y": 35.3,
       "width": 1.5,
       "type": "interior",
       "status": "closed"
@@ -2378,7 +2378,7 @@
       "room_a": "delivery_labor_308_11",
       "room_b": "sterile_storage_307_12",
       "x": 89.28,
-      "y": 24.45,
+      "y": 38.39,
       "width": 1.5,
       "type": "interior",
       "status": "closed"
@@ -2388,7 +2388,7 @@
       "room_a": "delivery_labor_308_11",
       "room_b": "delivery_labor_309_10",
       "x": 85.33,
-      "y": 21.36,
+      "y": 35.3,
       "width": 1.5,
       "type": "interior",
       "status": "closed"
@@ -2398,7 +2398,7 @@
       "room_a": "sterile_storage_307_12",
       "room_b": "delivery_labor_308_11",
       "x": 89.28,
-      "y": 24.46,
+      "y": 38.5,
       "width": 1.5,
       "type": "interior",
       "status": "closed"
@@ -2896,6 +2896,14 @@
       "y": 62,
       "width": 13.12,
       "height": 3.2
+    },
+    {
+      "id": "delivery_connector",
+      "name": "Delivery and sterile-services corridor",
+      "x": 64.53,
+      "y": 30.98,
+      "width": 31.36,
+      "height": 1.02
     }
   ],
   "connections": [
