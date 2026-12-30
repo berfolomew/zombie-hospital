@@ -63,6 +63,7 @@ func _load_and_build_world() -> void:
 	_build_floor()
 	_build_walls(geometry.get("walls", []))
 	_build_doors(geometry.get("doors", []), geometry.get("walls", []))
+	_build_ceiling_fixtures(geometry.get("rooms", []))
 	var template: Dictionary = manifest.get("templates", {}).get(TEMPLATE_ID, {})
 	var room_by_id: Dictionary = {}
 	for room_variant in geometry.get("rooms", []):
@@ -185,7 +186,45 @@ func _add_wall_segment(horizontal: bool, fixed_value: float, start_value: float,
 	var center := (start_value + end_value) * 0.5
 	var position := Vector3(center, WALL_HEIGHT * 0.5, fixed_value) if horizontal else Vector3(fixed_value, WALL_HEIGHT * 0.5, center)
 	var size := Vector3(length, WALL_HEIGHT, thickness) if horizontal else Vector3(thickness, WALL_HEIGHT, length)
-	_static_box(self, position, size, Color("#d9d6ce")).name = segment_name
+	var wall_node := _static_box(self, position, size, Color("#d9d6ce"))
+	wall_node.name = segment_name
+	# Continuous hospital-grade lower wall protection and a narrow mid-wall
+	# service rail make the otherwise flat architectural shell read as an
+	# interior without changing any authored wall or doorway geometry.
+	var trim_height := 0.16
+	var trim_y := trim_height * 0.5 + 0.025
+	var trim_pos := Vector3(center, trim_y, fixed_value) if horizontal else Vector3(fixed_value, trim_y, center)
+	var trim_size := Vector3(length, trim_height, thickness + 0.035) if horizontal else Vector3(thickness + 0.035, trim_height, length)
+	_static_box(self, trim_pos, trim_size, Color("#87979b"), false)
+	var rail_y := 0.92
+	var rail_pos := Vector3(center, rail_y, fixed_value) if horizontal else Vector3(fixed_value, rail_y, center)
+	var rail_size := Vector3(length, 0.045, thickness + 0.055) if horizontal else Vector3(thickness + 0.055, 0.045, length)
+	_static_box(self, rail_pos, rail_size, Color("#a9b6b8"), false)
+
+func _build_ceiling_fixtures(room_records: Array) -> void:
+	# A restrained, emissive ceiling panel per authored room adds visual
+	# orientation and hospital lighting cues without altering floorplan data.
+	var panel_material := StandardMaterial3D.new()
+	panel_material.albedo_color = Color("#e4edf0")
+	panel_material.emission_enabled = true
+	panel_material.emission = Color("#c8e4ef")
+	panel_material.emission_energy_multiplier = 0.7
+	panel_material.roughness = 0.45
+	for room_variant in room_records:
+		if not room_variant is Dictionary:
+			continue
+		var room: Dictionary = room_variant
+		var width := maxf(float(room.get("width", 0.0)), 0.0)
+		var depth := maxf(float(room.get("height", 0.0)), 0.0)
+		if width < 1.0 or depth < 1.0:
+			continue
+		var panel := MeshInstance3D.new()
+		var mesh := BoxMesh.new()
+		mesh.size = Vector3(minf(width * 0.42, 2.8), 0.045, minf(depth * 0.24, 1.25))
+		panel.mesh = mesh
+		panel.material_override = panel_material
+		panel.position = Vector3(float(room.get("x", 0.0)) + width * 0.5, WALL_HEIGHT - 0.08, float(room.get("y", 0.0)) + depth * 0.5)
+		add_child(panel)
 
 func _build_perimeter(door_records: Array) -> void:
 	var t := 0.3
