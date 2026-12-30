@@ -2506,7 +2506,8 @@
       "y": 13.03,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "north_clinical_walkway"
     },
     {
       "id": "door_orthopedic_ward_802_4_ward_801_5",
@@ -2566,7 +2567,8 @@
       "y": 18.16,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "north_clinical_walkway"
     },
     {
       "id": "door_operating_room_1_305_7_examination_office_208_17",
@@ -2626,7 +2628,8 @@
       "y": 32.2,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "delivery_connector"
     },
     {
       "id": "exterior_delivery_labor_309_10_s",
@@ -2896,7 +2899,8 @@
       "y": 52.81,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "lower_clinic_walkway"
     },
     {
       "id": "door_laundry_501_20_ct_scanner_604_21",
@@ -2986,7 +2990,8 @@
       "y": 35.35,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "central_clinical_walkway"
     },
     {
       "id": "door_adult_emergency_room_702_23_pediatric_emergency_room_703_24",
