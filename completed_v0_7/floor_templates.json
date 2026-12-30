@@ -6,8 +6,8 @@
       "title": "Clinical and Diagnostic Floor",
       "tmj_file": "completed_v0_7/map_001_clinical_diagnostic_floor.tmj",
       "source_image": "completed_v0_7/map_001_clinical_diagnostic_floor_source.webp",
-      "width_tiles": 96,
-      "height_tiles": 79,
+      "width_tiles": 92,
+      "height_tiles": 127,
       "tile_pixels": 16,
       "geometry_status": "freeform_connected_layout",
       "rooms": [
@@ -447,8 +447,8 @@
       "title": "Outpatient Clinic Floor",
       "tmj_file": "completed_v0_7/map_002_outpatient_clinic_floor.tmj",
       "source_image": "completed_v0_7/map_002_outpatient_clinic_floor_source.webp",
-      "width_tiles": 96,
-      "height_tiles": 63,
+      "width_tiles": 91,
+      "height_tiles": 125,
       "tile_pixels": 16,
       "geometry_status": "freeform_connected_layout",
       "rooms": [
@@ -943,8 +943,8 @@
       "title": "Inpatient Rehabilitation Floor",
       "tmj_file": "completed_v0_7/map_003_inpatient_rehabilitation_floor.tmj",
       "source_image": "completed_v0_7/map_003_inpatient_rehabilitation_floor_source.webp",
-      "width_tiles": 112,
-      "height_tiles": 56,
+      "width_tiles": 83,
+      "height_tiles": 91,
       "tile_pixels": 16,
       "geometry_status": "freeform_connected_layout",
       "rooms": [
