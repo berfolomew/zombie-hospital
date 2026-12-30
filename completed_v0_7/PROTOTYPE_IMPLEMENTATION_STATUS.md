@@ -22,7 +22,7 @@ Every catalogue object may be placed on every square of every map. Room type, ro
 
 **AUTOMATED VALIDATION PASS; FINAL OWNER ACCEPTANCE PENDING VISUAL REVIEW.**
 
-- Python data validation passed on current branch head `4526ec0f79378c75c8256e541e07163c2aa4e59b`: all three maps checked; 110 rooms; 922 room objects; 45 separate corridor/open-area fixtures; 139 catalogue objects; 40 components; no geometry warnings.
+- Python data validation passed on source/data commit `4526ec0f79378c75c8256e541e07163c2aa4e59b` (the current branch head `7de68c83e09ebcc4ae6ea2d3681e847fbb22041a` adds documentation only): all three maps checked; 110 rooms; 922 room objects; 45 separate corridor/open-area fixtures; 139 catalogue objects; 40 components; no geometry warnings.
 - Godot 4.8 smoke test passed on parent commit `92fbcf4f690b75f4b54f6bb887db2c3c3a90eea1`. It exercised all three map templates, expected counts, source textures, room selection/inspection, zoom/fit, manifest snapshot preservation, and one authored-baseline export. The only later commit before the current head changed the data-validation workflow trigger, not prototype/test source.
 - The smoke test does not compare repeated exports; repeat-export equivalence remains untested.
 - Human visual inspection of all three rendered floors remains outstanding.
