@@ -70,8 +70,7 @@ func _ready() -> void:
 	await get_tree().process_frame
 	_set_diagnostic_stage("Building authored hospital")
 	await _load_and_build_world(geometry)
-	_set_diagnostic_stage("World construction complete; starting optional model downloads")
-	_start_asset_downloads.call_deferred()
+	_set_diagnostic_stage("World construction complete; external GLB loading disabled; procedural furnishings active")
 
 func _configure_input() -> void:
 	_add_key_action("move_forward", [KEY_W, KEY_UP])
@@ -480,9 +479,8 @@ func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> 
 			height = 0.6
 		_static_box(group, Vector3(0, height*0.5+0.25, 0), Vector3(maxf(w,0.25), height, maxf(d,0.18)), color, false)
 	group.set_meta("object_id", object_id)
-	var external_kind := _asset_kind_for_object(kind)
-	if not external_kind.is_empty():
-		_register_asset_target(external_kind, group)
+	# External GLB replacement is intentionally disabled during startup isolation.
+	# Keep the procedural furnishing model as the only active representation.
 
 func _add_legs(parent: Node3D, width: float, depth: float, height: float) -> void:
 	for x in [-0.38, 0.38]:
