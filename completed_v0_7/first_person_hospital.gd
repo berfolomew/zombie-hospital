@@ -141,10 +141,37 @@ func _build_walls(wall_records: Array) -> void:
 		if length <= 0.01:
 			continue
 		var thickness := maxf(float(wall.get("thickness", WALL_THICKNESS_FALLBACK)), 0.12)
-		var center := (a + b) * 0.5
-		var size := Vector3(length, WALL_HEIGHT, thickness) if absf(delta.x) >= absf(delta.y) else Vector3(thickness, WALL_HEIGHT, length)
-		var block := _static_box(self, Vector3(center.x, WALL_HEIGHT * 0.5, center.y), size, Color("#d9d6ce"))
-		block.name = String(wall.get("id", "AuthoredWall"))
+		var horizontal := absf(delta.x) >= absf(delta.y)
+		var start_value := minf(a.x, b.x) if horizontal else minf(a.y, b.y)
+		var end_value := maxf(a.x, b.x) if horizontal else maxf(a.y, b.y)
+		var fixed_value := a.y if horizontal else a.x
+		var openings: Array = wall.get("openings", [])
+		var ranges: Array[Vector2] = []
+		for opening_variant in openings:
+			if opening_variant is Dictionary:
+				var opening: Dictionary = opening_variant
+				var center_value := float(opening.get("center", (start_value + end_value) * 0.5))
+				var half_width := maxf(float(opening.get("width", 0.0)) * 0.5, 0.0)
+				ranges.append(Vector2(clampf(center_value-half_width, start_value, end_value), clampf(center_value+half_width, start_value, end_value)))
+		ranges.sort_custom(func(left: Vector2, right: Vector2) -> bool: return left.x < right.x)
+		var cursor := start_value
+		var segment_index := 0
+		for opening_range in ranges:
+			if opening_range.x > cursor:
+				_add_wall_segment(horizontal, fixed_value, cursor, opening_range.x, thickness, String(wall.get("id", "Wall")) + "_" + str(segment_index))
+				segment_index += 1
+			cursor = maxf(cursor, opening_range.y)
+		if cursor < end_value:
+			_add_wall_segment(horizontal, fixed_value, cursor, end_value, thickness, String(wall.get("id", "Wall")) + "_" + str(segment_index))
+
+func _add_wall_segment(horizontal: bool, fixed_value: float, start_value: float, end_value: float, thickness: float, segment_name: String) -> void:
+	var length := end_value - start_value
+	if length <= 0.01:
+		return
+	var center := (start_value + end_value) * 0.5
+	var position := Vector3(center, WALL_HEIGHT * 0.5, fixed_value) if horizontal else Vector3(fixed_value, WALL_HEIGHT * 0.5, center)
+	var size := Vector3(length, WALL_HEIGHT, thickness) if horizontal else Vector3(thickness, WALL_HEIGHT, length)
+	_static_box(self, position, size, Color("#d9d6ce")).name = segment_name
 
 func _build_perimeter(door_records: Array) -> void:
 	var t := 0.3
@@ -288,7 +315,7 @@ func _object_color(kind: String, category: String) -> Color:
 func _build_player() -> void:
 	player = CharacterBody3D.new()
 	player.name = "FirstPersonPlayer"
-	var first_room := Vector3(89.0, PLAYER_HEIGHT, 6.5)
+	var first_room := Vector3(89.0, 0.0, 6.5)
 	player.position = first_room
 	var capsule := CapsuleShape3D.new()
 	capsule.radius = 0.32
@@ -298,7 +325,7 @@ func _build_player() -> void:
 	collision.position.y = 0.85
 	player.add_child(collision)
 	camera = Camera3D.new()
-	camera.position.y = 0.62
+	camera.position.y = 1.55
 	camera.current = true
 	player.add_child(camera)
 	add_child(player)
