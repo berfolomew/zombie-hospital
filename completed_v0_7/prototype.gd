@@ -9,7 +9,7 @@ const PLACEMENT_NOTICE: String = "Authored maps only. Every catalogue object may
 
 var objects_by_id: Dictionary = {}
 var geometry_by_template: Dictionary = {}
-var manifest: Dictionary = {}
+var manifest: Dictionary = {}\nvar spawn_data: Dictionary = {}\nvar seed_input: LineEdit
 var current_template_index: int = 0
 var baseline_hash: String = ""
 var baseline_snapshot: Dictionary = {}
@@ -180,7 +180,7 @@ func _load_data() -> void:
 				data_load_errors.append("Invalid or duplicate catalogue ID: " + object_id)
 			else:
 				objects_by_id[object_id] = object_record
-	manifest = _read_json(PACKAGE + "room_furnishing_manifest.json")
+	manifest = _read_json(PACKAGE + "room_furnishing_manifest.json")\n\tspawn_data = _read_json(PACKAGE + "character_spawn_positions.json")
 	for index: int in range(TEMPLATE_IDS.size()):
 		geometry_by_template[TEMPLATE_IDS[index]] = _read_json(PACKAGE + GEOMETRY_FILES[index])
 		if geometry_by_template[TEMPLATE_IDS[index]].is_empty():
@@ -276,6 +276,46 @@ func _export_result() -> void:
 	report_file.flush()
 	report_file.close()
 	output.text = "AUTHORED BASELINE EXPORT COMPLETE\n%s\n%s\n\nBaseline fingerprint: %s" % [json_path, report_path, baseline_hash]
+
+
+func _generate_outbreak() -> void:
+	if manifest.is_empty() or spawn_data.is_empty():
+		output.text = "ERROR: authored map or character starting-position data is unavailable."
+		return
+	var template_id: String = TEMPLATE_IDS[current_template_index]
+	var template_data: Dictionary = manifest.get("templates", {}).get(template_id, {})
+	var geometry: Dictionary = geometry_by_template.get(template_id, {})
+	var seed_value: int
+	if seed_input.text.strip_edges().is_empty():
+		seed_value = int(Time.get_ticks_usec() % 2147483647)
+	else:
+		if not seed_input.text.strip_edges().is_valid_int():
+			output.text = "ERROR: seed must be a whole number."
+			return
+		seed_value = int(seed_input.text.strip_edges())
+	var randomizer := OutbreakRandomizer.new()
+	var result: Dictionary = randomizer.generate(template_id, template_data, geometry, spawn_data, seed_value)
+	var base: String = "user://prototype_exports"
+	var directory_error: Error = DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(base))
+	if directory_error != OK and directory_error != ERR_ALREADY_EXISTS:
+		output.text = "ERROR: could not create export directory (code %d)." % directory_error
+		return
+	var path: String = base + "/%s_outbreak_seed_%d.json" % [template_id, seed_value]
+	var file := FileAccess.open(path, FileAccess.WRITE)
+	if file == null:
+		output.text = "ERROR: could not write outbreak export (code %d)." % FileAccess.get_open_error()
+		return
+	file.store_string(JSON.stringify(result, "\\t"))
+	file.flush()
+	file.close()
+	var infected := 0
+	var victims := 0
+	for character in result.get("characters", []):
+		if character.get("state", "") == "infected":
+			infected += 1
+		elif character.get("state", "") == "victim":
+			victims += 1
+	output.text = "OUTBREAK SIMULATION COMPLETE\\nSeed: %d\\nPatient zero: %s\\nRooms processed: %d\\nCharacters: %d (infected: %d, victims: %d)\\nObject overlays: %d\\n\\nExport: %s\\n\\nThe authored map and its 922-instance baseline inventory remain unchanged." % [seed_value, result.get("patient_zero_room_id", ""), result.get("event_count", 0), result.get("character_count", 0), infected, victims, result.get("object_overlays", {}).size(), path]
 
 func _run_internal_validation() -> void:
 	var failures: Array[String] = data_load_errors.duplicate()
