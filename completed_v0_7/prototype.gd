@@ -175,7 +175,7 @@ func _export_result() -> void:
 	var template_id: String = TEMPLATE_IDS[current_template_index]
 	var template_data: Dictionary = manifest.get("templates", {}).get(template_id, {})
 	var baseline: Array = _items_for_template(template_data)
-	var contents: Dictionary = {"schema": "prototype_export_v1", "template_id": template_id, "seed": seed_edit.text.to_int(), "mode": "provisional_generated" if is_generated_view else "authored_baseline", "geometry_units": String(geometry_by_template[template_id].get("units", "unknown")), "baseline_fingerprint": baseline_hash, "baseline_instances": baseline, "generated_additions": generated_additions.duplicate(true), "report": _report_for_export(template_data)}
+	var contents: Dictionary = {"schema": "prototype_export_v1", "template_id": template_id, "seed": seed_edit.text.to_int(), "mode": "generation_blocked_baseline" if is_generated_view else "authored_baseline", "geometry_units": String(geometry_by_template[template_id].get("units", "unknown")), "baseline_fingerprint": baseline_hash, "baseline_instances": baseline, "generated_additions": generated_additions.duplicate(true), "report": _report_for_export(template_data)}
 	var base: String = "user://prototype_exports"
 	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(base))
 	var stem: String = "%s_seed_%d" % [template_id, seed_edit.text.to_int()]
@@ -191,7 +191,7 @@ func _export_result() -> void:
 
 func _report_for_export(template_data: Dictionary) -> Dictionary:
 	var geometry: Dictionary = geometry_by_template[TEMPLATE_IDS[current_template_index]]
-	return {"status": "provisional_with_blocked_stages" if is_generated_view else "baseline_only", "template_id": TEMPLATE_IDS[current_template_index], "seed": seed_edit.text.to_int(), "rooms": int(template_data.get("room_count", 0)), "baseline_instances": _items_for_template(template_data).size(), "generated_additions": generated_additions.size(), "blocked_stages": ["condition probabilities are null/unapproved", "room_type modifiers unavailable for unclassified manifest source room types", "relocation probabilities and destinations are null/unapproved", "collision-safe placement unsupported by uncalibrated abstract geometry"], "provisional_population_rule": "blocked: canonical per-object eligibility, population weights and placement parameters are unresolved; no invented additions", "geometry_units": String(geometry.get("units", "unknown")), "baseline_fingerprint": baseline_hash, "room_type_mapping": "unclassified preserved; no inferred room eligibility used"}
+	return {"status": "generation_blocked_baseline_only" if is_generated_view else "baseline_only", "template_id": TEMPLATE_IDS[current_template_index], "seed": seed_edit.text.to_int(), "rooms": int(template_data.get("room_count", 0)), "baseline_instances": _items_for_template(template_data).size(), "generated_additions": generated_additions.size(), "generation_note": "No procedural additions are emitted because owner-approved eligibility, population and placement parameters are absent.", "blocked_stages": ["condition probabilities are null/unapproved", "room_type modifiers unavailable for unclassified manifest source room types", "relocation probabilities and destinations are null/unapproved", "collision-safe placement unsupported by uncalibrated abstract geometry"], "provisional_population_rule": "blocked: canonical per-object eligibility, population weights and placement parameters are unresolved; no invented additions", "geometry_units": String(geometry.get("units", "unknown")), "baseline_fingerprint": baseline_hash, "room_type_mapping": "unclassified preserved; no inferred room eligibility used"}
 
 func _run_internal_validation() -> void:
 	var failures: Array[String] = []
@@ -225,6 +225,10 @@ func _run_internal_validation() -> void:
 
 	if profile_by_id.size() != objects_by_id.size():
 		failures.append("generation profile/catalogue ID count mismatch")
+	for profile_id_variant: Variant in profile_by_id.keys():
+		if not objects_by_id.has(String(profile_id_variant)):
+			failures.append("extra profile without catalogue object: " + String(profile_id_variant))
+	var instance_ids_seen: Dictionary = {}
 	var global_rooms: int = 0
 	var global_objects: int = 0
 	for template_id: String in TEMPLATE_IDS:
@@ -246,8 +250,14 @@ func _run_internal_validation() -> void:
 					failures.append("room object_count mismatch: " + String(room.get("room_id", "")))
 				count += object_list.size()
 				for item_variant: Variant in object_list:
-					if item_variant is Dictionary and not objects_by_id.has(String((item_variant as Dictionary).get("object_id", ""))):
-						failures.append("missing catalogue object reference")
+					if item_variant is Dictionary:
+						var item: Dictionary = item_variant
+						var instance_id: String = String(item.get("instance_id", ""))
+						if instance_ids_seen.has(instance_id):
+							failures.append("duplicate baseline instance ID: " + instance_id)
+						instance_ids_seen[instance_id] = true
+						if not objects_by_id.has(String(item.get("object_id", ""))):
+							failures.append("missing catalogue object reference: " + String(item.get("object_id", "")))
 		global_objects += count
 	if global_rooms != 95:
 		failures.append("manifest rooms %d != 95" % global_rooms)
