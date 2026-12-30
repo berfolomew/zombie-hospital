@@ -27,12 +27,13 @@ The three source images are retained as visible-reference assets and can be togg
 
 ## Geometry completion status
 
-The source-derived room coordinates have been restored after an earlier freeform pass moved rooms away from their reference relationships. Existing room positions and groupings are again the foundation for all three floors.
+The source-derived room coordinates have been restored after an earlier freeform pass moved rooms away from their reference relationships. Existing room positions and groupings remain the foundation for all three floors.
 
-The historical source-derived corridor and doorway annotations have also been restored as the starting point for the completion pass. They are not yet a proof of a fully connected floor: some room groups remain disconnected in the current connection records, and some corridors or doorway links still need to be added. The next map pass must fill those gaps while preserving room locations.
+Each floor now has explicit source-map bounds (96 × 79 or 96 × 63 map units). The viewer renders the full enclosed map area as continuous default floor and draws a perimeter wall around it. Authored room walls define enclosed rooms; their door openings are left clear. Corridor rectangles are optional visual annotations, not the only walkable space. Larger open areas can remain open public/staff floor space.
 
-Geometry values use uncalibrated `abstract_feet`. They are not construction dimensions and do not certify tactical collision safety or pathfinding.
+Every room now has at least one door record, and each door record is checked against a matching opening in its `room_a` wall. The static validator also checks that room bounds fit inside the declared map bounds. This closes the missing-door and truncated-map-boundary issues found in the completion audit.
 
+The geometry is still not a calibrated navigation mesh. Automated data checks and the Godot smoke test do not certify physical accessibility, collision-safe movement, or every possible path through the rendered floor. Geometry values use uncalibrated `abstract_feet`; they are not construction dimensions.
 ## Generation status
 
 **Procedural furnishing remains intentionally blocked.** Canonical per-object profiles still contain owner-decision-required nulls for eligibility, population weights, placement zones, condition distributions, and relocation. The seed path is a repeatable blocked-generation path, not meaningful procedural variety.
