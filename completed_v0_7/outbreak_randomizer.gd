@@ -150,6 +150,7 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 	_set_progress(progress_mutex, progress, "Preparing propagation", 0, rooms.size())
 	var processed_rooms: int = 0
 	while not unvisited.is_empty():
+		_set_progress(progress_mutex, progress, "Selecting next propagation root", processed_rooms, rooms.size())
 		var candidates: Array = unvisited.keys()
 		var root: String = String(candidates[rng.randi_range(0, candidates.size() - 1)])
 		roots.append(root)
@@ -159,19 +160,20 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 			var rid: String = String(queue.pop_front())
 			if not unvisited.has(rid):
 				continue
-			unvisited.erase(rid)
-			processed_rooms += 1
-			_set_progress(progress_mutex, progress, "Propagating room events", processed_rooms, rooms.size())
 			var room: Dictionary = rooms[rid]
+			var room_name := String(room.get("room_name", rid))
+			_set_progress(progress_mutex, progress, "Resolving room: " + room_name + " (selecting event)", processed_rooms, rooms.size())
+			unvisited.erase(rid)
 			var selected: Dictionary
 			if events.is_empty():
 				selected = EVENT_DEFS[0].duplicate(true)
 			else:
 				selected = _choose_event(rid, occupants_by_room.get(rid, []), adjacency, room_states, component_first)
 			component_first = false
+			_set_progress(progress_mutex, progress, "Resolving room: " + room_name + " (applying character outcomes)", processed_rooms, rooms.size())
 			var event_record := {
 				"sequence": events.size() + 1, "room_id": rid,
-				"room_name": String(room.get("room_name", rid)),
+				"room_name": room_name,
 				"event_id": String(selected.id), "event_name": String(selected.name),
 				"effect": String(selected.effect), "tags": selected.tags.duplicate(),
 				"character_ids": [], "object_instance_ids": []
@@ -179,6 +181,7 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 			for character in occupants_by_room.get(rid, []):
 				event_record.character_ids.append(character.id)
 				_apply_character_fate(character, String(selected.id))
+			_set_progress(progress_mutex, progress, "Resolving room: " + room_name + " (processing objects)", processed_rooms, rooms.size())
 			var objects: Array = room.get("objects", []).duplicate()
 			for corridor_object in corridor_objects_by_room.get(rid, []):
 				objects.append(corridor_object)
@@ -197,6 +200,8 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 				event_record.object_instance_ids.append(instance_id)
 			room_states[rid] = {"event_id": String(selected.id), "tags": selected.tags.duplicate(), "effect": String(selected.effect)}
 			events.append(event_record)
+			processed_rooms += 1
+			_set_progress(progress_mutex, progress, "Propagating room events", processed_rooms, rooms.size())
 			var next_rooms: Array = adjacency.get(rid, []).duplicate()
 			_shuffle_array(next_rooms)
 			for next_variant in next_rooms:
