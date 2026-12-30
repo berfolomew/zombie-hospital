@@ -49,3 +49,9 @@ godot --headless --path . --script res://completed_v0_7/prototype_smoke_test.gd
 The smoke test loads the scene, checks all three templates and source images, tests room selection and inspector updates, exercises zoom and fit reset, repeats the blocked seed path, checks baseline immutability, and verifies JSON/report export. It has passed in the Godot 4.8 headless CI workflow.
 
 The Python static validator runs automatically in GitHub Actions when relevant data files change. The repository also has a Godot 4.8 headless CI workflow that imports the project and runs the smoke test. The source geometry validator currently warns about duplicate wall-opening records in all three maps and 12 outpatient opening spans that extend beyond very short wall segments; those source records remain unchanged pending owner review; see `GEOMETRY_REVIEW_NOTES.md` for the affected wall IDs. Headless success is not a substitute for human visual inspection or physical-device usability testing.
+
+## Visual review follow-up
+
+The current review pass adds visible circulation-corridor overlays and doorway markers sourced from each geometry file. The clinical/diagnostic delivery and sterile-service rooms have been separated so their room footprints no longer overlap. The top-right `Two-Patient Room NE2` annotation was removed from the rehabilitation geometry and its 15 baseline instances were removed from the prototype manifest; rehabilitation now has 28 rooms and 299 baseline instances. The updated overall prototype baseline is 94 rooms and 742 instances.
+
+This is not yet a complete floor-plan trace. Several source-plan rooms still need annotation, and the outpatient east-side/south-row geometry needs a dedicated reconstruction against its source image before that floor should be considered complete. Corridor overlays are visual circulation annotations; doorway markers show authored opening coordinates, not validated door-swing/collision geometry.
