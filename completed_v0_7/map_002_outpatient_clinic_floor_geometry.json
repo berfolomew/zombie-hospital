@@ -3589,18 +3589,10 @@
     {
       "id": "north_public_corridor",
       "name": "North public corridor",
-      "x": 29,
+      "x": 28.7,
       "y": 10.3,
-      "width": 35.5,
-      "height": 10
-    },
-    {
-      "id": "west_cross_corridor",
-      "name": "West cross corridor",
-      "x": 14.4,
-      "y": 17.55,
-      "width": 7.3,
-      "height": 3.8
+      "width": 11.3,
+      "height": 11.1
     },
     {
       "id": "central_south_corridor",
