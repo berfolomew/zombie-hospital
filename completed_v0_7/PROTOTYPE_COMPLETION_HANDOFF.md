@@ -71,7 +71,7 @@ The current static validator reports no geometry warnings. This means the checke
 
 ## 6. Source-plan coverage audit
 
-A first direct visual comparison is recorded in [`SOURCE_PLAN_COVERAGE_AUDIT.md`](SOURCE_PLAN_COVERAGE_AUDIT.md). It identifies clearly visible but currently unannotated clinical/diagnostic spaces, including Administration Office 101, Waiting 110–113, Office 701, Ultrasound 603, X-Ray 601, Male Changing 303, Female Changing 301, and Exam 304. It also records unresolved source labels and calls out the rehabilitation “EXPL. RM” abbreviation without guessing its expansion. This is an audit record only; these rooms have not yet been added to geometry or assigned furnishing baselines.
+A first direct visual comparison is recorded in [`SOURCE_PLAN_COVERAGE_AUDIT.md`](SOURCE_PLAN_COVERAGE_AUDIT.md). It identifies clearly visible but currently unannotated clinical/diagnostic spaces, including Administration Office 101, Waiting 110–113, Office 701, Ultrasound 603, X-Ray 601, Male Changing 303, Female Changing 301, and Exam 304. It also records unresolved source labels and identifies the missing rehabilitation “EXPL. RM” room without guessing its expansion. This is an audit record only; these rooms have not yet been added to geometry or assigned furnishing baselines.
 
 ## 7. Remaining owner review
 
