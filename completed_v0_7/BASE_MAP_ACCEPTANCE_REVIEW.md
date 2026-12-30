@@ -21,11 +21,11 @@ These counts reflect the requested distinction between `rooms[].objects` and sep
 
 | Category | Result | Evidence |
 |---|---|---|
-| Git branch, sync commit, worktree, commit | BLOCKED | `git` is inaccessible; branch/HEAD/worktree comparison against `409f540a26865dbe5bf507e628c318311daebc8a` and commit creation cannot be confirmed. |
-| Python validator | BLOCKED | `python3 completed_v0_7/validate_prototype_data.py` failed because `python3` is inaccessible. |
-| Godot smoke/runtime | FAIL / INCOMPLETE | Earlier runs found missing `_show_baseline` and `map_view.gd` scope errors, both repaired. Latest run timed out before Ziva's capture because project startup did not reach the scene; no successful smoke pass. |
-| Visual floor inspection | NOT VERIFIED | No successful completed capture of all three maps. |
-| GitHub Actions results | NOT CHECKED | Network access to fetch GitHub workflow status is unavailable in this session. Workflow definition exists at `.github/workflows/prototype-godot-smoke.yml`. |
+| Git branch, sync commit, worktree, commit | UNVERIFIED | Retried `git branch --show-current; git rev-parse HEAD; git status --short --branch`; shell reports `git: inaccessible or not found`. Branch/HEAD/worktree comparison against `409f540a26865dbe5bf507e628c318311daebc8a` and commit creation cannot be confirmed. |
+| Python validator and automated smoke test | UNVERIFIED | Retried `python3 completed_v0_7/validate_prototype_data.py` and the smoke-test invocation; shell reports `python3: inaccessible or not found`. The smoke test is GDScript and was not run by that command. |
+| Godot launch / runtime internal check | PARTIAL PASS; smoke suite UNVERIFIED | Latest `run_scene` successfully displayed clinical/diagnostic (37 rooms, 288 combined objects); runtime internal data validation showed PASS and source image reported loaded. It emitted Ziva duplicate-plugin registration errors plus non-fatal GDScript warnings. An earlier run timed out. Automated `prototype_smoke_test.gd` was not executed; no export round-trip/repeat comparison verified. |
+| Visual floor inspection | UNVERIFIED | Clinical/diagnostic only was captured in a live run and appeared rendered with labels, room boundaries, corridors, furnishings, and runtime PASS; dense labels are small at fit scale. Attempts to select outpatient via automated input did not change the selector. Outpatient and rehabilitation have not been visually verified. |
+| GitHub Actions results | UNVERIFIED | Workflow definition exists at `.github/workflows/prototype-godot-smoke.yml`; `web_fetch` was refused because this account lacks Pro/Ultra and shell has no curl. No run link/status is claimed. |
 | WebP references/import setup | SOURCE-VERIFIED ONLY | Prototype points to three `.webp` sources; each has a Godot texture `.import` file. Runtime loading/import is not verified. Original JPEG comparison/cross-reference was not completed. |
 | Data content, catalogue, components, reuse groups | NOT EXECUTED | Historical documents state 139 catalogue types, 40 components, 18 exact reuse groups covering 78 rooms. No fresh executable count/check was possible. |
 

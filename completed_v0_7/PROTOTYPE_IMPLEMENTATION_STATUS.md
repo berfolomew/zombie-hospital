@@ -18,6 +18,10 @@ Randomization may only change or rearrange object instances already present in t
 
 Every catalogue object may be placed on every square of every map. Room type, room identity, home-room affinity, corridor/open-area identity, and within-room zones never restrict placement. Starting coordinates are not reserved. Footprint fit and explicit overlap/stacking rules remain separate. See `MAP_ALTERATION_SPEC.md` and `map_placement_policy.json`.
 
+## Milestone 1 acceptance status
+
+**NOT ACCEPTED — UNVERIFIED checks remain.** The user-designated accounting is documented as 922 room objects and 45 separate corridor/open-area fixtures (967 combined), but the actual Python validator, automated smoke test/export comparison, Git branch/commit state, Actions result, and visual inspection of all three floors have not all passed in this environment. A Godot scene launch showed the clinical floor and runtime internal validation PASS; this alone does not satisfy acceptance. See `BASE_MAP_ACCEPTANCE_REVIEW.md` for detailed evidence and limitations.
+
 ## Complete room inventory audit
 
 `ROOM_INVENTORY_AUDIT.md` records the review of all 110 rooms: 110 furnished, 922 room objects, 18 exact repeated-layout groups covering 78 rooms, and 32 furnished singleton layouts. `EXPL. RM` now has a distinct `equipment_storage` profile with six catalogue-backed furnishings; the source abbreviation remains unresolved. The Group Patient Room and counseling/office distinctions are deliberately not collapsed into assumed equivalents.
