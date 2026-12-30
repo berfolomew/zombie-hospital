@@ -23,6 +23,8 @@ var pitch := 0.0
 var floor_bounds := Rect2(0, 0, 96, 65.37)
 
 func _ready() -> void:
+	if get_tree().root.has_meta("zombie_hospital_active_floor"):
+		active_floor_id = String(get_tree().root.get_meta("zombie_hospital_active_floor"))
 	_configure_input()
 	_load_and_build_world()
 	_build_player()
@@ -554,6 +556,7 @@ func _switch_floor(floor_id: String) -> void:
 	if floor_id == active_floor_id:
 		return
 	active_floor_id = floor_id
+	get_tree().root.set_meta("zombie_hospital_active_floor", floor_id)
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	get_tree().reload_current_scene()
 
