@@ -1,0 +1,5 @@
+# Prototype implementation status (interim)
+
+Prototype scene and scripts were added, but the headless Godot command is unavailable in this environment. The editor's scene runner launched one iteration with validation PASS (130 object catalogue, 40 components, 95 rooms, 757 instances; baseline view showed the expected clinical floor), then later stalls/timeouts occurred during startup. JPEG loads failed due to invalid source import metadata; runtime switched to direct Image loading but did not complete a subsequent visible run. The rehab TMJ empty layer width was updated to 112 while preserving its 56 row count; this adjustment has not yet been validated by Tiled.
+
+Known implementation risk: runtime validator currently checks counts and references but does not yet compare every profile ID, instance-ID uniqueness, component references, or exact source serialization hashes. Prototype generation is isolated provisional and outputs report unresolved condition/relocation/collision stages. Never treat its sampling as owner-approved design.

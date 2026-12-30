@@ -30,7 +30,7 @@
       "id": 2,
       "name": "Generated floor grid (to be traced)",
       "type": "tilelayer",
-      "width": 96,
+      "width": 112,
       "height": 56,
       "x": 0,
       "y": 0,
