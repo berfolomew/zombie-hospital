@@ -44,7 +44,9 @@ const EXTERNAL_ASSETS := [
 	{"id":"fire_extinguisher", "url":"https://mint.gg/free-3d-models/download/fire-extinguisher.glb", "cache":"fire_extinguisher.glb", "fit":Vector3(0.45, 1.0, 0.45)},
 	{"id":"table", "url":"https://mint.gg/free-3d-models/download/oak-dining-table.glb", "cache":"table.glb", "fit":Vector3(1.6, 0.9, 1.1)},
 	{"id":"bookshelf", "url":"https://mint.gg/free-3d-models/download/wooden-bookshelf.glb", "cache":"bookshelf.glb", "fit":Vector3(0.9, 1.8, 0.45)},
-	{"id":"sink", "url":"https://mint.gg/free-3d-models/download/pedestal-bathroom-sink.glb", "cache":"sink.glb", "fit":Vector3(0.9, 1.0, 0.8)}
+	{"id":"sink", "url":"https://mint.gg/free-3d-models/download/pedestal-bathroom-sink.glb", "cache":"sink.glb", "fit":Vector3(0.9, 1.0, 0.8)},
+	{"id":"toilet", "url":"https://mint.gg/free-3d-models/download/white-porcelain-toilet.glb", "cache":"toilet.glb", "fit":Vector3(0.9, 1.0, 1.0)},
+	{"id":"refrigerator", "url":"https://mint.gg/free-3d-models/download/white-top-freezer-refrigerator.glb", "cache":"refrigerator.glb", "fit":Vector3(0.85, 1.9, 0.9)}
 ]
 var asset_targets: Dictionary = {}
 var asset_load_status: Dictionary = {}
@@ -485,6 +487,10 @@ func _asset_category_for_object(object_id: String) -> String:
 		return "anesthesia"
 	if kind.contains("oxygen"):
 		return "oxygen"
+	if kind == "toilet":
+		return "toilet"
+	if kind.contains("refrigerator"):
+		return "refrigerator"
 	if kind.contains("fire_extinguisher"):
 		return "fire_extinguisher"
 	if kind.contains("bookshelf") or kind.contains("literature_rack"):
@@ -497,9 +503,9 @@ func _asset_category_for_object(object_id: String) -> String:
 		return "monitor"
 	if kind.contains("cart") or kind.contains("trolley") or kind.contains("delivery_unit"):
 		return "crash_cart"
-	if kind.contains("privacy_screen"):
+	if kind.contains("privacy_screen") or kind.contains("mobile_lead_screen") or kind.contains("changing_cubicle"):
 		return "privacy_screen"
-	if kind.contains("bin") or kind.contains("waste") or kind.contains("hamper") or kind.contains("basket"):
+	if kind.contains("bin") or kind.contains("waste") or kind.contains("hamper") or kind.contains("basket") or kind.contains("sharps_container"):
 		return "waste_bin"
 	if kind.contains("cabinet") or kind.contains("locker") or kind.contains("cupboard") or kind.contains("wardrobe") or kind.contains("shelving"):
 		return "cabinet"
