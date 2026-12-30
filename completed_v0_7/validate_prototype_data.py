@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Any
 
 TEMPLATES = {
-    "map_001_clinical_diagnostic_floor": (37, 254, "map_001_clinical_diagnostic_floor_geometry.json", "map_001_clinical_diagnostic_floor.tmj"),
+    "map_001_clinical_diagnostic_floor": (37, 259, "map_001_clinical_diagnostic_floor_geometry.json", "map_001_clinical_diagnostic_floor.tmj"),
     "map_002_outpatient_clinic_floor": (44, 274, "map_002_outpatient_clinic_floor_geometry.json", "map_002_outpatient_clinic_floor.tmj"),
     "map_003_inpatient_rehabilitation_floor": (29, 299, "map_003_inpatient_rehabilitation_floor_geometry.json", "map_003_inpatient_rehabilitation_floor.tmj"),
 }
@@ -69,8 +69,8 @@ class Validator:
         self._unique_nonempty("component", component_ids)
 
         object_set, component_set = set(object_ids), set(component_ids)
-        if len(objects) != 130:
-            self.fail(f"catalogue count is {len(objects)}, expected 130")
+        if len(objects) != 139:
+            self.fail(f"catalogue count is {len(objects)}, expected 139")
         if len(components) != 40:
             self.fail(f"component count is {len(components)}, expected 40")
         placement_policy = self.load_json("map_placement_policy.json")
@@ -547,8 +547,8 @@ class Validator:
 
         if total_rooms != 110:
             self.fail(f"total room count {total_rooms} != 110")
-        if total_instances != 827:
-            self.fail(f"total baseline instance count {total_instances} != 827")
+        if total_instances != 832:
+            self.fail(f"total baseline instance count {total_instances} != 832")
 
         self.summary = {
             "catalogue_objects": len(objects),
