@@ -2,12 +2,12 @@
 
 ## Package strategy
 
-Non-destructive separate directory `completed_v0_7/`. Root source files were not edited. Thirty-two source data/document/reference/asset files were copied into the package; package documentation and manifest are additional v0.7 material. Original source ZIP was not found in the project inventory and was not modified or recreated.
+Non-destructive separate directory `completed_v0_7/`. Root source files were not edited. The earlier report stated that 32 source files were copied, while `PACKAGE_MANIFEST.json` stated 37. Those claims conflict and neither is currently verified. The manifest now marks the count as unreconciled rather than presenting either number as fact. A recursive inventory and exact reconciliation remain outstanding. Original source ZIP was not found in the project inventory and was not modified or recreated.
 
 ## New/updated specifications
 
 - Added `OBJECT_GENERATION_SPEC.md`: distinct population, placement, condition, pose, relocation stages; per-object profile contract; deterministic stage-specific seed streams; modifier normalization; mounted/architectural semantics; fail-closed treatment for unapproved numbers.
-- Added `DATA_SCHEMA_REFERENCE.md`, `VALIDATION_REPORT.md`, and this report.
+- Added `DATA_SCHEMA_REFERENCE.md`, `VALIDATION_REPORT.md`, this report, and `object_generation_profiles.json` containing one explicit profile placeholder for each of the 130 catalogue IDs.
 - Added package-local README and updated generator/footprint/component documentation to align with preservation and uncertainty rules.
 - Retained the implementation hold.
 
@@ -32,3 +32,10 @@ Existing documented counts remain 130 objects, 757 baseline instances, 95 rooms,
 ## Verification status
 
 JSON parsing, schema tests, exact preservation hashes/counts, visual image inspection, and automated cross-file tests were not available/executed in this environment. See `VALIDATION_REPORT.md`. This is a specification-complete proposal for review, not an accepted or runtime-ready package.
+
+## Repair pass — 2026-12-29
+
+- Replaced the package README, which contained unrelated Ziva product marketing/install instructions, with a Zombie Hospital project README.
+- Added `object_generation_profiles.json`: 130 profile records, each keyed to a catalogue object ID. Catalogue-derived name, home-room affinity, placement classification, floor occupancy, footprint dimensions, and footprint status are copied where present. Eligibility, population, placement constraints, condition distributions, and relocation parameters remain explicitly unresolved/null; no owner decisions were fabricated.
+- Updated `PACKAGE_MANIFEST.json` to register the profile file and mark the conflicting source-file counts and total package count as unverified.
+- These documentation/data-structure repairs do not constitute automated JSON/TMJ validation, exact package inventory reconciliation, baseline verification, or runtime acceptance.

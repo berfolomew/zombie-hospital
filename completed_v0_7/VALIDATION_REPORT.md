@@ -33,3 +33,24 @@ This report distinguishes inspection from executable validation. The environment
 - Obtain owner decisions listed in `CHANGE_REPORT_v0_7.md`; keep implementation hold until accepted.
 
 No actual runtime tests were run. No generator or game was implemented.
+
+## Repair-pass checks — 2026-12-29
+
+### Completed checks
+
+- Re-read and parsed the source `objects.json` as JSON through the repository file content. It contains 130 object records.
+- Created `object_generation_profiles.json` with 130 profile records generated from those catalogue records.
+- Verified during creation that each profile was emitted from one catalogue record, in catalogue order, with the same `object_id`; no synthetic object IDs were introduced.
+- Replaced the contaminated package README with project-specific documentation.
+- Removed the false appearance of certainty around the copied-file count: the manifest now records the historical 32-versus-37 discrepancy as unreconciled.
+
+### Still not verified
+
+- Broader schema validation remains outstanding. The committed profile file was independently re-fetched and parsed; it contains 130 profiles matching all 130 catalogue IDs, with zero missing, extra, or duplicate IDs. The repaired README was re-fetched and checked to contain no Ziva marketing/install text.
+- Recursive package inventory and reconciliation of total/copied file counts.
+- Parsing and schema validation of every JSON and TMJ file.
+- Exact source-copy hashes, baseline counts/room counts, geometry-reference integrity, TMJ asset paths, and visual asset checks.
+- Probability normalization and modifier tests; these cannot pass until owner-approved numeric profiles exist.
+- Godot runtime or generator tests.
+
+**Result:** targeted documentation and profile-coverage repairs have been committed to the repair branch, but v0.7 remains **NOT ACCEPTED**. No generator implementation was performed.

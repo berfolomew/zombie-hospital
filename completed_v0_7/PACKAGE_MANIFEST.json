@@ -8,15 +8,38 @@
     "catalogue": "objects.json",
     "components": "component_library.json",
     "baseline": "room_furnishing_manifest.json",
-    "geometry": ["map_001_clinical_diagnostic_floor_geometry.json", "map_002_outpatient_clinic_floor_geometry.json", "map_003_inpatient_rehabilitation_floor_geometry.json"],
+    "geometry": [
+      "map_001_clinical_diagnostic_floor_geometry.json",
+      "map_002_outpatient_clinic_floor_geometry.json",
+      "map_003_inpatient_rehabilitation_floor_geometry.json"
+    ],
     "generation_design": "OBJECT_GENERATION_SPEC.md"
   },
-  "preservation_targets": {"catalogue_objects": 130, "baseline_instances": 757, "rooms": 95, "template_room_counts": [30, 36, 29]},
-  "tactical_grid": {"square_size_feet": 2, "standing_unit_squares": "1x1", "standard_hospital_bed_squares": "2x4", "physical_dimension_rounding": "ceil_each_axis"},
+  "preservation_targets": {
+    "catalogue_objects": 130,
+    "baseline_instances": 757,
+    "rooms": 95,
+    "template_room_counts": [
+      30,
+      36,
+      29
+    ]
+  },
+  "tactical_grid": {
+    "square_size_feet": 2,
+    "standing_unit_squares": "1x1",
+    "standard_hospital_bed_squares": "2x4",
+    "physical_dimension_rounding": "ceil_each_axis"
+  },
   "geometry_units": "abstract_feet; uncalibrated; do not convert to tactical grid",
   "probabilities": "v0.6 inherited values retained as historical evidence only; v0.7 owner approval required",
   "validation_report": "VALIDATION_REPORT.md",
   "change_report": "CHANGE_REPORT_v0_7.md",
   "source_zip_found": false,
-  "source_files_copied": 37
+  "source_files_copied": null,
+  "generation_profiles": "object_generation_profiles.json",
+  "generation_profile_count": 130,
+  "source_file_count_status": "unreconciled; prior reports conflict (32 vs 37); do not treat either as verified",
+  "package_total_file_count": null,
+  "package_total_file_count_status": "not independently enumerated in this repair pass"
 }
