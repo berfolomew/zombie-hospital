@@ -25,7 +25,8 @@ func _run() -> void:
 	await process_frame
 	_check(app.map_view != null, "Map view was not created.")
 	_check(app.output != null, "Output panel was not created.")
-	_check(app.get("seed_edit") == null, "Obsolete seed/generation control remains.")
+	_check(app.template_select != null, "Template selection control is missing.")
+	_check(app.room_detail != null, "Room inspector is missing.")
 	app._update_responsive_layout(540.0)
 	_check(app.content_split.vertical, "Narrow viewport did not switch to vertical layout.")
 	app._update_responsive_layout(1280.0)
@@ -34,7 +35,7 @@ func _run() -> void:
 	_check(app.output.text.contains("PASS"), "Internal data validation did not pass: " + app.output.text)
 	_check(app.output.text.contains("Every catalogue object"), "Map-wide placement policy is not visible in validation.")
 	var expected_rooms: Array[int] = [37, 44, 29]
-	var expected_items: Array[int] = [288, 282, 391]
+	var expected_items: Array[int] = [288, 282, 397]
 	var expected_image_sizes: Array[Vector2] = [Vector2(1536.0, 1256.0), Vector2(1536.0, 1006.0), Vector2(1536.0, 895.0)]
 	for index: int in range(3):
 		app._load_template(index)

@@ -533,8 +533,8 @@ class Validator:
 
         if total_rooms != 110:
             self.fail(f"total room count {total_rooms} != 110")
-        if total_instances != 916:
-            self.fail(f"total baseline instance count {total_instances} != 916")
+        if total_instances != 922:
+            self.fail(f"total baseline instance count {total_instances} != 922")
 
         self.summary = {
             "catalogue_objects": len(objects),

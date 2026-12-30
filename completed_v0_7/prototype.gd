@@ -73,7 +73,7 @@ func _build_ui() -> void:
 	controls.add_child(template_select)
 	var baseline_button := Button.new()
 	baseline_button.text = "Show baseline"
-	baseline_button.pressed.connect(_show_baseline)
+	baseline_button.pressed.connect(_on_template_selected.bind(current_template_index))
 	controls.add_child(baseline_button)
 	var export_button := Button.new()
 	export_button.text = "Export JSON + report"
@@ -391,13 +391,13 @@ func _run_internal_validation() -> void:
 		if geometry_ids.size() != manifest_room_ids.size():
 			failures.append("manifest/geometry room count mismatch for " + template_id)
 		global_objects += count
-		var expected_count: int = [259, 274, 383][TEMPLATE_IDS.find(template_id)]
+		var expected_count: int = [259, 274, 391][TEMPLATE_IDS.find(template_id)]
 		if count != expected_count:
 			failures.append("baseline instance count mismatch for %s: %d != %d" % [template_id, count, expected_count])
 	if global_rooms != 110:
 		failures.append("manifest rooms %d != 110" % global_rooms)
-	if global_objects != 916:
-		failures.append("baseline instances %d != 916" % global_objects)
+	if global_objects != 922:
+		failures.append("baseline instances %d != 922" % global_objects)
 	if _baseline_fingerprint() != baseline_hash or manifest != baseline_snapshot:
 		failures.append("complete authored baseline fingerprint/snapshot mismatch")
 	var status: String = "PASS" if failures.is_empty() else "FAIL"

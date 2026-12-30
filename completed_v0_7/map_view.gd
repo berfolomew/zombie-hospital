@@ -261,6 +261,8 @@ func _draw() -> void:
 		var item: Dictionary = item_variant
 		var world_x: float = 0.0
 		var world_y: float = 0.0
+		var room_width: float = 0.0
+		var room_height: float = 0.0
 		var is_world_anchored: bool = item.get("world_position", null) is Dictionary
 		if item.get("world_position", null) is Dictionary:
 			var world_position: Dictionary = item.get("world_position", {})
@@ -273,8 +275,8 @@ func _draw() -> void:
 			var pos_data: Dictionary = item.get("position", {})
 			var nx: float = float(pos_data.get("x", 0.5))
 			var ny: float = float(pos_data.get("y", 0.5))
-			var room_width: float = float(room_data.get("width", 0.0))
-			var room_height: float = float(room_data.get("height", 0.0))
+			room_width = float(room_data.get("width", 0.0))
+			room_height = float(room_data.get("height", 0.0))
 			world_x = float(room_data.get("x", 0.0)) + nx * room_width
 			world_y = float(room_data.get("y", 0.0)) + ny * room_height
 		var center: Vector2 = _world_point(world_x, world_y)
