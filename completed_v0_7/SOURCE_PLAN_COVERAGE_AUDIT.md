@@ -64,11 +64,11 @@ Current geometry: 28 room annotations.
 
 The visible source plan appears to contain the patient rooms and support spaces currently represented, including the north patient-room row, west patient rooms, toilet/shower/mechanical rooms, quiet room, medical storage/records, offices, counselling, intake, east-side washrooms, study/library, group patient room, activity room, and storage.
 
-### Unresolved source observation
+### Clearly visible source space not represented by a current room annotation
 
 | Visible source label / space | Audit status | Notes |
 |---|---|---|
-| “EXPL. RM” (source abbreviation) | Unresolved / likely missing | A distinct labelled room is visible near the central/east staff-support area. Do not expand the abbreviation or assign a room type without confirming the original label. |
+| “EXPL. RM” | Missing | A distinct enclosed room is clearly labelled near the central/east staff-support area. Preserve the source abbreviation until its intended expansion is confirmed; do not infer its room type or furnishing profile. |
 
 The large central open area is not automatically a missing room; it may be common circulation or shared patient/staff space. It must be traced as circulation/open area where appropriate, not filled with invented room rectangles.
 
