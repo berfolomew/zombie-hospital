@@ -4051,5 +4051,11 @@
       "room_id": "doctor_s_office_south_45",
       "connected_room_ids": []
     }
-  ]
+  ],
+  "map_bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 96,
+    "height": 63
+  }
 }
