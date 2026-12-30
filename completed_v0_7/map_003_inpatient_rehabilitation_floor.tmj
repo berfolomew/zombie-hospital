@@ -6374,6 +6374,40 @@
               "value": true
             }
           ]
+        },
+        {
+          "id": 29,
+          "name": "EXPL. RM",
+          "type": "rectangle",
+          "x": 808,
+          "y": 355.2,
+          "width": 126.4,
+          "height": 68.8,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.28,
+          "properties": [
+            {
+              "name": "room_id",
+              "type": "string",
+              "value": "expl_rm_30"
+            },
+            {
+              "name": "room_type",
+              "type": "string",
+              "value": "unclassified"
+            },
+            {
+              "name": "annotation_status",
+              "type": "string",
+              "value": "source_label_traced_boundary_pending_door_review"
+            },
+            {
+              "name": "population_enabled",
+              "type": "bool",
+              "value": false
+            }
+          ]
         }
       ]
     }
