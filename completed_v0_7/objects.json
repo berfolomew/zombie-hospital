@@ -6539,7 +6539,7 @@
         "arm supports",
         "position controls"
       ],
-      "notes": "Dedicated dental patient chair; footprint estimate is provisional and may vary by model.",
+      "notes": "Belmont EVOGUE Q3300 selected as the representative dental chair model; manufacturer dimensions recorded in model_reference metadata.",
       "component_parts": [
         {
           "component_id": "structural_frame",
@@ -6570,11 +6570,22 @@
         "display_interface"
       ],
       "grid_width": 2,
-      "grid_depth": 3,
-      "footprint_status": "provisional",
+      "grid_depth": 4,
+      "footprint_status": "model_measured",
       "placement_type": "freestanding",
       "floor_occupancy": "occupies",
-      "footprint_basis": "Provisional gameplay envelope; confirm against selected dental chair model."
+      "footprint_basis": "Belmont EVOGUE Q3300 measured plan envelope 24.25 x 78.375 in. At 24-in tactical squares, round each axis up: 2 x 4 squares.",
+      "manufacturer": "Belmont Equipment",
+      "model": "EVOGUE Q3300 dental chair",
+      "model_reference_url": "https://dental.takarabelmont.com/dental-chairs/q3300-dental-chair/",
+      "dimensions_source_url": "https://dental.takarabelmont.com/wp-content/uploads/2026/02/QUOLIS-Product-Brochure.pdf",
+      "measured_dimensions_in": {
+        "overall_length": 78.375,
+        "overall_width": 24.25,
+        "seat_height_min": 15.75,
+        "seat_height_max": 31.5
+      },
+      "dimension_notes": "Manufacturer dimensional drawing; overall length 78-3/8 in and chair width 24-1/4 in. Drawing tolerance ±10%. Swing-arm/operator clearance is separate and not included."
     },
     {
       "id": "dental_operating_light",
@@ -6587,7 +6598,7 @@
         "reflector and diffuser",
         "mounting base"
       ],
-      "notes": "Dedicated dental examination light; shown as a movable floor-supported stand in the initial prototype until mounting detail is authored.",
+      "notes": "Belmont Clesta LED unit-mount light selected; articulated arm is attached to the dental delivery unit and its reach is not treated as a static floor footprint.",
       "component_parts": [
         {
           "component_id": "structural_frame",
@@ -6613,11 +6624,23 @@
         "mounting_hardware"
       ],
       "grid_width": 1,
-      "grid_depth": 2,
-      "footprint_status": "provisional",
-      "placement_type": "freestanding",
+      "grid_depth": 1,
+      "footprint_status": "model_measured",
+      "placement_type": "unit_mounted",
       "floor_occupancy": "occupies",
-      "footprint_basis": "Provisional base footprint; actual arm reach is not represented by floor footprint."
+      "footprint_basis": "1 x 1 square represents the detached mounting/base anchor only; when installed on the dental delivery unit, it has no separate floor occupancy. Articulated arm reach is represented as clearance, not footprint.",
+      "manufacturer": "Belmont Equipment",
+      "model": "Clesta LED Dental Light, unit-mount configuration AL-301R",
+      "model_reference_url": "https://belmontequip.com/dental-lights/clesta-led-dental-light/",
+      "dimensions_source_url": "https://s3images.coroflot.com/user_files/individual_files/499132_MtWjGevHKdSxziGpbsnbZzIfY.pdf",
+      "measured_dimensions_in": {
+        "arm_segment_1": 28.25,
+        "arm_segment_2": 29,
+        "light_pattern_length": 6.125,
+        "light_pattern_width": 3.125,
+        "focal_distance": 25.625
+      },
+      "dimension_notes": "Belmont dimensional drawing identifies the AL-301R unit-mount arm segments and Clesta LED light pattern/focal distance. This is an articulated unit-mounted fixture; arm reach is not a static floor footprint."
     },
     {
       "id": "dental_instrument_delivery_unit",
@@ -6631,7 +6654,7 @@
         "control panel",
         "delivery connections"
       ],
-      "notes": "Dental instrument and handpiece delivery unit; exact configuration varies by chair system.",
+      "notes": "Belmont EVOGUE Flex cart delivery system selected as the representative instrument-delivery configuration.",
       "component_parts": [
         {
           "component_id": "structural_frame",
@@ -6662,11 +6685,21 @@
         "valve_fitting"
       ],
       "grid_width": 1,
-      "grid_depth": 2,
-      "footprint_status": "provisional",
+      "grid_depth": 1,
+      "footprint_status": "model_measured",
       "placement_type": "freestanding",
       "floor_occupancy": "occupies",
-      "footprint_basis": "Provisional mobile unit footprint; confirm against chosen dental unit."
+      "footprint_basis": "Belmont EVOGUE Flex cart footprint 18 x 18 in; rounds up to 1 x 1 tactical squares.",
+      "manufacturer": "Belmont Equipment",
+      "model": "EVOGUE Flex Cart Delivery System",
+      "model_reference_url": "https://dental.takarabelmont.com/dental-delivery-systems/evogue-flex-delivery-system/",
+      "dimensions_source_url": "https://dental.takarabelmont.com/wp-content/uploads/2026/02/Evogue-Flex-Instruction-Manual.pdf",
+      "measured_dimensions_in": {
+        "width": 18,
+        "depth": 18,
+        "height": 27
+      },
+      "dimension_notes": "Manufacturer installation manual cart-delivery-system drawing: 18 x 18 in plan footprint and 27 in overall height; ±10% drawing tolerance."
     },
     {
       "id": "commercial_laundry_washer",
@@ -6680,7 +6713,7 @@
         "water inlet and drain connections",
         "control interface"
       ],
-      "notes": "Commercial healthcare laundry washer; exact dimensions and utility connections depend on model.",
+      "notes": "Electrolux Professional W555H washer-extractor selected as the representative healthcare laundry washer.",
       "component_parts": [
         {
           "component_id": "structural_frame",
@@ -6710,12 +6743,22 @@
         "pipe_tube",
         "display_interface"
       ],
-      "grid_width": 2,
+      "grid_width": 1,
       "grid_depth": 2,
-      "footprint_status": "provisional",
+      "footprint_status": "model_measured",
       "placement_type": "freestanding",
       "floor_occupancy": "occupies",
-      "footprint_basis": "Provisional commercial-machine envelope; model dimensions not selected."
+      "footprint_basis": "Electrolux Professional W555H cabinet footprint 23.4375 x 26.8125 in; rounds up to 1 x 2 tactical squares.",
+      "manufacturer": "Electrolux Professional",
+      "model": "W555H washer-extractor",
+      "model_reference_url": "https://electroluxprofessional.maran-pro.com/en/electrolux/laundry/front-load-washers/washer-fl-w555h-and-qwc-compass-pro/w555h/",
+      "dimensions_source_url": "https://www.electroluxprofessional.com/gb/wp-content/uploads/2017/06/Hospitality-Laundry-Range-Overview-2017.pdf",
+      "measured_dimensions_in": {
+        "width": 23.4375,
+        "depth": 26.8125,
+        "height": 32.75
+      },
+      "dimension_notes": "Published W555H product dimensions: 595 x 681 x 832 mm (23 7/16 x 26 13/16 x 32 3/4 in)."
     },
     {
       "id": "commercial_laundry_dryer",
@@ -6729,7 +6772,7 @@
         "air heating and exhaust path",
         "control interface"
       ],
-      "notes": "Commercial healthcare laundry dryer; exact dimensions and exhaust configuration depend on model.",
+      "notes": "Electrolux Professional DE-635 single-pocket commercial dryer selected as the representative healthcare laundry dryer.",
       "component_parts": [
         {
           "component_id": "structural_frame",
@@ -6761,10 +6804,20 @@
       ],
       "grid_width": 2,
       "grid_depth": 2,
-      "footprint_status": "provisional",
+      "footprint_status": "model_measured",
       "placement_type": "freestanding",
       "floor_occupancy": "occupies",
-      "footprint_basis": "Provisional commercial-machine envelope; model dimensions not selected."
+      "footprint_basis": "Electrolux Professional DE-635 cabinet footprint 28.125 x 47.625 in; rounds up to 2 x 2 tactical squares.",
+      "manufacturer": "Electrolux Professional",
+      "model": "DE-635 single-pocket commercial dryer",
+      "model_reference_url": "https://www.electroluxprofessional.com/",
+      "dimensions_source_url": "https://albertalaundry.com/wp-content/uploads/2021/07/Electrolux_Professional-Line6000-Spec_Sheet-Coin-Dryer.pdf",
+      "measured_dimensions_in": {
+        "width": 28.125,
+        "depth": 47.625,
+        "height": 66.625
+      },
+      "dimension_notes": "Published DE-635 dimensions: 715 x 1210 x 1690 mm (28 1/8 x 47 5/8 x 66 5/8 in). Single-pocket model selected, not stacked DE-635S."
     },
     {
       "id": "linen_sorting_table",
@@ -6776,7 +6829,7 @@
         "support frame",
         "lower shelf"
       ],
-      "notes": "Work surface for sorting, folding, and staging clean linen.",
+      "notes": "Winholt DTR-3072-HKD 72 x 30 in stainless-steel work table selected as the representative sorting/folding surface.",
       "component_parts": [
         {
           "component_id": "surface_finish",
@@ -6797,11 +6850,21 @@
         "rigid_panel"
       ],
       "grid_width": 3,
-      "grid_depth": 1,
-      "footprint_status": "provisional",
+      "grid_depth": 2,
+      "footprint_status": "model_measured",
       "placement_type": "freestanding",
       "floor_occupancy": "occupies",
-      "footprint_basis": "Provisional worktable envelope; exact length is not selected."
+      "footprint_basis": "Winholt DTR-3072-HKD worktop footprint 72 x 30 in; rounds up to 3 x 2 tactical squares.",
+      "manufacturer": "Winholt",
+      "model": "DTR-3072-HKD stainless-steel work table",
+      "model_reference_url": "https://www.culinarydepotinc.com/winholt-dtr-3072-hkd-72-w-x-30-d-x-33-5-h-16-gauge-stainless-steel-work-table/",
+      "dimensions_source_url": "https://www.culinarydepotinc.com/winholt-dtr-3072-hkd-72-w-x-30-d-x-33-5-h-16-gauge-stainless-steel-work-table/",
+      "measured_dimensions_in": {
+        "width": 72,
+        "depth": 30,
+        "height": 33.5
+      },
+      "dimension_notes": "Published overall dimensions 72 x 30 x 33.5 in; 16-gauge 304 stainless-steel top."
     },
     {
       "id": "xray_imaging_system",
@@ -6815,7 +6878,7 @@
         "collimator",
         "detector interface"
       ],
-      "notes": "General radiography system. Exact room configuration, mounting, and dimensions remain model-dependent.",
+      "notes": "DEL MEDICAL FWFC radiographic tube-stand system selected. The published standard rail length and travel are recorded; full base/rail plan dimensions remain unverified, so tactical footprint stays provisional.",
       "component_parts": [
         {
           "component_id": "sensor_transducer",
@@ -6845,12 +6908,26 @@
         "optical_element",
         "display_interface"
       ],
-      "grid_width": 2,
+      "grid_width": 4,
       "grid_depth": 2,
-      "footprint_status": "provisional",
+      "footprint_status": "model_based_provisional",
       "placement_type": "freestanding",
       "floor_occupancy": "occupies",
-      "footprint_basis": "Provisional floor-support envelope; final X-ray room configuration must be selected."
+      "footprint_basis": "Conservative 4 x 2 square placeholder for the 8-ft rail and tube-stand assembly. Rail width/base envelope must be verified from the installation drawing before treating this as a measured floor footprint.",
+      "manufacturer": "DEL MEDICAL",
+      "model": "FWFC floor-to-wall / floor-to-ceiling radiographic tube-stand system",
+      "model_reference_url": "https://delmedical.com/p/fwfc/",
+      "dimensions_source_url": "https://delmedical.com/p/fwfc/",
+      "measured_dimensions_in": {
+        "standard_floor_rail_length": 96,
+        "standard_rail_length_basis": "8 ft",
+        "tube_vertical_travel_min": 12,
+        "tube_vertical_travel_max": 73,
+        "longitudinal_travel_with_standard_rail": 72,
+        "transverse_travel": 9,
+        "system_weight_lb": 200
+      },
+      "dimension_notes": "Manufacturer publishes 8-ft standard rail, 12–73 in vertical travel, 72 in longitudinal travel, 9 in transverse travel, and 200 lb system weight. A complete floor-rail/base plan-view dimension is not published on the product page; the tactical footprint remains provisional pending the dimensioned installation drawing."
     },
     {
       "id": "radiographic_patient_table",
@@ -6863,7 +6940,7 @@
         "height adjustment",
         "positioning controls"
       ],
-      "notes": "General radiography patient table; exact configuration varies by system.",
+      "notes": "DEL MEDICAL RT100 four-way floating radiographic table selected; tabletop and base dimensions are recorded separately.",
       "component_parts": [
         {
           "component_id": "surface_finish",
@@ -6888,12 +6965,25 @@
         "motor_drive",
         "display_interface"
       ],
-      "grid_width": 2,
-      "grid_depth": 3,
-      "footprint_status": "provisional",
+      "grid_width": 4,
+      "grid_depth": 2,
+      "footprint_status": "model_measured",
       "placement_type": "freestanding",
       "floor_occupancy": "occupies",
-      "footprint_basis": "Provisional table footprint; confirm against selected radiography system."
+      "footprint_basis": "Use full tabletop envelope 86.66 x 32 in for tactical occupancy rather than the smaller 43 x 29 in pedestal base; rounds up to 4 x 2 tactical squares.",
+      "manufacturer": "DEL MEDICAL",
+      "model": "RT100 four-way floating radiographic table",
+      "model_reference_url": "https://delmedical.com/p/rt100/",
+      "dimensions_source_url": "https://delmedical.com/p/rt100/",
+      "measured_dimensions_in": {
+        "tabletop_length": 86.66,
+        "tabletop_width": 32,
+        "base_length": 43,
+        "base_width": 29,
+        "height": 33.5,
+        "patient_load_capacity_lb": 700
+      },
+      "dimension_notes": "Manufacturer publishes tabletop 86.66 x 32 in, base 43 x 29 in, table height 33.5 in, and 700 lb patient capacity."
     },
     {
       "id": "radiographic_wall_detector_stand",
@@ -6905,7 +6995,7 @@
         "vertical detector housing",
         "height adjustment mechanism"
       ],
-      "notes": "Upright wall-bucky detector stand for general radiography.",
+      "notes": "DEL MEDICAL VS100 ergonomic wall stand selected; detached floor-state footprint is 1 x 1 square.",
       "component_parts": [
         {
           "component_id": "structural_frame",
@@ -6927,10 +7017,22 @@
       ],
       "grid_width": 1,
       "grid_depth": 1,
-      "footprint_status": "provisional",
-      "placement_type": "freestanding",
+      "footprint_status": "model_measured",
+      "placement_type": "wall_mounted",
       "floor_occupancy": "occupies",
-      "footprint_basis": "Small floor/base envelope; detector face and wall clearance are not represented in footprint."
+      "footprint_basis": "1 x 1 square represents the detached floor-state envelope; while mounted, no separate floor square is occupied.",
+      "manufacturer": "DEL MEDICAL",
+      "model": "VS100 ergonomic wall stand",
+      "model_reference_url": "https://delmedical.com/p/vs100/",
+      "dimensions_source_url": "https://delmedical.com/p/vs100/",
+      "measured_dimensions_in": {
+        "column_height": 85.1,
+        "wall_to_receptor_depth": 10.85,
+        "receptor_width": 23.3,
+        "receptor_height": 23.4,
+        "receptor_vertical_travel": 58.4
+      },
+      "dimension_notes": "Manufacturer publishes 85.1 in column height, 23.3 in receptor width, 10.85 in wall-to-receptor depth, and 58.4 in receptor travel."
     }
   ],
   "component_library_id": "zombie_hospital_components_v1",
