@@ -36,8 +36,8 @@ See:
 - Catalogue: 130 objects.
 - Component library: 40 records.
 - Generation profiles: 130 records, one per catalogue object.
-- Authored furnishing baseline: 757 instances across 95 rooms.
-- Template totals: clinical/diagnostic 30 rooms / 221 instances; outpatient 36 / 222; rehabilitation 29 / 314.
+- Authored furnishing baseline: 730 instances across 112 room annotations.
+- Template totals: clinical/diagnostic 39 rooms / 221 instances; outpatient 44 rooms / 210 instances; rehabilitation 29 rooms / 299 instances.
 
 GitHub Actions on `repair-v0-7-foundation` has passed both the static data validator and Godot 4.8 headless scene/import smoke tests. See the status and validation reports for exact scope.
 
@@ -45,7 +45,7 @@ GitHub Actions on `repair-v0-7-foundation` has passed both the static data valid
 
 **Procedural population remains intentionally blocked.** Room eligibility, spawn weights, quantities, legal placement zones, condition distributions, modifiers, and relocation parameters remain owner decisions where not established by authoritative source data. Null fields intentionally block unsupported generation. No defaults may be fabricated.
 
-Geometry values marked `abstract_feet` are uncalibrated design units and must not be converted to tactical squares by dividing by two. The validator also reports duplicate opening records in all three geometry files and 12 outpatient opening spans extending beyond short wall segments. These records remain unchanged pending owner review; see `GEOMETRY_REVIEW_NOTES.md`.
+Geometry values marked `abstract_feet` are uncalibrated design units and must not be converted to tactical squares by dividing by two. The validator checks data integrity and geometry references, but does not establish architectural correctness. Newly added clinical enclosures and open-use waiting/play zones are approximate and require owner visual review; door/access details remain unresolved.
 
 ## Preservation
 
