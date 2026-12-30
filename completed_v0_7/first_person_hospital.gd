@@ -35,6 +35,9 @@ const EXTERNAL_ASSET_SOURCES := {
 var asset_targets: Dictionary = {}
 var asset_templates: Dictionary = {}
 var asset_requests: Dictionary = {}
+var asset_download_queue: Array[String] = []
+var asset_retry_counts: Dictionary = {}
+var asset_download_active_kind := ""
 var material_cache: Dictionary = {}
 var asset_status_text := "ASSET STATUS: checking available 3D models…"
 
@@ -499,57 +502,88 @@ func _start_asset_downloads() -> void:
 		registered_summary.append("%s: %d" % [registered_kind, (asset_targets[registered_kind] as Array).size()])
 	asset_status_text = "3D props: " + (", ".join(registered_summary) if not registered_summary.is_empty() else "no catalogue matches on this floor")
 	_refresh_status_label()
+	asset_download_queue.clear()
+	asset_retry_counts.clear()
+	asset_download_active_kind = ""
 	for kind_variant in EXTERNAL_ASSET_SOURCES.keys():
 		var kind := String(kind_variant)
-		if not asset_targets.has(kind):
-			continue
-		var targets_for_kind: Array = asset_targets[kind]
-		if targets_for_kind.is_empty():
+		if not asset_targets.has(kind) or (asset_targets[kind] as Array).is_empty():
 			continue
 		var cache_path := EXTERNAL_ASSET_CACHE_DIR + "/" + kind + ".glb"
 		if FileAccess.file_exists(cache_path):
 			_load_external_asset(kind, cache_path)
-			continue
-		var request := HTTPRequest.new()
-		request.name = "HospitalAssetDownload_" + kind
-		request.use_threads = true
-		request.timeout = 60.0
-		request.body_size_limit = 12 * 1024 * 1024
-		request.max_redirects = 8
-		add_child(request)
-		asset_requests[kind] = request
-		request.request_completed.connect(_on_asset_download_completed.bind(kind, request))
-		var start_error := request.request(String(EXTERNAL_ASSET_SOURCES[kind]))
-		if start_error != OK:
-			var message := "3D prop download could not start (" + kind + "): " + error_string(start_error)
-			push_warning(message)
-			asset_status_text = message
-			_refresh_status_label()
-			asset_requests.erase(kind)
-			request.queue_free()
+		else:
+			asset_download_queue.append(kind)
+	_start_next_asset_download()
+
+# Download one model at a time. This avoids competing requests to external
+# asset hosts, which can otherwise leave slower downloads timing out.
+func _start_next_asset_download() -> void:
+	if not asset_download_active_kind.is_empty() or asset_download_queue.is_empty():
+		return
+	var kind := asset_download_queue.pop_front()
+	asset_download_active_kind = kind
+	asset_status_text = "3D prop downloading: " + kind
+	_refresh_status_label()
+	var request := HTTPRequest.new()
+	request.name = "HospitalAssetDownload_" + kind
+	request.use_threads = true
+	request.timeout = 60.0
+	request.body_size_limit = 12 * 1024 * 1024
+	request.max_redirects = 8
+	add_child(request)
+	asset_requests[kind] = request
+	request.request_completed.connect(_on_asset_download_completed.bind(kind, request))
+	var start_error := request.request(String(EXTERNAL_ASSET_SOURCES[kind]))
+	if start_error != OK:
+		asset_requests.erase(kind)
+		asset_download_active_kind = ""
+		request.queue_free()
+		_handle_asset_download_failure(kind, "could not start: " + error_string(start_error))
+
+func _handle_asset_download_failure(kind: String, reason: String) -> void:
+	var attempts := int(asset_retry_counts.get(kind, 0))
+	if attempts < 2:
+		attempts += 1
+		asset_retry_counts[kind] = attempts
+		asset_download_queue.push_front(kind)
+		asset_status_text = "3D prop retry %d/2: %s (%s)" % [attempts, kind, reason]
+		_refresh_status_label()
+		get_tree().create_timer(2.0).timeout.connect(_start_next_asset_download)
+		return
+	asset_status_text = "3D prop download failed: %s (%s; 2 retries used)" % [kind, reason]
+	push_warning(asset_status_text)
+	_refresh_status_label()
+	_start_next_asset_download.call_deferred()
 
 func _on_asset_download_completed(result: int, response_code: int, _headers: PackedStringArray, body: PackedByteArray, kind: String, request: HTTPRequest) -> void:
 	asset_requests.erase(kind)
+	if asset_download_active_kind == kind:
+		asset_download_active_kind = ""
 	if is_instance_valid(request):
 		request.queue_free()
 	if result != HTTPRequest.RESULT_SUCCESS or response_code < 200 or response_code >= 300 or body.size() < 20:
-		asset_status_text = "3D prop download failed: %s (result %d, HTTP %d)" % [kind, result, response_code]
-		push_warning(asset_status_text)
-		_refresh_status_label()
+		var reason := "result %d, HTTP %d" % [result, response_code]
+		_handle_asset_download_failure(kind, reason)
 		return
 	if body.slice(0, 4) != PackedByteArray([0x67, 0x6c, 0x54, 0x46]):
 		asset_status_text = "3D prop response was not GLB: %s (%d bytes)" % [kind, body.size()]
 		push_warning(asset_status_text)
 		_refresh_status_label()
+		_start_next_asset_download.call_deferred()
 		return
 	var cache_path := EXTERNAL_ASSET_CACHE_DIR + "/" + kind + ".glb"
 	var file := FileAccess.open(cache_path, FileAccess.WRITE)
 	if file == null:
-		push_warning("Could not cache downloaded hospital asset " + kind + ".")
+		asset_status_text = "Could not cache downloaded 3D prop: " + kind
+		push_warning(asset_status_text)
+		_refresh_status_label()
+		_start_next_asset_download.call_deferred()
 		return
 	file.store_buffer(body)
 	file.close()
 	_load_external_asset(kind, cache_path)
+	_start_next_asset_download.call_deferred()
 
 func _load_external_asset(kind: String, path: String) -> void:
 	var document := GLTFDocument.new()
