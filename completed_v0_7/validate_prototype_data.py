@@ -16,7 +16,7 @@ from typing import Any
 TEMPLATES = {
     "map_001_clinical_diagnostic_floor": (30, 221, "map_001_clinical_diagnostic_floor_geometry.json", "map_001_clinical_diagnostic_floor.tmj"),
     "map_002_outpatient_clinic_floor": (36, 222, "map_002_outpatient_clinic_floor_geometry.json", "map_002_outpatient_clinic_floor.tmj"),
-    "map_003_inpatient_rehabilitation_floor": (29, 314, "map_003_inpatient_rehabilitation_floor_geometry.json", "map_003_inpatient_rehabilitation_floor.tmj"),
+    "map_003_inpatient_rehabilitation_floor": (28, 299, "map_003_inpatient_rehabilitation_floor_geometry.json", "map_003_inpatient_rehabilitation_floor.tmj"),
 }
 
 
@@ -297,10 +297,10 @@ class Validator:
                         if floor_row and Path(str(floor_row.get("source_image", ""))).name != image_ref:
                             self.fail(f"{template_id}: floor_templates source_image disagrees with {tmj_name}")
 
-        if total_rooms != 95:
-            self.fail(f"total room count {total_rooms} != 95")
-        if total_instances != 757:
-            self.fail(f"total baseline instance count {total_instances} != 757")
+        if total_rooms != 94:
+            self.fail(f"total room count {total_rooms} != 94")
+        if total_instances != 742:
+            self.fail(f"total baseline instance count {total_instances} != 742")
 
         self.summary = {
             "catalogue_objects": len(objects),
