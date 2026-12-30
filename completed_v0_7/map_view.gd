@@ -11,7 +11,7 @@ var furnishings: Array = []
 var room_records: Dictionary = {}
 var selected_room_id: String = ""
 var source_texture: Texture2D
-var display_image: bool = true
+var display_image: bool = false
 var show_footprints: bool = true
 var show_room_labels: bool = true
 var zoom_factor: float = 1.0
