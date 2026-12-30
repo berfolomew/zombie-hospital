@@ -481,7 +481,10 @@ func _start_asset_downloads() -> void:
 		return
 	for kind_variant in EXTERNAL_ASSET_SOURCES.keys():
 		var kind := String(kind_variant)
-		if not asset_targets.has(kind) or (asset_targets[kind] as Array).is_empty():
+		if not asset_targets.has(kind):
+			continue
+		var targets_for_kind: Array = asset_targets[kind]
+		if targets_for_kind.is_empty():
 			continue
 		var cache_path := EXTERNAL_ASSET_CACHE_DIR + "/" + kind + ".glb"
 		if FileAccess.file_exists(cache_path):
