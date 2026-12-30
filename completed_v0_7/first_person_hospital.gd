@@ -22,10 +22,25 @@ var yaw := 0.0
 var pitch := 0.0
 var floor_bounds := Rect2(0, 0, 96, 65.37)
 
-const BED_ASSET_URL := "https://mint.gg/free-3d-models/download/adjustable-hospital-bed.glb"
-const BED_ASSET_CACHE := "user://zombie_hospital_assets/bed.glb"
-var bed_asset_targets: Array[Node3D] = []
-var bed_asset_request: HTTPRequest
+# CC0 hospital prop models. The former stainless instrument trolley source is
+# intentionally excluded; no trolley GLB is requested or cached.
+const EXTERNAL_ASSETS := [
+	{"id":"bed", "url":"https://mint.gg/free-3d-models/download/adjustable-hospital-bed.glb", "cache":"bed.glb", "fit":Vector3(0.95, 1.05, 1.9)},
+	{"id":"gurney", "url":"https://mint.gg/free-3d-models/download/hospital-gurney-stretcher.glb", "cache":"gurney.glb", "fit":Vector3(1.0, 1.15, 1.9)},
+	{"id":"wheelchair", "url":"https://mint.gg/free-3d-models/download/folding-wheelchair.glb", "cache":"wheelchair.glb", "fit":Vector3(0.85, 1.1, 0.95)},
+	{"id":"cabinet", "url":"https://mint.gg/free-3d-models/download/hospital-bedside-cabinet.glb", "cache":"cabinet.glb", "fit":Vector3(0.85, 1.35, 0.75)},
+	{"id":"monitor", "url":"https://mint.gg/free-3d-models/download/hospital-patient-monitor.glb", "cache":"monitor.glb", "fit":Vector3(0.85, 1.35, 0.75)},
+	{"id":"crash_cart", "url":"https://mint.gg/free-3d-models/download/medical-crash-cart.glb", "cache":"crash_cart.glb", "fit":Vector3(0.95, 1.45, 0.85)},
+	{"id":"chair", "url":"https://mint.gg/free-3d-models/download/hospital-waiting-room-chairs.glb", "cache":"chair.glb", "fit":Vector3(1.25, 1.1, 0.75)},
+	{"id":"exam_table", "url":"https://mint.gg/free-3d-models/download/hospital-exam-table.glb", "cache":"exam_table.glb", "fit":Vector3(1.0, 1.2, 1.9)},
+	{"id":"privacy_screen", "url":"https://mint.gg/free-3d-models/download/hospital-privacy-screen.glb", "cache":"privacy_screen.glb", "fit":Vector3(1.55, 1.85, 0.75)},
+	{"id":"waste_bin", "url":"https://mint.gg/free-3d-models/download/biohazard-waste-bag-bin.glb", "cache":"waste_bin.glb", "fit":Vector3(0.55, 0.95, 0.55)},
+	{"id":"ct_scanner", "url":"https://mint.gg/free-3d-models/download/ct-scanner-machine.glb", "cache":"ct_scanner.glb", "fit":Vector3(2.0, 2.0, 2.0)},
+	{"id":"ecg", "url":"https://mint.gg/free-3d-models/download/ecg-machine.glb", "cache":"ecg.glb", "fit":Vector3(0.8, 1.4, 0.8)}
+]
+var asset_targets: Dictionary = {}
+var asset_load_status: Dictionary = {}
+var asset_loading_started := false
 
 func _ready() -> void:
 	if get_tree().root.has_meta("zombie_hospital_active_floor"):
@@ -37,7 +52,7 @@ func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	# External bed replacement is deliberately deferred until the working
 	# procedural hospital, player, and interface are already available.
-	call_deferred("_start_bed_asset")
+	call_deferred("_start_external_assets")
 
 func _configure_input() -> void:
 	_add_key_action("move_forward", [KEY_W, KEY_UP])
@@ -407,9 +422,13 @@ func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> 
 			height = 0.6
 		_static_box(group, Vector3(0, height*0.5+0.25, 0), Vector3(maxf(w,0.25), height, maxf(d,0.18)), color, false)
 	group.set_meta("object_id", object_id)
-	# One imported bed model will replace every matching bed-family target.
-	if (kind.contains("bed") and not kind.contains("bedside")) or kind.contains("stretcher") or kind.contains("patient_trolley"):
-		bed_asset_targets.append(group)
+	# Register every supported prop family. Each model is applied to every
+	# matching instance on this active floor; other floors do the same when loaded.
+	var asset_id := _asset_category_for_object(object_id)
+	if not asset_id.is_empty():
+		if not asset_targets.has(asset_id):
+			asset_targets[asset_id] = []
+		asset_targets[asset_id].append(group)
 
 func _add_legs(parent: Node3D, width: float, depth: float, height: float) -> void:
 	for x in [-0.38, 0.38]:
@@ -438,65 +457,109 @@ func _object_color(kind: String, category: String) -> Color:
 	return Color("#aeb9bc")
 
 
-func _start_bed_asset() -> void:
-	if bed_asset_targets.is_empty():
-		return
-	if FileAccess.file_exists(BED_ASSET_CACHE):
-		_load_bed_asset(BED_ASSET_CACHE)
-		return
-	var absolute_cache := ProjectSettings.globalize_path("user://zombie_hospital_assets")
-	var dir_error := DirAccess.make_dir_recursive_absolute(absolute_cache)
-	if dir_error != OK and dir_error != ERR_ALREADY_EXISTS:
-		push_warning("Could not create bed asset cache; keeping procedural beds.")
-		return
-	bed_asset_request = HTTPRequest.new()
-	bed_asset_request.name = "HospitalBedAssetDownload"
-	bed_asset_request.use_threads = true
-	bed_asset_request.timeout = 60.0
-	bed_asset_request.body_size_limit = 12 * 1024 * 1024
-	bed_asset_request.max_redirects = 8
-	add_child(bed_asset_request)
-	bed_asset_request.request_completed.connect(_on_bed_asset_download_completed)
-	var request_error := bed_asset_request.request(BED_ASSET_URL)
-	if request_error != OK:
-		push_warning("Could not start bed asset download; keeping procedural beds.")
-		bed_asset_request.queue_free()
-		bed_asset_request = null
+func _asset_category_for_object(object_id: String) -> String:
+	var kind := object_id.to_lower()
+	if kind.contains("wheelchair"):
+		return "wheelchair"
+	if kind.contains("stretcher") or kind.contains("patient_trolley"):
+		return "gurney"
+	if (kind.contains("bed") and not kind.contains("bedside")) or kind == "birthing_bed":
+		return "bed"
+	if kind.contains("ct_scanner") or kind.contains("mri_scanner"):
+		return "ct_scanner"
+	if kind.contains("ecg"):
+		return "ecg"
+	if kind.contains("monitor") or kind.contains("digital_information_display") or kind == "television" or kind.contains("display_screen"):
+		return "monitor"
+	if kind.contains("cart") or kind.contains("trolley") or kind.contains("delivery_unit"):
+		return "crash_cart"
+	if kind.contains("privacy_screen"):
+		return "privacy_screen"
+	if kind.contains("bin") or kind.contains("waste") or kind.contains("hamper") or kind.contains("basket"):
+		return "waste_bin"
+	if kind.contains("cabinet") or kind.contains("locker") or kind.contains("cupboard") or kind.contains("wardrobe") or kind.contains("shelving"):
+		return "cabinet"
+	if kind.contains("exam") or kind.contains("couch") or kind.contains("operating_table") or kind.contains("treatment_table") or kind.contains("linen_sorting_table"):
+		return "exam_table"
+	if kind.contains("chair") or kind.contains("stool") or kind.contains("sofa") or kind.contains("seating") or kind.contains("bench"):
+		return "chair"
+	return ""
 
-func _on_bed_asset_download_completed(result: int, response_code: int, _headers: PackedStringArray, body: PackedByteArray) -> void:
-	if is_instance_valid(bed_asset_request):
-		bed_asset_request.queue_free()
-	bed_asset_request = null
+func _start_external_assets() -> void:
+	if asset_loading_started:
+		return
+	asset_loading_started = true
+	var cache_dir := ProjectSettings.globalize_path("user://zombie_hospital_assets")
+	var dir_error := DirAccess.make_dir_recursive_absolute(cache_dir)
+	if dir_error != OK and dir_error != ERR_ALREADY_EXISTS:
+		push_warning("Could not create external asset cache; all procedural props will remain.")
+		return
+	var total_replaced := 0
+	for asset_variant in EXTERNAL_ASSETS:
+		var asset: Dictionary = asset_variant
+		var asset_id := String(asset.get("id", ""))
+		var targets: Array = asset_targets.get(asset_id, [])
+		if targets.is_empty():
+			continue
+		var cache_path := "user://zombie_hospital_assets/" + String(asset.get("cache", ""))
+		if not FileAccess.file_exists(cache_path):
+			var downloaded := await _download_external_asset(String(asset.get("url", "")), cache_path, asset_id)
+			if not downloaded:
+				continue
+		var document := GLTFDocument.new()
+		var state := GLTFState.new()
+		var load_error := document.append_from_file(cache_path, state)
+		if load_error != OK:
+			push_warning("Could not import " + asset_id + " GLB: " + error_string(load_error) + ". Keeping procedural props.")
+			continue
+		var template := document.generate_scene(state)
+		if template == null:
+			push_warning(asset_id + " GLB produced no scene; keeping procedural props.")
+			continue
+		var fit_size: Vector3 = asset.get("fit", Vector3.ONE)
+		var replaced := await _replace_asset_targets(targets, template, fit_size)
+		asset_load_status[asset_id] = replaced
+		total_replaced += replaced
+		print("External ", asset_id, " model replaced ", replaced, " of ", targets.size(), " matching props.")
+		await get_tree().process_frame
+	print("External hospital asset pass complete: ", total_replaced, " props replaced across ", asset_load_status.size(), " model families. The instrument trolley download is skipped.")
+
+func _download_external_asset(url: String, cache_path: String, asset_id: String) -> bool:
+	var request := HTTPRequest.new()
+	request.name = "HospitalAssetDownload_" + asset_id
+	request.use_threads = true
+	request.timeout = 60.0
+	request.body_size_limit = 12 * 1024 * 1024
+	request.max_redirects = 8
+	add_child(request)
+	var request_error := request.request(url)
+	if request_error != OK:
+		push_warning("Could not start " + asset_id + " download; keeping procedural props.")
+		request.queue_free()
+		return false
+	var response: Array = await request.request_completed
+	request.queue_free()
+	var result := int(response[0])
+	var response_code := int(response[1])
+	var body: PackedByteArray = response[3]
 	if result != HTTPRequest.RESULT_SUCCESS or response_code < 200 or response_code >= 300 or body.size() < 20:
-		push_warning("Bed asset download failed; keeping procedural beds.")
-		return
+		push_warning(asset_id + " download failed; keeping procedural props.")
+		return false
 	if body.slice(0, 4) != PackedByteArray([0x67, 0x6c, 0x54, 0x46]):
-		push_warning("Bed asset response was not a GLB; keeping procedural beds.")
-		return
-	var file := FileAccess.open(BED_ASSET_CACHE, FileAccess.WRITE)
+		push_warning(asset_id + " response was not a GLB; keeping procedural props.")
+		return false
+	var file := FileAccess.open(cache_path, FileAccess.WRITE)
 	if file == null:
-		push_warning("Could not cache bed asset; keeping procedural beds.")
-		return
+		push_warning("Could not cache " + asset_id + "; keeping procedural props.")
+		return false
 	file.store_buffer(body)
 	file.close()
-	_load_bed_asset(BED_ASSET_CACHE)
+	return true
 
-func _load_bed_asset(path: String) -> void:
-	var document := GLTFDocument.new()
-	var state := GLTFState.new()
-	var load_error := document.append_from_file(path, state)
-	if load_error != OK:
-		push_warning("Could not import bed GLB: " + error_string(load_error) + ". Keeping procedural beds.")
-		return
-	var template := document.generate_scene(state)
-	if template == null:
-		push_warning("Bed GLB produced no scene; keeping procedural beds.")
-		return
-	await _replace_all_bed_targets(template)
-
-func _replace_all_bed_targets(template: Node3D) -> void:
+func _replace_asset_targets(targets: Array, template: Node3D, target_size: Vector3) -> int:
 	var replaced := 0
-	for target in bed_asset_targets:
+	for target_variant in targets:
+		var target := target_variant as Node3D
 		if not is_instance_valid(target):
 			continue
 		var instance := template.duplicate() as Node3D
@@ -506,13 +569,13 @@ func _replace_all_bed_targets(template: Node3D) -> void:
 			target.remove_child(child)
 			child.queue_free()
 		target.add_child(instance)
-		_fit_bed_asset(instance)
+		_fit_external_asset(instance, target_size)
 		replaced += 1
 		if replaced % 8 == 0:
 			await get_tree().process_frame
-	print("External bed model replaced ", replaced, " of ", bed_asset_targets.size(), " procedural bed targets.")
+	return replaced
 
-func _fit_bed_asset(root: Node3D) -> void:
+func _fit_external_asset(root: Node3D, target_size: Vector3) -> void:
 	var combined := AABB()
 	var found_mesh := false
 	for node in root.find_children("*", "MeshInstance3D", true, false):
@@ -528,7 +591,6 @@ func _fit_bed_asset(root: Node3D) -> void:
 			combined = combined.merge(mesh_bounds)
 	if not found_mesh or combined.size.length() <= 0.001:
 		return
-	var target_size := Vector3(0.95, 1.05, 1.9)
 	var scale_factor := minf(target_size.x / maxf(combined.size.x, 0.001), minf(target_size.y / maxf(combined.size.y, 0.001), target_size.z / maxf(combined.size.z, 0.001)))
 	root.scale = Vector3.ONE * scale_factor
 	var center_x := combined.position.x + combined.size.x * 0.5
