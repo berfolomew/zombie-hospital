@@ -27,7 +27,7 @@ Ten identified clinical rooms now have authored furnishing inventories, includin
 
 Dental Clinic 201, Laundry 501, and X-Ray 601 now have dedicated equipment inventories rather than generic storage/empty layouts. The new catalogue footprints are explicitly provisional pending model selection.
 
-A further 32 wall-adjacent fixtures are authored for corridors and open-use areas across all three maps. They are stored separately from room-local object anchors and rendered in geometry coordinates. Open-use-area seating and full floor furnishing are not yet complete.
+A further 32 original wall-adjacent fixtures and 13 new floor-level open-area furnishings are authored for corridors and open-use areas across all three maps. They are stored separately from room-local object anchors and rendered in geometry coordinates. Open-use-area seating and full floor furnishing are not yet complete.
 
 ## Prototype features
 
