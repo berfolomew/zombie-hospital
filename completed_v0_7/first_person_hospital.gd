@@ -1,8 +1,9 @@
 extends Node3D
 
 const PACKAGE := "res://completed_v0_7/"
-const TEMPLATE_ID := "map_001_clinical_diagnostic_floor"
-const GEOMETRY_PATH := PACKAGE + "map_001_clinical_diagnostic_floor_geometry.json"
+const FLOOR_IDS := ["map_001_clinical_diagnostic_floor", "map_002_outpatient_clinic_floor", "map_003_inpatient_rehabilitation_floor"]
+const FLOOR_LABELS := ["Clinical / Diagnostic", "Outpatient Clinic", "Inpatient / Rehabilitation"]
+var active_floor_id := FLOOR_IDS[0]
 const MANIFEST_PATH := PACKAGE + "room_furnishing_manifest.json"
 const OBJECTS_PATH := PACKAGE + "objects.json"
 const WALL_HEIGHT := 3.2
@@ -53,7 +54,7 @@ func _load_json(path: String) -> Dictionary:
 	return {}
 
 func _load_and_build_world() -> void:
-	var geometry := _load_json(GEOMETRY_PATH)
+	var geometry := _load_json(PACKAGE + active_floor_id + "_geometry.json")
 	var manifest := _load_json(MANIFEST_PATH)
 	var catalogue := _load_json(OBJECTS_PATH)
 	if geometry.is_empty() or manifest.is_empty() or catalogue.is_empty():
@@ -64,7 +65,8 @@ func _load_and_build_world() -> void:
 	_build_walls(geometry.get("walls", []))
 	_build_doors(geometry.get("doors", []), geometry.get("walls", []))
 	_build_ceiling_fixtures(geometry.get("rooms", []))
-	var template: Dictionary = manifest.get("templates", {}).get(TEMPLATE_ID, {})
+	_build_room_lighting(geometry.get("rooms", []))
+	var template: Dictionary = manifest.get("templates", {}).get(active_floor_id, {})
 	var room_by_id: Dictionary = {}
 	for room_variant in geometry.get("rooms", []):
 		if room_variant is Dictionary:
@@ -226,7 +228,24 @@ func _build_ceiling_fixtures(room_records: Array) -> void:
 		panel.position = Vector3(float(room.get("x", 0.0)) + width * 0.5, WALL_HEIGHT - 0.08, float(room.get("y", 0.0)) + depth * 0.5)
 		add_child(panel)
 
-func _build_perimeter(door_records: Array) -> void:
+func _build_room_lighting(room_records: Array) -> void:
+	for room_variant in room_records:
+		if not room_variant is Dictionary:
+			continue
+		var room: Dictionary = room_variant
+		var width := maxf(float(room.get("width", 0.0)), 0.0)
+		var depth := maxf(float(room.get("height", 0.0)), 0.0)
+		if width < 1.5 or depth < 1.5:
+			continue
+		var light := OmniLight3D.new()
+		light.name = "RoomLight_" + String(room.get("id", "room"))
+		light.position = Vector3(float(room.get("x", 0.0)) + width * 0.5, WALL_HEIGHT - 0.25, float(room.get("y", 0.0)) + depth * 0.5)
+		light.light_color = Color("#e5f1f4")
+		light.light_energy = 0.65
+		light.omni_range = clampf(maxf(width, depth) * 0.9, 4.0, 10.0)
+		light.shadow_enabled = false
+		add_child(light)
+
 	var t := 0.3
 	var x0 := floor_bounds.position.x
 	var z0 := floor_bounds.position.y
@@ -317,25 +336,59 @@ func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> 
 	group.rotation.y = deg_to_rad(float(item.get("rotation_deg", 0.0)))
 	add_child(group)
 	var color := _object_color(kind, String(record.get("category", "")))
-	if kind.contains("bed") or kind.contains("trolley") or kind.contains("stretcher"):
-		_static_box(group, Vector3(0, 0.48, 0), Vector3(w, 0.18, maxf(d, 1.2)), Color("#d9dedf"), false)
-		_static_box(group, Vector3(0, 0.60, -maxf(d,1.2)*0.32), Vector3(w*0.92, 0.12, 0.42), Color("#eef0ed"), false)
-		_static_box(group, Vector3(0, 0.22, 0), Vector3(w*0.82, 0.42, 0.08), Color("#7a858b"), false)
-		_add_legs(group, w, maxf(d,1.2), 0.42)
+	if kind.contains("bed") or kind.contains("stretcher") or kind.contains("patient_trolley"):
+		var bed_depth := maxf(d, 1.35)
+		_static_box(group, Vector3(0, 0.53, 0), Vector3(w, 0.16, bed_depth), Color("#78858a"), false)
+		_static_box(group, Vector3(0, 0.68, 0), Vector3(w*0.94, 0.18, bed_depth*0.94), Color("#edf0ec"), false)
+		_static_box(group, Vector3(0, 0.80, -bed_depth*0.34), Vector3(w*0.82, 0.08, 0.34), Color("#ffffff"), false)
+		_static_box(group, Vector3(0, 0.98, -bed_depth*0.48), Vector3(w*0.92, 0.48, 0.07), Color("#d5dcde"), false)
+		for side in [-1.0, 1.0]:
+			_static_box(group, Vector3(side*w*0.48, 0.73, 0), Vector3(0.055, 0.34, bed_depth*0.7), Color("#aab5b8"), false)
+			_static_box(group, Vector3(side*w*0.47, 0.22, 0), Vector3(0.06, 0.42, 0.06), Color("#65747a"), false)
+			for z in [-0.42, 0.42]:
+				_static_cylinder(group, Vector3(side*w*0.38, 0.10, z*bed_depth), 0.075, 0.12, Color("#343d42"))
+		_static_box(group, Vector3(0, 0.34, bed_depth*0.38), Vector3(w*0.88, 0.07, 0.06), Color("#aab5b8"), false)
+	elif kind.contains("wheelchair"):
+		_static_box(group, Vector3(0, 0.55, 0), Vector3(w*0.72, 0.10, d*0.72), Color("#283c46"), false)
+		_static_box(group, Vector3(0, 0.92, -d*0.35), Vector3(w*0.72, 0.72, 0.08), Color("#283c46"), false)
+		for side in [-1.0, 1.0]:
+			_static_cylinder(group, Vector3(side*w*0.48, 0.42, 0), 0.38, 0.07, Color("#20282d"))
+			_static_cylinder(group, Vector3(side*w*0.34, 0.18, d*0.35), 0.13, 0.06, Color("#20282d"))
 	elif kind.contains("chair") or kind.contains("stool") or kind.contains("recliner"):
 		_static_box(group, Vector3(0, 0.52, 0), Vector3(w, 0.14, d), color, false)
-		_static_box(group, Vector3(0, 0.95, -d*0.42), Vector3(w, 0.75, 0.12), color.darkened(0.12), false)
+		_static_box(group, Vector3(0, 0.95, -d*0.42), Vector3(w, 0.75, 0.13), color.darkened(0.12), false)
+		_static_box(group, Vector3(0, 0.62, d*0.42), Vector3(w*0.88, 0.10, 0.12), color.lightened(0.08), false)
 		_add_legs(group, w, d, 0.48)
 	elif kind.contains("cabinet") or kind.contains("locker") or kind.contains("cupboard") or kind.contains("wardrobe"):
-		_static_box(group, Vector3(0, 0.95, 0), Vector3(w, 1.9, d), color, false)
-		_static_box(group, Vector3(w*0.25, 0.95, d*0.52), Vector3(0.035, 0.12, 0.035), Color("#d5d7d4"), false)
-	elif kind.contains("table") or kind.contains("desk") or kind.contains("bench"):
-		_static_box(group, Vector3(0, 0.76, 0), Vector3(w, 0.12, d), color, false)
+		_static_box(group, Vector3(0, 0.95, 0), Vector3(w, 1.9, d), Color("#c4ccce"), false)
+		_static_box(group, Vector3(0, 0.95, d*0.52), Vector3(w*0.88, 1.72, 0.035), color, false)
+		for side in [-1.0, 1.0]:
+			_static_box(group, Vector3(side*w*0.2, 0.98, d*0.55), Vector3(0.035, 0.16, 0.035), Color("#58676d"), false)
+	elif kind.contains("monitor") or kind.contains("display") or kind.contains("computer") or kind.contains("television"):
+		_static_box(group, Vector3(0, 0.78, 0), Vector3(w*0.8, 0.12, d*0.7), Color("#4d5b60"), false)
+		_static_box(group, Vector3(0, 1.25, 0), Vector3(w, 0.62, 0.10), Color("#26343a"), false)
+		var screen := _static_box(group, Vector3(0, 1.25, 0.058), Vector3(w*0.88, 0.49, 0.012), Color("#8bc4d0"), false)
+		var screen_mat := _material(Color("#8bc4d0"), 0.3)
+		screen_mat.emission_enabled = true
+		screen_mat.emission = Color("#397b8c")
+		screen_mat.emission_energy_multiplier = 0.35
+		screen.material_override = screen_mat
+		_static_box(group, Vector3(0, 0.39, 0), Vector3(0.10, 0.62, 0.10), Color("#65747a"), false)
+	elif kind.contains("cart") or kind.contains("trolley") or kind.contains("instrument") or kind.contains("delivery_unit"):
+		_static_box(group, Vector3(0, 0.82, 0), Vector3(w, 0.10, d), Color("#d9e0e1"), false)
+		_static_box(group, Vector3(0, 0.48, 0), Vector3(w*0.9, 0.48, d*0.9), color, false)
+		_static_box(group, Vector3(0, 1.08, 0), Vector3(w*0.88, 0.08, d*0.88), Color("#e8eeee"), false)
+		_add_legs(group, w, d, 0.42)
+	elif kind.contains("table") or kind.contains("desk") or kind.contains("bench") or kind.contains("exam"):
+		_static_box(group, Vector3(0, 0.76, 0), Vector3(w, 0.14, d), Color("#e5e9e7"), false)
+		_static_box(group, Vector3(0, 0.86, 0), Vector3(w*0.9, 0.06, d*0.9), color, false)
 		_add_legs(group, w, d, 0.7)
 	elif kind.contains("bin") or kind.contains("basket") or kind.contains("bucket"):
 		_static_cylinder(group, Vector3(0, 0.42, 0), 0.28, 0.82, color)
+		_static_cylinder(group, Vector3(0, 0.84, 0), 0.30, 0.055, Color("#4e5c60"))
 	elif kind.contains("curtain"):
 		_static_box(group, Vector3(0, 1.45, 0), Vector3(w, 2.7, maxf(d*0.22, 0.04)), Color("#b9c7d0"), false)
+		_static_box(group, Vector3(0, 2.82, 0), Vector3(w*1.12, 0.06, 0.08), Color("#89999f"), false)
 	else:
 		var height := 0.9
 		if kind.contains("dispenser") or kind.contains("handset") or kind.contains("whiteboard") or kind.contains("display") or kind.contains("mirror") or kind.contains("light"):
@@ -343,8 +396,6 @@ func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> 
 		if kind.contains("wall") or kind.contains("headwall") or kind.contains("sign"):
 			height = 0.6
 		_static_box(group, Vector3(0, height*0.5+0.25, 0), Vector3(maxf(w,0.25), height, maxf(d,0.18)), color, false)
-		if kind.contains("monitor") or kind.contains("display") or kind.contains("computer"):
-			_static_box(group, Vector3(0, height+0.4, 0), Vector3(w*0.85, 0.48, 0.06), Color("#26343a"), false)
 	group.set_meta("object_id", object_id)
 
 func _add_legs(parent: Node3D, width: float, depth: float, height: float) -> void:
@@ -376,8 +427,11 @@ func _object_color(kind: String, category: String) -> Color:
 func _build_player() -> void:
 	player = CharacterBody3D.new()
 	player.name = "FirstPersonPlayer"
-	var first_room := Vector3(89.0, 0.0, 6.5)
-	player.position = first_room
+	var start_room: Dictionary = {}
+	var geometry := _load_json(PACKAGE + active_floor_id + "_geometry.json")
+	if not geometry.get("rooms", []).is_empty():
+		start_room = geometry.rooms[0]
+	player.position = Vector3(float(start_room.get("x", 5.0)) + float(start_room.get("width", 4.0)) * 0.5, 0.0, float(start_room.get("y", 5.0)) + float(start_room.get("height", 4.0)) * 0.5)
 	var capsule := CapsuleShape3D.new()
 	capsule.radius = 0.32
 	capsule.height = 1.7
@@ -446,9 +500,14 @@ func _build_interface() -> void:
 	back.pressed.connect(_return_to_editor)
 	row.add_child(back)
 	status_label = Label.new()
-	status_label.text = "CLINICAL / DIAGNOSTIC FLOOR  •  WASD + mouse / touch-look"
+	status_label.text = FLOOR_LABELS[FLOOR_IDS.find(active_floor_id)] + " FLOOR  •  WASD + mouse / touch-look"
 	status_label.add_theme_color_override("font_color", Color("#26343a"))
 	row.add_child(status_label)
+	for i in range(FLOOR_IDS.size()):
+		var floor_button := Button.new()
+		floor_button.text = FLOOR_LABELS[i]
+		floor_button.pressed.connect(_switch_floor.bind(FLOOR_IDS[i]))
+		row.add_child(floor_button)
 	var hint := Label.new()
 	hint.text = "WASD: move  •  Mouse: look  •  Esc: return  •  Touch: drag right side to look"
 	hint.position = Vector2(14, 76)
@@ -490,6 +549,13 @@ func _set_touch_direction(label: String, pressed: bool) -> void:
 	else:
 		touch_move -= delta
 	touch_move = touch_move.limit_length(1.0)
+
+func _switch_floor(floor_id: String) -> void:
+	if floor_id == active_floor_id:
+		return
+	active_floor_id = floor_id
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	get_tree().reload_current_scene()
 
 func _return_to_editor() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
