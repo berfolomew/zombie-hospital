@@ -2870,7 +2870,8 @@
       "y": 13.02,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "north_cross_public_corridor"
     },
     {
       "id": "door_reception_4_records_21",
@@ -2890,7 +2891,8 @@
       "y": 17.23,
       "width": 1.8,
       "type": "exterior_or_stair_connection",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "north_public_corridor"
     },
     {
       "id": "exterior_reception_4_e",
@@ -3650,7 +3652,8 @@
       "y": 54.66,
       "width": 1.5,
       "type": "interior_corridor",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "south_public_corridor"
     },
     {
       "id": "door_exam_south_38_south_corridor",
@@ -3660,7 +3663,8 @@
       "y": 54.66,
       "width": 1.5,
       "type": "interior_corridor",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "south_public_corridor"
     },
     {
       "id": "door_exam_south_39_south_corridor",
@@ -3670,7 +3674,8 @@
       "y": 54.66,
       "width": 1.5,
       "type": "interior_corridor",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "south_public_corridor"
     },
     {
       "id": "door_doctor_s_office_south_40_south_corridor",
@@ -3680,7 +3685,8 @@
       "y": 54.66,
       "width": 1.5,
       "type": "interior_corridor",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "south_public_corridor"
     },
     {
       "id": "door_doctor_s_office_south_41_south_corridor",
@@ -3690,7 +3696,8 @@
       "y": 54.66,
       "width": 1.5,
       "type": "interior_corridor",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "south_public_corridor"
     },
     {
       "id": "door_exam_south_42_south_corridor",
@@ -3700,7 +3707,8 @@
       "y": 54.66,
       "width": 1.5,
       "type": "interior_corridor",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "south_public_corridor"
     },
     {
       "id": "door_exam_south_43_south_corridor",
@@ -3710,7 +3718,8 @@
       "y": 54.66,
       "width": 1.5,
       "type": "interior_corridor",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "south_public_corridor"
     },
     {
       "id": "door_exam_south_44_south_corridor",
@@ -3720,7 +3729,8 @@
       "y": 54.66,
       "width": 1.5,
       "type": "interior_corridor",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "south_public_corridor"
     },
     {
       "id": "door_doctor_s_office_south_45_south_corridor",
@@ -3730,7 +3740,8 @@
       "y": 54.66,
       "width": 1.5,
       "type": "interior_corridor",
-      "status": "closed"
+      "status": "closed",
+      "corridor_id": "south_public_corridor"
     }
   ],
   "corridors": [
