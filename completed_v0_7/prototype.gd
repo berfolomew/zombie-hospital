@@ -33,6 +33,8 @@ var outbreak_thread: Thread
 var outbreak_running: bool = false
 var outbreak_seed_active: int = 0
 var outbreak_template_active: String = ""
+var outbreak_progress_mutex: Mutex
+var outbreak_progress: Dictionary = {}
 
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_RESIZED:
@@ -319,10 +321,12 @@ func _generate_outbreak() -> void:
 	outbreak_seed_active = seed_value
 	outbreak_template_active = template_id
 	outbreak_running = true
+	outbreak_progress_mutex = Mutex.new()
+	outbreak_progress = {"stage": "Starting simulation", "current": 0, "total": 1}
 	outbreak_button.disabled = true
 	template_select.disabled = true
 	output.text = "GENERATING OUTBREAK\nSeed: %d\nPreparing room graph, character placements, and event propagation...\nThe interface remains responsive while the simulation runs." % seed_value
-	var start_error: Error = outbreak_thread.start(Callable(self, "_generate_outbreak_worker").bind(template_id, template_data.duplicate(true), geometry.duplicate(true), spawn_data.duplicate(true), seed_value))
+	var start_error: Error = outbreak_thread.start(Callable(self, "_generate_outbreak_worker").bind(template_id, template_data.duplicate(true), geometry.duplicate(true), spawn_data.duplicate(true), seed_value, outbreak_progress_mutex, outbreak_progress))
 	if start_error != OK:
 		outbreak_running = false
 		outbreak_button.disabled = false
@@ -330,14 +334,21 @@ func _generate_outbreak() -> void:
 		outbreak_thread = null
 		output.text = "ERROR: could not start background simulation (code %d)." % start_error
 
-func _generate_outbreak_worker(template_id: String, template_data: Dictionary, geometry: Dictionary, worker_spawn_data: Dictionary, seed_value: int) -> Dictionary:
+func _generate_outbreak_worker(template_id: String, template_data: Dictionary, geometry: Dictionary, worker_spawn_data: Dictionary, seed_value: int, progress_mutex: Mutex, progress: Dictionary) -> Dictionary:
 	var randomizer := OutbreakRandomizer.new()
-	return randomizer.generate(template_id, template_data, geometry, worker_spawn_data, seed_value)
+	return randomizer.generate(template_id, template_data, geometry, worker_spawn_data, seed_value, progress_mutex, progress)
 
 func _process(_delta: float) -> void:
 	if not outbreak_running or outbreak_thread == null:
 		return
 	if outbreak_thread.is_alive():
+		outbreak_progress_mutex.lock()
+		var stage: String = String(outbreak_progress.get("stage", "Working"))
+		var current: int = int(outbreak_progress.get("current", 0))
+		var total: int = int(outbreak_progress.get("total", 0))
+		outbreak_progress_mutex.unlock()
+		var progress_line: String = "%s — %d / %d" % [stage, current, total] if total > 0 else stage
+		output.text = "GENERATING OUTBREAK\\nSeed: %d\\n%s\\nThe interface remains responsive while the simulation runs." % [outbreak_seed_active, progress_line]
 		return
 	var result_variant: Variant = outbreak_thread.wait_to_finish()
 	outbreak_thread = null
