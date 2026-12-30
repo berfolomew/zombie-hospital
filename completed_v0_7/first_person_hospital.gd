@@ -93,12 +93,11 @@ func _load_and_build_world() -> void:
 	var bounds: Dictionary = geometry.get("map_bounds", {})
 	floor_bounds = Rect2(float(bounds.get("x", 0.0)), float(bounds.get("y", 0.0)), float(bounds.get("width", 96.0)), float(bounds.get("height", 65.37)))
 	_build_floor()
-	_build_walls(geometry.get("walls", []))
-	_build_doors(geometry.get("doors", []), geometry.get("walls", []))
-	_build_ceiling_fixtures(geometry.get("rooms", []))
 	await get_tree().process_frame
-	_build_room_lighting(geometry.get("rooms", []))
-	await get_tree().process_frame
+	await _build_walls(geometry.get("walls", []))
+	await _build_doors(geometry.get("doors", []), geometry.get("walls", []))
+	await _build_ceiling_fixtures(geometry.get("rooms", []))
+	await _build_room_lighting(geometry.get("rooms", []))
 	var template: Dictionary = manifest.get("templates", {}).get(active_floor_id, {})
 	var room_by_id: Dictionary = {}
 	for room_variant in geometry.get("rooms", []):
@@ -192,6 +191,7 @@ func _build_floor() -> void:
 		add_child(line)
 
 func _build_walls(wall_records: Array) -> void:
+	var processed := 0
 	for record_variant in wall_records:
 		if not record_variant is Dictionary:
 			continue
@@ -225,6 +225,9 @@ func _build_walls(wall_records: Array) -> void:
 			cursor = maxf(cursor, opening_range.y)
 		if cursor < end_value:
 			_add_wall_segment(horizontal, fixed_value, cursor, end_value, thickness, String(wall.get("id", "Wall")) + "_" + str(segment_index))
+		processed += 1
+		if processed % 8 == 0:
+			await get_tree().process_frame
 
 func _add_wall_segment(horizontal: bool, fixed_value: float, start_value: float, end_value: float, thickness: float, segment_name: String) -> void:
 	var length := end_value - start_value
@@ -249,6 +252,7 @@ func _add_wall_segment(horizontal: bool, fixed_value: float, start_value: float,
 	_static_box(self, rail_pos, rail_size, Color("#a9b6b8"), false)
 
 func _build_ceiling_fixtures(room_records: Array) -> void:
+	var processed := 0
 	# A restrained, emissive ceiling panel per authored room adds visual
 	# orientation and hospital lighting cues without altering floorplan data.
 	var panel_material := StandardMaterial3D.new()
@@ -272,8 +276,12 @@ func _build_ceiling_fixtures(room_records: Array) -> void:
 		panel.material_override = panel_material
 		panel.position = Vector3(float(room.get("x", 0.0)) + width * 0.5, WALL_HEIGHT - 0.08, float(room.get("y", 0.0)) + depth * 0.5)
 		add_child(panel)
+		processed += 1
+		if processed % 8 == 0:
+			await get_tree().process_frame
 
 func _build_room_lighting(room_records: Array) -> void:
+	var processed := 0
 	for room_variant in room_records:
 		if not room_variant is Dictionary:
 			continue
@@ -290,6 +298,9 @@ func _build_room_lighting(room_records: Array) -> void:
 		light.omni_range = clampf(maxf(width, depth) * 0.9, 4.0, 10.0)
 		light.shadow_enabled = false
 		add_child(light)
+		processed += 1
+		if processed % 8 == 0:
+			await get_tree().process_frame
 
 	var t := 0.3
 	var x0 := floor_bounds.position.x
@@ -307,6 +318,7 @@ func _build_room_lighting(room_records: Array) -> void:
 
 func _build_doors(door_records: Array, wall_records: Array) -> void:
 	var seen_positions: Array[Vector2] = []
+	var processed := 0
 	for door_variant in door_records:
 		if not door_variant is Dictionary:
 			continue
@@ -352,6 +364,9 @@ func _build_doors(door_records: Array, wall_records: Array) -> void:
 		var panel_size := Vector3(0.12, 2.35, width) if horizontal else Vector3(width, 2.35, 0.12)
 		var panel_pos := Vector3(x - width * 0.5, 1.18, z + width * 0.5) if horizontal else Vector3(x + width * 0.5, 1.18, z - width * 0.5)
 		_static_box(self, panel_pos, panel_size, Color("#8b684d"), true).name = "Door_" + id
+		processed += 1
+		if processed % 4 == 0:
+			await get_tree().process_frame
 
 func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> void:
 	var object_id := String(item.get("object_id", ""))
