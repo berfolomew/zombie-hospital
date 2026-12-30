@@ -17,6 +17,7 @@ var camera: Camera3D
 var status_label: Label
 var touch_move := Vector2.ZERO
 var look_touch_active := false
+var look_touch_index := -1
 var last_look_position := Vector2.ZERO
 var yaw := 0.0
 var pitch := 0.0
@@ -36,6 +37,12 @@ var asset_templates: Dictionary = {}
 var asset_requests: Dictionary = {}
 var material_cache: Dictionary = {}
 var asset_status_text := "3D props: checking available assets…"
+
+func _exit_tree() -> void:
+	for template_variant in asset_templates.values():
+		if template_variant is Node and is_instance_valid(template_variant):
+			template_variant.free()
+	asset_templates.clear()
 
 func _ready() -> void:
 	if get_tree().root.has_meta("zombie_hospital_active_floor"):
@@ -359,7 +366,7 @@ func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> 
 	group.rotation.y = deg_to_rad(float(item.get("rotation_deg", 0.0)))
 	add_child(group)
 	var color := _object_color(kind, String(record.get("category", "")))
-	if kind.contains("bed") or kind.contains("stretcher") or kind.contains("patient_trolley"):
+	if _is_bed(kind):
 		var bed_depth := maxf(d, 1.35)
 		_static_box(group, Vector3(0, 0.53, 0), Vector3(w, 0.16, bed_depth), Color("#78858a"), false)
 		_static_box(group, Vector3(0, 0.68, 0), Vector3(w*0.94, 0.18, bed_depth*0.94), Color("#edf0ec"), false)
@@ -440,8 +447,11 @@ func _static_cylinder(parent: Node3D, pos: Vector3, radius: float, height: float
 	node.position = pos
 	parent.add_child(node)
 
+func _is_bed(kind: String) -> bool:
+	return (kind.contains("bed") and not kind.contains("bedside") and not kind.contains("bedpan") and not kind.contains("overbed")) or kind.contains("stretcher") or kind == "patient_trolley"
+
 func _object_color(kind: String, category: String) -> Color:
-	if kind.contains("bed") or kind.contains("stretcher"): return Color("#dce2e3")
+	if _is_bed(kind): return Color("#dce2e3")
 	if kind.contains("chair") or kind.contains("sofa"): return Color("#527b88")
 	if kind.contains("cabinet") or kind.contains("locker"): return Color("#b5bdc0")
 	if kind.contains("medical") or category.contains("medical") or category.contains("diagnostic"): return Color("#d6e2e5")
@@ -658,14 +668,17 @@ func _unhandled_input(event: InputEvent) -> void:
 		_apply_look(event.relative)
 	elif event is InputEventScreenTouch:
 		var touch := event as InputEventScreenTouch
-		if touch.pressed and touch.position.x > get_viewport().get_visible_rect().size.x * 0.35:
+		if touch.pressed and touch.position.x > get_viewport().get_visible_rect().size.x * 0.35 and not look_touch_active:
 			look_touch_active = true
+			look_touch_index = touch.index
 			last_look_position = touch.position
-		elif not touch.pressed:
+		elif not touch.pressed and touch.index == look_touch_index:
 			look_touch_active = false
+			look_touch_index = -1
 	elif event is InputEventScreenDrag and look_touch_active:
 		var drag := event as InputEventScreenDrag
-		_apply_look(drag.relative)
+		if drag.index == look_touch_index:
+			_apply_look(drag.relative)
 
 func _apply_look(relative: Vector2) -> void:
 	yaw -= relative.x * LOOK_SENSITIVITY
@@ -740,7 +753,6 @@ func _set_touch_direction(label: String, pressed: bool) -> void:
 		touch_move += delta
 	else:
 		touch_move -= delta
-	touch_move = touch_move.limit_length(1.0)
 
 func _switch_floor(floor_id: String) -> void:
 	if floor_id == active_floor_id:
