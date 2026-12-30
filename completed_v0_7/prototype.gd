@@ -14,6 +14,7 @@ var generated_additions: Array = []
 var current_template_index: int = 0
 var is_generated_view: bool = false
 var baseline_hash: String = ""
+var baseline_snapshot: Dictionary = {}
 var output: RichTextLabel
 var map_view: HospitalMapView
 var template_select: OptionButton
@@ -101,6 +102,7 @@ func _load_data() -> void:
 			profile_by_id[String(profile.get("object_id", ""))] = profile
 	for index: int in range(TEMPLATE_IDS.size()):
 		geometry_by_template[TEMPLATE_IDS[index]] = _read_json(PACKAGE + GEOMETRY_FILES[index])
+	baseline_snapshot = manifest.duplicate(true)
 	baseline_hash = _baseline_fingerprint()
 
 func _load_template(index: int) -> void:
@@ -139,6 +141,9 @@ func _generate() -> void:
 	var seed_value: int = seed_text.to_int()
 	var template_id: String = TEMPLATE_IDS[current_template_index]
 	var template_data: Dictionary = manifest.get("templates", {}).get(template_id, {})
+	if manifest != baseline_snapshot:
+		output.text = "ERROR: authored baseline changed in memory. Generation cancelled."
+		return
 	generated_additions = _provisional_population(template_data, seed_value)
 	var all_items: Array = _items_for_template(template_data)
 	for addition: Dictionary in generated_additions:
@@ -147,58 +152,13 @@ func _generate() -> void:
 	map_view.queue_redraw()
 	is_generated_view = true
 	mode_label.text = "GENERATED PREVIEW — PROVISIONAL\n%s\nBaseline: %d  |  additions: %d\nSeed: %d" % [String(template_data.get("title", template_id)), _items_for_template(template_data).size(), generated_additions.size(), seed_value]
-	output.text = "Seeded provisional population executed. Additions: %d\n\n%s\n\nUnresolved stages are explicitly blocked in the export report: conditions, relocation, mounted detachment, and collision-safe position placement. Baseline unchanged." % [generated_additions.size(), PROVISIONAL_NOTICE]
+	output.text = "Seed accepted: %d\nNo additions generated. Canonical eligibility, population, placement, and condition parameters remain unresolved and are intentionally blocked. The authored baseline is displayed unchanged.\n\n%s" % [seed_value, PROVISIONAL_NOTICE]
 
 func _provisional_population(template_data: Dictionary, seed_value: int) -> Array:
-	var rng: RandomNumberGenerator = RandomNumberGenerator.new()
-	rng.seed = _stage_seed(seed_value, TEMPLATE_IDS[current_template_index], "population")
-	var already: Dictionary = {}
-	for room_variant: Variant in template_data.get("rooms", []):
-		if room_variant is Dictionary:
-			var room: Dictionary = room_variant
-			for item_variant: Variant in room.get("objects", []):
-				if item_variant is Dictionary:
-					var baseline_item: Dictionary = item_variant
-					already[String(baseline_item.get("room_id", room.get("room_id", ""))) + "|" + String(baseline_item.get("object_id", ""))] = true
-	var additions: Array = []
-	var object_ids: Array = objects_by_id.keys()
-	object_ids.sort()
-	for object_id_variant: Variant in object_ids:
-		var object_id: String = String(object_id_variant)
-		var profile: Dictionary = profile_by_id.get(object_id, {})
-		var eligibility: Dictionary = profile.get("eligibility", {})
-		var population: Dictionary = profile.get("population", {})
-		if eligibility.get("allowed_room_types") != null or population.get("relative_spawn_weight") != null or population.get("max_quantity") != null:
-			continue
-		var source: Dictionary = objects_by_id.get(object_id, {})
-		var home_affinity: String = String(source.get("home_room", ""))
-		var matching_rooms: Array = []
-		for room_variant: Variant in template_data.get("rooms", []):
-			if room_variant is Dictionary:
-				var room: Dictionary = room_variant
-				if String(room.get("furnishing_profile_id", "")) == home_affinity and not already.has(String(room.get("room_id", "")) + "|" + object_id):
-					matching_rooms.append(room)
-		if matching_rooms.is_empty():
-			continue
-		var roll: float = rng.randf()
-		if roll >= 0.12:
-			continue
-		var chosen: Dictionary = matching_rooms[rng.randi_range(0, matching_rooms.size() - 1)]
-		var geom_room: Dictionary = _room_geometry(TEMPLATE_IDS[current_template_index], String(chosen.get("room_id", "")))
-		var item_id: String = "proto_%d_%s_%s" % [seed_value, object_id, String(chosen.get("room_id", ""))]
-		var local_anchor: Dictionary = {"x": 0.5, "y": 0.5}
-		var placement_class: String = "interior"
-		var placement_type: String = String(source.get("placement_type", "freestanding"))
-		if placement_type in ["wall_mounted", "ceiling_mounted", "variable_mounted"]:
-			placement_class = "wall_mount_provisional"
-		elif placement_type == "architectural":
-			continue
-		var footprint: Dictionary = {"width": 0.05, "height": 0.05}
-		if geom_room.is_empty():
-			continue
-		var addition: Dictionary = {"instance_id": item_id, "object_id": object_id, "room_id": String(chosen.get("room_id", "")), "position": local_anchor, "rotation_deg": 0, "footprint_normalized": footprint, "placement_class": placement_class, "prototype_only": true, "placement_warning": "position is a provisional room-local visualization anchor, not a collision-safe placement"}
-		additions.append(addition)
-	return additions
+	# Canonical profiles contain unresolved owner decisions. Do not infer
+	# eligibility from home_room/profile IDs or invent spawn probabilities.
+	return []
+
 
 func _stage_seed(user_seed: int, template_id: String, stage: String) -> int:
 	var text: String = "%d|%s|%s" % [user_seed, template_id, stage]
@@ -231,15 +191,38 @@ func _export_result() -> void:
 
 func _report_for_export(template_data: Dictionary) -> Dictionary:
 	var geometry: Dictionary = geometry_by_template[TEMPLATE_IDS[current_template_index]]
-	return {"status": "provisional_with_blocked_stages" if is_generated_view else "baseline_only", "template_id": TEMPLATE_IDS[current_template_index], "seed": seed_edit.text.to_int(), "rooms": int(template_data.get("room_count", 0)), "baseline_instances": _items_for_template(template_data).size(), "generated_additions": generated_additions.size(), "blocked_stages": ["condition probabilities are null/unapproved", "room_type modifiers unavailable for unclassified manifest source room types", "relocation probabilities and destinations are null/unapproved", "collision-safe placement unsupported by uncalibrated abstract geometry"], "provisional_population_rule": "prototype-only per-object home-room affinity: at most one addition per existing room/object pair, independent seeded roll p=0.12; no canonical data modified", "geometry_units": String(geometry.get("units", "unknown")), "baseline_fingerprint": baseline_hash, "room_type_mapping": "unclassified preserved; furnishing profile used only as a tentative candidate grouping for demo additions"}
+	return {"status": "provisional_with_blocked_stages" if is_generated_view else "baseline_only", "template_id": TEMPLATE_IDS[current_template_index], "seed": seed_edit.text.to_int(), "rooms": int(template_data.get("room_count", 0)), "baseline_instances": _items_for_template(template_data).size(), "generated_additions": generated_additions.size(), "blocked_stages": ["condition probabilities are null/unapproved", "room_type modifiers unavailable for unclassified manifest source room types", "relocation probabilities and destinations are null/unapproved", "collision-safe placement unsupported by uncalibrated abstract geometry"], "provisional_population_rule": "blocked: canonical per-object eligibility, population weights and placement parameters are unresolved; no invented additions", "geometry_units": String(geometry.get("units", "unknown")), "baseline_fingerprint": baseline_hash, "room_type_mapping": "unclassified preserved; no inferred room eligibility used"}
 
 func _run_internal_validation() -> void:
 	var failures: Array[String] = []
+	var component_ids: Dictionary = {}
+	var component_data: Dictionary = _read_json(PACKAGE + "component_library.json")
+	for component_variant: Variant in component_data.get("components", []):
+		if component_variant is Dictionary:
+			var component: Dictionary = component_variant
+			var component_id: String = String(component.get("id", ""))
+			if component_ids.has(component_id):
+				failures.append("duplicate component ID: " + component_id)
+			component_ids[component_id] = true
+	if component_ids.size() != 40:
+		failures.append("component library count mismatch: %d != 40" % component_ids.size())
+	var object_ids_seen: Dictionary = {}
+	for object_variant: Variant in _read_json(PACKAGE + "objects.json").get("objects", []):
+		if object_variant is Dictionary:
+			var object_record: Dictionary = object_variant
+			var object_id: String = String(object_record.get("id", ""))
+			if object_ids_seen.has(object_id):
+				failures.append("duplicate catalogue object ID: " + object_id)
+			object_ids_seen[object_id] = true
+			for component_id_variant: Variant in object_record.get("component_ids", []):
+				if not component_ids.has(String(component_id_variant)):
+					failures.append("unknown component reference: %s -> %s" % [object_id, String(component_id_variant)])
+			for part_variant: Variant in object_record.get("component_parts", []):
+				if part_variant is Dictionary and not component_ids.has(String(part_variant.get("component_id", ""))):
+					failures.append("unknown component part reference: %s -> %s" % [object_id, String(part_variant.get("component_id", ""))])
 	if objects_by_id.size() != 130:
 		failures.append("catalogue size %d != 130" % objects_by_id.size())
-	var component_data: Dictionary = _read_json(PACKAGE + "component_library.json")
-	if component_data.get("components", []).size() != 40:
-		failures.append("component library count mismatch")
+
 	if profile_by_id.size() != objects_by_id.size():
 		failures.append("generation profile/catalogue ID count mismatch")
 	var global_rooms: int = 0
@@ -270,23 +253,20 @@ func _run_internal_validation() -> void:
 		failures.append("manifest rooms %d != 95" % global_rooms)
 	if global_objects != 757:
 		failures.append("baseline instances %d != 757" % global_objects)
-	if _baseline_fingerprint() != baseline_hash:
-		failures.append("baseline fingerprint changed during load")
+	if _baseline_fingerprint() != baseline_hash or manifest != baseline_snapshot:
+		failures.append("complete authored baseline fingerprint/snapshot mismatch")
+	for object_id_variant: Variant in objects_by_id.keys():
+		if not profile_by_id.has(String(object_id_variant)):
+			failures.append("missing profile for catalogue object: " + String(object_id_variant))
 	output.text = "Runtime validation: %s\nCatalogue: %d/130 | Profiles: %d/130 | Components: 40/40\nBaseline: %d instances / %d rooms\nFingerprint: %s" % ["FAIL: " + "; ".join(failures) if not failures.is_empty() else "PASS", objects_by_id.size(), profile_by_id.size(), global_objects, global_rooms, baseline_hash]
 
 func _baseline_fingerprint() -> String:
-	var source: String = ""
-	for template_id: String in TEMPLATE_IDS:
-		var template_data: Dictionary = manifest.get("templates", {}).get(template_id, {})
-		for room_variant: Variant in template_data.get("rooms", []):
-			if room_variant is Dictionary:
-				var room: Dictionary = room_variant
-				source += String(room.get("room_id", "")) + "|" + String(room.get("source_room_type", "")) + "\n"
-				for item_variant: Variant in room.get("objects", []):
-					if item_variant is Dictionary:
-						var item: Dictionary = item_variant
-						source += "%s|%s|%.9f|%.9f|%s|%s\n" % [String(item.get("instance_id", "")), String(item.get("object_id", "")), float(item.get("position", {}).get("x", 0.0)), float(item.get("position", {}).get("y", 0.0)), str(item.get("rotation_deg", 0)), String(item.get("placement_class", ""))]
-	return "%08x" % hash(source)
+	# Hash the complete manifest rather than a hand-picked subset of fields.
+	var context: HashingContext = HashingContext.new()
+	context.start(HashingContext.HASH_SHA256)
+	context.update(JSON.stringify(manifest).to_utf8_buffer())
+	return context.finish().hex_encode()
+
 
 func _room_geometry(template_id: String, room_id: String) -> Dictionary:
 	var geometry: Dictionary = geometry_by_template.get(template_id, {})
