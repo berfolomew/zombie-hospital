@@ -151,7 +151,7 @@ func _generate() -> void:
 	map_view.furnishings = all_items
 	map_view.queue_redraw()
 	is_generated_view = true
-	mode_label.text = "GENERATED PREVIEW — PROVISIONAL\n%s\nBaseline: %d  |  additions: %d\nSeed: %d" % [String(template_data.get("title", template_id)), _items_for_template(template_data).size(), generated_additions.size(), seed_value]
+	mode_label.text = "GENERATION BLOCKED — BASELINE ONLY\n%s\nBaseline: %d  |  additions: %d\nSeed: %d" % [String(template_data.get("title", template_id)), _items_for_template(template_data).size(), generated_additions.size(), seed_value]
 	output.text = "Seed accepted: %d\nNo additions generated. Canonical eligibility, population, placement, and condition parameters remain unresolved and are intentionally blocked. The authored baseline is displayed unchanged.\n\n%s" % [seed_value, PROVISIONAL_NOTICE]
 
 func _provisional_population(template_data: Dictionary, seed_value: int) -> Array:
