@@ -9,436 +9,436 @@
       "width_tiles": 96,
       "height_tiles": 79,
       "tile_pixels": 16,
-      "geometry_status": "approximate_first_pass",
+      "geometry_status": "freeform_connected_layout",
       "rooms": [
         {
           "id": "normal_ward_804_1",
           "name": "Normal Ward 804",
           "room_type": "patient_room",
-          "x": 1326.08,
+          "x": 86.4,
           "y": 0,
           "width": 208.16,
           "height": 208.48,
           "source_room_type": "patient_ward",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "pediatric_ward_805_2",
           "name": "Pediatric Ward 805",
           "room_type": "patient_room",
-          "x": 1326.08,
-          "y": 210.24,
+          "x": 313.76,
+          "y": 0,
           "width": 208.16,
           "height": 218.72,
           "source_room_type": "patient_ward",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "special_ward_803_3",
           "name": "Special Ward 803",
           "room_type": "patient_room",
-          "x": 1114.4,
+          "x": 541.12,
           "y": 0,
           "width": 209.92,
           "height": 208.48,
           "source_room_type": "patient_ward",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "orthopedic_ward_802_4",
           "name": "Orthopedic Ward 802",
           "room_type": "patient_room",
-          "x": 906.24,
+          "x": 770.24,
           "y": 0,
           "width": 206.56,
           "height": 208.48,
           "source_room_type": "patient_ward",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "ward_801_5",
           "name": "Ward 801",
           "room_type": "patient_room",
-          "x": 692.96,
+          "x": 996,
           "y": 0,
           "width": 211.68,
           "height": 208.48,
           "source_room_type": "patient_ward",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "ward_800_6",
           "name": "Ward 800",
           "room_type": "patient_room",
-          "x": 481.28,
-          "y": 0,
+          "x": 86.4,
+          "y": 285.92,
           "width": 209.92,
           "height": 208.48,
           "source_room_type": "patient_ward",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "operating_room_1_305_7",
           "name": "Operating Room 1 (305)",
           "room_type": "operating_room",
-          "x": 769.76,
-          "y": 290.56,
+          "x": 315.52,
+          "y": 285.92,
           "width": 262.88,
           "height": 205.12,
           "source_room_type": "operating_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "operating_room_2_306_8",
           "name": "Operating Room 2 (306)",
           "room_type": "operating_room",
-          "x": 1032.48,
-          "y": 290.56,
+          "x": 597.6,
+          "y": 285.92,
           "width": 256,
           "height": 205.12,
           "source_room_type": "operating_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "delivery_labor_310_9",
           "name": "Delivery Labor 310",
           "room_type": "delivery_room",
-          "x": 1112.8,
-          "y": 515.2,
+          "x": 872.8,
+          "y": 285.92,
           "width": 126.24,
           "height": 99.04,
           "source_room_type": "delivery_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "delivery_labor_309_10",
           "name": "Delivery Labor 309",
           "room_type": "delivery_room",
-          "x": 1239.04,
-          "y": 515.2,
+          "x": 1018.24,
+          "y": 285.92,
           "width": 126.24,
           "height": 99.04,
           "source_room_type": "delivery_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "delivery_labor_308_11",
           "name": "Delivery Labor 308",
           "room_type": "delivery_room",
-          "x": 1365.28,
-          "y": 515.2,
+          "x": 86.4,
+          "y": 561.6,
           "width": 126.24,
           "height": 99.04,
           "source_room_type": "delivery_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "sterile_storage_307_12",
           "name": "Sterile Storage 307",
           "room_type": "sterile_storage",
-          "x": 1365.28,
-          "y": 616,
+          "x": 231.84,
+          "y": 561.6,
           "width": 128,
           "height": 102.56,
           "source_room_type": "sterile_storage",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "laboratory_office_202_13",
           "name": "Laboratory Office 202",
           "room_type": "laboratory",
-          "x": 479.52,
-          "y": 452.8,
+          "x": 379.04,
+          "y": 561.6,
           "width": 213.28,
           "height": 153.76,
           "source_room_type": "laboratory",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "laboratory_204_14",
           "name": "Laboratory 204",
           "room_type": "laboratory",
-          "x": 348.16,
-          "y": 606.56,
+          "x": 611.52,
+          "y": 561.6,
           "width": 343.04,
           "height": 167.52,
           "source_room_type": "laboratory",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "dental_clinic_201_15",
           "name": "Dental Clinic 201",
           "room_type": "clinic",
-          "x": 691.2,
-          "y": 604.96,
+          "x": 973.76,
+          "y": 561.6,
           "width": 110.88,
           "height": 112.8,
           "source_room_type": "clinic",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "dental_exam_200_16",
           "name": "Dental Exam 200",
           "room_type": "clinic",
-          "x": 802.08,
-          "y": 604.96,
+          "x": 86.4,
+          "y": 796.32,
           "width": 110.88,
           "height": 112.8,
           "source_room_type": "clinic",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "examination_office_208_17",
           "name": "Examination Office 208",
           "room_type": "clinic",
-          "x": 692.96,
-          "y": 493.92,
+          "x": 216.48,
+          "y": 796.32,
           "width": 109.28,
           "height": 111.04,
           "source_room_type": "clinic",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "pharmacy_400_18",
           "name": "Pharmacy 400",
           "room_type": "pharmacy",
-          "x": 0,
-          "y": 916,
+          "x": 344.96,
+          "y": 796.32,
           "width": 271.36,
           "height": 129.92,
           "source_room_type": "pharmacy",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "kitchen_500_19",
           "name": "Kitchen 500",
           "room_type": "kitchen",
-          "x": 136.48,
-          "y": 775.84,
+          "x": 635.52,
+          "y": 796.32,
           "width": 134.88,
           "height": 138.4,
           "source_room_type": "kitchen",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "laundry_501_20",
           "name": "Laundry 501",
           "room_type": "utility",
-          "x": 0,
-          "y": 775.84,
+          "x": 789.6,
+          "y": 796.32,
           "width": 134.88,
           "height": 138.4,
           "source_room_type": "utility",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "ct_scanner_604_21",
           "name": "CT Scanner 604",
           "room_type": "imaging",
-          "x": 0,
-          "y": 630.56,
+          "x": 86.4,
+          "y": 1001.92,
           "width": 189.44,
           "height": 141.76,
           "source_room_type": "imaging",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "imaging_waiting_606_22",
           "name": "Imaging Waiting 606",
           "room_type": "waiting",
-          "x": 0,
-          "y": 502.4,
+          "x": 295.04,
+          "y": 1001.92,
           "width": 271.36,
           "height": 126.4,
           "source_room_type": "waiting",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "adult_emergency_room_702_23",
           "name": "Adult Emergency Room 702",
           "room_type": "emergency",
-          "x": 0,
-          "y": 210.24,
+          "x": 585.6,
+          "y": 1001.92,
           "width": 271.36,
           "height": 240.96,
           "source_room_type": "emergency",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "pediatric_emergency_room_703_24",
           "name": "Pediatric Emergency Room 703",
           "room_type": "emergency",
-          "x": 0,
-          "y": 0,
+          "x": 876.16,
+          "y": 1001.92,
           "width": 271.36,
           "height": 208.48,
           "source_room_type": "emergency",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "main_entrance_25",
           "name": "Main Entrance",
           "room_type": "entrance",
-          "x": 273.12,
-          "y": 1045.76,
+          "x": 1166.72,
+          "y": 1001.92,
           "width": 204.8,
           "height": 208.48,
           "source_room_type": "entrance",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_office_109_26",
           "name": "Exam Office 109",
           "room_type": "clinic",
-          "x": 481.28,
-          "y": 847.52,
+          "x": 86.4,
+          "y": 1310.08,
           "width": 105.76,
           "height": 194.88,
           "source_room_type": "clinic",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_office_108_27",
           "name": "Exam Office 108",
           "room_type": "clinic",
-          "x": 587.04,
-          "y": 847.52,
+          "x": 211.36,
+          "y": 1310.08,
           "width": 105.76,
           "height": 194.88,
           "source_room_type": "clinic",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_office_107_28",
           "name": "Exam Office 107",
           "room_type": "clinic",
-          "x": 692.96,
-          "y": 847.52,
+          "x": 336.32,
+          "y": 1310.08,
           "width": 105.76,
           "height": 194.88,
           "source_room_type": "clinic",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_office_106_29",
           "name": "Exam Office 106",
           "room_type": "clinic",
-          "x": 798.72,
-          "y": 847.52,
+          "x": 461.28,
+          "y": 1310.08,
           "width": 105.76,
           "height": 194.88,
           "source_room_type": "clinic",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_office_105_30",
           "name": "Exam Office 105",
           "room_type": "clinic",
-          "x": 904.48,
-          "y": 847.52,
+          "x": 586.24,
+          "y": 1310.08,
           "width": 105.76,
           "height": 194.88,
           "source_room_type": "clinic",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "administration_office_101",
           "name": "Administration Office 101",
           "room_type": "unclassified",
-          "x": 273.12,
-          "y": 847.52,
+          "x": 86.4,
+          "y": 1572.16,
           "width": 204.8,
           "height": 194.88,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "office_701",
           "name": "Office 701",
           "room_type": "unclassified",
-          "x": 271.36,
-          "y": 290.56,
+          "x": 310.4,
+          "y": 1572.16,
           "width": 208.16,
           "height": 162.24,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "ultrasound_603",
           "name": "Ultrasound 603",
           "room_type": "unclassified",
-          "x": 0,
-          "y": 453.6,
+          "x": 537.76,
+          "y": 1572.16,
           "width": 134.88,
           "height": 48.8,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "x_ray_601",
           "name": "X-Ray 601",
           "room_type": "unclassified",
-          "x": 136.48,
-          "y": 453.6,
+          "x": 691.84,
+          "y": 1572.16,
           "width": 134.88,
           "height": 48.8,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_304",
           "name": "Exam 304",
           "room_type": "unclassified",
-          "x": 802.24,
-          "y": 495.68,
+          "x": 845.92,
+          "y": 1572.16,
           "width": 62.08,
           "height": 118.56,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "male_changing_303",
           "name": "Male Changing 303",
           "room_type": "unclassified",
-          "x": 864.32,
-          "y": 495.68,
+          "x": 86.4,
+          "y": 1834.24,
           "width": 62.08,
           "height": 118.56,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "nurse_station_316",
           "name": "Nurse Station 316",
           "room_type": "unclassified",
-          "x": 926.4,
-          "y": 495.68,
+          "x": 167.68,
+          "y": 1834.24,
           "width": 62.08,
           "height": 118.56,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "female_changing_301",
           "name": "Female Changing 301",
           "room_type": "unclassified",
-          "x": 988.48,
-          "y": 495.68,
+          "x": 248.96,
+          "y": 1834.24,
           "width": 62.08,
           "height": 118.56,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_302",
           "name": "Exam 302",
           "room_type": "unclassified",
-          "x": 1050.56,
-          "y": 495.68,
+          "x": 330.24,
+          "y": 1834.24,
           "width": 62.08,
           "height": 118.56,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+          "geometry_status": "freeform_connected_layout"
         }
       ]
     },
@@ -450,491 +450,491 @@
       "width_tiles": 96,
       "height_tiles": 63,
       "tile_pixels": 16,
-      "geometry_status": "approximate_first_pass",
+      "geometry_status": "freeform_connected_layout",
       "rooms": [
         {
           "id": "doctor_s_office_nw_1",
           "name": "Doctor's Office NW",
           "room_type": "office",
-          "x": 66.56,
-          "y": 54.72,
+          "x": 86.4,
+          "y": 0,
           "width": 165.6,
           "height": 109.28,
           "source_room_type": "doctor_office",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_nw_1_2",
           "name": "Exam NW 1",
           "room_type": "exam_room",
-          "x": 233.76,
-          "y": 54.72,
+          "x": 271.2,
+          "y": 0,
           "width": 114.4,
           "height": 109.28,
           "source_room_type": "exam_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_nw_2_3",
           "name": "Exam NW 2",
           "room_type": "exam_room",
-          "x": 349.92,
-          "y": 54.72,
+          "x": 404.8,
+          "y": 0,
           "width": 109.28,
           "height": 109.28,
           "source_room_type": "exam_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "reception_4",
           "name": "Reception",
           "room_type": "reception",
-          "x": 641.76,
-          "y": 208.32,
+          "x": 533.28,
+          "y": 0,
           "width": 211.68,
           "height": 134.88,
           "source_room_type": "reception",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "nurse_station_nw_5",
           "name": "Nurse Station NW",
           "room_type": "nurse_station",
-          "x": 230.4,
-          "y": 215.2,
+          "x": 764.16,
+          "y": 0,
           "width": 227.04,
           "height": 129.76,
           "source_room_type": "nurse_station",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_west_upper_6",
           "name": "Exam West Upper",
           "room_type": "exam_room",
-          "x": 66.56,
-          "y": 167.36,
+          "x": 86.4,
+          "y": 202.08,
           "width": 163.84,
           "height": 112.8,
           "source_room_type": "exam_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "doctor_s_office_west_mid_7",
           "name": "Doctor's Office West Mid",
           "room_type": "office",
-          "x": 66.56,
-          "y": 346.72,
+          "x": 269.44,
+          "y": 202.08,
           "width": 163.84,
           "height": 146.88,
           "source_room_type": "doctor_office",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_west_mid_8",
           "name": "Exam West Mid",
           "room_type": "exam_room",
-          "x": 66.56,
-          "y": 496.96,
+          "x": 452.48,
+          "y": 202.08,
           "width": 163.84,
           "height": 105.92,
           "source_room_type": "exam_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_west_lower_1_9",
           "name": "Exam West Lower 1",
           "room_type": "exam_room",
-          "x": 66.56,
-          "y": 606.4,
+          "x": 635.52,
+          "y": 202.08,
           "width": 163.84,
           "height": 111.04,
           "source_room_type": "exam_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_west_lower_2_10",
           "name": "Exam West Lower 2",
           "room_type": "exam_room",
-          "x": 66.56,
-          "y": 719.04,
+          "x": 818.56,
+          "y": 202.08,
           "width": 163.84,
           "height": 107.52,
           "source_room_type": "exam_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "treatment_west_1_12",
           "name": "Treatment West 1",
           "room_type": "treatment_room",
-          "x": 349.92,
-          "y": 344.96,
+          "x": 86.4,
+          "y": 416.16,
           "width": 143.36,
           "height": 227.2,
           "source_room_type": "treatment_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "treatment_west_2_13",
           "name": "Treatment West 2",
           "room_type": "treatment_room",
-          "x": 349.92,
-          "y": 573.92,
+          "x": 248.96,
+          "y": 416.16,
           "width": 143.36,
           "height": 249.44,
           "source_room_type": "treatment_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_west_inner_1_14",
           "name": "Exam West Inner 1",
           "room_type": "exam_room",
-          "x": 230.4,
-          "y": 344.96,
+          "x": 411.52,
+          "y": 416.16,
           "width": 117.76,
           "height": 114.4,
           "source_room_type": "exam_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_west_inner_2_15",
           "name": "Exam West Inner 2",
           "room_type": "exam_room",
-          "x": 230.4,
-          "y": 461.12,
+          "x": 548.48,
+          "y": 416.16,
           "width": 117.76,
           "height": 112.8,
           "source_room_type": "exam_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_west_inner_3_16",
           "name": "Exam West Inner 3",
           "room_type": "exam_room",
-          "x": 230.4,
-          "y": 575.52,
+          "x": 685.44,
+          "y": 416.16,
           "width": 117.76,
           "height": 116.16,
           "source_room_type": "exam_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "nurse_station_west_17",
           "name": "Nurse Station West",
           "room_type": "nurse_station",
-          "x": 230.4,
-          "y": 693.44,
+          "x": 86.4,
+          "y": 732.8,
           "width": 117.76,
           "height": 129.76,
           "source_room_type": "nurse_station",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "breakroom_18",
           "name": "Breakroom",
           "room_type": "staff_breakroom",
-          "x": 546.08,
-          "y": 348.48,
+          "x": 223.36,
+          "y": 732.8,
           "width": 197.92,
           "height": 222.08,
           "source_room_type": "staff_breakroom",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "ultrasound_west_1_19",
           "name": "Ultrasound West 1",
           "room_type": "imaging",
-          "x": 546.08,
-          "y": 572.16,
+          "x": 440.48,
+          "y": 732.8,
           "width": 197.92,
           "height": 124.64,
           "source_room_type": "imaging",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "ultrasound_west_2_20",
           "name": "Ultrasound West 2",
           "room_type": "imaging",
-          "x": 546.08,
-          "y": 698.56,
+          "x": 657.6,
+          "y": 732.8,
           "width": 197.92,
           "height": 124.64,
           "source_room_type": "imaging",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "records_21",
           "name": "Records",
           "room_type": "records",
-          "x": 747.52,
-          "y": 348.48,
+          "x": 874.72,
+          "y": 732.8,
           "width": 197.92,
           "height": 222.08,
           "source_room_type": "records",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "laboratory_22",
           "name": "Laboratory",
           "room_type": "laboratory",
-          "x": 747.52,
-          "y": 572.16,
+          "x": 86.4,
+          "y": 1022.08,
           "width": 197.92,
           "height": 124.64,
           "source_room_type": "laboratory",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "treatment_central_23",
           "name": "Treatment Central",
           "room_type": "treatment_room",
-          "x": 747.52,
-          "y": 698.56,
+          "x": 303.52,
+          "y": 1022.08,
           "width": 197.92,
           "height": 124.64,
           "source_room_type": "treatment_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "counseling_24",
           "name": "Counseling",
           "room_type": "consultation",
-          "x": 1000.16,
-          "y": 348.48,
+          "x": 520.64,
+          "y": 1022.08,
           "width": 269.6,
           "height": 138.4,
           "source_room_type": "consultation",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "office_east_1_25",
           "name": "Office East 1",
           "room_type": "office",
-          "x": 1000.16,
-          "y": 488.48,
+          "x": 809.44,
+          "y": 1022.08,
           "width": 269.6,
           "height": 116.16,
           "source_room_type": "office",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "office_east_2_26",
           "name": "Office East 2",
           "room_type": "office",
-          "x": 1000.16,
-          "y": 606.4,
+          "x": 1098.24,
+          "y": 1022.08,
           "width": 269.6,
           "height": 111.04,
           "source_room_type": "office",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "storage_and_housekeeping_27",
           "name": "Storage and Housekeeping",
           "room_type": "storage",
-          "x": 1000.16,
-          "y": 719.04,
+          "x": 86.4,
+          "y": 1227.68,
           "width": 269.6,
           "height": 107.52,
           "source_room_type": "storage",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "nurse_station_east_28",
           "name": "Nurse Station East",
           "room_type": "nurse_station",
-          "x": 1114.4,
-          "y": 215.2,
+          "x": 375.2,
+          "y": 1227.68,
           "width": 155.36,
           "height": 129.76,
           "source_room_type": "nurse_station",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "doctor_s_office_ne_29",
           "name": "Doctor's Office NE",
           "room_type": "office",
-          "x": 1264.64,
-          "y": 54.72,
+          "x": 549.76,
+          "y": 1227.68,
           "width": 167.2,
           "height": 109.28,
           "source_room_type": "doctor_office",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_east_upper_30",
           "name": "Exam East Upper",
           "room_type": "exam_room",
-          "x": 1036,
-          "y": 54.72,
+          "x": 736.16,
+          "y": 1227.68,
           "width": 228.64,
           "height": 109.28,
           "source_room_type": "exam_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_east_side_31",
           "name": "Exam East Side",
           "room_type": "exam_room",
-          "x": 1300.8,
-          "y": 167.36,
+          "x": 984,
+          "y": 1227.68,
           "width": 131.04,
           "height": 112.8,
           "source_room_type": "exam_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "doctor_s_office_east_mid_32",
           "name": "Doctor's Office East Mid",
           "room_type": "office",
-          "x": 1300.8,
-          "y": 346.72,
+          "x": 86.4,
+          "y": 1424.64,
           "width": 131.04,
           "height": 146.88,
           "source_room_type": "doctor_office",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_east_mid_33",
           "name": "Exam East Mid",
           "room_type": "exam_room",
-          "x": 1300.8,
-          "y": 496.96,
+          "x": 236.64,
+          "y": 1424.64,
           "width": 131.04,
           "height": 105.92,
           "source_room_type": "exam_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_east_lower_1_34",
           "name": "Exam East Lower 1",
           "room_type": "exam_room",
-          "x": 1300.8,
-          "y": 606.4,
+          "x": 386.88,
+          "y": 1424.64,
           "width": 131.04,
           "height": 111.04,
           "source_room_type": "exam_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_east_lower_2_35",
           "name": "Exam East Lower 2",
           "room_type": "exam_room",
-          "x": 1300.8,
-          "y": 719.04,
+          "x": 537.12,
+          "y": 1424.64,
           "width": 131.04,
           "height": 107.52,
           "source_room_type": "exam_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "doctor_s_office_south_36",
           "name": "Doctor's Office South West",
           "room_type": "unclassified",
-          "x": 66.56,
-          "y": 874.56,
+          "x": 687.36,
+          "y": 1424.64,
           "width": 165.6,
           "height": 112.8,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_south_37",
           "name": "Exam South 1",
           "room_type": "unclassified",
-          "x": 233.76,
-          "y": 874.56,
+          "x": 86.4,
+          "y": 1638.72,
           "width": 114.4,
           "height": 112.8,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_south_38",
           "name": "Exam South 2",
           "room_type": "unclassified",
-          "x": 349.92,
-          "y": 874.56,
+          "x": 220,
+          "y": 1638.72,
           "width": 114.4,
           "height": 112.8,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_south_39",
           "name": "Exam South 3",
           "room_type": "unclassified",
-          "x": 466.08,
-          "y": 874.56,
+          "x": 353.6,
+          "y": 1638.72,
           "width": 114.4,
           "height": 112.8,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "doctor_s_office_south_40",
           "name": "Doctor's Office South 2",
           "room_type": "unclassified",
-          "x": 582.24,
-          "y": 874.56,
+          "x": 487.2,
+          "y": 1638.72,
           "width": 129.76,
           "height": 112.8,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "doctor_s_office_south_41",
           "name": "Doctor's Office South 3",
           "room_type": "unclassified",
-          "x": 713.76,
-          "y": 874.56,
+          "x": 636.16,
+          "y": 1638.72,
           "width": 194.56,
           "height": 112.8,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_south_42",
           "name": "Exam South 4",
           "room_type": "unclassified",
-          "x": 909.28,
-          "y": 874.56,
+          "x": 86.4,
+          "y": 1818.72,
           "width": 128,
           "height": 112.8,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_south_43",
           "name": "Exam South 5",
           "room_type": "unclassified",
-          "x": 1039.04,
-          "y": 874.56,
+          "x": 233.6,
+          "y": 1818.72,
           "width": 126.4,
           "height": 112.8,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "exam_south_44",
           "name": "Exam South 6",
           "room_type": "unclassified",
-          "x": 1167.2,
-          "y": 874.56,
+          "x": 379.2,
+          "y": 1818.72,
           "width": 128,
           "height": 112.8,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "doctor_s_office_south_45",
           "name": "Doctor's Office South East",
           "room_type": "unclassified",
-          "x": 1296.8,
-          "y": 874.56,
+          "x": 526.4,
+          "y": 1818.72,
           "width": 135.04,
           "height": 112.8,
           "source_room_type": "unclassified",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         }
       ]
     },
@@ -946,326 +946,326 @@
       "width_tiles": 112,
       "height_tiles": 56,
       "tile_pixels": 16,
-      "geometry_status": "approximate_first_pass",
+      "geometry_status": "freeform_connected_layout",
       "rooms": [
         {
           "id": "four_patient_room_nw_1",
           "name": "Four-Patient Room NW",
           "room_type": "patient_room",
-          "x": 66.56,
-          "y": 81.76,
+          "x": 86.4,
+          "y": 0,
           "width": 249.12,
           "height": 179.04,
           "source_room_type": "patient_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "single_patient_room_n1_2",
           "name": "Single Patient Room N1",
           "room_type": "patient_room",
-          "x": 317.44,
-          "y": 81.76,
+          "x": 354.72,
+          "y": 0,
           "width": 114.4,
           "height": 179.04,
           "source_room_type": "patient_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "single_patient_room_n2_3",
           "name": "Single Patient Room N2",
           "room_type": "patient_room",
-          "x": 433.44,
-          "y": 81.76,
+          "x": 488.32,
+          "y": 0,
           "width": 116,
           "height": 179.04,
           "source_room_type": "patient_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "single_patient_room_n3_4",
           "name": "Single Patient Room N3",
           "room_type": "patient_room",
-          "x": 551.2,
-          "y": 81.76,
+          "x": 623.52,
+          "y": 0,
           "width": 112.64,
           "height": 179.04,
           "source_room_type": "patient_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "four_patient_room_n2_5",
           "name": "Four-Patient Room N2",
           "room_type": "patient_room",
-          "x": 665.6,
-          "y": 81.76,
+          "x": 755.36,
+          "y": 0,
           "width": 221.92,
           "height": 179.04,
           "source_room_type": "patient_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "four_patient_room_n3_6",
           "name": "Four-Patient Room N3",
           "room_type": "patient_room",
-          "x": 889.12,
-          "y": 81.76,
+          "x": 86.4,
+          "y": 246.24,
           "width": 223.52,
           "height": 179.04,
           "source_room_type": "patient_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "four_patient_room_n4_7",
           "name": "Four-Patient Room N4",
           "room_type": "patient_room",
-          "x": 1114.4,
-          "y": 81.76,
+          "x": 329.12,
+          "y": 246.24,
           "width": 223.52,
           "height": 179.04,
           "source_room_type": "patient_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "two_patient_room_ne1_8",
           "name": "Two-Patient Room NE1",
           "room_type": "patient_room",
-          "x": 1339.68,
-          "y": 81.76,
+          "x": 571.84,
+          "y": 246.24,
           "width": 120,
           "height": 179.04,
           "source_room_type": "patient_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "four_patient_room_west_2_10",
           "name": "Four-Patient Room West 2",
           "room_type": "patient_room",
-          "x": 66.56,
-          "y": 262.56,
+          "x": 711.04,
+          "y": 246.24,
           "width": 249.12,
           "height": 182.4,
           "source_room_type": "patient_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "four_patient_room_west_3_11",
           "name": "Four-Patient Room West 3",
           "room_type": "patient_room",
-          "x": 66.56,
-          "y": 446.72,
+          "x": 979.36,
+          "y": 246.24,
           "width": 249.12,
           "height": 184.16,
           "source_room_type": "patient_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "four_patient_room_west_4_12",
           "name": "Four-Patient Room West 4",
           "room_type": "patient_room",
-          "x": 66.56,
-          "y": 632.48,
+          "x": 86.4,
+          "y": 497.6,
           "width": 249.12,
           "height": 180.64,
           "source_room_type": "patient_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "toilet_room_west_13",
           "name": "Toilet Room West",
           "room_type": "bathroom",
-          "x": 317.44,
-          "y": 328.96,
+          "x": 354.72,
+          "y": 497.6,
           "width": 117.76,
           "height": 138.08,
           "source_room_type": "bathroom",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "shower_room_west_14",
           "name": "Shower Room West",
           "room_type": "bathroom",
-          "x": 436.96,
-          "y": 328.96,
+          "x": 491.68,
+          "y": 497.6,
           "width": 114.4,
           "height": 138.08,
           "source_room_type": "bathroom",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "mechanical_room_west_15",
           "name": "Mechanical Room West",
           "room_type": "utility",
-          "x": 317.44,
-          "y": 468.8,
+          "x": 625.28,
+          "y": 497.6,
           "width": 117.76,
           "height": 69.92,
           "source_room_type": "utility",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "quiet_room_16",
           "name": "Quiet Room",
           "room_type": "quiet_room",
-          "x": 317.44,
-          "y": 632.48,
+          "x": 762.24,
+          "y": 497.6,
           "width": 233.76,
           "height": 180.64,
           "source_room_type": "quiet_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "medical_storage_records_17",
           "name": "Medical Storage / Records",
           "room_type": "storage",
-          "x": 614.4,
-          "y": 455.2,
+          "x": 86.4,
+          "y": 745.44,
           "width": 109.28,
           "height": 114.24,
           "source_room_type": "storage",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "office_1_18",
           "name": "Office 1",
           "room_type": "office",
-          "x": 725.28,
-          "y": 455.2,
+          "x": 214.88,
+          "y": 745.44,
           "width": 97.28,
           "height": 114.24,
           "source_room_type": "office",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "office_2_19",
           "name": "Office 2",
           "room_type": "office",
-          "x": 824.32,
-          "y": 455.2,
+          "x": 331.36,
+          "y": 745.44,
           "width": 97.28,
           "height": 114.24,
           "source_room_type": "office",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "counseling_20",
           "name": "Counseling",
           "room_type": "consultation",
-          "x": 989.92,
-          "y": 328.96,
+          "x": 447.84,
+          "y": 745.44,
           "width": 230.4,
           "height": 138.08,
           "source_room_type": "consultation",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "intake_21",
           "name": "Intake",
           "room_type": "intake",
-          "x": 1221.92,
-          "y": 328.96,
+          "x": 697.44,
+          "y": 745.44,
           "width": 112.64,
           "height": 138.08,
           "source_room_type": "intake",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "mechanical_room_east_22",
           "name": "Mechanical Room East",
           "room_type": "utility",
-          "x": 1336.32,
-          "y": 262.56,
+          "x": 86.4,
+          "y": 950.72,
           "width": 114.4,
           "height": 138.08,
           "source_room_type": "utility",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "men_s_toilet_23",
           "name": "Men's Toilet",
           "room_type": "bathroom",
-          "x": 1221.92,
-          "y": 468.8,
+          "x": 220,
+          "y": 950.72,
           "width": 112.64,
           "height": 102.24,
           "source_room_type": "bathroom",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "women_s_shower_24",
           "name": "Women's Shower",
           "room_type": "bathroom",
-          "x": 1336.32,
-          "y": 402.24,
+          "x": 351.84,
+          "y": 950.72,
           "width": 140.8,
           "height": 136.32,
           "source_room_type": "bathroom",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "women_s_toilet_25",
           "name": "Women's Toilet",
           "room_type": "bathroom",
-          "x": 1336.32,
-          "y": 540.48,
+          "x": 511.84,
+          "y": 950.72,
           "width": 140.8,
           "height": 90.4,
           "source_room_type": "bathroom",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "study_library_26",
           "name": "Study / Library",
           "room_type": "library",
-          "x": 614.4,
-          "y": 632.48,
+          "x": 671.84,
+          "y": 950.72,
           "width": 163.84,
           "height": 180.64,
           "source_room_type": "library",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "group_patient_room_27",
           "name": "Group Patient Room",
           "room_type": "patient_room",
-          "x": 780,
-          "y": 632.48,
+          "x": 86.4,
+          "y": 1198.56,
           "width": 223.52,
           "height": 180.64,
           "source_room_type": "patient_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "activity_room_28",
           "name": "Activity Room",
           "room_type": "activity_room",
-          "x": 1005.28,
-          "y": 632.48,
+          "x": 329.12,
+          "y": 1198.56,
           "width": 220.16,
           "height": 180.64,
           "source_room_type": "activity_room",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "storage_east_29",
           "name": "Storage East",
           "room_type": "storage",
-          "x": 1227.04,
-          "y": 724.48,
+          "x": 568.48,
+          "y": 1198.56,
           "width": 228.8,
           "height": 88.64,
           "source_room_type": "storage",
-          "geometry_status": "approximate_first_pass"
+          "geometry_status": "freeform_connected_layout"
         },
         {
           "id": "expl_rm_30",
           "name": "EXPL. RM",
           "room_type": "unclassified",
-          "x": 808,
-          "y": 355.2,
+          "x": 816.48,
+          "y": 1198.56,
           "width": 126.4,
           "height": 68.8,
           "source_room_type": "unclassified",
-          "geometry_status": "source_label_traced_boundary_pending_door_review"
+          "geometry_status": "freeform_connected_layout"
         }
       ]
     }
