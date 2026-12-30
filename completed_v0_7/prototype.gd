@@ -273,14 +273,14 @@ func _export_result() -> void:
 	if result_file == null:
 		output.text = "ERROR: could not open result export path. Error code: %d" % FileAccess.get_open_error()
 		return
-	result_file.store_string(JSON.stringify(contents, "\\t"))
+	result_file.store_string(JSON.stringify(contents, "\t"))
 	result_file.flush()
 	result_file.close()
 	var report_file: FileAccess = FileAccess.open(report_path, FileAccess.WRITE)
 	if report_file == null:
 		output.text = "PARTIAL EXPORT: result JSON saved, but report file could not be opened. Error code: %d" % FileAccess.get_open_error()
 		return
-	report_file.store_string(JSON.stringify(report, "\\t"))
+	report_file.store_string(JSON.stringify(report, "\t"))
 	report_file.flush()
 	report_file.close()
 	output.text = "EXPORT COMPLETE\n%s\n%s\n\nBaseline fingerprint: %s\nMode: %s" % [json_path, report_path, baseline_hash, String(report.get("status", "unknown"))]
