@@ -4,6 +4,8 @@ extends Control
 signal room_selected(room_data: Dictionary)
 
 var rooms: Array = []
+var corridors: Array = []
+var doors: Array = []
 var furnishings: Array = []
 var room_records: Dictionary = {}
 var selected_room_id: String = ""
@@ -31,6 +33,8 @@ func _ready() -> void:
 
 func configure(geometry: Dictionary, manifest_template: Dictionary, texture: Texture2D, show_image: bool) -> void:
 	rooms = geometry.get("rooms", [])
+	corridors = geometry.get("corridors", [])
+	doors = geometry.get("doors", [])
 	furnishings.clear()
 	room_records.clear()
 	for room_variant: Variant in manifest_template.get("rooms", []):
@@ -108,6 +112,14 @@ func _draw() -> void:
 			var image_render: Vector2 = (image_size / 16.0) * map_scale
 			var image_rect := Rect2(map_offset, image_render)
 			draw_texture_rect(source_texture, image_rect, false, Color(0.72, 0.78, 0.82, 0.34))
+	# Circulation is drawn beneath room footprints so the open public/staff paths remain visible.
+	for corridor_variant: Variant in corridors:
+		if not corridor_variant is Dictionary:
+			continue
+		var corridor: Dictionary = corridor_variant
+		var corridor_rect := _world_rect(float(corridor.get("x", 0.0)), float(corridor.get("y", 0.0)), float(corridor.get("width", 0.0)), float(corridor.get("height", 0.0)))
+		draw_rect(corridor_rect, Color(0.34, 0.48, 0.52, 0.24), true)
+		draw_rect(corridor_rect, Color(0.48, 0.68, 0.72, 0.48), false, 1.0)
 	for room_variant: Variant in rooms:
 		if not room_variant is Dictionary:
 			continue
@@ -120,6 +132,15 @@ func _draw() -> void:
 		if show_room_labels and rect.size.x > 34.0 and rect.size.y > 17.0:
 			var label: String = String(room.get("name", rid))
 			draw_string(ThemeDB.fallback_font, rect.position + Vector2(4.0, 13.0), label.substr(0, 24), HORIZONTAL_ALIGNMENT_LEFT, minf(rect.size.x - 6.0, 240.0), 11, Color("#e5edf0"))
+	# Door locations are authored in geometry data; render a small marker at each opening.
+	for door_variant: Variant in doors:
+		if not door_variant is Dictionary:
+			continue
+		var door: Dictionary = door_variant
+		var door_point := _world_point(float(door.get("x", 0.0)), float(door.get("y", 0.0)))
+		var half_width: float = maxf(float(door.get("width", 1.0)) * map_scale * 0.5, 2.0)
+		draw_line(door_point - Vector2(half_width, 0.0), door_point + Vector2(half_width, 0.0), Color("#9de2b1"), 2.0, true)
+		draw_circle(door_point, 2.0, Color("#d7ffe0"))
 	for item_variant: Variant in furnishings:
 		if not item_variant is Dictionary:
 			continue
