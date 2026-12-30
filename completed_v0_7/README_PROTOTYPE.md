@@ -19,7 +19,7 @@ The clinical map no longer includes Main Entrance (the isolated bottom-row room)
 
 Dental Clinic 201, Laundry 501, and X-Ray 601 have dedicated equipment inventories. Nine representative models were selected and their manufacturer dimensions recorded in `objects.json` and `EQUIPMENT_MODEL_REFERENCE.md`. The FWFC tube-stand floor footprint remains provisional because its complete rail/base plan dimensions were not available in the product documentation.
 
-`ROOM_LAYOUT_REUSE_INDEX.json` records 16 groups of rooms whose authored object types, normalized anchors, rotations, footprints, and placement classes match exactly. The same design can be reused for rooms of the same intended type/function; unique object-instance IDs remain assigned per room.
+`ROOM_LAYOUT_REUSE_INDEX.json` records 17 groups of rooms whose authored object types, normalized anchors, rotations, footprints, and placement classes match exactly. The same design can be reused for rooms of the same intended type/function; unique object-instance IDs remain assigned per room.
 
 A total of 45 corridor/open-use-area fixtures are authored: 32 wall-adjacent fixtures and 13 floor-level furnishings in the clinical-floor waiting/play areas. Open-use-area furnishing remains incomplete on the other floors.
 
