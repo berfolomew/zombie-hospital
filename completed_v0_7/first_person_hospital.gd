@@ -22,6 +22,11 @@ var yaw := 0.0
 var pitch := 0.0
 var floor_bounds := Rect2(0, 0, 96, 65.37)
 
+const BED_ASSET_URL := "https://mint.gg/free-3d-models/download/adjustable-hospital-bed.glb"
+const BED_ASSET_CACHE := "user://zombie_hospital_assets/bed.glb"
+var bed_asset_targets: Array[Node3D] = []
+var bed_asset_request: HTTPRequest
+
 func _ready() -> void:
 	if get_tree().root.has_meta("zombie_hospital_active_floor"):
 		active_floor_id = String(get_tree().root.get_meta("zombie_hospital_active_floor"))
@@ -30,6 +35,9 @@ func _ready() -> void:
 	_build_player()
 	_build_interface()
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	# External bed replacement is deliberately deferred until the working
+	# procedural hospital, player, and interface are already available.
+	call_deferred("_start_bed_asset")
 
 func _configure_input() -> void:
 	_add_key_action("move_forward", [KEY_W, KEY_UP])
@@ -399,6 +407,9 @@ func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> 
 			height = 0.6
 		_static_box(group, Vector3(0, height*0.5+0.25, 0), Vector3(maxf(w,0.25), height, maxf(d,0.18)), color, false)
 	group.set_meta("object_id", object_id)
+	# One imported bed model will replace every matching bed-family target.
+	if kind.contains("bed") or kind.contains("stretcher") or kind.contains("patient_trolley"):
+		bed_asset_targets.append(group)
 
 func _add_legs(parent: Node3D, width: float, depth: float, height: float) -> void:
 	for x in [-0.38, 0.38]:
@@ -425,6 +436,104 @@ func _object_color(kind: String, category: String) -> Color:
 	if kind.contains("curtain"): return Color("#a8bec8")
 	if kind.contains("light") or kind.contains("display") or kind.contains("monitor"): return Color("#3b535e")
 	return Color("#aeb9bc")
+
+
+func _start_bed_asset() -> void:
+	if bed_asset_targets.is_empty():
+		return
+	if FileAccess.file_exists(BED_ASSET_CACHE):
+		_load_bed_asset(BED_ASSET_CACHE)
+		return
+	var absolute_cache := ProjectSettings.globalize_path("user://zombie_hospital_assets")
+	var dir_error := DirAccess.make_dir_recursive_absolute(absolute_cache)
+	if dir_error != OK and dir_error != ERR_ALREADY_EXISTS:
+		push_warning("Could not create bed asset cache; keeping procedural beds.")
+		return
+	bed_asset_request = HTTPRequest.new()
+	bed_asset_request.name = "HospitalBedAssetDownload"
+	bed_asset_request.use_threads = true
+	bed_asset_request.timeout = 60.0
+	bed_asset_request.body_size_limit = 12 * 1024 * 1024
+	bed_asset_request.max_redirects = 8
+	add_child(bed_asset_request)
+	bed_asset_request.request_completed.connect(_on_bed_asset_download_completed)
+	var request_error := bed_asset_request.request(BED_ASSET_URL)
+	if request_error != OK:
+		push_warning("Could not start bed asset download; keeping procedural beds.")
+		bed_asset_request.queue_free()
+		bed_asset_request = null
+
+func _on_bed_asset_download_completed(result: int, response_code: int, _headers: PackedStringArray, body: PackedByteArray) -> void:
+	if is_instance_valid(bed_asset_request):
+		bed_asset_request.queue_free()
+	bed_asset_request = null
+	if result != HTTPRequest.RESULT_SUCCESS or response_code < 200 or response_code >= 300 or body.size() < 20:
+		push_warning("Bed asset download failed; keeping procedural beds.")
+		return
+	if body.slice(0, 4) != PackedByteArray([0x67, 0x6c, 0x54, 0x46]):
+		push_warning("Bed asset response was not a GLB; keeping procedural beds.")
+		return
+	var file := FileAccess.open(BED_ASSET_CACHE, FileAccess.WRITE)
+	if file == null:
+		push_warning("Could not cache bed asset; keeping procedural beds.")
+		return
+	file.store_buffer(body)
+	file.close()
+	_load_bed_asset(BED_ASSET_CACHE)
+
+func _load_bed_asset(path: String) -> void:
+	var document := GLTFDocument.new()
+	var state := GLTFState.new()
+	var load_error := document.append_from_file(path, state)
+	if load_error != OK:
+		push_warning("Could not import bed GLB: " + error_string(load_error) + ". Keeping procedural beds.")
+		return
+	var template := document.generate_scene(state)
+	if template == null:
+		push_warning("Bed GLB produced no scene; keeping procedural beds.")
+		return
+	await _replace_all_bed_targets(template)
+
+func _replace_all_bed_targets(template: Node3D) -> void:
+	var replaced := 0
+	for target in bed_asset_targets:
+		if not is_instance_valid(target):
+			continue
+		var instance := template.duplicate() as Node3D
+		if instance == null:
+			continue
+		for child in target.get_children():
+			target.remove_child(child)
+			child.queue_free()
+		target.add_child(instance)
+		_fit_bed_asset(instance)
+		replaced += 1
+		if replaced % 8 == 0:
+			await get_tree().process_frame
+	print("External bed model replaced ", replaced, " of ", bed_asset_targets.size(), " procedural bed targets.")
+
+func _fit_bed_asset(root: Node3D) -> void:
+	var combined := AABB()
+	var found_mesh := false
+	for node in root.find_children("*", "MeshInstance3D", true, false):
+		var mesh_instance := node as MeshInstance3D
+		if mesh_instance == null or mesh_instance.mesh == null:
+			continue
+		var relative_transform := root.global_transform.affine_inverse() * mesh_instance.global_transform
+		var mesh_bounds := relative_transform * mesh_instance.get_aabb()
+		if not found_mesh:
+			combined = mesh_bounds
+			found_mesh = true
+		else:
+			combined = combined.merge(mesh_bounds)
+	if not found_mesh or combined.size.length() <= 0.001:
+		return
+	var target_size := Vector3(0.95, 1.05, 1.9)
+	var scale_factor := minf(target_size.x / maxf(combined.size.x, 0.001), minf(target_size.y / maxf(combined.size.y, 0.001), target_size.z / maxf(combined.size.z, 0.001)))
+	root.scale = Vector3.ONE * scale_factor
+	var center_x := combined.position.x + combined.size.x * 0.5
+	var center_z := combined.position.z + combined.size.z * 0.5
+	root.position = Vector3(-center_x * scale_factor, -combined.position.y * scale_factor, -center_z * scale_factor)
 
 func _build_player() -> void:
 	player = CharacterBody3D.new()
