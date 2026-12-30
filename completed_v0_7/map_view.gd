@@ -113,16 +113,6 @@ func _draw() -> void:
 	map_scale = maxf(fit_scale, 0.01) * zoom_factor
 	var rendered: Vector2 = world * map_scale
 	map_offset = (size - rendered) * 0.5 + pan_offset
-	if display_image and source_texture != null:
-		var image_size: Vector2 = source_texture.get_size()
-		if image_size.x > 0.0 and image_size.y > 0.0:
-			# TMJ image layers are anchored at the map origin. Preserve that
-			# top-left alignment and the 16 source pixels per map/tile unit.
-			# This deliberately leaves the rehab map's unused right-side canvas
-			# visible instead of stretching or centering the source image.
-			var image_render: Vector2 = (image_size / 16.0) * map_scale
-			var image_rect := Rect2(map_offset, image_render)
-			draw_texture_rect(source_texture, image_rect, false, Color(0.72, 0.78, 0.82, 0.34))
 	# The entire enclosed map is walkable floor by default. Rooms and furnishings
 	# occupy this floor; corridor annotations are optional visual emphasis only.
 	var floor_rect := _world_rect(min_x, min_y, max_x - min_x, max_y - min_y)
@@ -134,6 +124,16 @@ func _draw() -> void:
 	_draw_perimeter_wall(true, max_y, min_x, max_x, perimeter_thickness)
 	_draw_perimeter_wall(false, min_x, min_y, max_y, perimeter_thickness)
 	_draw_perimeter_wall(false, max_x, min_y, max_y, perimeter_thickness)
+	if display_image and source_texture != null:
+		var image_size: Vector2 = source_texture.get_size()
+		if image_size.x > 0.0 and image_size.y > 0.0:
+			# TMJ image layers are anchored at the map origin. Preserve that
+			# top-left alignment and the 16 source pixels per map/tile unit.
+			# This deliberately leaves the rehab map's unused right-side canvas
+			# visible instead of stretching or centering the source image.
+			var image_render: Vector2 = (image_size / 16.0) * map_scale
+			var image_rect := Rect2(map_offset, image_render)
+			draw_texture_rect(source_texture, image_rect, false, Color(0.72, 0.78, 0.82, 0.34))
 	# Circulation is drawn beneath room footprints so the open public/staff paths remain visible.
 	for corridor_variant: Variant in corridors:
 		if not corridor_variant is Dictionary:
