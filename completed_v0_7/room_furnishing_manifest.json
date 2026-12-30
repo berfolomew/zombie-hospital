@@ -5,7 +5,7 @@
   "templates": {
     "map_001_clinical_diagnostic_floor": {
       "title": "Clinical and Diagnostic Floor",
-      "room_count": 30,
+      "room_count": 39,
       "rooms": [
         {
           "room_id": "normal_ward_804_1",
@@ -3621,6 +3621,87 @@
           ],
           "object_count": 4,
           "design_rationale": "Baseline office layout: functional equipment and furniture appropriate to this room use; random displacement and condition changes are applied later."
+        },
+        {
+          "room_id": "administration_office_101",
+          "room_name": "Administration Office 101",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": "unassigned_pending_source_review",
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+        },
+        {
+          "room_id": "office_701",
+          "room_name": "Office 701",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": "unassigned_pending_source_review",
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+        },
+        {
+          "room_id": "ultrasound_603",
+          "room_name": "Ultrasound 603",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": "unassigned_pending_source_review",
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+        },
+        {
+          "room_id": "x_ray_601",
+          "room_name": "X-Ray 601",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": "unassigned_pending_source_review",
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+        },
+        {
+          "room_id": "exam_304",
+          "room_name": "Exam 304",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": "unassigned_pending_source_review",
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+        },
+        {
+          "room_id": "male_changing_303",
+          "room_name": "Male Changing 303",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": "unassigned_pending_source_review",
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+        },
+        {
+          "room_id": "nurse_station_316",
+          "room_name": "Nurse Station 316",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": "unassigned_pending_source_review",
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+        },
+        {
+          "room_id": "female_changing_301",
+          "room_name": "Female Changing 301",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": "unassigned_pending_source_review",
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
+        },
+        {
+          "room_id": "exam_302",
+          "room_name": "Exam 302",
+          "source_room_type": "unclassified",
+          "furnishing_profile_id": "unassigned_pending_source_review",
+          "objects": [],
+          "object_count": 0,
+          "design_rationale": "Source label and approximate enclosure added for coverage. No furnishing profile or baseline instances assigned; doorway and room access remain pending visual confirmation."
         }
       ],
       "object_instance_count": 221
