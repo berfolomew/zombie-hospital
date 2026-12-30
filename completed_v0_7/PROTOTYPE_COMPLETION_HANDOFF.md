@@ -10,8 +10,8 @@
 |---|---:|---:|
 | Clinical and diagnostic | 37 | 259 |
 | Outpatient clinic | 44 | 274 |
-| Inpatient rehabilitation | 29 | 299 |
-| **Total** | **110** | **832** |
+| Inpatient rehabilitation | 29 | 383 |
+| **Total** | **110** | **916** |
 
 There are also 45 separately authored corridor/open-use-area fixture instances: 32 wall-adjacent fixtures and 13 floor-level furnishings in clinical-floor waiting/play areas. The catalogue contains 139 object types and 40 component definitions.
 
@@ -27,8 +27,9 @@ Every catalogue object may be placed on every square of every map. Room identity
 - Added room-specific inventories for Administration Office 101, Ultrasound 603, Exam 304, Exam 302, Nurse Station 316, Male Changing 303, and Female Changing 301.
 - Added dedicated dental, commercial laundry, and radiography equipment to the catalogue.
 - Authored Dental Clinic 201, Laundry 501, and X-Ray 601 layouts.
+- Redesigned all seven four-patient rooms to share one four-station layout and all three single-patient rooms to share one single-station layout.
 - Selected representative models and recorded manufacturer dimensions for the nine dedicated equipment catalogue objects. See `EQUIPMENT_MODEL_REFERENCE.md`.
-- Added `ROOM_LAYOUT_REUSE_INDEX.json` for 16 exact repeated-room layout groups. The rooms share object types and normalized placements but retain unique instance IDs.
+- Added `ROOM_LAYOUT_REUSE_INDEX.json` for 17 exact repeated-room layout groups. The rooms share object types and normalized placements but retain unique instance IDs.
 
 ## Remaining work
 
