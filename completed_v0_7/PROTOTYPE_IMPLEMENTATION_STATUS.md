@@ -3,7 +3,7 @@
 ## Current implementation
 
 - Three fixed authored floor maps are preserved; room geometry is not procedurally generated.
-- The baseline contains 110 rooms and 916 room furnishing instances, plus 45 corridor/open-use-area fixture instances.
+- The baseline contains 110 rooms and 922 room furnishing instances, plus 45 corridor/open-use-area fixture instances.
 - The catalogue contains 139 object types and 40 component definitions.
 - The map viewer displays the three floors, source-plan reference images, room labels, doors, corridors, and furnishing footprints.
 - The prototype inspects room inventories and exports the authored baseline.
@@ -20,7 +20,7 @@ Every catalogue object may be placed on every square of every map. Room type, ro
 
 ## Complete room inventory audit
 
-`ROOM_INVENTORY_AUDIT.md` records the review of all 110 rooms: 109 furnished, 916 room objects, 18 exact repeated-layout groups covering 78 rooms, and 31 furnished singleton layouts. `EXPL. RM` remains empty pending confirmation of its intended function. The Group Patient Room and counseling/office distinctions are deliberately not collapsed into assumed equivalents.
+`ROOM_INVENTORY_AUDIT.md` records the review of all 110 rooms: 110 furnished, 922 room objects, 18 exact repeated-layout groups covering 78 rooms, and 32 furnished singleton layouts. `EXPL. RM` now has a distinct `equipment_storage` profile with six catalogue-backed furnishings; the source abbreviation remains unresolved. The Group Patient Room and counseling/office distinctions are deliberately not collapsed into assumed equivalents.
 
 ## Room design reuse
 
@@ -36,6 +36,6 @@ Dedicated equipment and layouts are present for Dental Clinic 201, Laundry 501, 
 
 ## Verification limits
 
-Static source-side consistency checks were performed after the catalogue and manifest updates: 139 catalogue objects, 110 rooms, 916 room furnishings, 45 corridor fixtures, unique instance IDs, and valid catalogue/component references. This was a model-side static inspection, not an executed Python validator or Godot runtime test in this work session.
+Static source-side consistency checks were performed after the catalogue and manifest updates: 139 catalogue objects, 110 rooms, 922 room furnishings, 45 corridor fixtures, unique instance IDs, and valid catalogue/component references. This was a model-side static inspection, not an executed Python validator or Godot runtime test in this work session.
 
 Geometry remains uncalibrated `abstract_feet`. No physical collision safety, exact square-level fit, or real-world room-dimension certification is claimed. Human visual/device review remains outstanding. The interactive unrestricted build-mode editor has not yet been implemented.
