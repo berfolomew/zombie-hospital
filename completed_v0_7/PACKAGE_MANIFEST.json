@@ -17,11 +17,11 @@
   },
   "preservation_targets": {
     "catalogue_objects": 130,
-    "baseline_instances": 757,
+    "baseline_instances": 787,
     "rooms": 110,
     "template_room_counts": [
-      30,
-      36,
+      37,
+      44,
       29
     ],
     "furnishing_instances": 787,
