@@ -4,8 +4,8 @@
 
 - Clinical and diagnostic: 37 rooms, 259 room furnishing instances.
 - Outpatient clinic: 44 rooms, 274 room furnishing instances.
-- Inpatient rehabilitation: 29 rooms, 299 room furnishing instances.
-- Total: 110 rooms and 832 room furnishing instances.
+- Inpatient rehabilitation: 29 rooms, 383 room furnishing instances.
+- Total: 110 rooms and 916 room furnishing instances.
 - Separate corridor/open-use-area inventory: 45 records (32 wall-adjacent and 13 floor-level).
 
 ## Active geometry authority
@@ -24,11 +24,15 @@ Room geometry remains `abstract_feet` and is not physically calibrated. Real-wor
 
 ## Repeated room designs
 
-`ROOM_LAYOUT_REUSE_INDEX.json` records 15 groups whose repeated rooms already share exact furnishing layouts. Reuse means copying the authored design for the same room type/function, while retaining unique object-instance IDs in each room. It does not mean generating rooms or populating rooms at runtime.
+`ROOM_LAYOUT_REUSE_INDEX.json` records 17 groups whose repeated rooms already share exact furnishing layouts. Reuse means copying the authored design for the same room type/function, while retaining unique object-instance IDs in each room. It does not mean generating rooms or populating rooms at runtime.
 
 ## Validation limits
 
 Static data validation checks internal references, room/manifest alignment, door openings, room totals, furnishing totals, and map bounds. Godot smoke testing checks project import/runtime startup. Neither certifies collision-safe tactical pathfinding, physical accessibility, source-plan fidelity, or real-world dimensions.
+
+## Patient-room redesign
+
+The seven Four-Patient Rooms now share one exact 30-object design with four complete patient stations. The three Single Patient Rooms now share one exact eight-object design with one patient station each. Group Patient Room was left unchanged because its intended function/capacity remains unresolved. The layouts are normalized authored arrangements; physical fit is not certified while geometry remains uncalibrated.
 
 ## Outstanding geometry and furnishing decisions
 
