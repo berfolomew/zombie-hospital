@@ -1,35 +1,42 @@
-# Zombie Hospital prototype
+# Zombie Hospital — freeform connected-map prototype
 
 ## What is in the prototype
 
 Open `res://completed_v0_7/prototype.tscn` or run the project main scene in Godot 4.8.
 
-This is an inspection and baseline-export prototype for three authored hospital floor templates:
+The prototype contains three freeform hospital floors:
 
-- Clinical and diagnostic floor: 30 room annotations, 221 baseline furnishing instances.
-- Outpatient clinic floor: 44 room annotations, 210 baseline furnishing instances.
-- Inpatient rehabilitation floor: 28 room annotations, 299 baseline furnishing instances.
+| Floor | Rooms | Baseline furnishing instances | Corridor zones |
+|---|---:|---:|---:|
+| Clinical and diagnostic | 39 | 221 | 14 |
+| Outpatient clinic | 44 | 210 | 11 |
+| Inpatient rehabilitation | 29 | 299 | 8 |
+| **Total** | **112** | **730** | **33** |
 
-Aggregate: **102 room annotations and 730 baseline furnishing instances**.
+The source plans are retained only as historical references. The active map is not constrained by them, and the legacy image overlay is disabled by default.
 
-Features include:
+## Layout and display features
 
-- Template selection, source-plan display, room labels, and normalized furnishing-footprint overlays.
-- Legacy source references stored as WebP with matching extensions. The viewer aligns them to the TMJ image-layer origin and preserves the rehabilitation plan's narrower image width within the larger canvas.
-- Mouse-wheel zoom, middle/right-button panning, click-to-select room, and Fit Map. Touch tap/drag and magnify gestures are supported where the device emits them.
-- Responsive map/inspector layout.
-- Room inspector showing identity, source room type, furnishing profile, and baseline inventory.
-- Baseline-preserving JSON and report export.
-- Runtime integrity checks and baseline fingerprinting.
+- Two continuous circulation spines on each floor, joined by cross-corridors.
+- Every room is bottom-aligned to its row's corridor and has a dedicated door directly onto that corridor.
+- Four walls per room, with an actual opening at each access door.
+- Connected clinical waiting/play open-use areas.
+- Tiled files contain separate room, corridor, wall-segment, and door layers. Wall segments stop at door openings rather than drawing through them.
+- The Godot viewer renders corridors beneath rooms, draws wall segments with clear gaps, and marks each door.
+- Room labels, baseline furnishing footprints, and placement-class markers.
+- Floor selection, room inventory inspector, zoom, pan, fit-to-view, and tablet touch support.
+- Optional historical source-plan overlay, disabled by default.
+- Seed entry with explicit blocked-generation reporting.
+- Baseline-preserving JSON and machine-readable report export.
 
 ## Controls
 
 - Choose a floor from the template dropdown.
-- Select a room by clicking its outline.
+- Select a room by clicking/tapping its outline.
 - Zoom with the mouse wheel or + / − buttons.
-- Pan with the middle or right mouse button.
+- Pan with the middle/right mouse button or touch drag.
 - Use Fit Map to reset zoom and pan.
-- Toggle the legacy source reference, room labels, and object footprints independently.
+- Toggle the historical source reference, room labels, and object footprints independently.
 - Enter an integer seed and choose **Check generation** to see the generation gate.
 - Choose **Export JSON + report** to write files under `user://prototype_exports/`.
 
@@ -39,7 +46,7 @@ Footprint overlays visualize authored normalized footprint and rotation fields. 
 
 **Procedural population is intentionally blocked.** Canonical per-object profiles still contain owner-decision-required nulls for eligibility, population weights, placement zones, condition distributions, and relocation. The prototype accepts a seed and exports a clearly labelled baseline-only or generation-blocked result. It does not invent additions or reinterpret catalogue `home_room` affinity as room eligibility.
 
-The authored baseline is read-only. No baseline item is moved or overwritten to make a layout look cleaner.
+The authored furnishing baseline is read-only. No baseline item is moved or overwritten to make the freeform map layout.
 
 ## Validation
 
@@ -55,19 +62,13 @@ Run the Godot runtime smoke test from the project root after a successful Godot 
 godot --headless --path . --script res://completed_v0_7/prototype_smoke_test.gd
 ```
 
-The smoke test loads the scene, checks all three templates and source images, tests room selection and inspector updates, exercises zoom and fit reset, repeats the blocked seed path, checks baseline immutability, and verifies JSON/report export.
+The static validator checks catalogue/profile/component references, unique IDs, baseline counts, room/geometry correspondence, each room's corridor-facing door and wall opening, direct door-to-corridor access, graph connectivity, Tiled room/corridor/wall/door layer counts, floor dimensions, and source-image references/signatures. The Godot smoke test checks project import, scene launch, map selection, responsive layout, zoom/fit, blocked generation, baseline immutability, and export.
 
-The static validator checks catalogue/profile/component references, unique IDs, baseline counts, room/geometry correspondence, doorway-to-wall-opening correspondence, reciprocal room connections, matching interior-door records, corridor dimensions and corridor/room separation, TMJ dimensions, and source-image references/signatures. These are **internal consistency checks**, not certification of architectural correctness, physical dimensions, or collision safety.
+These checks establish internal consistency and runtime operation. They do not certify tactical pathfinding, collision safety, real-world accessibility, or architectural/construction suitability.
 
-## Source-plan coverage audit
+## Geometry limitations
 
-See [`SOURCE_PLAN_COVERAGE_AUDIT.md`](SOURCE_PLAN_COVERAGE_AUDIT.md) for the first direct comparison of all three source drawings with the current geometry. That audit identifies clearly visible missing clinical/diagnostic rooms (including Administration Office 101, Waiting 110–113, Office 701, Ultrasound 603, X-Ray 601, Male Changing 303, Female Changing 301, and Exam 304), plus source labels that remain unresolved. It also records the remaining outpatient circulation checks and the ambiguous rehabilitation “EXPL. RM” label. These are documented gaps, not completed geometry changes.
-
-## Geometry and owner-review status
-
-The current room and circulation annotations are still approximate first-pass traces of the source plans. The second correction pass reconstructed outpatient east-side and south-row room extents, removed a phantom overlapping annotation, added circulation annotations, corrected rehabilitation east-wing bounds, and removed the previously overextended top-right rehabilitation room. New outpatient room annotations were not assigned invented baseline furnishings.
-
-The validator currently passes with no geometry warnings, but that does not establish that every visible room has been traced or that corridor routes are architecturally complete. The source plans still require a human visual review for missing spaces, room boundaries, circulation continuity, and doorway placement. Headless CI is not a substitute for visual inspection or physical-device usability testing.
+The active geometry is a deliberate game-map layout, not a reconstruction of the source plans. Values marked `abstract_feet` are uncalibrated design units; do not convert them into tactical squares by dividing by two. All room IDs, room dimensions, and normalized furnishing placements are preserved. No physical-scale or collision claims should be inferred.
 
 ## Owner-approved generation work still required
 
