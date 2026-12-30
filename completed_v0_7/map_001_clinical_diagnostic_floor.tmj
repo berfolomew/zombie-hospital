@@ -3,7 +3,7 @@
   "height": 127,
   "infinite": false,
   "nextlayerid": 8,
-  "nextobjectid": 240,
+  "nextobjectid": 3039,
   "orientation": "orthogonal",
   "renderorder": "right-down",
   "tiledversion": "1.11.0",
@@ -11736,7 +11736,7 @@
           "name": "Normal Ward 804",
           "type": "rectangle",
           "x": 86.4,
-          "y": 0,
+          "y": 10.24,
           "width": 208.16,
           "height": 208.48,
           "rotation": 0,
@@ -11804,7 +11804,7 @@
           "name": "Special Ward 803",
           "type": "rectangle",
           "x": 541.12,
-          "y": 0,
+          "y": 10.24,
           "width": 209.92,
           "height": 208.48,
           "rotation": 0,
@@ -11838,7 +11838,7 @@
           "name": "Orthopedic Ward 802",
           "type": "rectangle",
           "x": 770.24,
-          "y": 0,
+          "y": 10.24,
           "width": 206.56,
           "height": 208.48,
           "rotation": 0,
@@ -11872,7 +11872,7 @@
           "name": "Ward 801",
           "type": "rectangle",
           "x": 996,
-          "y": 0,
+          "y": 10.24,
           "width": 211.68,
           "height": 208.48,
           "rotation": 0,
@@ -11940,7 +11940,7 @@
           "name": "Operating Room 1 (305)",
           "type": "rectangle",
           "x": 315.52,
-          "y": 285.92,
+          "y": 289.28,
           "width": 262.88,
           "height": 205.12,
           "rotation": 0,
@@ -11974,7 +11974,7 @@
           "name": "Operating Room 2 (306)",
           "type": "rectangle",
           "x": 597.5999999999999,
-          "y": 285.92,
+          "y": 289.28,
           "width": 256,
           "height": 205.12,
           "rotation": 0,
@@ -12008,7 +12008,7 @@
           "name": "Delivery Labor 310",
           "type": "rectangle",
           "x": 872.8,
-          "y": 285.92,
+          "y": 395.36,
           "width": 126.24,
           "height": 99.04,
           "rotation": 0,
@@ -12042,7 +12042,7 @@
           "name": "Delivery Labor 309",
           "type": "rectangle",
           "x": 1018.24,
-          "y": 285.92,
+          "y": 395.36,
           "width": 126.24,
           "height": 99.04,
           "rotation": 0,
@@ -12076,7 +12076,7 @@
           "name": "Delivery Labor 308",
           "type": "rectangle",
           "x": 86.4,
-          "y": 561.6,
+          "y": 630.08,
           "width": 126.24,
           "height": 99.04,
           "rotation": 0,
@@ -12110,7 +12110,7 @@
           "name": "Sterile Storage 307",
           "type": "rectangle",
           "x": 231.84,
-          "y": 561.6,
+          "y": 626.56,
           "width": 128,
           "height": 102.56,
           "rotation": 0,
@@ -12144,7 +12144,7 @@
           "name": "Laboratory Office 202",
           "type": "rectangle",
           "x": 379.03999999999996,
-          "y": 561.6,
+          "y": 575.36,
           "width": 213.28,
           "height": 153.76,
           "rotation": 0,
@@ -12212,7 +12212,7 @@
           "name": "Dental Clinic 201",
           "type": "rectangle",
           "x": 973.76,
-          "y": 561.6,
+          "y": 616.32,
           "width": 110.88,
           "height": 112.8,
           "rotation": 0,
@@ -12246,7 +12246,7 @@
           "name": "Dental Exam 200",
           "type": "rectangle",
           "x": 86.4,
-          "y": 796.32,
+          "y": 821.92,
           "width": 110.88,
           "height": 112.8,
           "rotation": 0,
@@ -12280,7 +12280,7 @@
           "name": "Examination Office 208",
           "type": "rectangle",
           "x": 216.48,
-          "y": 796.32,
+          "y": 823.68,
           "width": 109.28,
           "height": 111.04,
           "rotation": 0,
@@ -12314,7 +12314,7 @@
           "name": "Pharmacy 400",
           "type": "rectangle",
           "x": 344.96,
-          "y": 796.32,
+          "y": 804.8,
           "width": 271.36,
           "height": 129.92,
           "rotation": 0,
@@ -12416,7 +12416,7 @@
           "name": "CT Scanner 604",
           "type": "rectangle",
           "x": 86.4,
-          "y": 1001.9200000000001,
+          "y": 1101.12,
           "width": 189.44,
           "height": 141.76,
           "rotation": 0,
@@ -12450,7 +12450,7 @@
           "name": "Imaging Waiting 606",
           "type": "rectangle",
           "x": 295.03999999999996,
-          "y": 1001.9200000000001,
+          "y": 1116.48,
           "width": 271.36,
           "height": 126.4,
           "rotation": 0,
@@ -12484,7 +12484,7 @@
           "name": "Adult Emergency Room 702",
           "type": "rectangle",
           "x": 585.5999999999999,
-          "y": 1001.9200000000001,
+          "y": 1001.92,
           "width": 271.36,
           "height": 240.96,
           "rotation": 0,
@@ -12518,7 +12518,7 @@
           "name": "Pediatric Emergency Room 703",
           "type": "rectangle",
           "x": 876.1599999999999,
-          "y": 1001.9200000000001,
+          "y": 1034.4,
           "width": 271.36,
           "height": 208.48,
           "rotation": 0,
@@ -12552,7 +12552,7 @@
           "name": "Main Entrance",
           "type": "rectangle",
           "x": 1166.7199999999998,
-          "y": 1001.9200000000001,
+          "y": 1034.4,
           "width": 204.8,
           "height": 208.48,
           "rotation": 0,
@@ -12586,7 +12586,7 @@
           "name": "Exam Office 109",
           "type": "rectangle",
           "x": 86.4,
-          "y": 1310.0800000000002,
+          "y": 1310.08,
           "width": 105.76,
           "height": 194.88,
           "rotation": 0,
@@ -12620,7 +12620,7 @@
           "name": "Exam Office 108",
           "type": "rectangle",
           "x": 211.36,
-          "y": 1310.0800000000002,
+          "y": 1310.08,
           "width": 105.76,
           "height": 194.88,
           "rotation": 0,
@@ -12654,7 +12654,7 @@
           "name": "Exam Office 107",
           "type": "rectangle",
           "x": 336.32000000000005,
-          "y": 1310.0800000000002,
+          "y": 1310.08,
           "width": 105.76,
           "height": 194.88,
           "rotation": 0,
@@ -12688,7 +12688,7 @@
           "name": "Exam Office 106",
           "type": "rectangle",
           "x": 461.2800000000001,
-          "y": 1310.0800000000002,
+          "y": 1310.08,
           "width": 105.76,
           "height": 194.88,
           "rotation": 0,
@@ -12722,7 +12722,7 @@
           "name": "Exam Office 105",
           "type": "rectangle",
           "x": 586.2400000000001,
-          "y": 1310.0800000000002,
+          "y": 1310.08,
           "width": 105.76,
           "height": 194.88,
           "rotation": 0,
@@ -12790,7 +12790,7 @@
           "name": "Office 701",
           "type": "rectangle",
           "x": 310.4,
-          "y": 1572.16,
+          "y": 1604.8,
           "width": 208.16,
           "height": 162.24,
           "rotation": 0,
@@ -12824,7 +12824,7 @@
           "name": "Ultrasound 603",
           "type": "rectangle",
           "x": 537.76,
-          "y": 1572.16,
+          "y": 1718.24,
           "width": 134.88,
           "height": 48.8,
           "rotation": 0,
@@ -12858,7 +12858,7 @@
           "name": "X-Ray 601",
           "type": "rectangle",
           "x": 691.8399999999999,
-          "y": 1572.16,
+          "y": 1718.24,
           "width": 134.88,
           "height": 48.8,
           "rotation": 0,
@@ -12892,7 +12892,7 @@
           "name": "Exam 304",
           "type": "rectangle",
           "x": 845.9199999999998,
-          "y": 1572.16,
+          "y": 1648.48,
           "width": 62.08,
           "height": 118.56,
           "rotation": 0,
@@ -13075,7 +13075,7 @@
           "opacity": 0.65,
           "objects": [
             {
-              "id": 31,
+              "id": 1000,
               "name": "West main circulation spine",
               "type": "rectangle",
               "x": 0,
@@ -13099,7 +13099,7 @@
               ]
             },
             {
-              "id": 32,
+              "id": 1001,
               "name": "East main circulation spine",
               "type": "rectangle",
               "x": 1390.7199999999998,
@@ -13123,199 +13123,7 @@
               ]
             },
             {
-              "id": 33,
-              "name": "Cross corridor 1",
-              "type": "rectangle",
-              "x": 0,
-              "y": 218.72,
-              "width": 1457.9199999999998,
-              "height": 67.2,
-              "rotation": 0,
-              "visible": true,
-              "opacity": 0.45,
-              "properties": [
-                {
-                  "name": "corridor_id",
-                  "type": "string",
-                  "value": "cross_corridor_01"
-                },
-                {
-                  "name": "space_kind",
-                  "type": "string",
-                  "value": "corridor"
-                }
-              ]
-            },
-            {
-              "id": 34,
-              "name": "Cross corridor 2",
-              "type": "rectangle",
-              "x": 0,
-              "y": 494.4,
-              "width": 1457.9199999999998,
-              "height": 67.2,
-              "rotation": 0,
-              "visible": true,
-              "opacity": 0.45,
-              "properties": [
-                {
-                  "name": "corridor_id",
-                  "type": "string",
-                  "value": "cross_corridor_02"
-                },
-                {
-                  "name": "space_kind",
-                  "type": "string",
-                  "value": "corridor"
-                }
-              ]
-            },
-            {
-              "id": 35,
-              "name": "Cross corridor 3",
-              "type": "rectangle",
-              "x": 0,
-              "y": 729.12,
-              "width": 1457.9199999999998,
-              "height": 67.2,
-              "rotation": 0,
-              "visible": true,
-              "opacity": 0.45,
-              "properties": [
-                {
-                  "name": "corridor_id",
-                  "type": "string",
-                  "value": "cross_corridor_03"
-                },
-                {
-                  "name": "space_kind",
-                  "type": "string",
-                  "value": "corridor"
-                }
-              ]
-            },
-            {
-              "id": 36,
-              "name": "Cross corridor 4",
-              "type": "rectangle",
-              "x": 0,
-              "y": 934.72,
-              "width": 1457.9199999999998,
-              "height": 67.2,
-              "rotation": 0,
-              "visible": true,
-              "opacity": 0.45,
-              "properties": [
-                {
-                  "name": "corridor_id",
-                  "type": "string",
-                  "value": "cross_corridor_04"
-                },
-                {
-                  "name": "space_kind",
-                  "type": "string",
-                  "value": "corridor"
-                }
-              ]
-            },
-            {
-              "id": 37,
-              "name": "Cross corridor 5",
-              "type": "rectangle",
-              "x": 0,
-              "y": 1242.88,
-              "width": 1457.9199999999998,
-              "height": 67.2,
-              "rotation": 0,
-              "visible": true,
-              "opacity": 0.45,
-              "properties": [
-                {
-                  "name": "corridor_id",
-                  "type": "string",
-                  "value": "cross_corridor_05"
-                },
-                {
-                  "name": "space_kind",
-                  "type": "string",
-                  "value": "corridor"
-                }
-              ]
-            },
-            {
-              "id": 38,
-              "name": "Cross corridor 6",
-              "type": "rectangle",
-              "x": 0,
-              "y": 1504.96,
-              "width": 1457.9199999999998,
-              "height": 67.2,
-              "rotation": 0,
-              "visible": true,
-              "opacity": 0.45,
-              "properties": [
-                {
-                  "name": "corridor_id",
-                  "type": "string",
-                  "value": "cross_corridor_06"
-                },
-                {
-                  "name": "space_kind",
-                  "type": "string",
-                  "value": "corridor"
-                }
-              ]
-            },
-            {
-              "id": 39,
-              "name": "Cross corridor 7",
-              "type": "rectangle",
-              "x": 0,
-              "y": 1767.04,
-              "width": 1457.9199999999998,
-              "height": 67.2,
-              "rotation": 0,
-              "visible": true,
-              "opacity": 0.45,
-              "properties": [
-                {
-                  "name": "corridor_id",
-                  "type": "string",
-                  "value": "cross_corridor_07"
-                },
-                {
-                  "name": "space_kind",
-                  "type": "string",
-                  "value": "corridor"
-                }
-              ]
-            },
-            {
-              "id": 40,
-              "name": "Cross corridor 8",
-              "type": "rectangle",
-              "x": 0,
-              "y": 1952.8,
-              "width": 1457.9199999999998,
-              "height": 67.2,
-              "rotation": 0,
-              "visible": true,
-              "opacity": 0.45,
-              "properties": [
-                {
-                  "name": "corridor_id",
-                  "type": "string",
-                  "value": "cross_corridor_08"
-                },
-                {
-                  "name": "space_kind",
-                  "type": "string",
-                  "value": "corridor"
-                }
-              ]
-            },
-            {
-              "id": 41,
+              "id": 1002,
               "name": "Waiting 110",
               "type": "rectangle",
               "x": 83.2,
@@ -13339,7 +13147,7 @@
               ]
             },
             {
-              "id": 42,
+              "id": 1003,
               "name": "Waiting 111",
               "type": "rectangle",
               "x": 217.60000000000002,
@@ -13363,7 +13171,7 @@
               ]
             },
             {
-              "id": 43,
+              "id": 1004,
               "name": "Children's Play Area 112",
               "type": "rectangle",
               "x": 352,
@@ -13387,7 +13195,7 @@
               ]
             },
             {
-              "id": 44,
+              "id": 1005,
               "name": "Waiting 113",
               "type": "rectangle",
               "x": 486.4,
@@ -13409,6 +13217,198 @@
                   "value": "open_use_area"
                 }
               ]
+            },
+            {
+              "id": 1006,
+              "name": "Cross corridor 1",
+              "type": "rectangle",
+              "x": 0,
+              "y": 218.72,
+              "width": 1457.9199999999998,
+              "height": 67.2,
+              "rotation": 0,
+              "visible": true,
+              "opacity": 0.45,
+              "properties": [
+                {
+                  "name": "corridor_id",
+                  "type": "string",
+                  "value": "cross_corridor_01"
+                },
+                {
+                  "name": "space_kind",
+                  "type": "string",
+                  "value": "corridor"
+                }
+              ]
+            },
+            {
+              "id": 1007,
+              "name": "Cross corridor 2",
+              "type": "rectangle",
+              "x": 0,
+              "y": 494.4,
+              "width": 1457.9199999999998,
+              "height": 67.2,
+              "rotation": 0,
+              "visible": true,
+              "opacity": 0.45,
+              "properties": [
+                {
+                  "name": "corridor_id",
+                  "type": "string",
+                  "value": "cross_corridor_02"
+                },
+                {
+                  "name": "space_kind",
+                  "type": "string",
+                  "value": "corridor"
+                }
+              ]
+            },
+            {
+              "id": 1008,
+              "name": "Cross corridor 3",
+              "type": "rectangle",
+              "x": 0,
+              "y": 729.12,
+              "width": 1457.9199999999998,
+              "height": 67.2,
+              "rotation": 0,
+              "visible": true,
+              "opacity": 0.45,
+              "properties": [
+                {
+                  "name": "corridor_id",
+                  "type": "string",
+                  "value": "cross_corridor_03"
+                },
+                {
+                  "name": "space_kind",
+                  "type": "string",
+                  "value": "corridor"
+                }
+              ]
+            },
+            {
+              "id": 1009,
+              "name": "Cross corridor 4",
+              "type": "rectangle",
+              "x": 0,
+              "y": 934.72,
+              "width": 1457.9199999999998,
+              "height": 67.2,
+              "rotation": 0,
+              "visible": true,
+              "opacity": 0.45,
+              "properties": [
+                {
+                  "name": "corridor_id",
+                  "type": "string",
+                  "value": "cross_corridor_04"
+                },
+                {
+                  "name": "space_kind",
+                  "type": "string",
+                  "value": "corridor"
+                }
+              ]
+            },
+            {
+              "id": 1010,
+              "name": "Cross corridor 5",
+              "type": "rectangle",
+              "x": 0,
+              "y": 1242.88,
+              "width": 1457.9199999999998,
+              "height": 67.2,
+              "rotation": 0,
+              "visible": true,
+              "opacity": 0.45,
+              "properties": [
+                {
+                  "name": "corridor_id",
+                  "type": "string",
+                  "value": "cross_corridor_05"
+                },
+                {
+                  "name": "space_kind",
+                  "type": "string",
+                  "value": "corridor"
+                }
+              ]
+            },
+            {
+              "id": 1011,
+              "name": "Cross corridor 6",
+              "type": "rectangle",
+              "x": 0,
+              "y": 1504.96,
+              "width": 1457.9199999999998,
+              "height": 67.2,
+              "rotation": 0,
+              "visible": true,
+              "opacity": 0.45,
+              "properties": [
+                {
+                  "name": "corridor_id",
+                  "type": "string",
+                  "value": "cross_corridor_06"
+                },
+                {
+                  "name": "space_kind",
+                  "type": "string",
+                  "value": "corridor"
+                }
+              ]
+            },
+            {
+              "id": 1012,
+              "name": "Cross corridor 7",
+              "type": "rectangle",
+              "x": 0,
+              "y": 1767.04,
+              "width": 1457.9199999999998,
+              "height": 67.2,
+              "rotation": 0,
+              "visible": true,
+              "opacity": 0.45,
+              "properties": [
+                {
+                  "name": "corridor_id",
+                  "type": "string",
+                  "value": "cross_corridor_07"
+                },
+                {
+                  "name": "space_kind",
+                  "type": "string",
+                  "value": "corridor"
+                }
+              ]
+            },
+            {
+              "id": 1013,
+              "name": "Cross corridor 8",
+              "type": "rectangle",
+              "x": 0,
+              "y": 1952.8,
+              "width": 1457.9199999999998,
+              "height": 67.2,
+              "rotation": 0,
+              "visible": true,
+              "opacity": 0.45,
+              "properties": [
+                {
+                  "name": "corridor_id",
+                  "type": "string",
+                  "value": "cross_corridor_08"
+                },
+                {
+                  "name": "space_kind",
+                  "type": "string",
+                  "value": "corridor"
+                }
+              ]
             }
           ]
         },
@@ -13421,11 +13421,11 @@
           "opacity": 1,
           "objects": [
             {
-              "id": 45,
+              "id": 2000,
               "name": "wall_normal_ward_804_1_n",
               "type": "polyline",
               "x": 86.4,
-              "y": 0,
+              "y": 10.24,
               "width": 208.16,
               "height": 0,
               "rotation": 0,
@@ -13459,11 +13459,11 @@
               ]
             },
             {
-              "id": 46,
+              "id": 2001,
               "name": "wall_normal_ward_804_1_e",
               "type": "polyline",
               "x": 294.56,
-              "y": 0,
+              "y": 10.24,
               "width": 0,
               "height": 208.48,
               "rotation": 0,
@@ -13497,11 +13497,11 @@
               ]
             },
             {
-              "id": 47,
+              "id": 2002,
               "name": "wall_normal_ward_804_1_s",
               "type": "polyline",
               "x": 86.4,
-              "y": 208.48,
+              "y": 218.72,
               "width": 208.16,
               "height": 0,
               "rotation": 0,
@@ -13535,11 +13535,11 @@
               ]
             },
             {
-              "id": 48,
+              "id": 2003,
               "name": "wall_normal_ward_804_1_w",
               "type": "polyline",
               "x": 86.4,
-              "y": 0,
+              "y": 10.24,
               "width": 0,
               "height": 208.48,
               "rotation": 0,
@@ -13573,7 +13573,7 @@
               ]
             },
             {
-              "id": 49,
+              "id": 2004,
               "name": "wall_pediatric_ward_805_2_n",
               "type": "polyline",
               "x": 313.76,
@@ -13611,7 +13611,7 @@
               ]
             },
             {
-              "id": 50,
+              "id": 2005,
               "name": "wall_pediatric_ward_805_2_e",
               "type": "polyline",
               "x": 521.92,
@@ -13649,7 +13649,7 @@
               ]
             },
             {
-              "id": 51,
+              "id": 2006,
               "name": "wall_pediatric_ward_805_2_s",
               "type": "polyline",
               "x": 313.76,
@@ -13687,7 +13687,7 @@
               ]
             },
             {
-              "id": 52,
+              "id": 2007,
               "name": "wall_pediatric_ward_805_2_w",
               "type": "polyline",
               "x": 313.76,
@@ -13725,11 +13725,11 @@
               ]
             },
             {
-              "id": 53,
+              "id": 2008,
               "name": "wall_special_ward_803_3_n",
               "type": "polyline",
               "x": 541.12,
-              "y": 0,
+              "y": 10.24,
               "width": 209.91999999999996,
               "height": 0,
               "rotation": 0,
@@ -13763,11 +13763,11 @@
               ]
             },
             {
-              "id": 54,
+              "id": 2009,
               "name": "wall_special_ward_803_3_e",
               "type": "polyline",
               "x": 751.04,
-              "y": 0,
+              "y": 10.24,
               "width": 0,
               "height": 208.48,
               "rotation": 0,
@@ -13801,11 +13801,11 @@
               ]
             },
             {
-              "id": 55,
+              "id": 2010,
               "name": "wall_special_ward_803_3_s",
               "type": "polyline",
               "x": 541.12,
-              "y": 208.48,
+              "y": 218.72,
               "width": 209.91999999999996,
               "height": 0,
               "rotation": 0,
@@ -13839,11 +13839,11 @@
               ]
             },
             {
-              "id": 56,
+              "id": 2011,
               "name": "wall_special_ward_803_3_w",
               "type": "polyline",
               "x": 541.12,
-              "y": 0,
+              "y": 10.24,
               "width": 0,
               "height": 208.48,
               "rotation": 0,
@@ -13877,11 +13877,11 @@
               ]
             },
             {
-              "id": 57,
+              "id": 2012,
               "name": "wall_orthopedic_ward_802_4_n",
               "type": "polyline",
               "x": 770.24,
-              "y": 0,
+              "y": 10.24,
               "width": 206.55999999999995,
               "height": 0,
               "rotation": 0,
@@ -13915,11 +13915,11 @@
               ]
             },
             {
-              "id": 58,
+              "id": 2013,
               "name": "wall_orthopedic_ward_802_4_e",
               "type": "polyline",
               "x": 976.8,
-              "y": 0,
+              "y": 10.24,
               "width": 0,
               "height": 208.48,
               "rotation": 0,
@@ -13953,11 +13953,11 @@
               ]
             },
             {
-              "id": 59,
+              "id": 2014,
               "name": "wall_orthopedic_ward_802_4_s",
               "type": "polyline",
               "x": 770.24,
-              "y": 208.48,
+              "y": 218.72,
               "width": 206.55999999999995,
               "height": 0,
               "rotation": 0,
@@ -13991,11 +13991,11 @@
               ]
             },
             {
-              "id": 60,
+              "id": 2015,
               "name": "wall_orthopedic_ward_802_4_w",
               "type": "polyline",
               "x": 770.24,
-              "y": 0,
+              "y": 10.24,
               "width": 0,
               "height": 208.48,
               "rotation": 0,
@@ -14029,11 +14029,11 @@
               ]
             },
             {
-              "id": 61,
+              "id": 2016,
               "name": "wall_ward_801_5_n",
               "type": "polyline",
               "x": 996,
-              "y": 0,
+              "y": 10.24,
               "width": 211.68000000000006,
               "height": 0,
               "rotation": 0,
@@ -14067,11 +14067,11 @@
               ]
             },
             {
-              "id": 62,
+              "id": 2017,
               "name": "wall_ward_801_5_e",
               "type": "polyline",
               "x": 1207.68,
-              "y": 0,
+              "y": 10.24,
               "width": 0,
               "height": 208.48,
               "rotation": 0,
@@ -14105,11 +14105,11 @@
               ]
             },
             {
-              "id": 63,
+              "id": 2018,
               "name": "wall_ward_801_5_s",
               "type": "polyline",
               "x": 996,
-              "y": 208.48,
+              "y": 218.72,
               "width": 211.68000000000006,
               "height": 0,
               "rotation": 0,
@@ -14143,11 +14143,11 @@
               ]
             },
             {
-              "id": 64,
+              "id": 2019,
               "name": "wall_ward_801_5_w",
               "type": "polyline",
               "x": 996,
-              "y": 0,
+              "y": 10.24,
               "width": 0,
               "height": 208.48,
               "rotation": 0,
@@ -14181,7 +14181,7 @@
               ]
             },
             {
-              "id": 65,
+              "id": 2020,
               "name": "wall_ward_800_6_n",
               "type": "polyline",
               "x": 86.4,
@@ -14219,7 +14219,7 @@
               ]
             },
             {
-              "id": 66,
+              "id": 2021,
               "name": "wall_ward_800_6_e",
               "type": "polyline",
               "x": 296.32,
@@ -14257,7 +14257,7 @@
               ]
             },
             {
-              "id": 67,
+              "id": 2022,
               "name": "wall_ward_800_6_s",
               "type": "polyline",
               "x": 86.4,
@@ -14295,7 +14295,7 @@
               ]
             },
             {
-              "id": 68,
+              "id": 2023,
               "name": "wall_ward_800_6_w",
               "type": "polyline",
               "x": 86.4,
@@ -14333,11 +14333,11 @@
               ]
             },
             {
-              "id": 69,
+              "id": 2024,
               "name": "wall_operating_room_1_305_7_n",
               "type": "polyline",
               "x": 315.52,
-              "y": 285.92,
+              "y": 289.28,
               "width": 262.88,
               "height": 0,
               "rotation": 0,
@@ -14371,11 +14371,11 @@
               ]
             },
             {
-              "id": 70,
+              "id": 2025,
               "name": "wall_operating_room_1_305_7_e",
               "type": "polyline",
               "x": 578.4,
-              "y": 285.92,
+              "y": 289.28,
               "width": 0,
               "height": 205.12,
               "rotation": 0,
@@ -14409,11 +14409,11 @@
               ]
             },
             {
-              "id": 71,
+              "id": 2026,
               "name": "wall_operating_room_1_305_7_s",
               "type": "polyline",
               "x": 315.52,
-              "y": 491.04,
+              "y": 494.4,
               "width": 262.88,
               "height": 0,
               "rotation": 0,
@@ -14447,11 +14447,11 @@
               ]
             },
             {
-              "id": 72,
+              "id": 2027,
               "name": "wall_operating_room_1_305_7_w",
               "type": "polyline",
               "x": 315.52,
-              "y": 285.92,
+              "y": 289.28,
               "width": 0,
               "height": 205.12,
               "rotation": 0,
@@ -14485,11 +14485,11 @@
               ]
             },
             {
-              "id": 73,
+              "id": 2028,
               "name": "wall_operating_room_2_306_8_n",
               "type": "polyline",
               "x": 597.5999999999999,
-              "y": 285.92,
+              "y": 289.28,
               "width": 256,
               "height": 0,
               "rotation": 0,
@@ -14523,11 +14523,11 @@
               ]
             },
             {
-              "id": 74,
+              "id": 2029,
               "name": "wall_operating_room_2_306_8_e",
               "type": "polyline",
               "x": 853.5999999999999,
-              "y": 285.92,
+              "y": 289.28,
               "width": 0,
               "height": 205.12,
               "rotation": 0,
@@ -14561,11 +14561,11 @@
               ]
             },
             {
-              "id": 75,
+              "id": 2030,
               "name": "wall_operating_room_2_306_8_s",
               "type": "polyline",
               "x": 597.5999999999999,
-              "y": 491.04,
+              "y": 494.4,
               "width": 256,
               "height": 0,
               "rotation": 0,
@@ -14599,11 +14599,11 @@
               ]
             },
             {
-              "id": 76,
+              "id": 2031,
               "name": "wall_operating_room_2_306_8_w",
               "type": "polyline",
               "x": 597.5999999999999,
-              "y": 285.92,
+              "y": 289.28,
               "width": 0,
               "height": 205.12,
               "rotation": 0,
@@ -14637,11 +14637,11 @@
               ]
             },
             {
-              "id": 77,
+              "id": 2032,
               "name": "wall_delivery_labor_310_9_n",
               "type": "polyline",
               "x": 872.8,
-              "y": 285.92,
+              "y": 395.36,
               "width": 126.24000000000001,
               "height": 0,
               "rotation": 0,
@@ -14675,11 +14675,11 @@
               ]
             },
             {
-              "id": 78,
+              "id": 2033,
               "name": "wall_delivery_labor_310_9_e",
               "type": "polyline",
               "x": 999.04,
-              "y": 285.92,
+              "y": 395.36,
               "width": 0,
               "height": 99.04000000000002,
               "rotation": 0,
@@ -14713,11 +14713,11 @@
               ]
             },
             {
-              "id": 79,
+              "id": 2034,
               "name": "wall_delivery_labor_310_9_s",
               "type": "polyline",
               "x": 872.8,
-              "y": 384.96000000000004,
+              "y": 494.4,
               "width": 126.24000000000001,
               "height": 0,
               "rotation": 0,
@@ -14751,11 +14751,11 @@
               ]
             },
             {
-              "id": 80,
+              "id": 2035,
               "name": "wall_delivery_labor_310_9_w",
               "type": "polyline",
               "x": 872.8,
-              "y": 285.92,
+              "y": 395.36,
               "width": 0,
               "height": 99.04000000000002,
               "rotation": 0,
@@ -14789,11 +14789,11 @@
               ]
             },
             {
-              "id": 81,
+              "id": 2036,
               "name": "wall_delivery_labor_309_10_n",
               "type": "polyline",
               "x": 1018.24,
-              "y": 285.92,
+              "y": 395.36,
               "width": 126.24000000000001,
               "height": 0,
               "rotation": 0,
@@ -14827,11 +14827,11 @@
               ]
             },
             {
-              "id": 82,
+              "id": 2037,
               "name": "wall_delivery_labor_309_10_e",
               "type": "polyline",
               "x": 1144.48,
-              "y": 285.92,
+              "y": 395.36,
               "width": 0,
               "height": 99.04000000000002,
               "rotation": 0,
@@ -14865,11 +14865,11 @@
               ]
             },
             {
-              "id": 83,
+              "id": 2038,
               "name": "wall_delivery_labor_309_10_s",
               "type": "polyline",
               "x": 1018.24,
-              "y": 384.96000000000004,
+              "y": 494.4,
               "width": 126.24000000000001,
               "height": 0,
               "rotation": 0,
@@ -14903,11 +14903,11 @@
               ]
             },
             {
-              "id": 84,
+              "id": 2039,
               "name": "wall_delivery_labor_309_10_w",
               "type": "polyline",
               "x": 1018.24,
-              "y": 285.92,
+              "y": 395.36,
               "width": 0,
               "height": 99.04000000000002,
               "rotation": 0,
@@ -14941,11 +14941,11 @@
               ]
             },
             {
-              "id": 85,
+              "id": 2040,
               "name": "wall_delivery_labor_308_11_n",
               "type": "polyline",
               "x": 86.4,
-              "y": 561.6,
+              "y": 630.08,
               "width": 126.23999999999998,
               "height": 0,
               "rotation": 0,
@@ -14979,11 +14979,11 @@
               ]
             },
             {
-              "id": 86,
+              "id": 2041,
               "name": "wall_delivery_labor_308_11_e",
               "type": "polyline",
               "x": 212.64,
-              "y": 561.6,
+              "y": 630.08,
               "width": 0,
               "height": 99.03999999999996,
               "rotation": 0,
@@ -15017,11 +15017,11 @@
               ]
             },
             {
-              "id": 87,
+              "id": 2042,
               "name": "wall_delivery_labor_308_11_s",
               "type": "polyline",
               "x": 86.4,
-              "y": 660.64,
+              "y": 729.12,
               "width": 126.23999999999998,
               "height": 0,
               "rotation": 0,
@@ -15055,11 +15055,11 @@
               ]
             },
             {
-              "id": 88,
+              "id": 2043,
               "name": "wall_delivery_labor_308_11_w",
               "type": "polyline",
               "x": 86.4,
-              "y": 561.6,
+              "y": 630.08,
               "width": 0,
               "height": 99.03999999999996,
               "rotation": 0,
@@ -15093,11 +15093,11 @@
               ]
             },
             {
-              "id": 89,
+              "id": 2044,
               "name": "wall_sterile_storage_307_12_n",
               "type": "polyline",
               "x": 231.84,
-              "y": 561.6,
+              "y": 626.56,
               "width": 128.00000000000003,
               "height": 0,
               "rotation": 0,
@@ -15131,13 +15131,13 @@
               ]
             },
             {
-              "id": 90,
+              "id": 2045,
               "name": "wall_sterile_storage_307_12_e",
               "type": "polyline",
               "x": 359.84000000000003,
-              "y": 561.6,
+              "y": 626.56,
               "width": 0,
-              "height": 102.56000000000006,
+              "height": 102.55999999999995,
               "rotation": 0,
               "visible": true,
               "polyline": [
@@ -15147,7 +15147,7 @@
                 },
                 {
                   "x": 0,
-                  "y": 102.56000000000006
+                  "y": 102.55999999999995
                 }
               ],
               "properties": [
@@ -15169,11 +15169,11 @@
               ]
             },
             {
-              "id": 91,
+              "id": 2046,
               "name": "wall_sterile_storage_307_12_s",
               "type": "polyline",
               "x": 231.84,
-              "y": 664.1600000000001,
+              "y": 729.12,
               "width": 128.00000000000003,
               "height": 0,
               "rotation": 0,
@@ -15207,13 +15207,13 @@
               ]
             },
             {
-              "id": 92,
+              "id": 2047,
               "name": "wall_sterile_storage_307_12_w",
               "type": "polyline",
               "x": 231.84,
-              "y": 561.6,
+              "y": 626.56,
               "width": 0,
-              "height": 102.56000000000006,
+              "height": 102.55999999999995,
               "rotation": 0,
               "visible": true,
               "polyline": [
@@ -15223,7 +15223,7 @@
                 },
                 {
                   "x": 0,
-                  "y": 102.56000000000006
+                  "y": 102.55999999999995
                 }
               ],
               "properties": [
@@ -15245,11 +15245,11 @@
               ]
             },
             {
-              "id": 93,
+              "id": 2048,
               "name": "wall_laboratory_office_202_13_n",
               "type": "polyline",
               "x": 379.03999999999996,
-              "y": 561.6,
+              "y": 575.36,
               "width": 213.27999999999997,
               "height": 0,
               "rotation": 0,
@@ -15283,11 +15283,11 @@
               ]
             },
             {
-              "id": 94,
+              "id": 2049,
               "name": "wall_laboratory_office_202_13_e",
               "type": "polyline",
               "x": 592.3199999999999,
-              "y": 561.6,
+              "y": 575.36,
               "width": 0,
               "height": 153.76,
               "rotation": 0,
@@ -15321,11 +15321,11 @@
               ]
             },
             {
-              "id": 95,
+              "id": 2050,
               "name": "wall_laboratory_office_202_13_s",
               "type": "polyline",
               "x": 379.03999999999996,
-              "y": 715.36,
+              "y": 729.12,
               "width": 213.27999999999997,
               "height": 0,
               "rotation": 0,
@@ -15359,11 +15359,11 @@
               ]
             },
             {
-              "id": 96,
+              "id": 2051,
               "name": "wall_laboratory_office_202_13_w",
               "type": "polyline",
               "x": 379.03999999999996,
-              "y": 561.6,
+              "y": 575.36,
               "width": 0,
               "height": 153.76,
               "rotation": 0,
@@ -15397,7 +15397,7 @@
               ]
             },
             {
-              "id": 97,
+              "id": 2052,
               "name": "wall_laboratory_204_14_n",
               "type": "polyline",
               "x": 611.52,
@@ -15435,7 +15435,7 @@
               ]
             },
             {
-              "id": 98,
+              "id": 2053,
               "name": "wall_laboratory_204_14_e",
               "type": "polyline",
               "x": 954.56,
@@ -15473,7 +15473,7 @@
               ]
             },
             {
-              "id": 99,
+              "id": 2054,
               "name": "wall_laboratory_204_14_s",
               "type": "polyline",
               "x": 611.52,
@@ -15511,7 +15511,7 @@
               ]
             },
             {
-              "id": 100,
+              "id": 2055,
               "name": "wall_laboratory_204_14_w",
               "type": "polyline",
               "x": 611.52,
@@ -15549,11 +15549,11 @@
               ]
             },
             {
-              "id": 101,
+              "id": 2056,
               "name": "wall_dental_clinic_201_15_n",
               "type": "polyline",
               "x": 973.76,
-              "y": 561.6,
+              "y": 616.32,
               "width": 110.87999999999988,
               "height": 0,
               "rotation": 0,
@@ -15587,11 +15587,11 @@
               ]
             },
             {
-              "id": 102,
+              "id": 2057,
               "name": "wall_dental_clinic_201_15_e",
               "type": "polyline",
               "x": 1084.6399999999999,
-              "y": 561.6,
+              "y": 616.32,
               "width": 0,
               "height": 112.79999999999995,
               "rotation": 0,
@@ -15625,11 +15625,11 @@
               ]
             },
             {
-              "id": 103,
+              "id": 2058,
               "name": "wall_dental_clinic_201_15_s",
               "type": "polyline",
               "x": 973.76,
-              "y": 674.4,
+              "y": 729.12,
               "width": 110.87999999999988,
               "height": 0,
               "rotation": 0,
@@ -15663,11 +15663,11 @@
               ]
             },
             {
-              "id": 104,
+              "id": 2059,
               "name": "wall_dental_clinic_201_15_w",
               "type": "polyline",
               "x": 973.76,
-              "y": 561.6,
+              "y": 616.32,
               "width": 0,
               "height": 112.79999999999995,
               "rotation": 0,
@@ -15701,11 +15701,11 @@
               ]
             },
             {
-              "id": 105,
+              "id": 2060,
               "name": "wall_dental_exam_200_16_n",
               "type": "polyline",
               "x": 86.4,
-              "y": 796.32,
+              "y": 821.92,
               "width": 110.88,
               "height": 0,
               "rotation": 0,
@@ -15739,11 +15739,11 @@
               ]
             },
             {
-              "id": 106,
+              "id": 2061,
               "name": "wall_dental_exam_200_16_e",
               "type": "polyline",
               "x": 197.28,
-              "y": 796.32,
+              "y": 821.92,
               "width": 0,
               "height": 112.79999999999995,
               "rotation": 0,
@@ -15777,11 +15777,11 @@
               ]
             },
             {
-              "id": 107,
+              "id": 2062,
               "name": "wall_dental_exam_200_16_s",
               "type": "polyline",
               "x": 86.4,
-              "y": 909.12,
+              "y": 934.72,
               "width": 110.88,
               "height": 0,
               "rotation": 0,
@@ -15815,11 +15815,11 @@
               ]
             },
             {
-              "id": 108,
+              "id": 2063,
               "name": "wall_dental_exam_200_16_w",
               "type": "polyline",
               "x": 86.4,
-              "y": 796.32,
+              "y": 821.92,
               "width": 0,
               "height": 112.79999999999995,
               "rotation": 0,
@@ -15853,11 +15853,11 @@
               ]
             },
             {
-              "id": 109,
+              "id": 2064,
               "name": "wall_examination_office_208_17_n",
               "type": "polyline",
               "x": 216.48,
-              "y": 796.32,
+              "y": 823.68,
               "width": 109.28,
               "height": 0,
               "rotation": 0,
@@ -15891,11 +15891,11 @@
               ]
             },
             {
-              "id": 110,
+              "id": 2065,
               "name": "wall_examination_office_208_17_e",
               "type": "polyline",
               "x": 325.76,
-              "y": 796.32,
+              "y": 823.68,
               "width": 0,
               "height": 111.03999999999996,
               "rotation": 0,
@@ -15929,11 +15929,11 @@
               ]
             },
             {
-              "id": 111,
+              "id": 2066,
               "name": "wall_examination_office_208_17_s",
               "type": "polyline",
               "x": 216.48,
-              "y": 907.36,
+              "y": 934.72,
               "width": 109.28,
               "height": 0,
               "rotation": 0,
@@ -15967,11 +15967,11 @@
               ]
             },
             {
-              "id": 112,
+              "id": 2067,
               "name": "wall_examination_office_208_17_w",
               "type": "polyline",
               "x": 216.48,
-              "y": 796.32,
+              "y": 823.68,
               "width": 0,
               "height": 111.03999999999996,
               "rotation": 0,
@@ -16005,11 +16005,11 @@
               ]
             },
             {
-              "id": 113,
+              "id": 2068,
               "name": "wall_pharmacy_400_18_n",
               "type": "polyline",
               "x": 344.96,
-              "y": 796.32,
+              "y": 804.8,
               "width": 271.35999999999996,
               "height": 0,
               "rotation": 0,
@@ -16043,11 +16043,11 @@
               ]
             },
             {
-              "id": 114,
+              "id": 2069,
               "name": "wall_pharmacy_400_18_e",
               "type": "polyline",
               "x": 616.3199999999999,
-              "y": 796.32,
+              "y": 804.8,
               "width": 0,
               "height": 129.91999999999996,
               "rotation": 0,
@@ -16081,11 +16081,11 @@
               ]
             },
             {
-              "id": 115,
+              "id": 2070,
               "name": "wall_pharmacy_400_18_s",
               "type": "polyline",
               "x": 344.96,
-              "y": 926.24,
+              "y": 934.72,
               "width": 271.35999999999996,
               "height": 0,
               "rotation": 0,
@@ -16119,11 +16119,11 @@
               ]
             },
             {
-              "id": 116,
+              "id": 2071,
               "name": "wall_pharmacy_400_18_w",
               "type": "polyline",
               "x": 344.96,
-              "y": 796.32,
+              "y": 804.8,
               "width": 0,
               "height": 129.91999999999996,
               "rotation": 0,
@@ -16157,7 +16157,7 @@
               ]
             },
             {
-              "id": 117,
+              "id": 2072,
               "name": "wall_kitchen_500_19_n",
               "type": "polyline",
               "x": 635.52,
@@ -16195,7 +16195,7 @@
               ]
             },
             {
-              "id": 118,
+              "id": 2073,
               "name": "wall_kitchen_500_19_e",
               "type": "polyline",
               "x": 770.4,
@@ -16233,7 +16233,7 @@
               ]
             },
             {
-              "id": 119,
+              "id": 2074,
               "name": "wall_kitchen_500_19_s",
               "type": "polyline",
               "x": 635.52,
@@ -16271,7 +16271,7 @@
               ]
             },
             {
-              "id": 120,
+              "id": 2075,
               "name": "wall_kitchen_500_19_w",
               "type": "polyline",
               "x": 635.52,
@@ -16309,7 +16309,7 @@
               ]
             },
             {
-              "id": 121,
+              "id": 2076,
               "name": "wall_laundry_501_20_n",
               "type": "polyline",
               "x": 789.5999999999999,
@@ -16347,7 +16347,7 @@
               ]
             },
             {
-              "id": 122,
+              "id": 2077,
               "name": "wall_laundry_501_20_e",
               "type": "polyline",
               "x": 924.4799999999999,
@@ -16385,7 +16385,7 @@
               ]
             },
             {
-              "id": 123,
+              "id": 2078,
               "name": "wall_laundry_501_20_s",
               "type": "polyline",
               "x": 789.5999999999999,
@@ -16423,7 +16423,7 @@
               ]
             },
             {
-              "id": 124,
+              "id": 2079,
               "name": "wall_laundry_501_20_w",
               "type": "polyline",
               "x": 789.5999999999999,
@@ -16461,11 +16461,11 @@
               ]
             },
             {
-              "id": 125,
+              "id": 2080,
               "name": "wall_ct_scanner_604_21_n",
               "type": "polyline",
               "x": 86.4,
-              "y": 1001.9200000000001,
+              "y": 1101.12,
               "width": 189.44000000000003,
               "height": 0,
               "rotation": 0,
@@ -16499,11 +16499,11 @@
               ]
             },
             {
-              "id": 126,
+              "id": 2081,
               "name": "wall_ct_scanner_604_21_e",
               "type": "polyline",
               "x": 275.84000000000003,
-              "y": 1001.9200000000001,
+              "y": 1101.12,
               "width": 0,
               "height": 141.76,
               "rotation": 0,
@@ -16537,11 +16537,11 @@
               ]
             },
             {
-              "id": 127,
+              "id": 2082,
               "name": "wall_ct_scanner_604_21_s",
               "type": "polyline",
               "x": 86.4,
-              "y": 1143.68,
+              "y": 1242.88,
               "width": 189.44000000000003,
               "height": 0,
               "rotation": 0,
@@ -16575,11 +16575,11 @@
               ]
             },
             {
-              "id": 128,
+              "id": 2083,
               "name": "wall_ct_scanner_604_21_w",
               "type": "polyline",
               "x": 86.4,
-              "y": 1001.9200000000001,
+              "y": 1101.12,
               "width": 0,
               "height": 141.76,
               "rotation": 0,
@@ -16613,11 +16613,11 @@
               ]
             },
             {
-              "id": 129,
+              "id": 2084,
               "name": "wall_imaging_waiting_606_22_n",
               "type": "polyline",
               "x": 295.03999999999996,
-              "y": 1001.9200000000001,
+              "y": 1116.48,
               "width": 271.36,
               "height": 0,
               "rotation": 0,
@@ -16651,11 +16651,11 @@
               ]
             },
             {
-              "id": 130,
+              "id": 2085,
               "name": "wall_imaging_waiting_606_22_e",
               "type": "polyline",
               "x": 566.4,
-              "y": 1001.9200000000001,
+              "y": 1116.48,
               "width": 0,
               "height": 126.40000000000009,
               "rotation": 0,
@@ -16689,11 +16689,11 @@
               ]
             },
             {
-              "id": 131,
+              "id": 2086,
               "name": "wall_imaging_waiting_606_22_s",
               "type": "polyline",
               "x": 295.03999999999996,
-              "y": 1128.3200000000002,
+              "y": 1242.88,
               "width": 271.36,
               "height": 0,
               "rotation": 0,
@@ -16727,11 +16727,11 @@
               ]
             },
             {
-              "id": 132,
+              "id": 2087,
               "name": "wall_imaging_waiting_606_22_w",
               "type": "polyline",
               "x": 295.03999999999996,
-              "y": 1001.9200000000001,
+              "y": 1116.48,
               "width": 0,
               "height": 126.40000000000009,
               "rotation": 0,
@@ -16765,11 +16765,11 @@
               ]
             },
             {
-              "id": 133,
+              "id": 2088,
               "name": "wall_adult_emergency_room_702_23_n",
               "type": "polyline",
               "x": 585.5999999999999,
-              "y": 1001.9200000000001,
+              "y": 1001.92,
               "width": 271.36,
               "height": 0,
               "rotation": 0,
@@ -16803,13 +16803,13 @@
               ]
             },
             {
-              "id": 134,
+              "id": 2089,
               "name": "wall_adult_emergency_room_702_23_e",
               "type": "polyline",
               "x": 856.9599999999999,
-              "y": 1001.9200000000001,
+              "y": 1001.92,
               "width": 0,
-              "height": 240.96000000000004,
+              "height": 240.95999999999992,
               "rotation": 0,
               "visible": true,
               "polyline": [
@@ -16819,7 +16819,7 @@
                 },
                 {
                   "x": 0,
-                  "y": 240.96000000000004
+                  "y": 240.95999999999992
                 }
               ],
               "properties": [
@@ -16841,7 +16841,7 @@
               ]
             },
             {
-              "id": 135,
+              "id": 2090,
               "name": "wall_adult_emergency_room_702_23_s",
               "type": "polyline",
               "x": 585.5999999999999,
@@ -16879,13 +16879,13 @@
               ]
             },
             {
-              "id": 136,
+              "id": 2091,
               "name": "wall_adult_emergency_room_702_23_w",
               "type": "polyline",
               "x": 585.5999999999999,
-              "y": 1001.9200000000001,
+              "y": 1001.92,
               "width": 0,
-              "height": 240.96000000000004,
+              "height": 240.95999999999992,
               "rotation": 0,
               "visible": true,
               "polyline": [
@@ -16895,7 +16895,7 @@
                 },
                 {
                   "x": 0,
-                  "y": 240.96000000000004
+                  "y": 240.95999999999992
                 }
               ],
               "properties": [
@@ -16917,11 +16917,11 @@
               ]
             },
             {
-              "id": 137,
+              "id": 2092,
               "name": "wall_pediatric_emergency_room_703_24_n",
               "type": "polyline",
               "x": 876.1599999999999,
-              "y": 1001.9200000000001,
+              "y": 1034.4,
               "width": 271.3600000000001,
               "height": 0,
               "rotation": 0,
@@ -16955,11 +16955,11 @@
               ]
             },
             {
-              "id": 138,
+              "id": 2093,
               "name": "wall_pediatric_emergency_room_703_24_e",
               "type": "polyline",
               "x": 1147.52,
-              "y": 1001.9200000000001,
+              "y": 1034.4,
               "width": 0,
               "height": 208.48000000000002,
               "rotation": 0,
@@ -16993,11 +16993,11 @@
               ]
             },
             {
-              "id": 139,
+              "id": 2094,
               "name": "wall_pediatric_emergency_room_703_24_s",
               "type": "polyline",
               "x": 876.1599999999999,
-              "y": 1210.4,
+              "y": 1242.88,
               "width": 271.3600000000001,
               "height": 0,
               "rotation": 0,
@@ -17031,11 +17031,11 @@
               ]
             },
             {
-              "id": 140,
+              "id": 2095,
               "name": "wall_pediatric_emergency_room_703_24_w",
               "type": "polyline",
               "x": 876.1599999999999,
-              "y": 1001.9200000000001,
+              "y": 1034.4,
               "width": 0,
               "height": 208.48000000000002,
               "rotation": 0,
@@ -17069,11 +17069,11 @@
               ]
             },
             {
-              "id": 141,
+              "id": 2096,
               "name": "wall_main_entrance_25_n",
               "type": "polyline",
               "x": 1166.7199999999998,
-              "y": 1001.9200000000001,
+              "y": 1034.4,
               "width": 204.79999999999995,
               "height": 0,
               "rotation": 0,
@@ -17107,11 +17107,11 @@
               ]
             },
             {
-              "id": 142,
+              "id": 2097,
               "name": "wall_main_entrance_25_e",
               "type": "polyline",
               "x": 1371.5199999999998,
-              "y": 1001.9200000000001,
+              "y": 1034.4,
               "width": 0,
               "height": 208.48000000000002,
               "rotation": 0,
@@ -17145,11 +17145,11 @@
               ]
             },
             {
-              "id": 143,
+              "id": 2098,
               "name": "wall_main_entrance_25_s",
               "type": "polyline",
               "x": 1166.7199999999998,
-              "y": 1210.4,
+              "y": 1242.88,
               "width": 204.79999999999995,
               "height": 0,
               "rotation": 0,
@@ -17183,11 +17183,11 @@
               ]
             },
             {
-              "id": 144,
+              "id": 2099,
               "name": "wall_main_entrance_25_w",
               "type": "polyline",
               "x": 1166.7199999999998,
-              "y": 1001.9200000000001,
+              "y": 1034.4,
               "width": 0,
               "height": 208.48000000000002,
               "rotation": 0,
@@ -17221,11 +17221,11 @@
               ]
             },
             {
-              "id": 145,
+              "id": 2100,
               "name": "wall_exam_office_109_26_n",
               "type": "polyline",
               "x": 86.4,
-              "y": 1310.0800000000002,
+              "y": 1310.08,
               "width": 105.76000000000002,
               "height": 0,
               "rotation": 0,
@@ -17259,13 +17259,13 @@
               ]
             },
             {
-              "id": 146,
+              "id": 2101,
               "name": "wall_exam_office_109_26_e",
               "type": "polyline",
               "x": 192.16000000000003,
-              "y": 1310.0800000000002,
+              "y": 1310.08,
               "width": 0,
-              "height": 194.87999999999988,
+              "height": 194.8800000000001,
               "rotation": 0,
               "visible": true,
               "polyline": [
@@ -17275,7 +17275,7 @@
                 },
                 {
                   "x": 0,
-                  "y": 194.87999999999988
+                  "y": 194.8800000000001
                 }
               ],
               "properties": [
@@ -17297,7 +17297,7 @@
               ]
             },
             {
-              "id": 147,
+              "id": 2102,
               "name": "wall_exam_office_109_26_s",
               "type": "polyline",
               "x": 86.4,
@@ -17335,13 +17335,13 @@
               ]
             },
             {
-              "id": 148,
+              "id": 2103,
               "name": "wall_exam_office_109_26_w",
               "type": "polyline",
               "x": 86.4,
-              "y": 1310.0800000000002,
+              "y": 1310.08,
               "width": 0,
-              "height": 194.87999999999988,
+              "height": 194.8800000000001,
               "rotation": 0,
               "visible": true,
               "polyline": [
@@ -17351,7 +17351,7 @@
                 },
                 {
                   "x": 0,
-                  "y": 194.87999999999988
+                  "y": 194.8800000000001
                 }
               ],
               "properties": [
@@ -17373,11 +17373,11 @@
               ]
             },
             {
-              "id": 149,
+              "id": 2104,
               "name": "wall_exam_office_108_27_n",
               "type": "polyline",
               "x": 211.36,
-              "y": 1310.0800000000002,
+              "y": 1310.08,
               "width": 105.75999999999999,
               "height": 0,
               "rotation": 0,
@@ -17411,13 +17411,13 @@
               ]
             },
             {
-              "id": 150,
+              "id": 2105,
               "name": "wall_exam_office_108_27_e",
               "type": "polyline",
               "x": 317.12,
-              "y": 1310.0800000000002,
+              "y": 1310.08,
               "width": 0,
-              "height": 194.87999999999988,
+              "height": 194.8800000000001,
               "rotation": 0,
               "visible": true,
               "polyline": [
@@ -17427,7 +17427,7 @@
                 },
                 {
                   "x": 0,
-                  "y": 194.87999999999988
+                  "y": 194.8800000000001
                 }
               ],
               "properties": [
@@ -17449,7 +17449,7 @@
               ]
             },
             {
-              "id": 151,
+              "id": 2106,
               "name": "wall_exam_office_108_27_s",
               "type": "polyline",
               "x": 211.36,
@@ -17487,13 +17487,13 @@
               ]
             },
             {
-              "id": 152,
+              "id": 2107,
               "name": "wall_exam_office_108_27_w",
               "type": "polyline",
               "x": 211.36,
-              "y": 1310.0800000000002,
+              "y": 1310.08,
               "width": 0,
-              "height": 194.87999999999988,
+              "height": 194.8800000000001,
               "rotation": 0,
               "visible": true,
               "polyline": [
@@ -17503,7 +17503,7 @@
                 },
                 {
                   "x": 0,
-                  "y": 194.87999999999988
+                  "y": 194.8800000000001
                 }
               ],
               "properties": [
@@ -17525,11 +17525,11 @@
               ]
             },
             {
-              "id": 153,
+              "id": 2108,
               "name": "wall_exam_office_107_28_n",
               "type": "polyline",
               "x": 336.32000000000005,
-              "y": 1310.0800000000002,
+              "y": 1310.08,
               "width": 105.75999999999999,
               "height": 0,
               "rotation": 0,
@@ -17563,13 +17563,13 @@
               ]
             },
             {
-              "id": 154,
+              "id": 2109,
               "name": "wall_exam_office_107_28_e",
               "type": "polyline",
               "x": 442.08000000000004,
-              "y": 1310.0800000000002,
+              "y": 1310.08,
               "width": 0,
-              "height": 194.87999999999988,
+              "height": 194.8800000000001,
               "rotation": 0,
               "visible": true,
               "polyline": [
@@ -17579,7 +17579,7 @@
                 },
                 {
                   "x": 0,
-                  "y": 194.87999999999988
+                  "y": 194.8800000000001
                 }
               ],
               "properties": [
@@ -17601,7 +17601,7 @@
               ]
             },
             {
-              "id": 155,
+              "id": 2110,
               "name": "wall_exam_office_107_28_s",
               "type": "polyline",
               "x": 336.32000000000005,
@@ -17639,13 +17639,13 @@
               ]
             },
             {
-              "id": 156,
+              "id": 2111,
               "name": "wall_exam_office_107_28_w",
               "type": "polyline",
               "x": 336.32000000000005,
-              "y": 1310.0800000000002,
+              "y": 1310.08,
               "width": 0,
-              "height": 194.87999999999988,
+              "height": 194.8800000000001,
               "rotation": 0,
               "visible": true,
               "polyline": [
@@ -17655,7 +17655,7 @@
                 },
                 {
                   "x": 0,
-                  "y": 194.87999999999988
+                  "y": 194.8800000000001
                 }
               ],
               "properties": [
@@ -17677,11 +17677,11 @@
               ]
             },
             {
-              "id": 157,
+              "id": 2112,
               "name": "wall_exam_office_106_29_n",
               "type": "polyline",
               "x": 461.2800000000001,
-              "y": 1310.0800000000002,
+              "y": 1310.08,
               "width": 105.75999999999999,
               "height": 0,
               "rotation": 0,
@@ -17715,13 +17715,13 @@
               ]
             },
             {
-              "id": 158,
+              "id": 2113,
               "name": "wall_exam_office_106_29_e",
               "type": "polyline",
               "x": 567.0400000000001,
-              "y": 1310.0800000000002,
+              "y": 1310.08,
               "width": 0,
-              "height": 194.87999999999988,
+              "height": 194.8800000000001,
               "rotation": 0,
               "visible": true,
               "polyline": [
@@ -17731,7 +17731,7 @@
                 },
                 {
                   "x": 0,
-                  "y": 194.87999999999988
+                  "y": 194.8800000000001
                 }
               ],
               "properties": [
@@ -17753,7 +17753,7 @@
               ]
             },
             {
-              "id": 159,
+              "id": 2114,
               "name": "wall_exam_office_106_29_s",
               "type": "polyline",
               "x": 461.2800000000001,
@@ -17791,13 +17791,13 @@
               ]
             },
             {
-              "id": 160,
+              "id": 2115,
               "name": "wall_exam_office_106_29_w",
               "type": "polyline",
               "x": 461.2800000000001,
-              "y": 1310.0800000000002,
+              "y": 1310.08,
               "width": 0,
-              "height": 194.87999999999988,
+              "height": 194.8800000000001,
               "rotation": 0,
               "visible": true,
               "polyline": [
@@ -17807,7 +17807,7 @@
                 },
                 {
                   "x": 0,
-                  "y": 194.87999999999988
+                  "y": 194.8800000000001
                 }
               ],
               "properties": [
@@ -17829,11 +17829,11 @@
               ]
             },
             {
-              "id": 161,
+              "id": 2116,
               "name": "wall_exam_office_105_30_n",
               "type": "polyline",
               "x": 586.2400000000001,
-              "y": 1310.0800000000002,
+              "y": 1310.08,
               "width": 105.75999999999999,
               "height": 0,
               "rotation": 0,
@@ -17867,13 +17867,13 @@
               ]
             },
             {
-              "id": 162,
+              "id": 2117,
               "name": "wall_exam_office_105_30_e",
               "type": "polyline",
               "x": 692.0000000000001,
-              "y": 1310.0800000000002,
+              "y": 1310.08,
               "width": 0,
-              "height": 194.87999999999988,
+              "height": 194.8800000000001,
               "rotation": 0,
               "visible": true,
               "polyline": [
@@ -17883,7 +17883,7 @@
                 },
                 {
                   "x": 0,
-                  "y": 194.87999999999988
+                  "y": 194.8800000000001
                 }
               ],
               "properties": [
@@ -17905,7 +17905,7 @@
               ]
             },
             {
-              "id": 163,
+              "id": 2118,
               "name": "wall_exam_office_105_30_s",
               "type": "polyline",
               "x": 586.2400000000001,
@@ -17943,13 +17943,13 @@
               ]
             },
             {
-              "id": 164,
+              "id": 2119,
               "name": "wall_exam_office_105_30_w",
               "type": "polyline",
               "x": 586.2400000000001,
-              "y": 1310.0800000000002,
+              "y": 1310.08,
               "width": 0,
-              "height": 194.87999999999988,
+              "height": 194.8800000000001,
               "rotation": 0,
               "visible": true,
               "polyline": [
@@ -17959,7 +17959,7 @@
                 },
                 {
                   "x": 0,
-                  "y": 194.87999999999988
+                  "y": 194.8800000000001
                 }
               ],
               "properties": [
@@ -17981,7 +17981,7 @@
               ]
             },
             {
-              "id": 165,
+              "id": 2120,
               "name": "wall_administration_office_101_n",
               "type": "polyline",
               "x": 86.4,
@@ -18019,7 +18019,7 @@
               ]
             },
             {
-              "id": 166,
+              "id": 2121,
               "name": "wall_administration_office_101_e",
               "type": "polyline",
               "x": 291.20000000000005,
@@ -18057,7 +18057,7 @@
               ]
             },
             {
-              "id": 167,
+              "id": 2122,
               "name": "wall_administration_office_101_s",
               "type": "polyline",
               "x": 86.4,
@@ -18095,7 +18095,7 @@
               ]
             },
             {
-              "id": 168,
+              "id": 2123,
               "name": "wall_administration_office_101_w",
               "type": "polyline",
               "x": 86.4,
@@ -18133,11 +18133,11 @@
               ]
             },
             {
-              "id": 169,
+              "id": 2124,
               "name": "wall_office_701_n",
               "type": "polyline",
               "x": 310.4,
-              "y": 1572.16,
+              "y": 1604.8,
               "width": 208.15999999999997,
               "height": 0,
               "rotation": 0,
@@ -18171,11 +18171,11 @@
               ]
             },
             {
-              "id": 170,
+              "id": 2125,
               "name": "wall_office_701_e",
               "type": "polyline",
               "x": 518.56,
-              "y": 1572.16,
+              "y": 1604.8,
               "width": 0,
               "height": 162.24,
               "rotation": 0,
@@ -18209,11 +18209,11 @@
               ]
             },
             {
-              "id": 171,
+              "id": 2126,
               "name": "wall_office_701_s",
               "type": "polyline",
               "x": 310.4,
-              "y": 1734.4,
+              "y": 1767.04,
               "width": 208.15999999999997,
               "height": 0,
               "rotation": 0,
@@ -18247,11 +18247,11 @@
               ]
             },
             {
-              "id": 172,
+              "id": 2127,
               "name": "wall_office_701_w",
               "type": "polyline",
               "x": 310.4,
-              "y": 1572.16,
+              "y": 1604.8,
               "width": 0,
               "height": 162.24,
               "rotation": 0,
@@ -18285,11 +18285,11 @@
               ]
             },
             {
-              "id": 173,
+              "id": 2128,
               "name": "wall_ultrasound_603_n",
               "type": "polyline",
               "x": 537.76,
-              "y": 1572.16,
+              "y": 1718.24,
               "width": 134.88,
               "height": 0,
               "rotation": 0,
@@ -18323,11 +18323,11 @@
               ]
             },
             {
-              "id": 174,
+              "id": 2129,
               "name": "wall_ultrasound_603_e",
               "type": "polyline",
               "x": 672.64,
-              "y": 1572.16,
+              "y": 1718.24,
               "width": 0,
               "height": 48.799999999999955,
               "rotation": 0,
@@ -18361,11 +18361,11 @@
               ]
             },
             {
-              "id": 175,
+              "id": 2130,
               "name": "wall_ultrasound_603_s",
               "type": "polyline",
               "x": 537.76,
-              "y": 1620.96,
+              "y": 1767.04,
               "width": 134.88,
               "height": 0,
               "rotation": 0,
@@ -18399,11 +18399,11 @@
               ]
             },
             {
-              "id": 176,
+              "id": 2131,
               "name": "wall_ultrasound_603_w",
               "type": "polyline",
               "x": 537.76,
-              "y": 1572.16,
+              "y": 1718.24,
               "width": 0,
               "height": 48.799999999999955,
               "rotation": 0,
@@ -18437,11 +18437,11 @@
               ]
             },
             {
-              "id": 177,
+              "id": 2132,
               "name": "wall_x_ray_601_n",
               "type": "polyline",
               "x": 691.8399999999999,
-              "y": 1572.16,
+              "y": 1718.24,
               "width": 134.88,
               "height": 0,
               "rotation": 0,
@@ -18475,11 +18475,11 @@
               ]
             },
             {
-              "id": 178,
+              "id": 2133,
               "name": "wall_x_ray_601_e",
               "type": "polyline",
               "x": 826.7199999999999,
-              "y": 1572.16,
+              "y": 1718.24,
               "width": 0,
               "height": 48.799999999999955,
               "rotation": 0,
@@ -18513,11 +18513,11 @@
               ]
             },
             {
-              "id": 179,
+              "id": 2134,
               "name": "wall_x_ray_601_s",
               "type": "polyline",
               "x": 691.8399999999999,
-              "y": 1620.96,
+              "y": 1767.04,
               "width": 134.88,
               "height": 0,
               "rotation": 0,
@@ -18551,11 +18551,11 @@
               ]
             },
             {
-              "id": 180,
+              "id": 2135,
               "name": "wall_x_ray_601_w",
               "type": "polyline",
               "x": 691.8399999999999,
-              "y": 1572.16,
+              "y": 1718.24,
               "width": 0,
               "height": 48.799999999999955,
               "rotation": 0,
@@ -18589,11 +18589,11 @@
               ]
             },
             {
-              "id": 181,
+              "id": 2136,
               "name": "wall_exam_304_n",
               "type": "polyline",
               "x": 845.9199999999998,
-              "y": 1572.16,
+              "y": 1648.48,
               "width": 62.08000000000004,
               "height": 0,
               "rotation": 0,
@@ -18627,11 +18627,11 @@
               ]
             },
             {
-              "id": 182,
+              "id": 2137,
               "name": "wall_exam_304_e",
               "type": "polyline",
               "x": 907.9999999999999,
-              "y": 1572.16,
+              "y": 1648.48,
               "width": 0,
               "height": 118.55999999999995,
               "rotation": 0,
@@ -18665,11 +18665,11 @@
               ]
             },
             {
-              "id": 183,
+              "id": 2138,
               "name": "wall_exam_304_s",
               "type": "polyline",
               "x": 845.9199999999998,
-              "y": 1690.72,
+              "y": 1767.04,
               "width": 62.08000000000004,
               "height": 0,
               "rotation": 0,
@@ -18703,11 +18703,11 @@
               ]
             },
             {
-              "id": 184,
+              "id": 2139,
               "name": "wall_exam_304_w",
               "type": "polyline",
               "x": 845.9199999999998,
-              "y": 1572.16,
+              "y": 1648.48,
               "width": 0,
               "height": 118.55999999999995,
               "rotation": 0,
@@ -18741,7 +18741,7 @@
               ]
             },
             {
-              "id": 185,
+              "id": 2140,
               "name": "wall_male_changing_303_n",
               "type": "polyline",
               "x": 86.4,
@@ -18779,7 +18779,7 @@
               ]
             },
             {
-              "id": 186,
+              "id": 2141,
               "name": "wall_male_changing_303_e",
               "type": "polyline",
               "x": 148.48000000000002,
@@ -18817,7 +18817,7 @@
               ]
             },
             {
-              "id": 187,
+              "id": 2142,
               "name": "wall_male_changing_303_s",
               "type": "polyline",
               "x": 86.4,
@@ -18855,7 +18855,7 @@
               ]
             },
             {
-              "id": 188,
+              "id": 2143,
               "name": "wall_male_changing_303_w",
               "type": "polyline",
               "x": 86.4,
@@ -18893,7 +18893,7 @@
               ]
             },
             {
-              "id": 189,
+              "id": 2144,
               "name": "wall_nurse_station_316_n",
               "type": "polyline",
               "x": 167.68,
@@ -18931,7 +18931,7 @@
               ]
             },
             {
-              "id": 190,
+              "id": 2145,
               "name": "wall_nurse_station_316_e",
               "type": "polyline",
               "x": 229.76,
@@ -18969,7 +18969,7 @@
               ]
             },
             {
-              "id": 191,
+              "id": 2146,
               "name": "wall_nurse_station_316_s",
               "type": "polyline",
               "x": 167.68,
@@ -19007,7 +19007,7 @@
               ]
             },
             {
-              "id": 192,
+              "id": 2147,
               "name": "wall_nurse_station_316_w",
               "type": "polyline",
               "x": 167.68,
@@ -19045,7 +19045,7 @@
               ]
             },
             {
-              "id": 193,
+              "id": 2148,
               "name": "wall_female_changing_301_n",
               "type": "polyline",
               "x": 248.96,
@@ -19083,7 +19083,7 @@
               ]
             },
             {
-              "id": 194,
+              "id": 2149,
               "name": "wall_female_changing_301_e",
               "type": "polyline",
               "x": 311.04,
@@ -19121,7 +19121,7 @@
               ]
             },
             {
-              "id": 195,
+              "id": 2150,
               "name": "wall_female_changing_301_s",
               "type": "polyline",
               "x": 248.96,
@@ -19159,7 +19159,7 @@
               ]
             },
             {
-              "id": 196,
+              "id": 2151,
               "name": "wall_female_changing_301_w",
               "type": "polyline",
               "x": 248.96,
@@ -19197,7 +19197,7 @@
               ]
             },
             {
-              "id": 197,
+              "id": 2152,
               "name": "wall_exam_302_n",
               "type": "polyline",
               "x": 330.24,
@@ -19235,7 +19235,7 @@
               ]
             },
             {
-              "id": 198,
+              "id": 2153,
               "name": "wall_exam_302_e",
               "type": "polyline",
               "x": 392.32,
@@ -19273,7 +19273,7 @@
               ]
             },
             {
-              "id": 199,
+              "id": 2154,
               "name": "wall_exam_302_s",
               "type": "polyline",
               "x": 330.24,
@@ -19311,7 +19311,7 @@
               ]
             },
             {
-              "id": 200,
+              "id": 2155,
               "name": "wall_exam_302_w",
               "type": "polyline",
               "x": 330.24,
@@ -19359,11 +19359,11 @@
           "opacity": 1,
           "objects": [
             {
-              "id": 201,
+              "id": 3000,
               "name": "corridor_door_normal_ward_804_1",
               "type": "",
-              "x": 190.48000000000002,
-              "y": 208.48,
+              "x": 190.48,
+              "y": 218.72,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -19393,7 +19393,7 @@
               ]
             },
             {
-              "id": 202,
+              "id": 3001,
               "name": "corridor_door_pediatric_ward_805_2",
               "type": "",
               "x": 417.84,
@@ -19427,11 +19427,11 @@
               ]
             },
             {
-              "id": 203,
+              "id": 3002,
               "name": "corridor_door_special_ward_803_3",
               "type": "",
               "x": 646.08,
-              "y": 208.48,
+              "y": 218.72,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -19461,11 +19461,11 @@
               ]
             },
             {
-              "id": 204,
+              "id": 3003,
               "name": "corridor_door_orthopedic_ward_802_4",
               "type": "",
               "x": 873.52,
-              "y": 208.48,
+              "y": 218.72,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -19495,11 +19495,11 @@
               ]
             },
             {
-              "id": 205,
+              "id": 3004,
               "name": "corridor_door_ward_801_5",
               "type": "",
               "x": 1101.84,
-              "y": 208.48,
+              "y": 218.72,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -19529,7 +19529,7 @@
               ]
             },
             {
-              "id": 206,
+              "id": 3005,
               "name": "corridor_door_ward_800_6",
               "type": "",
               "x": 191.36,
@@ -19563,11 +19563,11 @@
               ]
             },
             {
-              "id": 207,
+              "id": 3006,
               "name": "corridor_door_operating_room_1_305_7",
               "type": "",
               "x": 446.96,
-              "y": 491.04,
+              "y": 494.4,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -19597,11 +19597,11 @@
               ]
             },
             {
-              "id": 208,
+              "id": 3007,
               "name": "corridor_door_operating_room_2_306_8",
               "type": "",
-              "x": 725.5999999999999,
-              "y": 491.04,
+              "x": 725.6,
+              "y": 494.4,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -19631,11 +19631,11 @@
               ]
             },
             {
-              "id": 209,
+              "id": 3008,
               "name": "corridor_door_delivery_labor_310_9",
               "type": "",
               "x": 935.92,
-              "y": 384.96000000000004,
+              "y": 494.4,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -19665,11 +19665,11 @@
               ]
             },
             {
-              "id": 210,
+              "id": 3009,
               "name": "corridor_door_delivery_labor_309_10",
               "type": "",
               "x": 1081.36,
-              "y": 384.96000000000004,
+              "y": 494.4,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -19699,11 +19699,11 @@
               ]
             },
             {
-              "id": 211,
+              "id": 3010,
               "name": "corridor_door_delivery_labor_308_11",
               "type": "",
               "x": 149.52,
-              "y": 660.64,
+              "y": 729.12,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -19733,11 +19733,11 @@
               ]
             },
             {
-              "id": 212,
+              "id": 3011,
               "name": "corridor_door_sterile_storage_307_12",
               "type": "",
-              "x": 295.84000000000003,
-              "y": 664.1600000000001,
+              "x": 295.84,
+              "y": 729.12,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -19767,11 +19767,11 @@
               ]
             },
             {
-              "id": 213,
+              "id": 3012,
               "name": "corridor_door_laboratory_office_202_13",
               "type": "",
-              "x": 485.67999999999995,
-              "y": 715.36,
+              "x": 485.68,
+              "y": 729.12,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -19801,7 +19801,7 @@
               ]
             },
             {
-              "id": 214,
+              "id": 3013,
               "name": "corridor_door_laboratory_204_14",
               "type": "",
               "x": 783.04,
@@ -19835,11 +19835,11 @@
               ]
             },
             {
-              "id": 215,
+              "id": 3014,
               "name": "corridor_door_dental_clinic_201_15",
               "type": "",
               "x": 1029.2,
-              "y": 674.4,
+              "y": 729.12,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -19869,11 +19869,11 @@
               ]
             },
             {
-              "id": 216,
+              "id": 3015,
               "name": "corridor_door_dental_exam_200_16",
               "type": "",
               "x": 141.84,
-              "y": 909.12,
+              "y": 934.72,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -19903,11 +19903,11 @@
               ]
             },
             {
-              "id": 217,
+              "id": 3016,
               "name": "corridor_door_examination_office_208_17",
               "type": "",
               "x": 271.12,
-              "y": 907.36,
+              "y": 934.72,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -19937,11 +19937,11 @@
               ]
             },
             {
-              "id": 218,
+              "id": 3017,
               "name": "corridor_door_pharmacy_400_18",
               "type": "",
               "x": 480.64,
-              "y": 926.24,
+              "y": 934.72,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -19971,7 +19971,7 @@
               ]
             },
             {
-              "id": 219,
+              "id": 3018,
               "name": "corridor_door_kitchen_500_19",
               "type": "",
               "x": 702.96,
@@ -20005,7 +20005,7 @@
               ]
             },
             {
-              "id": 220,
+              "id": 3019,
               "name": "corridor_door_laundry_501_20",
               "type": "",
               "x": 857.04,
@@ -20039,11 +20039,11 @@
               ]
             },
             {
-              "id": 221,
+              "id": 3020,
               "name": "corridor_door_ct_scanner_604_21",
               "type": "",
               "x": 181.12,
-              "y": 1143.68,
+              "y": 1242.88,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -20073,11 +20073,11 @@
               ]
             },
             {
-              "id": 222,
+              "id": 3021,
               "name": "corridor_door_imaging_waiting_606_22",
               "type": "",
-              "x": 430.71999999999997,
-              "y": 1128.3200000000002,
+              "x": 430.72,
+              "y": 1242.88,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -20107,7 +20107,7 @@
               ]
             },
             {
-              "id": 223,
+              "id": 3022,
               "name": "corridor_door_adult_emergency_room_702_23",
               "type": "",
               "x": 721.28,
@@ -20141,11 +20141,11 @@
               ]
             },
             {
-              "id": 224,
+              "id": 3023,
               "name": "corridor_door_pediatric_emergency_room_703_24",
               "type": "",
-              "x": 1011.8399999999999,
-              "y": 1210.4,
+              "x": 1011.84,
+              "y": 1242.88,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -20175,11 +20175,11 @@
               ]
             },
             {
-              "id": 225,
+              "id": 3024,
               "name": "corridor_door_main_entrance_25",
               "type": "",
               "x": 1269.12,
-              "y": 1210.4,
+              "y": 1242.88,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -20209,7 +20209,7 @@
               ]
             },
             {
-              "id": 226,
+              "id": 3025,
               "name": "corridor_door_exam_office_109_26",
               "type": "",
               "x": 139.28,
@@ -20243,7 +20243,7 @@
               ]
             },
             {
-              "id": 227,
+              "id": 3026,
               "name": "corridor_door_exam_office_108_27",
               "type": "",
               "x": 264.24,
@@ -20277,10 +20277,10 @@
               ]
             },
             {
-              "id": 228,
+              "id": 3027,
               "name": "corridor_door_exam_office_107_28",
               "type": "",
-              "x": 389.20000000000005,
+              "x": 389.2,
               "y": 1504.96,
               "width": 0,
               "height": 0,
@@ -20311,10 +20311,10 @@
               ]
             },
             {
-              "id": 229,
+              "id": 3028,
               "name": "corridor_door_exam_office_106_29",
               "type": "",
-              "x": 514.1600000000001,
+              "x": 514.16,
               "y": 1504.96,
               "width": 0,
               "height": 0,
@@ -20345,10 +20345,10 @@
               ]
             },
             {
-              "id": 230,
+              "id": 3029,
               "name": "corridor_door_exam_office_105_30",
               "type": "",
-              "x": 639.1200000000001,
+              "x": 639.12,
               "y": 1504.96,
               "width": 0,
               "height": 0,
@@ -20379,7 +20379,7 @@
               ]
             },
             {
-              "id": 231,
+              "id": 3030,
               "name": "corridor_door_administration_office_101",
               "type": "",
               "x": 188.8,
@@ -20413,11 +20413,11 @@
               ]
             },
             {
-              "id": 232,
+              "id": 3031,
               "name": "corridor_door_office_701",
               "type": "",
-              "x": 414.47999999999996,
-              "y": 1734.4,
+              "x": 414.48,
+              "y": 1767.04,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -20447,11 +20447,11 @@
               ]
             },
             {
-              "id": 233,
+              "id": 3032,
               "name": "corridor_door_ultrasound_603",
               "type": "",
               "x": 605.2,
-              "y": 1620.96,
+              "y": 1767.04,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -20481,11 +20481,11 @@
               ]
             },
             {
-              "id": 234,
+              "id": 3033,
               "name": "corridor_door_x_ray_601",
               "type": "",
               "x": 759.28,
-              "y": 1620.96,
+              "y": 1767.04,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -20515,11 +20515,11 @@
               ]
             },
             {
-              "id": 235,
+              "id": 3034,
               "name": "corridor_door_exam_304",
               "type": "",
-              "x": 876.9599999999998,
-              "y": 1690.72,
+              "x": 876.96,
+              "y": 1767.04,
               "width": 0,
               "height": 0,
               "rotation": 0,
@@ -20549,7 +20549,7 @@
               ]
             },
             {
-              "id": 236,
+              "id": 3035,
               "name": "corridor_door_male_changing_303",
               "type": "",
               "x": 117.44,
@@ -20583,7 +20583,7 @@
               ]
             },
             {
-              "id": 237,
+              "id": 3036,
               "name": "corridor_door_nurse_station_316",
               "type": "",
               "x": 198.72,
@@ -20617,7 +20617,7 @@
               ]
             },
             {
-              "id": 238,
+              "id": 3037,
               "name": "corridor_door_female_changing_301",
               "type": "",
               "x": 280,
@@ -20651,10 +20651,10 @@
               ]
             },
             {
-              "id": 239,
+              "id": 3038,
               "name": "corridor_door_exam_302",
               "type": "",
-              "x": 361.28000000000003,
+              "x": 361.28,
               "y": 1952.8,
               "width": 0,
               "height": 0,
