@@ -340,6 +340,105 @@
           "height": 194.88,
           "source_room_type": "clinic",
           "geometry_status": "approximate_first_pass"
+        },
+        {
+          "id": "administration_office_101",
+          "name": "Administration Office 101",
+          "room_type": "unclassified",
+          "x": 273.12,
+          "y": 847.52,
+          "width": 204.8,
+          "height": 194.88,
+          "source_room_type": "unclassified",
+          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+        },
+        {
+          "id": "office_701",
+          "name": "Office 701",
+          "room_type": "unclassified",
+          "x": 271.36,
+          "y": 290.56,
+          "width": 208.16,
+          "height": 162.24,
+          "source_room_type": "unclassified",
+          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+        },
+        {
+          "id": "ultrasound_603",
+          "name": "Ultrasound 603",
+          "room_type": "unclassified",
+          "x": 0,
+          "y": 453.6,
+          "width": 134.88,
+          "height": 48.8,
+          "source_room_type": "unclassified",
+          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+        },
+        {
+          "id": "x_ray_601",
+          "name": "X-Ray 601",
+          "room_type": "unclassified",
+          "x": 136.48,
+          "y": 453.6,
+          "width": 134.88,
+          "height": 48.8,
+          "source_room_type": "unclassified",
+          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+        },
+        {
+          "id": "exam_304",
+          "name": "Exam 304",
+          "room_type": "unclassified",
+          "x": 802.24,
+          "y": 495.68,
+          "width": 62.08,
+          "height": 118.56,
+          "source_room_type": "unclassified",
+          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+        },
+        {
+          "id": "male_changing_303",
+          "name": "Male Changing 303",
+          "room_type": "unclassified",
+          "x": 864.32,
+          "y": 495.68,
+          "width": 62.08,
+          "height": 118.56,
+          "source_room_type": "unclassified",
+          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+        },
+        {
+          "id": "nurse_station_316",
+          "name": "Nurse Station 316",
+          "room_type": "unclassified",
+          "x": 926.4,
+          "y": 495.68,
+          "width": 62.08,
+          "height": 118.56,
+          "source_room_type": "unclassified",
+          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+        },
+        {
+          "id": "female_changing_301",
+          "name": "Female Changing 301",
+          "room_type": "unclassified",
+          "x": 988.48,
+          "y": 495.68,
+          "width": 62.08,
+          "height": 118.56,
+          "source_room_type": "unclassified",
+          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
+        },
+        {
+          "id": "exam_302",
+          "name": "Exam 302",
+          "room_type": "unclassified",
+          "x": 1050.56,
+          "y": 495.68,
+          "width": 62.08,
+          "height": 118.56,
+          "source_room_type": "unclassified",
+          "geometry_status": "approximate_label_and_enclosure_trace_pending_door_review"
         }
       ]
     },
