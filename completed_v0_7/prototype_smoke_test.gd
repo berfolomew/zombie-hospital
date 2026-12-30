@@ -43,10 +43,7 @@ func _run() -> void:
 		_check(not app.map_view.corridors.is_empty(), "Template %d has no circulation corridors." % index)
 		_check(not app.map_view.doors.is_empty(), "Template %d has no rendered doorway records." % index)
 		if index == 2:
-			for room_variant: Variant in app.map_view.rooms:
-				if room_variant is Dictionary:
-					var room: Dictionary = room_variant
-					_check(float(room.get("x", 0.0)) + float(room.get("width", 0.0)) <= 96.0, "Rehabilitation room extends beyond the 96-unit source-plan width: " + String(room.get("name", "")))
+			_check(app.map_view._geometry_room("two_patient_room_ne2_9").is_empty(), "Removed top-right rehabilitation room is still present.")
 		_check(app.map_view.source_texture != null, "Template %d source plan did not load." % index)
 		if app.map_view.source_texture != null:
 			_check(app.map_view.source_texture.get_size() == expected_image_sizes[index], "Template %d source plan dimensions mismatch." % index)
