@@ -21,6 +21,8 @@ var max_x: float = 100.0
 var max_y: float = 100.0
 var _panning: bool = false
 var _last_pointer: Vector2 = Vector2.ZERO
+var _touch_active: bool = false
+var _touch_dragged: bool = false
 
 func _ready() -> void:
 	mouse_filter = Control.MOUSE_FILTER_STOP
@@ -158,7 +160,30 @@ func _draw() -> void:
 				draw_arc(center, marker_radius + 2.0, 0.0, TAU, 16, marker_color, 1.0)
 
 func _gui_input(event: InputEvent) -> void:
-	if event is InputEventMouseButton:
+	if event is InputEventScreenTouch:
+		var touch: InputEventScreenTouch = event
+		if touch.pressed:
+			_touch_active = true
+			_touch_dragged = false
+			_last_pointer = touch.position
+		else:
+			if _touch_active and not _touch_dragged:
+				_select_room_at(touch.position)
+			_touch_active = false
+		accept_event()
+	elif event is InputEventScreenDrag and _touch_active:
+		var screen_drag: InputEventScreenDrag = event
+		if screen_drag.relative.length_squared() > 1.0:
+			_touch_dragged = true
+		if _touch_dragged:
+			pan_offset += screen_drag.relative
+			queue_redraw()
+		accept_event()
+	elif event is InputEventMagnifyGesture:
+		var magnify: InputEventMagnifyGesture = event
+		zoom_by(magnify.factor, magnify.position)
+		accept_event()
+	elif event is InputEventMouseButton:
 		var mouse_event: InputEventMouseButton = event
 		if mouse_event.button_index == MOUSE_BUTTON_WHEEL_UP and mouse_event.pressed:
 			zoom_by(1.18, mouse_event.position)
