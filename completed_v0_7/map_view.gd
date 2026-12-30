@@ -135,13 +135,12 @@ func _draw() -> void:
 	if display_image and source_texture != null:
 		var image_size: Vector2 = source_texture.get_size()
 		if image_size.x > 0.0 and image_size.y > 0.0:
-			# TMJ image layers are anchored at the map origin. Preserve that
-			# top-left alignment and the 16 source pixels per map/tile unit.
-			# This deliberately leaves the rehab map's unused right-side canvas
-			# visible instead of stretching or centering the source image.
-			var image_render: Vector2 = (image_size / 16.0) * map_scale
-			var image_rect := Rect2(map_offset, image_render)
-			draw_texture_rect(source_texture, image_rect, false, Color(0.72, 0.78, 0.82, 0.34))
+			# Crop the reference plan to the active map bounds. This keeps the
+			# trimmed perimeter aligned with the visible source-plan area.
+			var source_region := Rect2(Vector2(min_x, min_y) * 16.0, Vector2(max_x - min_x, max_y - min_y) * 16.0)
+			var image_rect := _world_rect(min_x, min_y, max_x - min_x, max_y - min_y)
+			draw_texture_rect_region(source_texture, image_rect, source_region, Color(0.72, 0.78, 0.82, 0.34))
+
 	# Circulation is drawn beneath room footprints so the open public/staff paths remain visible.
 	for corridor_variant: Variant in corridors:
 		if not corridor_variant is Dictionary:
