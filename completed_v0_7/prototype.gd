@@ -15,6 +15,8 @@ var seed_input: LineEdit
 var current_template_index: int = 0
 var baseline_hash: String = ""
 var baseline_snapshot: Dictionary = {}
+var last_outbreak_result: Dictionary = {}
+var selected_room_data: Dictionary = {}
 var data_load_errors: Array[String] = []
 var output: RichTextLabel
 var map_view: HospitalMapView
@@ -211,6 +213,8 @@ func _load_template(index: int) -> void:
 	var image_error: Error = source_image.load(image_file)
 	var texture: Texture2D = ImageTexture.create_from_image(source_image) if image_error == OK and not source_image.is_empty() else null
 	map_view.configure(geometry, template_data, texture, image_toggle.button_pressed)
+	last_outbreak_result.clear()
+	selected_room_data.clear()
 	map_view.show_footprints = footprint_toggle.button_pressed
 	map_view.show_room_labels = labels_toggle.button_pressed
 	map_view.furnishings = _items_for_template(template_data)
@@ -306,6 +310,9 @@ func _generate_outbreak() -> void:
 		seed_value = int(seed_input.text.strip_edges())
 	var randomizer := OutbreakRandomizer.new()
 	var result: Dictionary = randomizer.generate(template_id, template_data, geometry, spawn_data, seed_value)
+	last_outbreak_result = result.duplicate(true)
+	if not selected_room_data.is_empty():
+		_on_room_selected(selected_room_data)
 	var base: String = "user://prototype_exports"
 	var directory_error: Error = DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(base))
 	if directory_error != OK and directory_error != ERR_ALREADY_EXISTS:
@@ -486,31 +493,76 @@ func _run_internal_validation() -> void:
 
 func _on_room_selected(room_data: Dictionary) -> void:
 	if room_data.is_empty():
+		selected_room_data.clear()
 		room_detail.text = "No room selected."
 		return
+	selected_room_data = room_data.duplicate(true)
 	var room_id: String = String(room_data.get("id", ""))
 	var room_record: Dictionary = {}
 	for room_variant: Variant in manifest.get("templates", {}).get(TEMPLATE_IDS[current_template_index], {}).get("rooms", []):
 		if room_variant is Dictionary and String(room_variant.get("room_id", "")) == room_id:
 			room_record = room_variant
 			break
-	var counts: Dictionary = {}
-	for item_variant: Variant in room_record.get("objects", []):
-		if item_variant is Dictionary:
-			var object_id: String = String(item_variant.get("object_id", ""))
-			var object_name: String = String(objects_by_id.get(object_id, {}).get("name", object_id))
-			counts[object_name] = int(counts.get(object_name, 0)) + 1
+	var items: Array = room_record.get("objects", [])
+	var geometry: Dictionary = geometry_by_template.get(TEMPLATE_IDS[current_template_index], {})
+	var geometry_room: Dictionary = {}
+	for geometry_variant: Variant in geometry.get("rooms", []):
+		if geometry_variant is Dictionary and String(geometry_variant.get("id", "")) == room_id:
+			geometry_room = geometry_variant
+			break
+	var overlays: Dictionary = last_outbreak_result.get("object_overlays", {})
+	var room_state: Dictionary = last_outbreak_result.get("room_states", {}).get(room_id, {})
 	var lines: Array[String] = []
 	lines.append("[b]%s[/b]" % String(room_data.get("name", room_id)))
 	lines.append("ID: " + room_id)
-	lines.append("Baseline instances: %d" % room_record.get("objects", []).size())
+	lines.append("Baseline instances: %d" % items.size())
 	lines.append("Source type: " + String(room_record.get("source_room_type", "not supplied")))
 	lines.append("Furnishing profile: " + String(room_record.get("furnishing_profile_id", "not supplied")))
+	if last_outbreak_result.is_empty():
+		lines.append("[color=#9eb4c2]Run an outbreak to see randomized object states.[/color]")
+	else:
+		lines.append("[b]Outbreak room event:[/b] " + String(room_state.get("event_id", "none")))
+		lines.append("[b]Room effect:[/b] " + String(room_state.get("effect", "none")))
+		lines.append("[b]Seed:[/b] %s" % str(last_outbreak_result.get("seed", "unknown")))
 	lines.append("")
-	var names: Array = counts.keys()
-	names.sort()
-	for object_name: String in names:
-		lines.append("%s × %d" % [object_name, counts[object_name]])
+	lines.append("[b]INDIVIDUAL OBJECT INSTANCES[/b]")
+	var sorted_items: Array = items.duplicate()
+	sorted_items.sort_custom(func(a: Dictionary, b: Dictionary) -> bool: return String(a.get("instance_id", "")) < String(b.get("instance_id", "")))
+	for item_variant: Variant in sorted_items:
+		if not item_variant is Dictionary:
+			continue
+		var item: Dictionary = item_variant
+		var instance_id: String = String(item.get("instance_id", "unknown_instance"))
+		var object_id: String = String(item.get("object_id", "unknown_object"))
+		var catalogue: Dictionary = objects_by_id.get(object_id, {})
+		var object_name: String = String(catalogue.get("name", object_id))
+		var position: Dictionary = item.get("position", {})
+		var nx: float = float(position.get("x", 0.0))
+		var ny: float = float(position.get("y", 0.0))
+		var map_x: float = float(geometry_room.get("x", 0.0)) + nx * float(geometry_room.get("width", 0.0))
+		var map_y: float = float(geometry_room.get("y", 0.0)) + ny * float(geometry_room.get("height", 0.0))
+		if item.get("world_position", null) is Dictionary:
+			var world_position: Dictionary = item.get("world_position", {})
+			map_x = float(world_position.get("x", 0.0))
+			map_y = float(world_position.get("y", 0.0))
+		var overlay: Dictionary = overlays.get(instance_id, {})
+		var state_text: String = "UNCHANGED — baseline"
+		if not overlay.is_empty():
+			state_text = "CHANGED — " + String(overlay.get("state", "unspecified"))
+		lines.append("")
+		lines.append("[b]%s[/b] ×%s" % [object_name, str(item.get("quantity_index", "?"))])
+		lines.append("Instance: " + instance_id)
+		lines.append("Object ID: " + object_id)
+		lines.append("State: " + state_text)
+		if not overlay.is_empty():
+			lines.append("Event: " + String(overlay.get("event_id", "unknown")))
+		lines.append("Room position (normalized): x=%.4f, y=%.4f" % [nx, ny])
+		lines.append("Map position (abstract units): x=%.3f, y=%.3f" % [map_x, map_y])
+		lines.append("Rotation: %s°" % str(item.get("rotation_deg", 0)))
+		lines.append("Placement: " + String(item.get("placement_class", "interior")))
+		var footprint: Dictionary = item.get("footprint_normalized", {})
+		if not footprint.is_empty():
+			lines.append("Footprint (normalized): %.4f × %.4f" % [float(footprint.get("width", 0.0)), float(footprint.get("height", 0.0))])
 	room_detail.text = "\n".join(lines)
 
 func _on_view_option_changed(_pressed: bool) -> void:
