@@ -8070,13 +8070,74 @@
           "room_id": "doctor_s_office_south_45",
           "room_name": "Doctor's Office South East",
           "source_room_type": "unclassified",
-          "furnishing_profile_id": null,
-          "objects": [],
-          "object_count": 0,
-          "design_rationale": "Room boundary reconstructed from the source floor plan; baseline furnishings are intentionally not inferred."
+          "furnishing_profile_id": "office",
+          "objects": [
+            {
+              "instance_id": "doctor_s_office_south_45__office_desk__1",
+              "object_id": "office_desk",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.14,
+                "y": 0.2
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.16,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "doctor_s_office_south_45__task_chair__1",
+              "object_id": "task_chair",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.5,
+                "y": 0.2
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.09,
+                "height": 0.09
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "doctor_s_office_south_45__filing_cabinet__1",
+              "object_id": "filing_cabinet",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.86,
+                "y": 0.2
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.16,
+                "height": 0.12
+              },
+              "placement_class": "interior"
+            },
+            {
+              "instance_id": "doctor_s_office_south_45__general_waste_bin__1",
+              "object_id": "general_waste_bin",
+              "quantity_index": 1,
+              "position": {
+                "x": 0.14,
+                "y": 0.8
+              },
+              "rotation_deg": 0,
+              "footprint_normalized": {
+                "width": 0.07,
+                "height": 0.07
+              },
+              "placement_class": "interior"
+            }
+          ],
+          "object_count": 4,
+          "design_rationale": "Baseline office furnishing layout copied from Doctor's Office West Mid to complete the previously empty south-row room."
         }
       ],
-      "object_instance_count": 270
+      "object_instance_count": 274
     },
     "map_003_inpatient_rehabilitation_floor": {
       "title": "Inpatient Rehabilitation Floor",
@@ -12861,5 +12922,5 @@
     }
   },
   "room_count": 110,
-  "object_instance_count": 783
+  "object_instance_count": 787
 }
