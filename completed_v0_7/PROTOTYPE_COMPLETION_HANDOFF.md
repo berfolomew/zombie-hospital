@@ -46,7 +46,11 @@ The Tiled files now mirror the freeform room positions, corridor rectangles, wal
 
 ## 4. Automated validation
 
-Static validation and the Godot 4.8 smoke test are being rerun against the latest synchronized geometry/Tiled revision. Earlier intermediate revisions failed static validation because the floor-template and Tiled room coordinates had not yet been synchronized; those files have since been updated. Do not treat those intermediate failures as the final result.
+Both automated checks passed on the current branch head (`ffe06d6d3470aae4a7ee9394355c0b056162c49a`):
+- [Static prototype data validation](https://github.com/berfolomew/zombie-hospital/actions/runs/52675759712)
+- [Godot 4.8 import, scene launch, and smoke test](https://github.com/berfolomew/zombie-hospital/actions/runs/52675759794)
+
+Earlier intermediate revisions failed static validation while floor-template and Tiled room coordinates/layers were being synchronized. The current branch-head checks pass.
 
 The separate geometry graph check currently confirms:
 - 39/39 clinical rooms reachable.
