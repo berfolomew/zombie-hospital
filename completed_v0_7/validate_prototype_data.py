@@ -188,6 +188,44 @@ class Validator:
                     self.fail(f"{geometry_name}: door {door_id} has unknown room_b")
                 if not all(self.finite_number(door.get(field)) for field in ("x", "y", "width")) or float(door.get("width", 0.0)) <= 0.0:
                     self.fail(f"{geometry_name}: door {door_id} has invalid position/width")
+                    continue
+                candidates = []
+                for wall in walls if isinstance(walls, list) else []:
+                    if not isinstance(wall, dict) or str(wall.get("room_id", "")) != str(door.get("room_a", "")):
+                        continue
+                    x1, y1, x2, y2 = (float(wall.get(k, 0.0)) for k in ("x1", "y1", "x2", "y2"))
+                    horizontal = math.isclose(y1, y2, abs_tol=1e-8)
+                    if horizontal:
+                        along = min(x1, x2) - 0.15 <= float(door["x"]) <= max(x1, x2) + 0.15
+                        distance = abs(float(door["y"]) - y1)
+                        center = float(door["x"])
+                        low, high = min(x1, x2), max(x1, x2)
+                    else:
+                        along = min(y1, y2) - 0.15 <= float(door["y"]) <= max(y1, y2) + 0.15
+                        distance = abs(float(door["x"]) - x1)
+                        center = float(door["y"])
+                        low, high = min(y1, y2), max(y1, y2)
+                    if along:
+                        candidates.append((distance, wall, center, low, high))
+                candidates.sort(key=lambda item: item[0])
+                if not candidates or candidates[0][0] > 0.3:
+                    self.fail(f"{geometry_name}: door {door_id} does not lie on a wall belonging to room_a")
+                    continue
+                _, wall, center, low, high = candidates[0]
+                half_width = float(door["width"]) / 2.0
+                if center - half_width < low - 1e-6 or center + half_width > high + 1e-6:
+                    self.fail(f"{geometry_name}: door {door_id} extends beyond wall {wall.get('id')}")
+                    continue
+                matching = [
+                    opening for opening in wall.get("openings", [])
+                    if isinstance(opening, dict)
+                    and self.finite_number(opening.get("center"))
+                    and self.finite_number(opening.get("width"))
+                    and abs(float(opening["center"]) - center) <= 0.05
+                    and abs(float(opening["width"]) - float(door["width"])) <= 0.05
+                ]
+                if not matching:
+                    self.fail(f"{geometry_name}: door {door_id} has no matching opening in wall {wall.get('id')}")
             for connection in geometry.get("connections", []):
                 if not isinstance(connection, dict):
                     self.fail(f"{geometry_name}: non-object connection record")
