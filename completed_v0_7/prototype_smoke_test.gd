@@ -16,7 +16,7 @@ func _run() -> void:
 	if packed == null:
 		quit(1)
 		return
-	var app: Control = packed.instantiate() as Control
+	var app: Variant = packed.instantiate()
 	_check(app != null, "Prototype scene did not instantiate a Control.")
 	if app == null:
 		quit(1)
