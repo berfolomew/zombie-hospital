@@ -113,7 +113,7 @@ class Validator:
         if set(template_index_map) != set(TEMPLATES):
             self.fail("template_index.json IDs do not match the three prototype templates")
 
-        global_set(geometry_ids): set[str] = set()
+        global_room_ids: set[str] = set()
         global_instance_ids: set[str] = set()
         total_rooms = total_instances = 0
         template_summary: dict[str, Any] = {}
