@@ -4,33 +4,42 @@
 
 Open `res://completed_v0_7/prototype.tscn` or run the project main scene in Godot 4.8.
 
-The prototype is an inspection and baseline-export tool for the three authored floor templates. It now includes:
+This is an inspection and baseline-export prototype for three authored hospital floor templates:
 
-- A template selector for clinical/diagnostic, outpatient, and inpatient rehabilitation floors.
-- Source-plan display toggle, room-label toggle, and normalized furnishing-footprint toggle. Source plans are stored as WebP images with matching `.webp` extensions; the viewer aligns them to the TMJ image-layer origin and preserves the rehabilitation plan's unused right-side canvas instead of centering or stretching the image.
-- Mouse-wheel zoom, middle/right-button drag panning, click-to-select room, and a Fit Map control. Touch users can tap to select, drag to pan, and use magnify gestures where the device emits them. The map and inspector switch between side-by-side and stacked layouts based on viewport width.
-- A room inspector showing room identity, source room type, furnishing profile, and the room's baseline object inventory.
-- Authored baseline display and baseline-preserving JSON/report export.
-- Runtime integrity validation for catalogue/profile/component references, room correspondence, unique IDs, normalized anchors, rotations, footprints, and baseline counts.
+- Clinical and diagnostic floor: 30 room annotations, 221 baseline furnishing instances.
+- Outpatient clinic floor: 44 room annotations, 210 baseline furnishing instances.
+- Inpatient rehabilitation floor: 28 room annotations, 299 baseline furnishing instances.
+
+Aggregate: **102 room annotations and 730 baseline furnishing instances**.
+
+Features include:
+
+- Template selection, source-plan display, room labels, and normalized furnishing-footprint overlays.
+- Source plans stored as WebP with matching extensions. The viewer aligns them to the TMJ image-layer origin and preserves the rehabilitation plan's narrower image width within the larger canvas.
+- Mouse-wheel zoom, middle/right-button panning, click-to-select room, and Fit Map. Touch tap/drag and magnify gestures are supported where the device emits them.
+- Responsive map/inspector layout.
+- Room inspector showing identity, source room type, furnishing profile, and baseline inventory.
+- Baseline-preserving JSON and report export.
+- Runtime integrity checks and baseline fingerprinting.
 
 ## Controls
 
-- **Select a floor** with the template dropdown.
-- **Select a room** by clicking its room outline.
-- **Zoom** with the mouse wheel or the + / − buttons.
-- **Pan** by dragging with the middle or right mouse button.
-- **Fit Map** resets zoom and pan.
-- Toggle source plan, room labels, and object footprints independently.
-- Enter an integer seed and choose **Check generation** to see the current generation gate.
+- Choose a floor from the template dropdown.
+- Select a room by clicking its outline.
+- Zoom with the mouse wheel or + / − buttons.
+- Pan with the middle or right mouse button.
+- Use Fit Map to reset zoom and pan.
+- Toggle the source plan, room labels, and object footprints independently.
+- Enter an integer seed and choose **Check generation** to see the generation gate.
 - Choose **Export JSON + report** to write files under `user://prototype_exports/`.
 
-The footprint overlays are a visualization of the authored normalized footprint and rotation fields. They are not calibrated physical dimensions and do not prove collision-free placement. Wall-adjacent and ceiling placements remain marker-only in this view.
+Footprint overlays visualize authored normalized footprint and rotation fields. They are not calibrated physical dimensions and do not prove collision-free placement. Wall-adjacent and ceiling placements remain marker-only in this view.
 
 ## Generation status
 
 **Procedural population is intentionally blocked.** Canonical per-object profiles still contain owner-decision-required nulls for eligibility, population weights, placement zones, condition distributions, and relocation. The prototype accepts a seed and exports a clearly labelled baseline-only or generation-blocked result. It does not invent additions or reinterpret catalogue `home_room` affinity as room eligibility.
 
-The authored baseline is read-only in the prototype. No baseline item is moved or overwritten to make a layout look cleaner.
+The authored baseline is read-only. No baseline item is moved or overwritten to make a layout look cleaner.
 
 ## Validation
 
@@ -46,18 +55,22 @@ Run the Godot runtime smoke test from the project root after a successful Godot 
 godot --headless --path . --script res://completed_v0_7/prototype_smoke_test.gd
 ```
 
-The smoke test loads the scene, checks all three templates and source images, tests room selection and inspector updates, exercises zoom and fit reset, repeats the blocked seed path, checks baseline immutability, and verifies JSON/report export. It has passed in the Godot 4.8 headless CI workflow.
+The smoke test loads the scene, checks all three templates and source images, tests room selection and inspector updates, exercises zoom and fit reset, repeats the blocked seed path, checks baseline immutability, and verifies JSON/report export.
 
-The Python static validator runs automatically in GitHub Actions when relevant data files change. The repository also has a Godot 4.8 headless CI workflow that imports the project and runs the smoke test. The current validator checks room references, reciprocal room connections, interior-door coverage, doorway-to-wall-opening correspondence, corridor dimensions and corridor/room separation. Historical geometry-review notes remain as an audit trail; the duplicate openings and outpatient out-of-wall opening issues identified in the earlier pass were subsequently reconciled. These checks establish internal data consistency, not architectural correctness or physical collision safety. Headless success is not a substitute for human visual inspection or physical-device usability testing.
+The static validator checks catalogue/profile/component references, unique IDs, baseline counts, room/geometry correspondence, doorway-to-wall-opening correspondence, reciprocal room connections, matching interior-door records, corridor dimensions and corridor/room separation, TMJ dimensions, and source-image references/signatures. These are **internal consistency checks**, not certification of architectural correctness, physical dimensions, or collision safety.
 
-## Visual review follow-up
+## Geometry and owner-review status
 
-The initial owner-review pass added visible corridor overlays and doorway markers, separated the clinical delivery/sterile-service rooms, and removed the out-of-place top-right rehabilitation room and its baseline instances.
+The current room and circulation annotations are still approximate first-pass traces of the source plans. The second correction pass reconstructed outpatient east-side and south-row room extents, removed a phantom overlapping annotation, added circulation annotations, corrected rehabilitation east-wing bounds, and removed the previously overextended top-right rehabilitation room. New outpatient room annotations were not assigned invented baseline furnishings.
 
-The initial room trace was incomplete and is superseded by the second reconstruction pass below.
+The validator currently passes with no geometry warnings, but that does not establish that every visible room has been traced or that corridor routes are architecturally complete. The source plans still require a human visual review for missing spaces, room boundaries, circulation continuity, and doorway placement. Headless CI is not a substitute for visual inspection or physical-device usability testing.
 
-## Second owner-review correction pass
+## Owner-approved generation work still required
 
-The outpatient geometry has been reconstructed in the east wing and south row: the collapsed east-side room widths were replaced with individual room extents, the single oversized south-room rectangle was split into ten separately named room annotations, and the phantom overlapping west-lower annotation was removed. Nine of the new south-row rooms have no baseline furnishings assigned; the prototype deliberately does not invent those inventories. The outpatient template now contains 44 room annotations and 210 baseline furnishing instances. A continuous north-side and south-side public corridor annotation was added.
+Before procedural furnishing can be enabled, approve per-object rules for:
+1. Eligible room types and relative population weights.
+2. Valid placement zones and positions.
+3. Condition-state distributions, with room/event modifiers where applicable.
+4. Relocation behavior.
 
-The clinical/diagnostic map gained additional north, central diagnostic, and lower entrance circulation annotations. Rehabilitation gained a west-side connector and corrected right-wing room widths to stay within the source-plan bounds. Floor-template metadata was synchronized to 30 / 44 / 28 room annotations. Current prototype totals are 102 rooms and 730 baseline instances. These remain approximate plan annotations. Source-plan coverage and visual accuracy still require owner review; the automated checks do not certify architectural correctness.
+Do not substitute generic defaults or infer eligibility from `home_room`. Preserve the authored baseline exactly.
