@@ -4,9 +4,10 @@
 
 - Clinical and diagnostic: 37 rooms, 259 room furnishing instances.
 - Outpatient clinic: 44 rooms, 274 room furnishing instances.
-- Inpatient rehabilitation: 29 rooms, 383 room furnishing instances.
-- Total: 110 rooms and 916 room furnishing instances.
+- Inpatient rehabilitation: 29 rooms, 389 room furnishing instances.
+- Total room-only inventory: 110 rooms and 922 room furnishing instances.
 - Separate corridor/open-use-area inventory: 45 records (32 wall-adjacent and 13 floor-level).
+- Combined authored instance records across rooms and corridor/open areas: 967.
 
 ## Active geometry authority
 

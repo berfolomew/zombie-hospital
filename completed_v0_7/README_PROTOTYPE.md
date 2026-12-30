@@ -6,12 +6,14 @@ The active floors are deliberately authored connected gameplay layouts. The supp
 
 ## Current map totals
 
-| Floor | Rooms | Furnishing instances |
-|---|---:|---:|
-| Clinical and diagnostic | 37 | 259 |
-| Outpatient clinic | 44 | 274 |
-| Inpatient rehabilitation | 29 | 383 |
-| **Total** | **110** | **916** |
+| Floor | Rooms | Room objects | Corridor/open-area objects | Display total |
+|---|---:|---:|---:|---:|
+| Clinical and diagnostic | 37 | 259 | 29 | 288 |
+| Outpatient clinic | 44 | 274 | 8 | 282 |
+| Inpatient rehabilitation | 29 | 389 | 8 | 397 |
+| **Total** | **110** | **922** | **45** | **967** |
+
+Room-object totals count the manifest `rooms[].objects` inventory only. Corridor/open-area fixtures are separate `corridor_furnishings` records and are not included in the 922 room-object target. The viewer and smoke test display/reconcile the combined total (967).
 
 The clinical map no longer includes Main Entrance (the isolated bottom-row room) or Office 701, as requested. The outpatient south row has furnishings in all ten rooms, using authored office and examination-room layouts.
 

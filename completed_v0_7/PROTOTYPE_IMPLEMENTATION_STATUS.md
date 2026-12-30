@@ -3,7 +3,7 @@
 ## Current implementation
 
 - Three fixed authored floor maps are preserved; room geometry is not procedurally generated.
-- The baseline contains 110 rooms and 922 room furnishing instances, plus 45 corridor/open-use-area fixture instances.
+- The baseline contains 110 rooms and 922 room furnishing instances, plus 45 separately authored corridor/open-use-area fixture instances: 967 records combined. Per floor, room-only/corridor/combined counts are 259/29/288, 274/8/282, and 389/8/397.
 - The catalogue contains 139 object types and 40 component definitions.
 - The map viewer displays the three floors, source-plan reference images, room labels, doors, corridors, and furnishing footprints.
 - The prototype inspects room inventories and exports the authored baseline.

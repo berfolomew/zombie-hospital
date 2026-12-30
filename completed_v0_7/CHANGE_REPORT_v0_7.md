@@ -21,9 +21,9 @@ The maps are fixed and fully authored. The system does not generate map geometry
 
 - 139 catalogue object types.
 - 110 rooms.
-- 916 room furnishing instances.
-- 45 corridor/open-use-area fixture instances (32 wall-adjacent and 13 floor-level).
-- Template room furnishing counts: 259, 274, and 383.
+- 922 room furnishing instances within rooms.
+- 45 separate corridor/open-use-area fixture instances (32 wall-adjacent and 13 floor-level), 967 authored records combined.
+- Template room furnishing counts: 259, 274, and 389; corridor fixture counts: 29, 8, and 8.
 
 ## Patient-room redesign
 

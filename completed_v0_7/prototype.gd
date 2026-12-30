@@ -391,7 +391,7 @@ func _run_internal_validation() -> void:
 		if geometry_ids.size() != manifest_room_ids.size():
 			failures.append("manifest/geometry room count mismatch for " + template_id)
 		global_objects += count
-		var expected_count: int = [259, 274, 391][TEMPLATE_IDS.find(template_id)]
+		var expected_count: int = [259, 274, 389][TEMPLATE_IDS.find(template_id)]
 		if count != expected_count:
 			failures.append("baseline instance count mismatch for %s: %d != %d" % [template_id, count, expected_count])
 	if global_rooms != 110:

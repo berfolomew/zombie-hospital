@@ -11,11 +11,10 @@ The authored baseline is the source set for randomized runs. Each run may change
 - 139 catalogue objects.
 - 40 component definitions.
 - 110 rooms.
-- 916 room furnishing instances.
-- 45 corridor/open-use-area fixtures (32 wall-adjacent and 13 floor-level open-area furnishings).
-- Room furnishing counts: clinical/diagnostic 259; outpatient 274; inpatient rehabilitation 383.
+- 922 room furnishing instances, plus 45 separately stored corridor/open-use-area fixtures (967 combined records).
+- Room furnishing counts: clinical/diagnostic 259; outpatient 274; inpatient rehabilitation 389. Corridor fixture counts: 29, 8, and 8.
 
-The seven Four-Patient Rooms now share one exact 30-object four-station layout, and the three Single Patient Rooms share one exact eight-object single-station layout. This redesign increases the authored room baseline to 916 instances. The validator and smoke-test expected counts have been updated accordingly.
+The seven Four-Patient Rooms share one exact 30-object four-station layout, and the three Single Patient Rooms share one exact eight-object single-station layout. Counts distinguish room objects from corridor records.
 
 ## Placement policy
 
