@@ -1,0 +1,408 @@
+extends Node3D
+
+const PACKAGE := "res://completed_v0_7/"
+const TEMPLATE_ID := "map_001_clinical_diagnostic_floor"
+const GEOMETRY_PATH := PACKAGE + "map_001_clinical_diagnostic_floor_geometry.json"
+const MANIFEST_PATH := PACKAGE + "room_furnishing_manifest.json"
+const OBJECTS_PATH := PACKAGE + "objects.json"
+const WALL_HEIGHT := 3.2
+const WALL_THICKNESS_FALLBACK := 0.18
+const PLAYER_HEIGHT := 1.65
+const MOVE_SPEED := 4.0
+const LOOK_SENSITIVITY := 0.0025
+
+var player: CharacterBody3D
+var camera: Camera3D
+var status_label: Label
+var touch_move := Vector2.ZERO
+var look_touch_active := false
+var last_look_position := Vector2.ZERO
+var yaw := 0.0
+var pitch := 0.0
+var floor_bounds := Rect2(0, 0, 96, 65.37)
+
+func _ready() -> void:
+	_load_and_build_world()
+	_build_player()
+	_build_interface()
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+
+func _load_json(path: String) -> Dictionary:
+	if not FileAccess.file_exists(path):
+		push_error("Missing world data: " + path)
+		return {}
+	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
+	if parsed is Dictionary:
+		return parsed
+	push_error("Invalid JSON world data: " + path)
+	return {}
+
+func _load_and_build_world() -> void:
+	var geometry := _load_json(GEOMETRY_PATH)
+	var manifest := _load_json(MANIFEST_PATH)
+	var catalogue := _load_json(OBJECTS_PATH)
+	if geometry.is_empty() or manifest.is_empty() or catalogue.is_empty():
+		return
+	var bounds: Dictionary = geometry.get("map_bounds", {})
+	floor_bounds = Rect2(float(bounds.get("x", 0.0)), float(bounds.get("y", 0.0)), float(bounds.get("width", 96.0)), float(bounds.get("height", 65.37)))
+	_build_floor()
+	_build_walls(geometry.get("walls", []))
+	_build_perimeter(geometry.get("doors", []))
+	_build_doors(geometry.get("doors", []), geometry.get("walls", []))
+	var template: Dictionary = manifest.get("templates", {}).get(TEMPLATE_ID, {})
+	var room_by_id: Dictionary = {}
+	for room_variant in geometry.get("rooms", []):
+		if room_variant is Dictionary:
+			room_by_id[String(room_variant.get("id", ""))] = room_variant
+	for room_variant in template.get("rooms", []):
+		if not room_variant is Dictionary:
+			continue
+		var room: Dictionary = room_variant
+		var room_id := String(room.get("room_id", ""))
+		var room_geometry: Dictionary = room_by_id.get(room_id, {})
+		for item_variant in room.get("objects", []):
+			if item_variant is Dictionary:
+				_build_furnishing(item_variant, room_geometry, catalogue.get("objects", []))
+	# Corridor fixtures are world-positioned in the authored manifest.
+	for item_variant in template.get("corridor_furnishings", []):
+		if item_variant is Dictionary:
+			_build_furnishing(item_variant, {}, catalogue.get("objects", []))
+	var environment := WorldEnvironment.new()
+	var env := Environment.new()
+	env.background_mode = Environment.BG_SKY
+	env.sky = Sky.new()
+	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
+	env.ambient_light_color = Color(0.62, 0.68, 0.74)
+	env.ambient_light_energy = 0.55
+	env.tonemap_mode = Environment.TONE_MAPPER_FILMIC
+	environment.environment = env
+	add_child(environment)
+	var sun := DirectionalLight3D.new()
+	sun.rotation_degrees = Vector3(-48, -28, 0)
+	sun.light_energy = 1.0
+	add_child(sun)
+
+func _material(color: Color, roughness := 0.88) -> StandardMaterial3D:
+	var mat := StandardMaterial3D.new()
+	mat.albedo_color = color
+	mat.roughness = roughness
+	return mat
+
+func _static_box(parent: Node3D, position: Vector3, size: Vector3, color: Color, collision := true) -> MeshInstance3D:
+	var mesh := BoxMesh.new()
+	mesh.size = size
+	var instance := MeshInstance3D.new()
+	instance.mesh = mesh
+	instance.material_override = _material(color)
+	instance.position = position
+	parent.add_child(instance)
+	if collision:
+		var body := StaticBody3D.new()
+		body.position = position
+		var shape_node := CollisionShape3D.new()
+		var shape := BoxShape3D.new()
+		shape.size = size
+		shape_node.shape = shape
+		body.add_child(shape_node)
+		parent.add_child(body)
+	return instance
+
+func _build_floor() -> void:
+	var floor := _static_box(self, Vector3(floor_bounds.position.x + floor_bounds.size.x * 0.5, -0.12, floor_bounds.position.y + floor_bounds.size.y * 0.5), Vector3(floor_bounds.size.x, 0.24, floor_bounds.size.y), Color("#aeb4b5"))
+	floor.name = "AuthoredFloorSlab"
+	# Subtle floor tile grid, scaled to the authored coordinate system.
+	var grid_mat := _material(Color("#929b9e"))
+	for x in range(int(floor_bounds.position.x), int(floor_bounds.end.x) + 1, 2):
+		var line := MeshInstance3D.new()
+		var mesh := BoxMesh.new()
+		mesh.size = Vector3(0.012, 0.006, floor_bounds.size.y)
+		line.mesh = mesh
+		line.material_override = grid_mat
+		line.position = Vector3(float(x), 0.006, floor_bounds.position.y + floor_bounds.size.y * 0.5)
+		add_child(line)
+	for z in range(int(floor_bounds.position.y), int(floor_bounds.end.y) + 1, 2):
+		var line := MeshInstance3D.new()
+		var mesh := BoxMesh.new()
+		mesh.size = Vector3(floor_bounds.size.x, 0.006, 0.012)
+		line.mesh = mesh
+		line.material_override = grid_mat
+		line.position = Vector3(floor_bounds.position.x + floor_bounds.size.x * 0.5, 0.006, float(z))
+		add_child(line)
+
+func _build_walls(wall_records: Array) -> void:
+	for record_variant in wall_records:
+		if not record_variant is Dictionary:
+			continue
+		var wall: Dictionary = record_variant
+		var a := Vector2(float(wall.get("x1", 0.0)), float(wall.get("y1", 0.0)))
+		var b := Vector2(float(wall.get("x2", 0.0)), float(wall.get("y2", 0.0)))
+		var delta := b - a
+		var length := delta.length()
+		if length <= 0.01:
+			continue
+		var thickness := maxf(float(wall.get("thickness", WALL_THICKNESS_FALLBACK)), 0.12)
+		var center := (a + b) * 0.5
+		var size := Vector3(length, WALL_HEIGHT, thickness) if absf(delta.x) >= absf(delta.y) else Vector3(thickness, WALL_HEIGHT, length)
+		var block := _static_box(self, Vector3(center.x, WALL_HEIGHT * 0.5, center.y), size, Color("#d9d6ce"))
+		block.name = String(wall.get("id", "AuthoredWall"))
+
+func _build_perimeter(door_records: Array) -> void:
+	var t := 0.3
+	var x0 := floor_bounds.position.x
+	var z0 := floor_bounds.position.y
+	var x1 := floor_bounds.end.x
+	var z1 := floor_bounds.end.y
+	# The source geometry's outer boundary is enclosed; exterior openings are represented as doors.
+	for spec in [
+		[Vector3((x0+x1)*0.5, WALL_HEIGHT*0.5, z0), Vector3(x1-x0, WALL_HEIGHT, t)],
+		[Vector3((x0+x1)*0.5, WALL_HEIGHT*0.5, z1), Vector3(x1-x0, WALL_HEIGHT, t)],
+		[Vector3(x0, WALL_HEIGHT*0.5, (z0+z1)*0.5), Vector3(t, WALL_HEIGHT, z1-z0)],
+		[Vector3(x1, WALL_HEIGHT*0.5, (z0+z1)*0.5), Vector3(t, WALL_HEIGHT, z1-z0)]
+	]:
+		_static_box(self, spec[0], spec[1], Color("#c7c5bf"))
+
+func _build_doors(door_records: Array, wall_records: Array) -> void:
+	var seen: Dictionary = {}
+	for door_variant in door_records:
+		if not door_variant is Dictionary:
+			continue
+		var door: Dictionary = door_variant
+		var id := String(door.get("id", ""))
+		var key := "%0.2f_%0.2f_%0.2f" % [float(door.get("x", 0.0)), float(door.get("y", 0.0)), float(door.get("width", 1.5))]
+		if seen.has(key):
+			continue
+		seen[key] = true
+		var x := float(door.get("x", 0.0))
+		var z := float(door.get("y", 0.0))
+		var width := maxf(float(door.get("width", 1.5)), 1.0)
+		var horizontal := true
+		var nearest := INF
+		for wall_variant in wall_records:
+			if not wall_variant is Dictionary:
+				continue
+			var wall: Dictionary = wall_variant
+			if String(wall.get("room_id", "")) != String(door.get("room_a", "")):
+				continue
+			var x1 := float(wall.get("x1", 0.0))
+			var y1 := float(wall.get("y1", 0.0))
+			var x2 := float(wall.get("x2", 0.0))
+			var y2 := float(wall.get("y2", 0.0))
+			var d := INF
+			var h := true
+			if is_equal_approx(y1, y2) and x >= minf(x1, x2)-0.1 and x <= maxf(x1, x2)+0.1:
+				d = absf(z-y1)
+			elif is_equal_approx(x1, x2) and z >= minf(y1, y2)-0.1 and z <= maxf(y1, y2)+0.1:
+				d = absf(x-x1)
+				h = false
+			if d < nearest:
+				nearest = d
+				horizontal = h
+		var panel_size := Vector3(width, 2.35, 0.12) if horizontal else Vector3(0.12, 2.35, width)
+		var panel_pos := Vector3(x, 1.18, z)
+		_static_box(self, panel_pos, panel_size, Color("#8b684d"), true).name = "Door_" + id
+
+func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> void:
+	var object_id := String(item.get("object_id", ""))
+	var record: Dictionary = {}
+	for candidate in catalogue:
+		if candidate is Dictionary and String(candidate.get("id", "")) == object_id:
+			record = candidate
+			break
+	var world_pos: Vector3
+	if item.get("world_position", null) is Dictionary:
+		var wp: Dictionary = item.get("world_position", {})
+		world_pos = Vector3(float(wp.get("x", 0.0)), 0.0, float(wp.get("y", 0.0)))
+	elif not room.is_empty():
+		var pos: Dictionary = item.get("position", {})
+		world_pos = Vector3(float(room.get("x", 0.0)) + float(pos.get("x", 0.5))*float(room.get("width", 0.0)), 0.0, float(room.get("y", 0.0)) + float(pos.get("y", 0.5))*float(room.get("height", 0.0)))
+	else:
+		return
+	var footprint: Dictionary = item.get("footprint_normalized", {})
+	var room_w := float(room.get("width", 2.0))
+	var room_h := float(room.get("height", 2.0))
+	var w := clampf(float(footprint.get("width", 0.1))*room_w*0.55, 0.25, 2.0)
+	var d := clampf(float(footprint.get("height", 0.1))*room_h*0.55, 0.25, 2.0)
+	var kind := object_id.to_lower()
+	var group := Node3D.new()
+	group.name = String(item.get("instance_id", object_id))
+	group.position = world_pos
+	group.rotation.y = deg_to_rad(float(item.get("rotation_deg", 0.0)))
+	add_child(group)
+	var color := _object_color(kind, String(record.get("category", "")))
+	if kind.contains("bed") or kind.contains("trolley") or kind.contains("stretcher"):
+		_static_box(group, Vector3(0, 0.48, 0), Vector3(w, 0.18, maxf(d, 1.2)), Color("#d9dedf"), false)
+		_static_box(group, Vector3(0, 0.60, -maxf(d,1.2)*0.32), Vector3(w*0.92, 0.12, 0.42), Color("#eef0ed"), false)
+		_static_box(group, Vector3(0, 0.22, 0), Vector3(w*0.82, 0.42, 0.08), Color("#7a858b"), false)
+		_add_legs(group, w, maxf(d,1.2), 0.42)
+	elif kind.contains("chair") or kind.contains("stool") or kind.contains("recliner"):
+		_static_box(group, Vector3(0, 0.52, 0), Vector3(w, 0.14, d), color, false)
+		_static_box(group, Vector3(0, 0.95, -d*0.42), Vector3(w, 0.75, 0.12), color.darkened(0.12), false)
+		_add_legs(group, w, d, 0.48)
+	elif kind.contains("cabinet") or kind.contains("locker") or kind.contains("cupboard") or kind.contains("wardrobe"):
+		_static_box(group, Vector3(0, 0.95, 0), Vector3(w, 1.9, d), color, false)
+		_static_box(group, Vector3(w*0.25, 0.95, d*0.52), Vector3(0.035, 0.12, 0.035), Color("#d5d7d4"), false)
+	elif kind.contains("table") or kind.contains("desk") or kind.contains("bench"):
+		_static_box(group, Vector3(0, 0.76, 0), Vector3(w, 0.12, d), color, false)
+		_add_legs(group, w, d, 0.7)
+	elif kind.contains("bin") or kind.contains("basket") or kind.contains("bucket"):
+		_static_cylinder(group, Vector3(0, 0.42, 0), 0.28, 0.82, color)
+	elif kind.contains("curtain"):
+		_static_box(group, Vector3(0, 1.45, 0), Vector3(w, 2.7, maxf(d*0.22, 0.04)), Color("#b9c7d0"), false)
+	else:
+		var height := 0.9
+		if kind.contains("dispenser") or kind.contains("handset") or kind.contains("whiteboard") or kind.contains("display") or kind.contains("mirror") or kind.contains("light"):
+			height = 0.45
+		if kind.contains("wall") or kind.contains("headwall") or kind.contains("sign"):
+			height = 0.6
+		_static_box(group, Vector3(0, height*0.5+0.25, 0), Vector3(maxf(w,0.25), height, maxf(d,0.18)), color, false)
+		if kind.contains("monitor") or kind.contains("display") or kind.contains("computer"):
+			_static_box(group, Vector3(0, height+0.4, 0), Vector3(w*0.85, 0.48, 0.06), Color("#26343a"), false)
+	group.set_meta("object_id", object_id)
+
+func _add_legs(parent: Node3D, width: float, depth: float, height: float) -> void:
+	for x in [-0.38, 0.38]:
+		for z in [-0.38, 0.38]:
+			_static_box(parent, Vector3(float(x)*width, height*0.5, float(z)*depth), Vector3(0.07, height, 0.07), Color("#6f777b"), false)
+
+func _static_cylinder(parent: Node3D, pos: Vector3, radius: float, height: float, color: Color) -> void:
+	var mesh := CylinderMesh.new()
+	mesh.top_radius = radius
+	mesh.bottom_radius = radius*0.88
+	mesh.height = height
+	var node := MeshInstance3D.new()
+	node.mesh = mesh
+	node.material_override = _material(color)
+	node.position = pos
+	parent.add_child(node)
+
+func _object_color(kind: String, category: String) -> Color:
+	if kind.contains("bed") or kind.contains("stretcher"): return Color("#dce2e3")
+	if kind.contains("chair") or kind.contains("sofa"): return Color("#527b88")
+	if kind.contains("cabinet") or kind.contains("locker"): return Color("#b5bdc0")
+	if kind.contains("medical") or category.contains("medical") or category.contains("diagnostic"): return Color("#d6e2e5")
+	if kind.contains("bin") or kind.contains("waste"): return Color("#667b70")
+	if kind.contains("curtain"): return Color("#a8bec8")
+	if kind.contains("light") or kind.contains("display") or kind.contains("monitor"): return Color("#3b535e")
+	return Color("#aeb9bc")
+
+func _build_player() -> void:
+	player = CharacterBody3D.new()
+	player.name = "FirstPersonPlayer"
+	var first_room := Vector3(89.0, PLAYER_HEIGHT, 6.5)
+	player.position = first_room
+	var capsule := CapsuleShape3D.new()
+	capsule.radius = 0.32
+	capsule.height = 1.7
+	var collision := CollisionShape3D.new()
+	collision.shape = capsule
+	collision.position.y = 0.85
+	player.add_child(collision)
+	camera = Camera3D.new()
+	camera.position.y = 0.62
+	camera.current = true
+	player.add_child(camera)
+	add_child(player)
+
+func _physics_process(_delta: float) -> void:
+	if player == null:
+		return
+	var input_vector := Vector2.ZERO
+	input_vector.x = Input.get_action_strength("move_right") - Input.get_action_strength("move_left")
+	input_vector.y = Input.get_action_strength("move_back") - Input.get_action_strength("move_forward")
+	input_vector += touch_move
+	input_vector = input_vector.limit_length(1.0)
+	var direction := (player.global_transform.basis * Vector3(input_vector.x, 0, input_vector.y)).normalized()
+	player.velocity.x = direction.x * MOVE_SPEED
+	player.velocity.z = direction.z * MOVE_SPEED
+	if not player.is_on_floor():
+		player.velocity.y -= 20.0 * _delta
+	else:
+		player.velocity.y = -0.1
+	player.move_and_slide()
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventKey and event.pressed and event.keycode == KEY_ESCAPE:
+		_return_to_editor()
+	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	elif event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+		_apply_look(event.relative)
+	elif event is InputEventScreenTouch:
+		var touch := event as InputEventScreenTouch
+		if touch.pressed and touch.position.x > get_viewport().get_visible_rect().size.x * 0.35:
+			look_touch_active = true
+			last_look_position = touch.position
+		elif not touch.pressed:
+			look_touch_active = false
+	elif event is InputEventScreenDrag and look_touch_active:
+		var drag := event as InputEventScreenDrag
+		_apply_look(drag.relative)
+
+func _apply_look(relative: Vector2) -> void:
+	yaw -= relative.x * LOOK_SENSITIVITY
+	pitch = clampf(pitch - relative.y * LOOK_SENSITIVITY, deg_to_rad(-78), deg_to_rad(78))
+	player.rotation.y = yaw
+	camera.rotation.x = pitch
+
+func _build_interface() -> void:
+	var layer := CanvasLayer.new()
+	add_child(layer)
+	var panel := PanelContainer.new()
+	panel.position = Vector2(12, 12)
+	panel.custom_minimum_size = Vector2(300, 54)
+	layer.add_child(panel)
+	var row := HBoxContainer.new()
+	panel.add_child(row)
+	var back := Button.new()
+	back.text = "← Map editor"
+	back.pressed.connect(_return_to_editor)
+	row.add_child(back)
+	status_label = Label.new()
+	status_label.text = "CLINICAL / DIAGNOSTIC FLOOR  •  WASD + mouse / touch-look"
+	status_label.add_theme_color_override("font_color", Color("#26343a"))
+	row.add_child(status_label)
+	var hint := Label.new()
+	hint.text = "WASD: move  •  Mouse: look  •  Esc: return  •  Touch: drag right side to look"
+	hint.position = Vector2(14, 76)
+	hint.add_theme_color_override("font_color", Color.WHITE)
+	layer.add_child(hint)
+	_build_touch_controls(layer)
+
+func _build_touch_controls(layer: CanvasLayer) -> void:
+	var pad := PanelContainer.new()
+	pad.anchor_left = 0.0
+	pad.anchor_top = 1.0
+	pad.anchor_right = 0.0
+	pad.anchor_bottom = 1.0
+	pad.offset_left = 18
+	pad.offset_top = -172
+	pad.offset_right = 174
+	pad.offset_bottom = -18
+	layer.add_child(pad)
+	var grid := GridContainer.new()
+	grid.columns = 3
+	pad.add_child(grid)
+	for label in ["", "↑", "", "←", "↓", "→"]:
+		var button := Button.new()
+		button.text = label
+		button.custom_minimum_size = Vector2(44, 42)
+		grid.add_child(button)
+		if label != "":
+			button.button_down.connect(_set_touch_direction.bind(label, true))
+			button.button_up.connect(_set_touch_direction.bind(label, false))
+
+func _set_touch_direction(label: String, pressed: bool) -> void:
+	var delta := Vector2.ZERO
+	if label == "↑": delta.y = -1
+	elif label == "↓": delta.y = 1
+	elif label == "←": delta.x = -1
+	elif label == "→": delta.x = 1
+	if pressed:
+		touch_move += delta
+	else:
+		touch_move -= delta
+	touch_move = touch_move.limit_length(1.0)
+
+func _return_to_editor() -> void:
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	get_tree().change_scene_to_file("res://completed_v0_7/prototype.tscn")
