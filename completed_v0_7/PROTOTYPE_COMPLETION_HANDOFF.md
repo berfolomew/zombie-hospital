@@ -71,3 +71,9 @@ Continue work only on `repair-v0-7-foundation`. Do not merge, rebase onto, or pu
 Based on the first tablet screenshots, this branch now renders authored corridor overlays and doorway markers, separates the clinical delivery/sterile-service room footprints that overlapped, and removes the out-of-place top-right `Two-Patient Room NE2` from rehabilitation together with its 15 baseline furnishings. The revised prototype totals are 94 rooms and 742 baseline instances (clinical 30/221, outpatient 36/222, rehabilitation 28/299).
 
 Still outstanding from the owner's review: trace and add the rooms missing from the three reference plans; complete the outpatient east-side and south-row room reconstruction; and review the corridor/doorway paths against each source plan. Current corridor rectangles are first-pass visual annotations, not certified navigation or collision geometry. Do not treat this branch as final floor-plan acceptance until those remaining items are completed and visually reviewed.
+
+## 8. Second owner-review correction pass
+
+The outpatient east-side room widths were reconstructed, the large south-wing annotation was split into ten individual rooms, and a phantom west-lower annotation was removed. Outpatient is now 44 rooms / 210 baseline instances; new room annotations deliberately have no inferred furnishings. North/south outpatient corridor annotations, additional clinical circulation annotations, and a west rehabilitation connector were added. Rehabilitation east-wing room widths were corrected to the reference-plan bounds. Floor-template metadata now matches 30 / 44 / 28 room annotations. Aggregate baseline: 102 rooms / 730 instances.
+
+The floor plans are not yet accepted as complete. Missing-room identification, full corridor network review, and doorway-by-doorway visual verification remain outstanding. Treat all geometry as approximate first-pass annotations, not collision-safe navigation geometry.
