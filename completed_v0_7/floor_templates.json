@@ -12,7 +12,7 @@
       "geometry_status": "approximate_first_pass",
       "rooms": [
         {
-          "id": "room_001",
+          "id": "normal_ward_804_1",
           "name": "Normal Ward 804",
           "room_type": "patient_room",
           "x": 1326.08,
@@ -23,7 +23,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_002",
+          "id": "pediatric_ward_805_2",
           "name": "Pediatric Ward 805",
           "room_type": "patient_room",
           "x": 1326.08,
@@ -34,7 +34,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_003",
+          "id": "special_ward_803_3",
           "name": "Special Ward 803",
           "room_type": "patient_room",
           "x": 1114.4,
@@ -45,7 +45,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_004",
+          "id": "orthopedic_ward_802_4",
           "name": "Orthopedic Ward 802",
           "room_type": "patient_room",
           "x": 906.24,
@@ -56,7 +56,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_005",
+          "id": "ward_801_5",
           "name": "Ward 801",
           "room_type": "patient_room",
           "x": 692.96,
@@ -67,7 +67,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_006",
+          "id": "ward_800_6",
           "name": "Ward 800",
           "room_type": "patient_room",
           "x": 481.28,
@@ -78,7 +78,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_007",
+          "id": "operating_room_1_305_7",
           "name": "Operating Room 1 (305)",
           "room_type": "operating_room",
           "x": 769.76,
@@ -89,7 +89,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_008",
+          "id": "operating_room_2_306_8",
           "name": "Operating Room 2 (306)",
           "room_type": "operating_room",
           "x": 1032.48,
@@ -100,7 +100,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_009",
+          "id": "delivery_labor_310_9",
           "name": "Delivery Labor 310",
           "room_type": "delivery_room",
           "x": 1112.8,
@@ -111,7 +111,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_010",
+          "id": "delivery_labor_309_10",
           "name": "Delivery Labor 309",
           "room_type": "delivery_room",
           "x": 1239.04,
@@ -122,7 +122,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_011",
+          "id": "delivery_labor_308_11",
           "name": "Delivery Labor 308",
           "room_type": "delivery_room",
           "x": 1365.28,
@@ -133,7 +133,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_012",
+          "id": "sterile_storage_307_12",
           "name": "Sterile Storage 307",
           "room_type": "sterile_storage",
           "x": 1365.28,
@@ -144,7 +144,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_013",
+          "id": "laboratory_office_202_13",
           "name": "Laboratory Office 202",
           "room_type": "laboratory",
           "x": 479.52,
@@ -155,7 +155,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_014",
+          "id": "laboratory_204_14",
           "name": "Laboratory 204",
           "room_type": "laboratory",
           "x": 348.16,
@@ -166,7 +166,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_015",
+          "id": "dental_clinic_201_15",
           "name": "Dental Clinic 201",
           "room_type": "clinic",
           "x": 691.2,
@@ -177,7 +177,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_016",
+          "id": "dental_exam_200_16",
           "name": "Dental Exam 200",
           "room_type": "clinic",
           "x": 802.08,
@@ -188,7 +188,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_017",
+          "id": "examination_office_208_17",
           "name": "Examination Office 208",
           "room_type": "clinic",
           "x": 692.96,
@@ -199,7 +199,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_018",
+          "id": "pharmacy_400_18",
           "name": "Pharmacy 400",
           "room_type": "pharmacy",
           "x": 0,
@@ -210,7 +210,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_019",
+          "id": "kitchen_500_19",
           "name": "Kitchen 500",
           "room_type": "kitchen",
           "x": 136.48,
@@ -221,7 +221,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_020",
+          "id": "laundry_501_20",
           "name": "Laundry 501",
           "room_type": "utility",
           "x": 0,
@@ -232,7 +232,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_021",
+          "id": "ct_scanner_604_21",
           "name": "CT Scanner 604",
           "room_type": "imaging",
           "x": 0,
@@ -243,7 +243,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_022",
+          "id": "imaging_waiting_606_22",
           "name": "Imaging Waiting 606",
           "room_type": "waiting",
           "x": 0,
@@ -254,7 +254,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_023",
+          "id": "adult_emergency_room_702_23",
           "name": "Adult Emergency Room 702",
           "room_type": "emergency",
           "x": 0,
@@ -265,7 +265,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_024",
+          "id": "pediatric_emergency_room_703_24",
           "name": "Pediatric Emergency Room 703",
           "room_type": "emergency",
           "x": 0,
@@ -276,7 +276,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_025",
+          "id": "main_entrance_25",
           "name": "Main Entrance",
           "room_type": "entrance",
           "x": 273.12,
@@ -287,7 +287,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_026",
+          "id": "exam_office_109_26",
           "name": "Exam Office 109",
           "room_type": "clinic",
           "x": 481.28,
@@ -298,7 +298,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_027",
+          "id": "exam_office_108_27",
           "name": "Exam Office 108",
           "room_type": "clinic",
           "x": 587.04,
@@ -309,7 +309,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_028",
+          "id": "exam_office_107_28",
           "name": "Exam Office 107",
           "room_type": "clinic",
           "x": 692.96,
@@ -320,7 +320,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_029",
+          "id": "exam_office_106_29",
           "name": "Exam Office 106",
           "room_type": "clinic",
           "x": 798.72,
@@ -331,7 +331,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_030",
+          "id": "exam_office_105_30",
           "name": "Exam Office 105",
           "room_type": "clinic",
           "x": 904.48,
@@ -354,7 +354,7 @@
       "geometry_status": "approximate_first_pass",
       "rooms": [
         {
-          "id": "room_001",
+          "id": "doctor_s_office_nw_1",
           "name": "Doctor's Office NW",
           "room_type": "office",
           "x": 66.56,
@@ -365,7 +365,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_002",
+          "id": "exam_nw_1_2",
           "name": "Exam NW 1",
           "room_type": "exam_room",
           "x": 233.76,
@@ -376,7 +376,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_003",
+          "id": "exam_nw_2_3",
           "name": "Exam NW 2",
           "room_type": "exam_room",
           "x": 349.92,
@@ -387,7 +387,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_004",
+          "id": "reception_4",
           "name": "Reception",
           "room_type": "reception",
           "x": 641.76,
@@ -398,7 +398,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_005",
+          "id": "nurse_station_nw_5",
           "name": "Nurse Station NW",
           "room_type": "nurse_station",
           "x": 230.4,
@@ -409,7 +409,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_006",
+          "id": "exam_west_upper_6",
           "name": "Exam West Upper",
           "room_type": "exam_room",
           "x": 66.56,
@@ -420,7 +420,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_007",
+          "id": "doctor_s_office_west_mid_7",
           "name": "Doctor's Office West Mid",
           "room_type": "office",
           "x": 66.56,
@@ -431,7 +431,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_008",
+          "id": "exam_west_mid_8",
           "name": "Exam West Mid",
           "room_type": "exam_room",
           "x": 66.56,
@@ -442,7 +442,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_009",
+          "id": "exam_west_lower_1_9",
           "name": "Exam West Lower 1",
           "room_type": "exam_room",
           "x": 66.56,
@@ -453,7 +453,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_010",
+          "id": "exam_west_lower_2_10",
           "name": "Exam West Lower 2",
           "room_type": "exam_room",
           "x": 66.56,
@@ -464,7 +464,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_012",
+          "id": "treatment_west_1_12",
           "name": "Treatment West 1",
           "room_type": "treatment_room",
           "x": 349.92,
@@ -475,7 +475,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_013",
+          "id": "treatment_west_2_13",
           "name": "Treatment West 2",
           "room_type": "treatment_room",
           "x": 349.92,
@@ -486,7 +486,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_014",
+          "id": "exam_west_inner_1_14",
           "name": "Exam West Inner 1",
           "room_type": "exam_room",
           "x": 230.4,
@@ -497,7 +497,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_015",
+          "id": "exam_west_inner_2_15",
           "name": "Exam West Inner 2",
           "room_type": "exam_room",
           "x": 230.4,
@@ -508,7 +508,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_016",
+          "id": "exam_west_inner_3_16",
           "name": "Exam West Inner 3",
           "room_type": "exam_room",
           "x": 230.4,
@@ -519,7 +519,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_017",
+          "id": "nurse_station_west_17",
           "name": "Nurse Station West",
           "room_type": "nurse_station",
           "x": 230.4,
@@ -530,7 +530,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_018",
+          "id": "breakroom_18",
           "name": "Breakroom",
           "room_type": "staff_breakroom",
           "x": 546.08,
@@ -541,7 +541,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_019",
+          "id": "ultrasound_west_1_19",
           "name": "Ultrasound West 1",
           "room_type": "imaging",
           "x": 546.08,
@@ -552,7 +552,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_020",
+          "id": "ultrasound_west_2_20",
           "name": "Ultrasound West 2",
           "room_type": "imaging",
           "x": 546.08,
@@ -563,7 +563,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_021",
+          "id": "records_21",
           "name": "Records",
           "room_type": "records",
           "x": 747.52,
@@ -574,7 +574,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_022",
+          "id": "laboratory_22",
           "name": "Laboratory",
           "room_type": "laboratory",
           "x": 747.52,
@@ -585,7 +585,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_023",
+          "id": "treatment_central_23",
           "name": "Treatment Central",
           "room_type": "treatment_room",
           "x": 747.52,
@@ -596,7 +596,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_024",
+          "id": "counseling_24",
           "name": "Counseling",
           "room_type": "consultation",
           "x": 1000.16,
@@ -607,7 +607,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_025",
+          "id": "office_east_1_25",
           "name": "Office East 1",
           "room_type": "office",
           "x": 1000.16,
@@ -618,7 +618,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_026",
+          "id": "office_east_2_26",
           "name": "Office East 2",
           "room_type": "office",
           "x": 1000.16,
@@ -629,7 +629,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_027",
+          "id": "storage_and_housekeeping_27",
           "name": "Storage and Housekeeping",
           "room_type": "storage",
           "x": 1000.16,
@@ -640,7 +640,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_028",
+          "id": "nurse_station_east_28",
           "name": "Nurse Station East",
           "room_type": "nurse_station",
           "x": 1114.4,
@@ -651,7 +651,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_029",
+          "id": "doctor_s_office_ne_29",
           "name": "Doctor's Office NE",
           "room_type": "office",
           "x": 1264.64,
@@ -662,7 +662,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_030",
+          "id": "exam_east_upper_30",
           "name": "Exam East Upper",
           "room_type": "exam_room",
           "x": 1036,
@@ -673,7 +673,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_031",
+          "id": "exam_east_side_31",
           "name": "Exam East Side",
           "room_type": "exam_room",
           "x": 1300.8,
@@ -684,7 +684,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_032",
+          "id": "doctor_s_office_east_mid_32",
           "name": "Doctor's Office East Mid",
           "room_type": "office",
           "x": 1300.8,
@@ -695,7 +695,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_033",
+          "id": "exam_east_mid_33",
           "name": "Exam East Mid",
           "room_type": "exam_room",
           "x": 1300.8,
@@ -706,7 +706,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_034",
+          "id": "exam_east_lower_1_34",
           "name": "Exam East Lower 1",
           "room_type": "exam_room",
           "x": 1300.8,
@@ -717,7 +717,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_035",
+          "id": "exam_east_lower_2_35",
           "name": "Exam East Lower 2",
           "room_type": "exam_room",
           "x": 1300.8,
@@ -728,7 +728,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_035",
+          "id": "doctor_s_office_south_36",
           "name": "Doctor's Office South West",
           "room_type": "unclassified",
           "x": 66.56,
@@ -739,7 +739,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_036",
+          "id": "exam_south_37",
           "name": "Exam South 1",
           "room_type": "unclassified",
           "x": 233.76,
@@ -750,7 +750,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_037",
+          "id": "exam_south_38",
           "name": "Exam South 2",
           "room_type": "unclassified",
           "x": 349.92,
@@ -761,7 +761,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_038",
+          "id": "exam_south_39",
           "name": "Exam South 3",
           "room_type": "unclassified",
           "x": 466.08,
@@ -772,7 +772,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_039",
+          "id": "doctor_s_office_south_40",
           "name": "Doctor's Office South 2",
           "room_type": "unclassified",
           "x": 582.24,
@@ -783,7 +783,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_040",
+          "id": "doctor_s_office_south_41",
           "name": "Doctor's Office South 3",
           "room_type": "unclassified",
           "x": 713.76,
@@ -794,7 +794,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_041",
+          "id": "exam_south_42",
           "name": "Exam South 4",
           "room_type": "unclassified",
           "x": 909.28,
@@ -805,7 +805,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_042",
+          "id": "exam_south_43",
           "name": "Exam South 5",
           "room_type": "unclassified",
           "x": 1039.04,
@@ -816,7 +816,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_043",
+          "id": "exam_south_44",
           "name": "Exam South 6",
           "room_type": "unclassified",
           "x": 1167.2,
@@ -827,7 +827,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_044",
+          "id": "doctor_s_office_south_45",
           "name": "Doctor's Office South East",
           "room_type": "unclassified",
           "x": 1296.8,
@@ -850,7 +850,7 @@
       "geometry_status": "approximate_first_pass",
       "rooms": [
         {
-          "id": "room_001",
+          "id": "four_patient_room_nw_1",
           "name": "Four-Patient Room NW",
           "room_type": "patient_room",
           "x": 66.56,
@@ -861,7 +861,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_002",
+          "id": "single_patient_room_n1_2",
           "name": "Single Patient Room N1",
           "room_type": "patient_room",
           "x": 317.44,
@@ -872,7 +872,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_003",
+          "id": "single_patient_room_n2_3",
           "name": "Single Patient Room N2",
           "room_type": "patient_room",
           "x": 433.44,
@@ -883,7 +883,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_004",
+          "id": "single_patient_room_n3_4",
           "name": "Single Patient Room N3",
           "room_type": "patient_room",
           "x": 551.2,
@@ -894,7 +894,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_005",
+          "id": "four_patient_room_n2_5",
           "name": "Four-Patient Room N2",
           "room_type": "patient_room",
           "x": 665.6,
@@ -905,7 +905,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_006",
+          "id": "four_patient_room_n3_6",
           "name": "Four-Patient Room N3",
           "room_type": "patient_room",
           "x": 889.12,
@@ -916,7 +916,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_007",
+          "id": "four_patient_room_n4_7",
           "name": "Four-Patient Room N4",
           "room_type": "patient_room",
           "x": 1114.4,
@@ -927,7 +927,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_008",
+          "id": "two_patient_room_ne1_8",
           "name": "Two-Patient Room NE1",
           "room_type": "patient_room",
           "x": 1339.68,
@@ -938,7 +938,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_010",
+          "id": "four_patient_room_west_2_10",
           "name": "Four-Patient Room West 2",
           "room_type": "patient_room",
           "x": 66.56,
@@ -949,7 +949,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_011",
+          "id": "four_patient_room_west_3_11",
           "name": "Four-Patient Room West 3",
           "room_type": "patient_room",
           "x": 66.56,
@@ -960,7 +960,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_012",
+          "id": "four_patient_room_west_4_12",
           "name": "Four-Patient Room West 4",
           "room_type": "patient_room",
           "x": 66.56,
@@ -971,7 +971,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_013",
+          "id": "toilet_room_west_13",
           "name": "Toilet Room West",
           "room_type": "bathroom",
           "x": 317.44,
@@ -982,7 +982,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_014",
+          "id": "shower_room_west_14",
           "name": "Shower Room West",
           "room_type": "bathroom",
           "x": 436.96,
@@ -993,7 +993,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_015",
+          "id": "mechanical_room_west_15",
           "name": "Mechanical Room West",
           "room_type": "utility",
           "x": 317.44,
@@ -1004,7 +1004,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_016",
+          "id": "quiet_room_16",
           "name": "Quiet Room",
           "room_type": "quiet_room",
           "x": 317.44,
@@ -1015,7 +1015,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_017",
+          "id": "medical_storage_records_17",
           "name": "Medical Storage / Records",
           "room_type": "storage",
           "x": 614.4,
@@ -1026,7 +1026,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_018",
+          "id": "office_1_18",
           "name": "Office 1",
           "room_type": "office",
           "x": 725.28,
@@ -1037,7 +1037,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_019",
+          "id": "office_2_19",
           "name": "Office 2",
           "room_type": "office",
           "x": 824.32,
@@ -1048,7 +1048,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_020",
+          "id": "counseling_20",
           "name": "Counseling",
           "room_type": "consultation",
           "x": 989.92,
@@ -1059,7 +1059,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_021",
+          "id": "intake_21",
           "name": "Intake",
           "room_type": "intake",
           "x": 1221.92,
@@ -1070,7 +1070,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_022",
+          "id": "mechanical_room_east_22",
           "name": "Mechanical Room East",
           "room_type": "utility",
           "x": 1336.32,
@@ -1081,7 +1081,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_023",
+          "id": "men_s_toilet_23",
           "name": "Men's Toilet",
           "room_type": "bathroom",
           "x": 1221.92,
@@ -1092,7 +1092,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_024",
+          "id": "women_s_shower_24",
           "name": "Women's Shower",
           "room_type": "bathroom",
           "x": 1336.32,
@@ -1103,7 +1103,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_025",
+          "id": "women_s_toilet_25",
           "name": "Women's Toilet",
           "room_type": "bathroom",
           "x": 1336.32,
@@ -1114,7 +1114,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_026",
+          "id": "study_library_26",
           "name": "Study / Library",
           "room_type": "library",
           "x": 614.4,
@@ -1125,7 +1125,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_027",
+          "id": "group_patient_room_27",
           "name": "Group Patient Room",
           "room_type": "patient_room",
           "x": 780,
@@ -1136,7 +1136,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_028",
+          "id": "activity_room_28",
           "name": "Activity Room",
           "room_type": "activity_room",
           "x": 1005.28,
@@ -1147,7 +1147,7 @@
           "geometry_status": "approximate_first_pass"
         },
         {
-          "id": "room_029",
+          "id": "storage_east_29",
           "name": "Storage East",
           "room_type": "storage",
           "x": 1227.04,
