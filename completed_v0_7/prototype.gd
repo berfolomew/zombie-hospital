@@ -137,6 +137,11 @@ func _build_ui() -> void:
 	mode_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	mode_label.add_theme_font_size_override("font_size", 15)
 	side.add_child(mode_label)
+	var legend := Label.new()
+	legend.text = "Legend: gold = interior footprint • blue = wall-adjacent • violet = ceiling • coral = prototype-only"
+	legend.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	legend.add_theme_color_override("font_color", Color("#b6c6d0"))
+	side.add_child(legend)
 	warning_label = Label.new()
 	warning_label.text = PROVISIONAL_NOTICE
 	warning_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
