@@ -46,7 +46,7 @@ No actual runtime tests were run. No generator or game was implemented.
 
 ### Still not verified
 
-- A second independent parse/readback of the committed profile file and automated duplicate/missing/extra ID comparison.
+- Broader schema validation remains outstanding. The committed profile file was independently re-fetched and parsed; it contains 130 profiles matching all 130 catalogue IDs, with zero missing, extra, or duplicate IDs. The repaired README was re-fetched and checked to contain no Ziva marketing/install text.
 - Recursive package inventory and reconciliation of total/copied file counts.
 - Parsing and schema validation of every JSON and TMJ file.
 - Exact source-copy hashes, baseline counts/room counts, geometry-reference integrity, TMJ asset paths, and visual asset checks.
