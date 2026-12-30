@@ -3,7 +3,7 @@
 ## Repository-side implementation completed
 
 - Removed the unsupported provisional population algorithm; unresolved canonical generation values remain null and are not guessed.
-- Generation is explicitly blocked and preserves the authored baseline.
+- The prototype displays and exports fixed authored baselines; random map generation and random object spawning are not part of the system.
 - Added complete-manifest SHA-256 fingerprinting and deep snapshot checks.
 - Expanded baseline validation to cover IDs, catalogue references, normalized anchors, finite rotations, positive normalized footprints, placement classes, room/geometry correspondence, per-template totals, and aggregate totals.
 - Expanded the map viewer with zoom, pan, fit-to-view, room selection, touch tap/drag/magnify handling, source-plan toggle, room labels, and normalized rotated footprint overlays.
@@ -22,7 +22,7 @@
 
 - 130 catalogue objects.
 - 40 components.
-- 130 generation profiles with exact catalogue ID correspondence.
+- Map-wide free-placement policy is stored separately; no generation profiles are used.
 - 95 rooms and 757 baseline instances.
 - Clinical/diagnostic: 30 rooms / 221 instances.
 - Outpatient: 36 rooms / 222 instances.
@@ -46,9 +46,9 @@ The optional Ziva extension descriptors are temporarily moved aside only in CI b
 
 The headless tests establish that the scene imports, runs, loads the source images, and passes the scripted checks. They do not establish visual quality or physical-device usability.
 
-## Generation boundary
+## Map alteration boundary
 
-The prototype is not yet an automatic procedural map generator. Population, placement, condition, pose, and relocation remain blocked pending approved rules and sufficient geometry. The current seed path is deliberately a repeatable blocked-baseline path, not a claim of meaningful procedural variety.
+The project contains fixed authored maps and fixed initial object inventories. No random map generation, room generation, random room population, or random object spawning is permitted. Future randomization may only change/rearrange instances already present in the selected map. Every catalogue object is eligible for every map square; room and zone identity never restrict placement.
 
 ## Acceptance status
 
