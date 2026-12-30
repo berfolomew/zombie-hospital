@@ -1,28 +1,38 @@
-# Geometry Review Notes — Floor Boundary and Access Refinement
+# Geometry Review Notes — Current Authored Map Baseline
 
 ## Current totals
 
-- Clinical and diagnostic: 37 rooms, 214 furnishing instances.
-- Outpatient clinic: 44 rooms, 274 furnishing instances.
-- Inpatient rehabilitation: 29 rooms, 299 furnishing instances.
-- Total: 110 rooms and 787 furnishing instances.
+- Clinical and diagnostic: 37 rooms, 259 room furnishing instances.
+- Outpatient clinic: 44 rooms, 274 room furnishing instances.
+- Inpatient rehabilitation: 29 rooms, 299 room furnishing instances.
+- Total: 110 rooms and 832 room furnishing instances.
+- Separate corridor/open-use-area inventory: 45 records (32 wall-adjacent and 13 floor-level).
 
-## Boundary changes
+## Active geometry authority
 
-- Inpatient rehabilitation perimeter now follows the outer walls of the room blocks; the redundant outside hallway ring is removed.
-- Outpatient clinic top, bottom, and right edges now meet the room backs; the left-side circulation strip remains.
-- Clinical/diagnostic removed Main Entrance (isolated bottom row) and Office 701; bottom boundary now meets the remaining room row.
+The current floor geometry is a deliberately authored connected gameplay layout. The original source-plan images are retained as reference/provenance material, but they are not active constraints on the current freeform room arrangement. Do not describe the active maps as exact architectural reconstructions of those plans.
 
-## Door and access changes
+Room geometry remains `abstract_feet` and is not physically calibrated. Real-world equipment dimensions may be stored in the object catalogue, but those dimensions do not establish that a room can accommodate the equipment until the map geometry is calibrated to a known scale.
 
-Rooms now open directly onto circulation floor wherever a suitable hallway-facing wall is available. Room-to-room links are retained only for rooms that cannot open directly to circulation: six undirected links on clinical/diagnostic, six on outpatient, and five on rehabilitation. The rehabilitation fifth link preserves access for the east shower/service room group. Door records have matching openings, and room connection metadata is symmetric.
+## Boundary and access history
 
-## Outpatient furnishing completion
+- Inpatient rehabilitation perimeter follows the outer walls of the room blocks; the redundant outside hallway ring was removed.
+- Outpatient clinic top, bottom, and right edges meet the room backs; the left-side circulation strip remains.
+- Clinical/diagnostic removed the isolated bottom-row Main Entrance and Office 701.
+- Rooms open directly onto circulation floor where the authored layout provides a hallway-facing opening. Room-to-room links remain only where a direct circulation opening is not used.
+- Door records and wall openings are checked for internal consistency by the static validator.
 
-All ten rooms in the south row previously had zero object instances. They now use the existing office or examination-room baseline object sets and normalized footprint conventions. No new catalogue objects were created.
+## Repeated room designs
+
+`ROOM_LAYOUT_REUSE_INDEX.json` records 15 groups whose repeated rooms already share exact furnishing layouts. Reuse means copying the authored design for the same room type/function, while retaining unique object-instance IDs in each room. It does not mean generating rooms or populating rooms at runtime.
 
 ## Validation limits
 
-Static validation checks room totals, furnishing totals, door-to-wall-opening correspondence, and map bounds. Godot smoke testing checks project import/runtime startup. Neither certifies collision-safe tactical pathfinding, physical accessibility, or real-world dimensions. Geometry remains uncalibrated `abstract_feet`.
+Static data validation checks internal references, room/manifest alignment, door openings, room totals, furnishing totals, and map bounds. Godot smoke testing checks project import/runtime startup. Neither certifies collision-safe tactical pathfinding, physical accessibility, source-plan fidelity, or real-world dimensions.
 
-Procedural generation remains blocked until owner-approved per-object population and placement rules are provided.
+## Outstanding geometry and furnishing decisions
+
+- Physical rehabilitation gym and central sterile processing department still need their intended map spaces identified.
+- `EXPL. RM` remains an unresolved source label.
+- Group Patient Room's intended function/capacity remains unresolved.
+- Outpatient and inpatient corridors/open-use areas still need their floor-level furnishing pass.
