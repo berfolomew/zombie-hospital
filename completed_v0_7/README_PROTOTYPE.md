@@ -15,7 +15,7 @@ Aggregate: **102 room annotations and 730 baseline furnishing instances**.
 Features include:
 
 - Template selection, source-plan display, room labels, and normalized furnishing-footprint overlays.
-- Source plans stored as WebP with matching extensions. The viewer aligns them to the TMJ image-layer origin and preserves the rehabilitation plan's narrower image width within the larger canvas.
+- Legacy source references stored as WebP with matching extensions. The viewer aligns them to the TMJ image-layer origin and preserves the rehabilitation plan's narrower image width within the larger canvas.
 - Mouse-wheel zoom, middle/right-button panning, click-to-select room, and Fit Map. Touch tap/drag and magnify gestures are supported where the device emits them.
 - Responsive map/inspector layout.
 - Room inspector showing identity, source room type, furnishing profile, and baseline inventory.
@@ -29,7 +29,7 @@ Features include:
 - Zoom with the mouse wheel or + / − buttons.
 - Pan with the middle or right mouse button.
 - Use Fit Map to reset zoom and pan.
-- Toggle the source plan, room labels, and object footprints independently.
+- Toggle the legacy source reference, room labels, and object footprints independently.
 - Enter an integer seed and choose **Check generation** to see the generation gate.
 - Choose **Export JSON + report** to write files under `user://prototype_exports/`.
 
