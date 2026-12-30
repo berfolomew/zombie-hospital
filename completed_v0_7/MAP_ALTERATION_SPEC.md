@@ -12,6 +12,8 @@ Zombie Hospital uses complete, fixed, authored maps. Every room, corridor, open-
 - `objects.json`: object identity, descriptive data, component composition, provisional footprint, and original placement classification.
 - The three `*_geometry.json` files: fixed authored map geometry and room/corridor relationships.
 - `map_placement_policy.json`: owner-approved map-wide placement freedom.
+- `EQUIPMENT_MODEL_REFERENCE.md` and `objects.json`: selected representative equipment models and published dimensions.
+- `ROOM_LAYOUT_REUSE_INDEX.json`: exact repeated room designs that may be reused for rooms of the same intended type/function.
 
 ## Map-wide placement freedom
 
