@@ -54,7 +54,7 @@ Do not silently fill nulls in canonical profiles. Do not present provisional set
 
 The previous audit reports identify these specific issues. Verify them in the actual Godot/Tiled environment and fix only what is confirmed:
 
-- All three JPEG `.import` files had `valid=false` and no `dest_files`; run a real Godot 4.8 editor import and retain valid source metadata, not generated cache.
+- The source-plan files were found to contain WebP data despite their former `.jpg` extensions. They have been renamed to `.webp`, with references updated in the prototype, floor-template metadata, and TMJ files. Run a Godot 4.8 editor import and visually verify all three plans and their alignment. Do not reintroduce a mismatched extension or commit generated cache.
 - The rehabilitation TMJ map is 112×56 tiles, but its zero-filled placeholder tile layer was 96×56. Resolve the structural mismatch safely in Tiled/Godot; if widening the empty layer, preserve all existing cells and metadata.
 - Rehabilitation map width is 1792 px while its source-image layer declares 1536 px. Verify image alignment and canvas intent; do not stretch the source image to fill blank space.
 - Previous reports identify 95 baseline rooms with `source_room_type: "unclassified"`. Do not guess classifications. Use known room/profile evidence only when it gives an unambiguous mapping; otherwise preserve unknown and report it.
