@@ -268,6 +268,41 @@ class Validator:
                     overlap_y = min(cy + ch, ry + rh) - max(cy, ry)
                     if overlap_x > 0.1 and overlap_y > 0.1:
                         self.fail(f"{geometry_name}: corridor {corridor.get('id')} overlaps room {room.get('id')}")
+            connections = geometry.get("connections", [])
+            if not isinstance(connections, list):
+                self.fail(f"{geometry_name}: connections must be a list")
+                connections = []
+            connection_map: dict[str, set[str]] = {}
+            for connection in connections:
+                if not isinstance(connection, dict):
+                    self.fail(f"{geometry_name}: non-object connection record")
+                    continue
+                source_id = str(connection.get("room_id", ""))
+                targets = connection.get("connected_room_ids", [])
+                if source_id not in room_ids:
+                    self.fail(f"{geometry_name}: connection references unknown source room {source_id}")
+                    continue
+                if not isinstance(targets, list):
+                    self.fail(f"{geometry_name}: connection targets for {source_id} must be a list")
+                    continue
+                connection_map[source_id] = set(str(target) for target in targets)
+            for room_id in room_ids:
+                if room_id not in connection_map:
+                    self.fail(f"{geometry_name}: room {room_id} has no connection record")
+            door_pairs = {
+                tuple(sorted((str(door.get("room_a", "")), str(door.get("room_b", "")))))
+                for door in geometry.get("doors", [])
+                if isinstance(door, dict) and door.get("room_b")
+            }
+            for source_id, targets in connection_map.items():
+                for target_id in targets:
+                    if target_id not in room_ids:
+                        self.fail(f"{geometry_name}: connection {source_id} references unknown room {target_id}")
+                        continue
+                    if source_id not in connection_map.get(target_id, set()):
+                        self.fail(f"{geometry_name}: connection {source_id} -> {target_id} is not reciprocal")
+                    if tuple(sorted((source_id, target_id))) not in door_pairs:
+                        self.fail(f"{geometry_name}: connection {source_id} -> {target_id} has no matching interior door")
             manifest_ids: list[str] = []
             instance_count = 0
             for room in rooms:
