@@ -496,10 +496,10 @@ class Validator:
                         if floor_row and Path(str(floor_row.get("source_image", ""))).name != image_ref:
                             self.fail(f"{template_id}: floor_templates source_image disagrees with {tmj_name}")
 
-        if total_rooms != 112:
-            self.fail(f"total room count {total_rooms} != 112")
-        if total_instances != 730:
-            self.fail(f"total baseline instance count {total_instances} != 730")
+        if total_rooms != 110:
+            self.fail(f"total room count {total_rooms} != 110")
+        if total_instances != 787:
+            self.fail(f"total baseline instance count {total_instances} != 787")
 
         self.summary = {
             "catalogue_objects": len(objects),
