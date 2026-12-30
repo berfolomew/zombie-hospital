@@ -39,3 +39,16 @@ JSON parsing, schema tests, exact preservation hashes/counts, visual image inspe
 - Added `object_generation_profiles.json`: 130 profile records, each keyed to a catalogue object ID. Catalogue-derived name, home-room affinity, placement classification, floor occupancy, footprint dimensions, and footprint status are copied where present. Eligibility, population, placement constraints, condition distributions, and relocation parameters remain explicitly unresolved/null; no owner decisions were fabricated.
 - Updated `PACKAGE_MANIFEST.json` to register the profile file and mark the conflicting source-file counts and total package count as unverified.
 - These documentation/data-structure repairs do not constitute automated JSON/TMJ validation, exact package inventory reconciliation, baseline verification, or runtime acceptance.
+
+
+## Limited prototype build — 2026-12-30
+
+A limited Godot 4.8 map/furnishing inspection and baseline-export prototype was added on `repair-v0-7-foundation`. It does not change the canonical generation profile nulls or claim to implement procedural population.
+
+- Added a three-template viewer, source-plan display, room selection and inventory inspector, normalized footprint overlays, zoom/pan/fit, touch input, and responsive layout.
+- Added baseline integrity checks and JSON/report export with explicit blocked-generation status.
+- Corrected the source-plan file extensions from `.jpg` to `.webp` because the stored image bytes were WebP data; updated prototype, floor-template, template-index, and TMJ references.
+- Added Python static validation and Godot 4.8 headless CI workflows. Both have passed.
+- Added `GEOMETRY_REVIEW_NOTES.md` documenting duplicate opening records and 12 outpatient opening spans extending beyond short wall segments. Source geometry was preserved unchanged.
+
+The current prototype is a verified baseline inspection/export tool, not an accepted procedural generator. Human visual/device review and owner decisions on generation rules remain outstanding.
