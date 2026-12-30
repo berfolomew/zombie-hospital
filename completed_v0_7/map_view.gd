@@ -146,6 +146,40 @@ func _draw() -> void:
 		if show_room_labels and rect.size.x > 34.0 and rect.size.y > 17.0:
 			var label: String = String(room.get("name", rid))
 			draw_string(ThemeDB.fallback_font, rect.position + Vector2(4.0, 13.0), label.substr(0, 24), HORIZONTAL_ALIGNMENT_LEFT, minf(rect.size.x - 6.0, 240.0), 11, Color("#e5edf0"))
+	# Draw actual wall segments, leaving authored openings clear for doors.
+	for wall_variant: Variant in walls:
+		if not wall_variant is Dictionary:
+			continue
+		var wall: Dictionary = wall_variant
+		var x1: float = float(wall.get("x1", 0.0))
+		var y1: float = float(wall.get("y1", 0.0))
+		var x2: float = float(wall.get("x2", 0.0))
+		var y2: float = float(wall.get("y2", 0.0))
+		var thickness: float = maxf(float(wall.get("thickness", 0.18)) * map_scale, 1.5)
+		var openings: Array = wall.get("openings", [])
+		var wall_color: Color = Color("#d0d9df")
+		if openings.is_empty():
+			draw_line(_world_point(x1, y1), _world_point(x2, y2), wall_color, thickness, true)
+		elif is_equal_approx(y1, y2):
+			var opening: Dictionary = openings[0] if openings[0] is Dictionary else {}
+			var center_x: float = float(opening.get("center", (x1 + x2) * 0.5))
+			var half_width: float = float(opening.get("width", 0.0)) * 0.5
+			var left_edge: float = clampf(center_x - half_width, minf(x1, x2), maxf(x1, x2))
+			var right_edge: float = clampf(center_x + half_width, minf(x1, x2), maxf(x1, x2))
+			if left_edge > minf(x1, x2):
+				draw_line(_world_point(x1, y1), _world_point(left_edge, y1), wall_color, thickness, true)
+			if right_edge < maxf(x1, x2):
+				draw_line(_world_point(right_edge, y1), _world_point(x2, y2), wall_color, thickness, true)
+		else:
+			var opening: Dictionary = openings[0] if openings[0] is Dictionary else {}
+			var center_y: float = float(opening.get("center", (y1 + y2) * 0.5))
+			var half_width: float = float(opening.get("width", 0.0)) * 0.5
+			var top_edge: float = clampf(center_y - half_width, minf(y1, y2), maxf(y1, y2))
+			var bottom_edge: float = clampf(center_y + half_width, minf(y1, y2), maxf(y1, y2))
+			if top_edge > minf(y1, y2):
+				draw_line(_world_point(x1, y1), _world_point(x1, top_edge), wall_color, thickness, true)
+			if bottom_edge < maxf(y1, y2):
+				draw_line(_world_point(x2, bottom_edge), _world_point(x2, y2), wall_color, thickness, true)
 	# Door locations are authored in geometry data; render a small marker at each opening.
 	for door_variant: Variant in doors:
 		if not door_variant is Dictionary:
