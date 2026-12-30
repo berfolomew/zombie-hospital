@@ -16,7 +16,7 @@ from typing import Any
 TEMPLATES = {
     "map_001_clinical_diagnostic_floor": (37, 259, "map_001_clinical_diagnostic_floor_geometry.json", "map_001_clinical_diagnostic_floor.tmj"),
     "map_002_outpatient_clinic_floor": (44, 274, "map_002_outpatient_clinic_floor_geometry.json", "map_002_outpatient_clinic_floor.tmj"),
-    "map_003_inpatient_rehabilitation_floor": (29, 299, "map_003_inpatient_rehabilitation_floor_geometry.json", "map_003_inpatient_rehabilitation_floor.tmj"),
+    "map_003_inpatient_rehabilitation_floor": (29, 383, "map_003_inpatient_rehabilitation_floor_geometry.json", "map_003_inpatient_rehabilitation_floor.tmj"),
 }
 
 
@@ -533,8 +533,8 @@ class Validator:
 
         if total_rooms != 110:
             self.fail(f"total room count {total_rooms} != 110")
-        if total_instances != 832:
-            self.fail(f"total baseline instance count {total_instances} != 832")
+        if total_instances != 916:
+            self.fail(f"total baseline instance count {total_instances} != 916")
 
         self.summary = {
             "catalogue_objects": len(objects),
