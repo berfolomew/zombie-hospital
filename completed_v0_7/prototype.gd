@@ -32,6 +32,7 @@ var outbreak_button: Button
 var outbreak_thread: Thread
 var outbreak_running: bool = false
 var outbreak_seed_active: int = 0
+var outbreak_template_active: String = ""
 
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_RESIZED:
@@ -316,13 +317,16 @@ func _generate_outbreak() -> void:
 		seed_value = int(seed_input.text.strip_edges())
 	outbreak_thread = Thread.new()
 	outbreak_seed_active = seed_value
+	outbreak_template_active = template_id
 	outbreak_running = true
 	outbreak_button.disabled = true
+	template_select.disabled = true
 	output.text = "GENERATING OUTBREAK\\nSeed: %d\\nPreparing room graph, character placements, and event propagation...\\nThe interface remains responsive while the simulation runs." % seed_value
 	var start_error: Error = outbreak_thread.start(Callable(self, "_generate_outbreak_worker").bind(template_id, template_data.duplicate(true), geometry.duplicate(true), spawn_data.duplicate(true), seed_value))
 	if start_error != OK:
 		outbreak_running = false
 		outbreak_button.disabled = false
+		template_select.disabled = false
 		outbreak_thread = null
 		output.text = "ERROR: could not start background simulation (code %d)." % start_error
 
@@ -339,13 +343,14 @@ func _process(_delta: float) -> void:
 	outbreak_thread = null
 	outbreak_running = false
 	outbreak_button.disabled = false
+	template_select.disabled = false
 	if not result_variant is Dictionary:
 		output.text = "ERROR: background simulation returned an invalid result."
 		return
 	_finish_outbreak(result_variant)
 
 func _finish_outbreak(result: Dictionary) -> void:
-	var template_id: String = TEMPLATE_IDS[current_template_index]
+	var template_id: String = outbreak_template_active
 	var seed_value: int = outbreak_seed_active
 	last_outbreak_result = result
 	if not selected_room_data.is_empty():
