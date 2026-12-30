@@ -20,7 +20,15 @@ Every catalogue object may be placed on every square of every map. Room type, ro
 
 ## Milestone 1 acceptance status
 
-**NOT ACCEPTED — UNVERIFIED checks remain.** The user-designated accounting is documented as 922 room objects and 45 separate corridor/open-area fixtures (967 combined), but the actual Python validator, automated smoke test/export comparison, Git branch/commit state, Actions result, and visual inspection of all three floors have not all passed in this environment. A Godot scene launch showed the clinical floor and runtime internal validation PASS; this alone does not satisfy acceptance. See `BASE_MAP_ACCEPTANCE_REVIEW.md` for detailed evidence and limitations.
+**AUTOMATED VALIDATION PASS; FINAL OWNER ACCEPTANCE PENDING VISUAL REVIEW.**
+
+- Python data validation passed on current branch head `4526ec0f79378c75c8256e541e07163c2aa4e59b`: all three maps checked; 110 rooms; 922 room objects; 45 separate corridor/open-area fixtures; 139 catalogue objects; 40 components; no geometry warnings.
+- Godot 4.8 smoke test passed on parent commit `92fbcf4f690b75f4b54f6bb887db2c3c3a90eea1`. It exercised all three map templates, expected counts, source textures, room selection/inspection, zoom/fit, manifest snapshot preservation, and one authored-baseline export. The only later commit before the current head changed the data-validation workflow trigger, not prototype/test source.
+- The smoke test does not compare repeated exports; repeat-export equivalence remains untested.
+- Human visual inspection of all three rendered floors remains outstanding.
+- The local worktree state cannot be established from GitHub alone.
+
+See `BASE_MAP_ACCEPTANCE_REVIEW.md` for run links, exact scope, and remaining acceptance gate.
 
 ## Complete room inventory audit
 
@@ -40,6 +48,6 @@ Dedicated equipment and layouts are present for Dental Clinic 201, Laundry 501, 
 
 ## Verification limits
 
-Static source-side consistency checks were performed after the catalogue and manifest updates: 139 catalogue objects, 110 rooms, 922 room furnishings, 45 corridor fixtures, unique instance IDs, and valid catalogue/component references. This was a model-side static inspection, not an executed Python validator or Godot runtime test in this work session.
+Automated validation and the current smoke-test scope are recorded in `BASE_MAP_ACCEPTANCE_REVIEW.md`. Geometry remains uncalibrated `abstract_feet`. No physical collision safety, exact square-level fit, or real-world room-dimension certification is claimed. Human visual/device review remains outstanding. The interactive unrestricted build-mode editor has not yet been implemented.
 
-Geometry remains uncalibrated `abstract_feet`. No physical collision safety, exact square-level fit, or real-world room-dimension certification is claimed. Human visual/device review remains outstanding. The interactive unrestricted build-mode editor has not yet been implemented.
+No procedural map generation, room generation, furnishing population, or random object spawning is implemented or authorized.
