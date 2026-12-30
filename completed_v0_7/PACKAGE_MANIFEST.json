@@ -16,7 +16,8 @@
     "placement_policy": "map_placement_policy.json",
     "alteration_design": "MAP_ALTERATION_SPEC.md",
     "equipment_model_reference": "EQUIPMENT_MODEL_REFERENCE.md",
-    "room_layout_reuse_index": "ROOM_LAYOUT_REUSE_INDEX.json"
+    "room_layout_reuse_index": "ROOM_LAYOUT_REUSE_INDEX.json",
+    "room_inventory_audit": "ROOM_INVENTORY_AUDIT.md"
   },
   "preservation_targets": {
     "catalogue_objects": 139,
