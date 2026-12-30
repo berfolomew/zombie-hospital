@@ -12,7 +12,7 @@ The authored baseline is the source set for randomized runs. Each run may change
 - 40 component definitions.
 - 110 rooms.
 - 832 room furnishing instances.
-- 32 corridor/open-use-area fixtures.
+- 45 corridor/open-use-area fixtures (32 wall-adjacent and 13 floor-level open-area furnishings).
 - Room furnishing counts: clinical/diagnostic 259; outpatient 274; inpatient rehabilitation 299.
 
 ## Placement policy
