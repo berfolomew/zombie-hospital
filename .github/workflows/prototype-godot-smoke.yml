@@ -1,0 +1,47 @@
+name: Godot prototype smoke test
+
+on:
+  push:
+    branches:
+      - repair-v0-7-foundation
+    paths:
+      - "completed_v0_7/*.gd"
+      - "completed_v0_7/*.tscn"
+      - "completed_v0_7/*.jpg"
+      - "completed_v0_7/*.tmj"
+      - "completed_v0_7/*.import"
+      - "project.godot"
+      - ".github/workflows/prototype-godot-smoke.yml"
+  pull_request:
+    branches:
+      - repair-v0-7-foundation
+    paths:
+      - "completed_v0_7/*.gd"
+      - "completed_v0_7/*.tscn"
+      - "completed_v0_7/*.jpg"
+      - "completed_v0_7/*.tmj"
+      - "completed_v0_7/*.import"
+      - "project.godot"
+      - ".github/workflows/prototype-godot-smoke.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  godot-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Godot 4.8
+        uses: chickensoft-games/setup-godot@v2
+        with:
+          version: 4.8.0
+          use-dotnet: false
+          include-templates: false
+      - name: Verify Godot version
+        run: godot --version
+      - name: Import project resources
+        run: godot --headless --editor --path . --import --quit
+      - name: Run prototype smoke test
+        run: godot --headless --path . --script res://completed_v0_7/prototype_smoke_test.gd
