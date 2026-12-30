@@ -82,6 +82,35 @@ class Validator:
         if object_set != profile_set:
             self.fail(f"profile/catalogue ID mismatch: missing={sorted(object_set-profile_set)}, extra={sorted(profile_set-object_set)}")
 
+        placement_policy = self.load_json("map_placement_policy.json")
+        placement_rules = placement_policy.get("rules", {})
+        if placement_policy.get("status") != "owner_approved":
+            self.fail("map_placement_policy.json: status must be owner_approved")
+        for key in ("any_object_any_square",):
+            if placement_rules.get(key) is not True:
+                self.fail(f"map_placement_policy.json: {key} must be true")
+        for key in ("room_type_is_placement_gate", "home_room_is_placement_gate", "room_zone_is_placement_gate", "corridor_or_open_area_is_placement_gate", "authored_baseline_positions_are_reserved", "authored_baseline_positions_are_permanent", "built_in_or_architectural_catalogue_objects_are_location_locked", "mounted_objects_require_a_wall_or_ceiling_to_be_eligible"):
+            if placement_rules.get(key) is not False:
+                self.fail(f"map_placement_policy.json: {key} must be false")
+        if placement_rules.get("all_cardinal_rotations_allowed") is not True:
+            self.fail("map_placement_policy.json: all cardinal rotations must be allowed")
+        if placement_rules.get("mounted_objects_may_be_placed_in_detached_floor_state") is not True:
+            self.fail("map_placement_policy.json: detached placement for mounted objects must be allowed")
+        profile_by_id = {str(row.get("object_id", "")): row for row in profiles if isinstance(row, dict)}
+        for oid, profile in profile_by_id.items():
+            eligibility = profile.get("eligibility", {})
+            placement = profile.get("placement", {})
+            if eligibility.get("allowed_room_types") != ["*"] or eligibility.get("excluded_room_types") != []:
+                self.fail(f"{oid}: unrestricted placement requires wildcard room eligibility and no exclusions")
+            if placement.get("allowed_zones") != ["any_map_square"] or placement.get("anchor_modes") != ["any_grid_square"]:
+                self.fail(f"{oid}: placement must permit every map square")
+            if placement.get("allowed_rotations") != [0, 90, 180, 270]:
+                self.fail(f"{oid}: all cardinal rotations must be allowed")
+            if placement.get("status") != "owner_approved_unrestricted_map_placement":
+                self.fail(f"{oid}: unrestricted placement status missing")
+            if profile.get("relocation", {}).get("destination_eligibility", "").find("any_map_square") < 0:
+                self.fail(f"{oid}: relocation destination must be any map square")
+
         for row in objects:
             if not isinstance(row, dict):
                 self.fail("catalogue contains a non-object record")
