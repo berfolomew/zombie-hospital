@@ -497,7 +497,7 @@ func _asset_category_for_object(object_id: String) -> String:
 		return "bookshelf"
 	if kind.contains("sink") or kind.contains("washbasin"):
 		return "sink"
-	if kind.contains("round_table") or kind.contains("rectangular_table") or kind.contains("low_table") or kind.contains("office_desk") or kind.contains("reception_desk") or kind.contains("counter") or kind.contains("food_prep_table") or kind.contains("laboratory_bench"):
+	if kind.contains("overbed_table") or kind.contains("round_table") or kind.contains("rectangular_table") or kind.contains("low_table") or kind.contains("office_desk") or kind.contains("reception_desk") or kind.contains("counter") or kind.contains("food_prep_table") or kind.contains("laboratory_bench"):
 		return "table"
 	if kind.contains("monitor") or kind.contains("digital_information_display") or kind == "television" or kind.contains("display_screen"):
 		return "monitor"
