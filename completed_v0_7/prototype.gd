@@ -9,7 +9,9 @@ const PLACEMENT_NOTICE: String = "Authored maps only. Every catalogue object may
 
 var objects_by_id: Dictionary = {}
 var geometry_by_template: Dictionary = {}
-var manifest: Dictionary = {}\nvar spawn_data: Dictionary = {}\nvar seed_input: LineEdit
+var manifest: Dictionary = {}
+var spawn_data: Dictionary = {}
+var seed_input: LineEdit
 var current_template_index: int = 0
 var baseline_hash: String = ""
 var baseline_snapshot: Dictionary = {}
@@ -188,7 +190,8 @@ func _load_data() -> void:
 				data_load_errors.append("Invalid or duplicate catalogue ID: " + object_id)
 			else:
 				objects_by_id[object_id] = object_record
-	manifest = _read_json(PACKAGE + "room_furnishing_manifest.json")\n\tspawn_data = _read_json(PACKAGE + "character_spawn_positions.json")
+	manifest = _read_json(PACKAGE + "room_furnishing_manifest.json")
+	spawn_data = _read_json(PACKAGE + "character_spawn_positions.json")
 	for index: int in range(TEMPLATE_IDS.size()):
 		geometry_by_template[TEMPLATE_IDS[index]] = _read_json(PACKAGE + GEOMETRY_FILES[index])
 		if geometry_by_template[TEMPLATE_IDS[index]].is_empty():
