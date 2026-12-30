@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "asset_kind": "hospital_floorplan_template_reference_conversion",
+  "asset_kind": "hospital_freeform_connected_floor_layouts",
   "templates": [
     {
       "id": "map_001_clinical_diagnostic_floor",
       "file": "completed_v0_7/map_001_clinical_diagnostic_floor.tmj",
       "title": "Clinical and Diagnostic Floor",
       "source_file": "completed_v0_7/map_001_clinical_diagnostic_floor_source.webp",
-      "room_annotation_count": 30,
-      "geometry_status": "approximate_first_pass"
+      "room_annotation_count": 39,
+      "geometry_status": "freeform_connected_layout"
     },
     {
       "id": "map_002_outpatient_clinic_floor",
@@ -16,15 +16,15 @@
       "title": "Outpatient Clinic Floor",
       "source_file": "completed_v0_7/map_002_outpatient_clinic_floor_source.webp",
       "room_annotation_count": 44,
-      "geometry_status": "approximate_first_pass"
+      "geometry_status": "freeform_connected_layout"
     },
     {
       "id": "map_003_inpatient_rehabilitation_floor",
       "file": "completed_v0_7/map_003_inpatient_rehabilitation_floor.tmj",
       "title": "Inpatient Rehabilitation Floor",
       "source_file": "completed_v0_7/map_003_inpatient_rehabilitation_floor_source.webp",
-      "room_annotation_count": 28,
-      "geometry_status": "approximate_first_pass"
+      "room_annotation_count": 29,
+      "geometry_status": "freeform_connected_layout"
     }
   ]
 }
