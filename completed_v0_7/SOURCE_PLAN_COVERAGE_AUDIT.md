@@ -72,7 +72,21 @@ The visible source plan appears to contain the patient rooms and support spaces 
 
 The large central open area is not automatically a missing room; it may be common circulation or shared patient/staff space. It must be traced as circulation/open area where appropriate, not filled with invented room rectangles.
 
-## 4. Acceptance gates
+## 4. Data-integrity reconciliation completed on the repair branch
+
+The Tiled room-annotation layers have been rebuilt from the canonical geometry records for all three floors. This resolves prior annotation drift:
+
+- Clinical/diagnostic: 30 geometry rooms and 30 synchronized Tiled room annotations.
+- Outpatient: 44 geometry rooms and 44 synchronized Tiled room annotations; 8 missing annotations were restored.
+- Inpatient rehabilitation: 28 geometry rooms and 28 synchronized Tiled room annotations; the stale extra “Two-Patient Room NE2” annotation was removed.
+- Tiled room IDs now use canonical geometry IDs rather than independent sequential labels.
+- Tiled room rectangles are derived from geometry coordinates at 16 pixels per abstract map unit.
+- `floor_templates.json` room IDs now match geometry IDs, and its room rectangles were checked against the same transform.
+- The static validator now enforces Tiled-to-geometry and floor-template-to-geometry room ID, name, and rectangle synchronization.
+
+These changes repair data consistency, not source-plan completeness. The missing rehabilitation “EXPL. RM” and clinical source-plan gaps remain open until their boundaries and access can be traced confidently. Outpatient circulation/partition review also remains open. No baseline furnishing instances were changed by this reconciliation.
+
+## 5. Acceptance gates
 
 The floor-plan work is not ready for owner acceptance until:
 
