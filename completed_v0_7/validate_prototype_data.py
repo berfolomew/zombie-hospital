@@ -418,8 +418,8 @@ class Validator:
                     px, py = float(position["x"]), float(position["y"])
                     if not (float(corridor.get("x", 0.0)) <= px <= float(corridor.get("x", 0.0)) + float(corridor.get("width", 0.0)) and float(corridor.get("y", 0.0)) <= py <= float(corridor.get("y", 0.0)) + float(corridor.get("height", 0.0))):
                         self.fail(f"{iid}: world_position lies outside corridor/open-use area {corridor_id}")
-                if str(item.get("placement_class", "")) not in {"wall_adjacent", "ceiling"}:
-                    self.fail(f"{iid}: corridor fixture must be wall_adjacent or ceiling mounted")
+                if str(item.get("placement_class", "")) not in {"wall_adjacent", "ceiling", "interior"}:
+                    self.fail(f"{iid}: corridor/open-area furnishing must use wall_adjacent, ceiling, or interior placement")
             if set(manifest_ids) != set(geometry_ids):
                 self.fail(f"{template_id}: manifest/geometry room IDs differ: missing geometry={sorted(set(manifest_ids)-set(geometry_ids))}, extra geometry={sorted(set(geometry_ids)-set(manifest_ids))}")
             if len(rooms) != expected_rooms:
