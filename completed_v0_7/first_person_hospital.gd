@@ -699,18 +699,23 @@ func _build_interface() -> void:
 	back.text = "← Map editor"
 	back.pressed.connect(_return_to_editor)
 	row.add_child(back)
-	status_label = Label.new()
-	status_label.text = FLOOR_LABELS[FLOOR_IDS.find(active_floor_id)] + " FLOOR  •  WASD + mouse / touch-look\n" + asset_status_text
-	status_label.add_theme_color_override("font_color", Color("#26343a"))
-	row.add_child(status_label)
 	for i in range(FLOOR_IDS.size()):
 		var floor_button := Button.new()
 		floor_button.text = FLOOR_LABELS[i]
 		floor_button.pressed.connect(_switch_floor.bind(FLOOR_IDS[i]))
 		row.add_child(floor_button)
+	var status_panel := PanelContainer.new()
+	status_panel.position = Vector2(12, 66)
+	status_panel.custom_minimum_size = Vector2(360, 48)
+	layer.add_child(status_panel)
+	status_label = Label.new()
+	status_label.custom_minimum_size = Vector2(340, 40)
+	status_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	status_label.add_theme_color_override("font_color", Color("#26343a"))
+	status_panel.add_child(status_label)
 	var hint := Label.new()
 	hint.text = "WASD: move  •  Mouse: look  •  Esc: return  •  Touch: drag right side to look"
-	hint.position = Vector2(14, 76)
+	hint.position = Vector2(14, 122)
 	hint.add_theme_color_override("font_color", Color.WHITE)
 	layer.add_child(hint)
 	_build_touch_controls(layer)
