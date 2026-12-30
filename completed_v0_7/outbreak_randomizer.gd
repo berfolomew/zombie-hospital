@@ -49,7 +49,8 @@ const ROLE_TYPES := {
 
 var rng := RandomNumberGenerator.new()
 
-func generate(template_id: String, template_data: Dictionary, geometry: Dictionary, spawn_data: Dictionary, seed_value: int) -> Dictionary:
+func generate(template_id: String, template_data: Dictionary, geometry: Dictionary, spawn_data: Dictionary, seed_value: int, progress_mutex: Mutex, progress: Dictionary) -> Dictionary:
+	_set_progress(progress_mutex, progress, "Starting simulation", 0, 1)
 	rng.seed = seed_value
 	var rooms: Dictionary = {}
 	var adjacency: Dictionary = {}
@@ -88,6 +89,7 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 			for j in range(i + 1, ids.size()):
 				_add_edge(adjacency, String(ids[i]), String(ids[j]))
 
+	_set_progress(progress_mutex, progress, "Building room connections", 0, rooms.size())
 	var corridor_objects_by_room: Dictionary = {}
 	for corridor_item_variant in template_data.get("corridor_furnishings", []):
 		if not corridor_item_variant is Dictionary:
@@ -113,6 +115,7 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 				corridor_objects_by_room[nearest_room] = []
 			corridor_objects_by_room[nearest_room].append(corridor_item)
 
+	_set_progress(progress_mutex, progress, "Assigning corridor furnishings", 0, template_data.get("corridor_furnishings", []).size())
 	var slots: Array = spawn_data.get("templates", {}).get(template_id, {}).get("characters", [])
 	var characters: Array = []
 	var occupants_by_room: Dictionary = {}
@@ -135,6 +138,7 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 			occupants_by_room[rid] = []
 		occupants_by_room[rid].append(character)
 
+	_set_progress(progress_mutex, progress, "Placing characters", characters.size(), characters.size())
 	var unvisited: Dictionary = {}
 	for rid in rooms:
 		unvisited[rid] = true
@@ -142,6 +146,8 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 	var room_states: Dictionary = {}
 	var object_overlays: Dictionary = {}
 	var roots: Array = []
+	_set_progress(progress_mutex, progress, "Preparing propagation", 0, rooms.size())
+	var processed_rooms: int = 0
 	while not unvisited.is_empty():
 		var candidates: Array = unvisited.keys()
 		var root: String = String(candidates[rng.randi_range(0, candidates.size() - 1)])
@@ -153,6 +159,8 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 			if not unvisited.has(rid):
 				continue
 			unvisited.erase(rid)
+			processed_rooms += 1
+			_set_progress(progress_mutex, progress, "Propagating room events", processed_rooms, rooms.size())
 			var room: Dictionary = rooms[rid]
 			var selected: Dictionary
 			if events.is_empty():
@@ -194,6 +202,7 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 				var next_id := String(next_variant)
 				if unvisited.has(next_id) and not queue.has(next_id):
 					queue.append(next_id)
+	_set_progress(progress_mutex, progress, "Finalizing outbreak results", rooms.size(), rooms.size())
 	var original_ids: Dictionary = {}
 	for room in rooms.values():
 		for item in room.get("objects", []):
@@ -214,7 +223,16 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 			"Coordinates are abstract map coordinates, not calibrated physical measurements.",
 			"Infected characters do not become zombies immediately; infection progression is a separate future system."]
 	}
+	_set_progress(progress_mutex, progress, "Simulation complete", rooms.size(), rooms.size())
 	return result
+
+
+func _set_progress(progress_mutex: Mutex, progress: Dictionary, stage: String, current: int, total: int) -> void:
+	progress_mutex.lock()
+	progress["stage"] = stage
+	progress["current"] = current
+	progress["total"] = total
+	progress_mutex.unlock()
 
 
 func _shuffle_array(values: Array) -> void:
