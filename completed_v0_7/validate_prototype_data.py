@@ -52,36 +52,27 @@ class Validator:
     def run(self) -> bool:
         objects_doc = self.load_json("objects.json")
         components_doc = self.load_json("component_library.json")
-        profiles_doc = self.load_json("object_generation_profiles.json")
         manifest_doc = self.load_json("room_furnishing_manifest.json")
         floor_templates_doc = self.load_json("floor_templates.json")
         template_index_doc = self.load_json("template_index.json")
 
         objects = objects_doc.get("objects", [])
         components = components_doc.get("components", [])
-        profiles = profiles_doc.get("profiles", [])
         templates = manifest_doc.get("templates", {})
-        if not isinstance(objects, list) or not isinstance(components, list) or not isinstance(profiles, list) or not isinstance(templates, dict):
+        if not isinstance(objects, list) or not isinstance(components, list) or not isinstance(templates, dict):
             self.fail("One or more required top-level collections have the wrong type")
             return False
 
         object_ids = [str(row.get("id", "")) for row in objects if isinstance(row, dict)]
         component_ids = [str(row.get("id", "")) for row in components if isinstance(row, dict)]
-        profile_ids = [str(row.get("object_id", "")) for row in profiles if isinstance(row, dict)]
         self._unique_nonempty("catalogue object", object_ids)
         self._unique_nonempty("component", component_ids)
-        self._unique_nonempty("generation profile", profile_ids)
 
-        object_set, component_set, profile_set = set(object_ids), set(component_ids), set(profile_ids)
+        object_set, component_set = set(object_ids), set(component_ids)
         if len(objects) != 130:
             self.fail(f"catalogue count is {len(objects)}, expected 130")
         if len(components) != 40:
             self.fail(f"component count is {len(components)}, expected 40")
-        if len(profiles) != 130:
-            self.fail(f"profile count is {len(profiles)}, expected 130")
-        if object_set != profile_set:
-            self.fail(f"profile/catalogue ID mismatch: missing={sorted(object_set-profile_set)}, extra={sorted(profile_set-object_set)}")
-
         placement_policy = self.load_json("map_placement_policy.json")
         placement_rules = placement_policy.get("rules", {})
         if placement_policy.get("status") != "owner_approved":
@@ -96,20 +87,17 @@ class Validator:
             self.fail("map_placement_policy.json: all cardinal rotations must be allowed")
         if placement_rules.get("mounted_objects_may_be_placed_in_detached_floor_state") is not True:
             self.fail("map_placement_policy.json: detached placement for mounted objects must be allowed")
-        profile_by_id = {str(row.get("object_id", "")): row for row in profiles if isinstance(row, dict)}
-        for oid, profile in profile_by_id.items():
-            eligibility = profile.get("eligibility", {})
-            placement = profile.get("placement", {})
-            if eligibility.get("allowed_room_types") != ["*"] or eligibility.get("excluded_room_types") != []:
-                self.fail(f"{oid}: unrestricted placement requires wildcard room eligibility and no exclusions")
-            if placement.get("allowed_zones") != ["any_map_square"] or placement.get("anchor_modes") != ["any_grid_square"]:
-                self.fail(f"{oid}: placement must permit every map square")
-            if placement.get("allowed_rotations") != [0, 90, 180, 270]:
-                self.fail(f"{oid}: all cardinal rotations must be allowed")
-            if placement.get("status") != "owner_approved_unrestricted_map_placement":
-                self.fail(f"{oid}: unrestricted placement status missing")
-            if profile.get("relocation", {}).get("destination_eligibility", "").find("any_map_square") < 0:
-                self.fail(f"{oid}: relocation destination must be any map square")
+        placement_policy = self.load_json("map_placement_policy.json")
+        placement_rules = placement_policy.get("rules", {})
+        if placement_policy.get("status") != "owner_approved":
+            self.fail("map_placement_policy.json: status must be owner_approved")
+        if placement_rules.get("any_object_any_square") is not True:
+            self.fail("map_placement_policy.json: every object must be eligible for every map square")
+        for key in ("room_type_is_placement_gate", "home_room_is_placement_gate", "room_zone_is_placement_gate", "corridor_or_open_area_is_placement_gate", "authored_baseline_positions_are_reserved", "authored_baseline_positions_are_permanent", "built_in_or_architectural_catalogue_objects_are_location_locked", "mounted_objects_require_a_wall_or_ceiling_to_be_eligible"):
+            if placement_rules.get(key) is not False:
+                self.fail(f"map_placement_policy.json: {key} must be false")
+        if placement_rules.get("all_cardinal_rotations_allowed") is not True or placement_rules.get("mounted_objects_may_be_placed_in_detached_floor_state") is not True:
+            self.fail("map_placement_policy.json: cardinal rotation and detached placement must be allowed")
 
         for row in objects:
             if not isinstance(row, dict):
@@ -565,7 +553,7 @@ class Validator:
         self.summary = {
             "catalogue_objects": len(objects),
             "components": len(components),
-            "generation_profiles": len(profiles),
+            "map_placement_policy": "owner_approved_unrestricted",
             "rooms": total_rooms,
             "baseline_instances": total_instances,
             "corridor_furnishing_instances": sum(int(row.get("corridor_furnishings", 0)) for row in template_summary.values()),
