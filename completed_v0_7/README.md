@@ -21,7 +21,7 @@ The authored baseline is distinct from generated population and must remain unch
 
 Open `res://completed_v0_7/prototype.tscn` in Godot 4.8 or run the project main scene. The prototype displays all three freeform connected hospital layouts, room outlines, normalized furnishing footprints, and a selectable room inventory inspector. Legacy source-plan references are optional overlays and are disabled by default because the new game layouts are no longer constrained by those plans. It supports zoom, pan, fit-to-view, tablet touch input, responsive layout, seed entry, and JSON/report export.
 
-The source-plan files contain WebP data and use `.webp` extensions. The viewer preserves the TMJ image-layer origin and does not stretch the rehabilitation source plan across its wider canvas.
+The original source-plan files are retained as historical references. Their Tiled image layers are hidden, and the prototype's legacy source-plan overlay is disabled by default. The active map geometry is the freeform connected layout.
 
 See:
 - `README_PROTOTYPE.md` — prototype controls and usage.
@@ -37,6 +37,8 @@ See:
 - Component library: 40 records.
 - Generation profiles: 130 records, one per catalogue object.
 - Authored furnishing baseline: 730 instances across 112 room annotations.
+- Freeform circulation: 448 room-wall segments, 112 dedicated corridor doors, and 33 connected corridor/open-use zones.
+- Explicit circulation graph: 145 nodes and 162 links; every room is reachable from its floor's hallway network.
 - Template totals: clinical/diagnostic 39 rooms / 221 instances; outpatient 44 rooms / 210 instances; rehabilitation 29 rooms / 299 instances.
 
 GitHub Actions on `repair-v0-7-foundation` has passed both the static data validator and Godot 4.8 headless scene/import smoke tests. See the status and validation reports for exact scope.
