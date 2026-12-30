@@ -29,20 +29,25 @@ The authored furnishing baseline has not been moved or rewritten by this geometr
 
 The source-based geometry also restores the earlier corridor, wall, doorway, and room-connection annotations. The viewer now renders all openings on a wall rather than assuming a wall can have only one opening.
 
-## 4. Remaining map-completion work
+## 4. Map completion implemented
 
-**The floors are not yet certified as fully connected.** The restored source geometry preserves the original spatial arrangement, but its room-connection records still contain disconnected groups. The next implementation pass must:
+The viewer now uses explicit map bounds matching the Tiled source canvases (96 × 79 for clinical/diagnostic and 96 × 63 for outpatient and rehabilitation). The entire enclosed map is rendered as continuous default floor, with a perimeter wall around the map. The floor is not restricted to the authored corridor rectangles; large open areas remain usable as public/staff circulation space.
 
-1. Identify the disconnected room groups on each floor.
-2. Add corridor segments in genuine blank/open areas between the source rooms.
-3. Add door openings where rooms meet those corridors.
-4. Add wall runs to define missing room and corridor boundaries without moving source rooms.
-5. Connect all circulation areas into a navigable network.
-6. Synchronize the completed geometry with Tiled and the Godot viewer.
-7. Validate physical door-to-corridor intersections and graph reachability.
+The room geometry audit found 9 clinical rooms and 1 rehabilitation room with no door record. Door openings and records have now been added without moving the source-derived room footprints. The outpatient map already had door coverage for all rooms. The static validator now fails if a room has no door record, if a door lacks its corresponding `room_a` wall opening, or if a room extends outside explicit map bounds.
 
-A connection graph alone is insufficient: every new door must correspond to an actual wall opening and physically meet its corridor. Existing source rooms must not be shifted merely to make a simplified corridor template easier to build.
+This completes the current map-geometry foundation and room-door coverage pass. It does not certify a calibrated navigation mesh, collision-safe pathfinding, or real-world accessibility. The geometry remains uncalibrated `abstract_feet`.
 
+## 5. Procedural furnishing boundary
+
+Procedural furnishing remains intentionally blocked. Per-object eligibility, population, placement, condition, and relocation values remain owner-decision-required. Do not invent defaults or infer eligibility from `home_room`. Preserve all 730 authored baseline instances.
+
+## 6. Geometry limitations
+
+The geometry uses uncalibrated `abstract_feet`. It is not a construction plan and does not certify tactical collision safety, physical accessibility, or real-world dimensions. Source alignment and game navigation need separate validation.
+
+## 7. Git scope
+
+Continue only on `repair-v0-7-foundation`. Do not merge, rebase onto, or push changes to `main` without explicit owner approval. Do not commit generated caches, temporary exports, or machine-specific paths.
 ## 5. Procedural furnishing boundary
 
 Procedural furnishing remains intentionally blocked. Per-object eligibility, population, placement, condition, and relocation values remain owner-decision-required. Do not invent defaults or infer eligibility from `home_room`. Preserve all 730 authored baseline instances.
