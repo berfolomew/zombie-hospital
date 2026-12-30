@@ -27,6 +27,13 @@ var room_detail: RichTextLabel
 var image_toggle: CheckButton
 var footprint_toggle: CheckButton
 var labels_toggle: CheckButton
+var content_split: SplitContainer
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_RESIZED and content_split != null:
+		var use_vertical_layout: bool = size.x < 900.0
+		if content_split.vertical != use_vertical_layout:
+			content_split.vertical = use_vertical_layout
 
 func _ready() -> void:
 	_build_ui()
@@ -115,21 +122,24 @@ func _build_ui() -> void:
 	fit_button.pressed.connect(func() -> void: map_view.fit_view())
 	view_controls.add_child(fit_button)
 
-	var content := HBoxContainer.new()
-	content.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	content.add_theme_constant_override("separation", 12)
-	outer.add_child(content)
+	content_split = SplitContainer.new()
+	content_split.vertical = size.x < 900.0
+	content_split.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	content_split.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	content_split.add_theme_constant_override("separation", 12)
+	outer.add_child(content_split)
 	map_view = HospitalMapView.new()
 	map_view.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	map_view.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	map_view.custom_minimum_size = Vector2(520.0, 400.0)
+	map_view.custom_minimum_size = Vector2(300.0, 360.0)
 	map_view.room_selected.connect(_on_room_selected)
-	content.add_child(map_view)
+	content_split.add_child(map_view)
 
 	var side_panel := PanelContainer.new()
-	side_panel.custom_minimum_size.x = 320.0
+	side_panel.custom_minimum_size = Vector2(280.0, 260.0)
+	side_panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	side_panel.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	content.add_child(side_panel)
+	content_split.add_child(side_panel)
 	var side := VBoxContainer.new()
 	side.add_theme_constant_override("separation", 8)
 	side_panel.add_child(side)
