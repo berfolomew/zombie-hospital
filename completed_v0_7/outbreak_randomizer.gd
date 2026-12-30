@@ -56,13 +56,21 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 	var rooms: Dictionary = {}
 	var adjacency: Dictionary = {}
 	var corridor_rooms: Dictionary = {}
-	for room_variant in template_data.get("rooms", []):
+	var room_graph_rooms: Array = template_data.get("rooms", [])
+	_set_progress(progress_mutex, progress, "Building room graph: initializing rooms", 0, room_graph_rooms.size())
+	var room_graph_room_index: int = 0
+	for room_variant in room_graph_rooms:
 		if room_variant is Dictionary:
 			var room: Dictionary = room_variant
 			var rid := String(room.get("room_id", ""))
 			rooms[rid] = room
 			adjacency[rid] = []
-	for door_variant in geometry.get("doors", []):
+		room_graph_room_index += 1
+		_set_progress(progress_mutex, progress, "Building room graph: registering rooms", room_graph_room_index, room_graph_rooms.size())
+	var graph_doors: Array = geometry.get("doors", [])
+	_set_progress(progress_mutex, progress, "Building room graph: processing doors", 0, graph_doors.size())
+	var graph_door_index: int = 0
+	for door_variant in graph_doors:
 		if not door_variant is Dictionary:
 			continue
 		var door: Dictionary = door_variant
@@ -76,7 +84,12 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 				corridor_rooms[corridor] = []
 			if not corridor_rooms[corridor].has(a):
 				corridor_rooms[corridor].append(a)
-	for connection_variant in geometry.get("connections", []):
+		graph_door_index += 1
+		_set_progress(progress_mutex, progress, "Building room graph: processing doors", graph_door_index, graph_doors.size())
+	var graph_connections: Array = geometry.get("connections", [])
+	_set_progress(progress_mutex, progress, "Building room graph: processing connections", 0, graph_connections.size())
+	var graph_connection_index: int = 0
+	for connection_variant in graph_connections:
 		if connection_variant is Dictionary:
 			var connection: Dictionary = connection_variant
 			var a := String(connection.get("room_id", ""))
@@ -84,11 +97,18 @@ func generate(template_id: String, template_data: Dictionary, geometry: Dictiona
 				var b := String(b_variant)
 				if rooms.has(a) and rooms.has(b):
 					_add_edge(adjacency, a, b)
+		graph_connection_index += 1
+		_set_progress(progress_mutex, progress, "Building room graph: processing connections", graph_connection_index, graph_connections.size())
+	_set_progress(progress_mutex, progress, "Building room graph: linking corridor groups", 0, corridor_rooms.size())
+	var graph_corridor_index: int = 0
 	for corridor in corridor_rooms:
 		var ids: Array = corridor_rooms[corridor]
 		for i in range(ids.size()):
 			for j in range(i + 1, ids.size()):
 				_add_edge(adjacency, String(ids[i]), String(ids[j]))
+		graph_corridor_index += 1
+		_set_progress(progress_mutex, progress, "Building room graph: linking corridor groups", graph_corridor_index, corridor_rooms.size())
+	_set_progress(progress_mutex, progress, "Building room graph: complete", rooms.size(), rooms.size())
 
 	_set_progress(progress_mutex, progress, "Mapping corridor furnishings", 0, template_data.get("corridor_furnishings", []).size())
 	var corridor_objects_by_room: Dictionary = {}
