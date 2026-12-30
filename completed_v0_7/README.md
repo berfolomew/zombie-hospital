@@ -8,10 +8,14 @@ Randomized runs may only change or rearrange existing object instances. Every ca
 
 - 110 rooms across three fixed floor maps.
 - 832 room furnishing instances.
-- 32 separately authored corridor/open-use-area fixtures.
-- 139 catalogue object types.
-- New dedicated layouts for Dental Clinic 201, Laundry 501, and X-Ray 601.
+- 45 separately authored corridor/open-use-area fixtures (32 wall-adjacent and 13 floor-level).
+- 139 catalogue object types and 40 component definitions.
+- Dedicated layouts for Dental Clinic 201, Laundry 501, and X-Ray 601.
+- Nine selected representative equipment models with dimensions recorded in `EQUIPMENT_MODEL_REFERENCE.md`.
+- Fifteen groups of exact repeated room layouts documented in `ROOM_LAYOUT_REUSE_INDEX.json`.
 
 ## Prototype
 
-The Godot prototype inspects the authored maps, shows room inventories and furnishings, and exports the baseline. It has no seed-based generation or random spawning controls. Geometry remains uncalibrated `abstract_feet`; exact physical collision fit is not certified.
+The Godot prototype inspects the authored maps, shows room inventories and furnishings, and exports the baseline. It has no seed-based generation or random spawning controls. Geometry remains uncalibrated `abstract_feet`; exact physical collision fit is not certified. The interactive unrestricted build-mode editor remains future work.
+
+The source-plan images are retained as references/provenance. The active maps are deliberately authored gameplay layouts, not exact architectural reconstructions of the source plans.
