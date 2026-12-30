@@ -7,6 +7,7 @@ on:
     paths:
       - "completed_v0_7/**/*.json"
       - "completed_v0_7/**/*.tmj"
+      - "completed_v0_7/**/*.webp"
       - "completed_v0_7/validate_prototype_data.py"
       - ".github/workflows/prototype-data-validation.yml"
   pull_request:
@@ -15,6 +16,7 @@ on:
     paths:
       - "completed_v0_7/**/*.json"
       - "completed_v0_7/**/*.tmj"
+      - "completed_v0_7/**/*.webp"
       - "completed_v0_7/validate_prototype_data.py"
       - ".github/workflows/prototype-data-validation.yml"
 
