@@ -10,8 +10,8 @@
 |---|---:|---:|
 | Clinical and diagnostic | 37 | 259 |
 | Outpatient clinic | 44 | 274 |
-| Inpatient rehabilitation | 29 | 383 |
-| **Total** | **110** | **916** |
+| Inpatient rehabilitation | 29 | 389 |
+| **Total** | **110** | **922** |
 
 There are also 45 separately authored corridor/open-use-area fixture instances: 32 wall-adjacent fixtures and 13 floor-level furnishings in clinical-floor waiting/play areas. The catalogue contains 139 object types and 40 component definitions.
 
@@ -35,7 +35,7 @@ Every catalogue object may be placed on every square of every map. Room identity
 
 - Continue room-by-room redesign; use exact copied layouts for rooms of the same intended type/function rather than inventing unnecessary differences.
 - Match the two intended large-space concepts—physical rehabilitation gym and central sterile processing department—to their exact intended spaces before assigning them.
-- Resolve the meaning of EXPL. RM and Group Patient Room's intended function/capacity.
+- The source meaning of EXPL. RM remains unknown; it has been assigned a distinct equipment-storage function with six catalogue-backed furnishings. Group Patient Room's intended function/capacity remains unresolved.
 - Continue floor-level corridor/open-area furnishing across outpatient and inpatient maps.
 - Obtain the dimensioned DEL MEDICAL FWFC rail/base drawing; its tactical footprint remains provisional.
 - Calibrate geometry before claiming exact tactical-square placement or real-world room fit.
