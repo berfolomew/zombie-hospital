@@ -1,0 +1,37 @@
+{
+  "policy_id": "zombie_hospital_global_free_placement",
+  "schema_version": "1.0",
+  "status": "owner_approved",
+  "intent": "Every map square is a valid placement candidate for every catalogue object. Room-specific layouts are starting arrangements, never build-slot restrictions.",
+  "scope": {
+    "maps": "all_maps",
+    "catalogue_objects": "all_130_catalogue_objects",
+    "destination_squares": "every_square_on_each_map",
+    "room_types": "unrestricted",
+    "room_identity": "unrestricted",
+    "corridors_and_open_areas": "unrestricted",
+    "within_room_zones": "unrestricted"
+  },
+  "rules": {
+    "any_object_any_square": true,
+    "room_type_is_placement_gate": false,
+    "home_room_is_placement_gate": false,
+    "room_zone_is_placement_gate": false,
+    "corridor_or_open_area_is_placement_gate": false,
+    "authored_baseline_positions_are_reserved": false,
+    "authored_baseline_positions_are_permanent": false,
+    "all_cardinal_rotations_allowed": true,
+    "built_in_or_architectural_catalogue_objects_are_location_locked": false,
+    "mounted_objects_require_a_wall_or_ceiling_to_be_eligible": false,
+    "mounted_objects_may_be_placed_in_detached_floor_state": true,
+    "footprint_must_fit_destination": true,
+    "overlap_policy": "separate placement rule; no location-based exclusions",
+    "probability_defaults": "none"
+  },
+  "future_grid_contract": {
+    "tactical_square_feet": 2,
+    "grid_authority": "Use the calibrated map grid when available. Current geometry is abstract_feet and must not be represented as physically calibrated.",
+    "candidate_generation": "Enumerate every square in the map's floor-space domain, not only squares inside the object's home room or predefined furnishing zones.",
+    "validation": "Reject only invalid map bounds, footprint fit, or explicit overlap/stacking conflicts; never reject by room category, room identity, or room-local zone."
+  }
+}
