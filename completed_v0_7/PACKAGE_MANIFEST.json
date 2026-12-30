@@ -43,7 +43,7 @@
   },
   "geometry_units": "abstract_feet; uncalibrated; do not convert to tactical grid",
   "validation_report": "VALIDATION_REPORT.md",
-  "change_report": "45 authored corridor/open-use-area fixtures (32 wall-adjacent and 13 floor-level); seven previously empty room layouts; fixed-map architecture reaffirmed; map-wide free placement approved; procedural map generation and random object spawning removed. Added nine dedicated dental, commercial laundry, and radiography catalogue objects, selected representative models and recorded published dimensions, authored Dental Clinic 201, Laundry 501, and X-Ray 601 inventories, and indexed 17 groups of exact repeated-room layouts.",
+  "change_report": "45 authored corridor/open-use-area fixtures (32 wall-adjacent and 13 floor-level); seven previously empty room layouts; fixed-map architecture reaffirmed; map-wide free placement approved; procedural map generation and random object spawning removed. Added nine dedicated dental, commercial laundry, and radiography catalogue objects, selected representative models and recorded published dimensions, authored Dental Clinic 201, Laundry 501, and X-Ray 601 inventories, and indexed 18 groups of exact repeated-room layouts.",
   "source_zip_found": false,
   "source_files_copied": 37,
   "source_file_count_status": "unreconciled; prior reports conflict (32 vs 37); do not treat either as verified",
