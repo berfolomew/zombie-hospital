@@ -1,90 +1,75 @@
-# Prototype Completion Handoff — Current Status
+# Prototype Completion Handoff — Freeform Connected Layout
 
 **Target branch:** `repair-v0-7-foundation`  
 **Scope:** Godot 4.8 map and furnishing inspection/export prototype.  
 **Main branch:** untouched; no merge or rebase has been performed.
 
-## 1. Current prototype
+## 1. Active layout design
 
-The project contains `res://completed_v0_7/prototype.tscn` with:
+The source plans are no longer geometric constraints. They remain archived as historical references, and the legacy source-image overlay is disabled by default.
 
-- Clinical/diagnostic, outpatient clinic, and inpatient rehabilitation template selection.
-- Authored baseline furnishing rendering and baseline-preserving export.
-- Source-plan, room-label, and normalized-footprint toggles.
-- Room selection and room inventory inspector.
-- Mouse/touch map navigation and Fit Map.
+All three active floors have been reorganized into a freeform hospital layout:
+- Two continuous circulation spines per floor.
+- Cross-corridors joining both spines.
+- Each room has one dedicated corridor-access door.
+- Every door has a matching opening in its room wall.
+- An explicit circulation graph records room-to-corridor and corridor-to-corridor links.
+- Named clinical waiting/play areas remain open-use spaces attached to the clinical circulation network.
+
+The layout preserves all existing room IDs, room dimensions, room names, and normalized furnishing placements. Rooms are grouped into rows with consistent circulation access. The layout is intended for game-map use, not architectural or construction use.
+
+## 2. Current geometry totals
+
+| Template | Rooms | Room walls | Corridor doors | Corridor/open-use zones | Baseline instances |
+|---|---:|---:|---:|---:|---:|
+| Clinical and diagnostic | 39 | 156 | 39 | 14 | 221 |
+| Outpatient clinic | 44 | 176 | 44 | 11 | 210 |
+| Inpatient rehabilitation | 29 | 116 | 29 | 8 | 299 |
+| **Total** | **112** | **448** | **112** | **33** | **730** |
+
+The circulation graph contains 145 nodes and 162 edges across the three floors. A separate graph traversal check confirmed every room is reachable from the hallway network on its floor. A door-opening check confirmed every room's access door matches a wall opening.
+
+## 3. Prototype features
+
+The Godot prototype includes:
+- Three-floor selection.
+- Room and corridor rendering.
+- Room labels and selectable room inventory inspector.
+- Baseline furnishing footprints and placement-class markers.
+- Zoom, pan, fit-to-view, and tablet touch support.
+- Optional legacy source-plan reference overlay, disabled by default.
 - Seed entry with explicit blocked-generation reporting.
-- JSON result and machine-readable report export.
-- Runtime integrity validation and SHA-256 baseline fingerprinting.
+- JSON and machine-readable report export.
+- Runtime integrity checks and SHA-256 baseline fingerprinting.
 
-Source-plan files were found to contain WebP data despite their former `.jpg` extensions. They were renamed to `.webp`, with references updated in the prototype, floor-template metadata, and TMJ files. The viewer aligns them to the TMJ image-layer origin and preserves the rehabilitation source image's narrower width within the larger map canvas.
+The Tiled files now mirror the freeform room positions, corridor rectangles, wall segments, and door markers. Their legacy source-image layers are hidden.
 
-## 2. Current authored data totals
+## 4. Automated validation
 
-| Template | Room annotations | Baseline instances |
-|---|---:|---:|
-| Clinical and diagnostic | 39 | 221 |
-| Outpatient clinic | 44 | 210 |
-| Inpatient rehabilitation | 29 | 299 |
-| **Total** | **112** | **730** |
+Static validation and the Godot 4.8 smoke test are being rerun against the latest synchronized geometry/Tiled revision. Earlier intermediate revisions failed static validation because the floor-template and Tiled room coordinates had not yet been synchronized; those files have since been updated. Do not treat those intermediate failures as the final result.
 
-These are counts of current annotations and baseline records, not a claim that every room in the source drawings has been captured.
+The separate geometry graph check currently confirms:
+- 39/39 clinical rooms reachable.
+- 44/44 outpatient rooms reachable.
+- 29/29 rehabilitation rooms reachable.
+- 112/112 doors matched to wall openings.
 
-## 3. Automated validation
+## 5. Procedural generation boundary
 
-The static validator currently passes on the branch head and checks:
+Procedural population remains intentionally blocked. Canonical profiles contain owner-decision-required nulls for eligibility, population, placement, condition, and relocation. The seed path is a deterministic blocked-baseline path, not meaningful procedural variety.
 
-- Catalogue/profile/component references and unique IDs.
-- Baseline counts, normalized anchors, footprints, and rotations.
-- Manifest-to-geometry room correspondence.
-- Wall/door records, doorway-to-wall-opening correspondence, and interior connection reciprocity/door coverage.
-- Corridor dimensions and corridor/room separation.
-- TMJ dimensions and source-image paths/signatures.
-
-The current static validation run is successful:
-https://github.com/berfolomew/zombie-hospital/actions/runs/52673055266
-
-The Godot 4.8 headless workflow has passed on the preceding geometry-change revision:
-https://github.com/berfolomew/zombie-hospital/actions/runs/52671972874
-
-The latest Godot smoke test passed after the rehabilitation room-count update. The clinical coverage pass has since changed the clinical geometry, template, manifest, Tiled annotations, and prototype expected counts; CI must be rerun on that exact revision before owner testing.
-
-CI temporarily moves optional Ziva GDExtension descriptors outside the project because compiled Ziva binaries are not present in the checkout. This is a CI-only adjustment.
-
-## 4. Generation boundary
-
-Procedural additions remain intentionally blocked. Canonical profiles contain owner-decision-required nulls for eligibility, population, placement, condition, and relocation. The seed path is a deterministic blocked-baseline path, not meaningful procedural variety.
-
-A future generation milestone requires owner-approved per-object rules for:
+A future generation milestone requires approved per-object rules for:
 - Eligible room types and relative population weights.
 - Valid placement zones and positions.
 - Condition-state distributions, potentially modified by room type/events.
 - Relocation behavior.
 
-Do not invent values or infer eligibility from `home_room` affinity. Preserve baseline data exactly.
+Do not invent values or infer eligibility from `home_room` affinity. Preserve the authored baseline exactly.
 
-## 5. Geometry status and limitations
+## 6. Geometry limitations
 
-The second correction pass reconstructed outpatient east-side and south-row room extents, removed a phantom overlapping annotation, added circulation annotations, corrected rehabilitation east-wing bounds, and removed the previously overextended top-right rehabilitation room. New outpatient room annotations were not assigned invented baseline furnishings.
+The new geometry is a deliberate freeform game layout. It is internally connected by design, but it is not a calibrated real-world building plan. Values marked `abstract_feet` are uncalibrated design units and must not be converted to tactical squares by dividing by two. The validator and graph check do not establish collision safety, tactical navigation, physical accessibility, or suitability for real construction.
 
-The current static validator reports no geometry warnings. This means the checked records are internally consistent; it does **not** prove complete source-plan coverage, accurate architectural tracing, complete navigable corridors, physical dimensions, or collision safety. Room/corridor annotations remain approximate and need visual owner review against all three source images.
-
-## 6. Source-plan coverage audit
-
-A first direct visual comparison is recorded in [`SOURCE_PLAN_COVERAGE_AUDIT.md`](SOURCE_PLAN_COVERAGE_AUDIT.md). It identifies clearly visible but currently unannotated clinical/diagnostic spaces, including Administration Office 101, Waiting 110–113, Office 701, Ultrasound 603, X-Ray 601, Male Changing 303, Female Changing 301, and Exam 304. It also records unresolved source labels. The rehabilitation “EXPL. RM” enclosure and nine additional clinical room labels have approximate geometry and synchronized template/Tiled records. Four waiting/play areas are represented as open-use zones. New rooms remain unclassified, have no baseline furnishings, and need visual verification of boundaries and access.
-
-## 7. Remaining owner review
-
-Before treating the floor plans as accepted, inspect all three source plans in Godot and verify (especially the newly approximate clinical enclosures and waiting/play zones):
-- Every visible room/space intended for the prototype is represented.
-- Room outlines follow the source plan and do not overlap or drift into adjacent rooms.
-- Hallways and open circulation areas connect the intended spaces.
-- Doorway markers correspond to visible openings and sensible room connections.
-- The rehabilitation image alignment and unused right-side canvas are preserved.
-- Controls and inspector remain usable on the intended physical tablet/device.
-
-The validator and headless test do not replace this visual/device review.
-
-## 8. Git scope
+## 7. Git scope
 
 Continue only on `repair-v0-7-foundation`. Do not merge, rebase onto, or push changes to `main` without explicit owner approval. Do not commit `.godot/`, generated import cache, temporary exports, or machine-specific absolute paths.
