@@ -46,6 +46,6 @@ Run the Godot runtime smoke test from the project root after a successful Godot 
 godot --headless --path . --script res://completed_v0_7/prototype_smoke_test.gd
 ```
 
-The smoke test loads the scene, checks all three templates and baseline counts, repeats the blocked seed path, checks baseline immutability, and verifies JSON/report export. It has been authored but still requires execution in Godot.
+The smoke test loads the scene, checks all three templates and source images, tests room selection and inspector updates, exercises zoom and fit reset, repeats the blocked seed path, checks baseline immutability, and verifies JSON/report export. It has passed in the Godot 4.8 headless CI workflow.
 
 The Python static validator runs automatically in GitHub Actions when relevant data files change. The repository also has a Godot 4.8 headless CI workflow that imports the project and runs the smoke test. The source geometry validator currently warns about duplicate wall-opening records in all three maps and 12 outpatient opening spans that extend beyond very short wall segments; those source records remain unchanged pending owner review. Headless success is not a substitute for human visual inspection or physical-device usability testing.
