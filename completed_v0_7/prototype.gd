@@ -4,7 +4,7 @@ const TEMPLATE_IDS: Array[String] = ["map_001_clinical_diagnostic_floor", "map_0
 const GEOMETRY_FILES: Array[String] = ["map_001_clinical_diagnostic_floor_geometry.json", "map_002_outpatient_clinic_floor_geometry.json", "map_003_inpatient_rehabilitation_floor_geometry.json"]
 const IMAGE_FILES: Array[String] = ["map_001_clinical_diagnostic_floor_source.jpg", "map_002_outpatient_clinic_floor_source.jpg", "map_003_inpatient_rehabilitation_floor_source.jpg"]
 const PACKAGE: String = "res://completed_v0_7/"
-const PROVISIONAL_NOTICE: String = "PROVISIONAL prototype addition rules — not owner approved. Canonical profile nulls are unchanged. Geometry is abstract, so placement/collision cannot be certified."
+const PROVISIONAL_NOTICE: String = "GENERATION BLOCKED — owner-approved eligibility, population and placement rules are missing. Canonical profile nulls are unchanged. Geometry is abstract and cannot certify collision-safe placement."
 
 var objects_by_id: Dictionary = {}
 var geometry_by_template: Dictionary = {}
