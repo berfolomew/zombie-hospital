@@ -88,8 +88,12 @@ func _draw() -> void:
 		var px: float = float(room_data.get("x", 0.0)) + nx * float(room_data.get("width", 0.0))
 		var py: float = float(room_data.get("y", 0.0)) + ny * float(room_data.get("height", 0.0))
 		var center: Vector2 = _world_point(px, py)
-		var category_color: Color = Color("#ffd36a") if String(item.get("placement_class", "")) != "ceiling" else Color("#b59aff")
-		draw_circle(center, 2.0, category_color)
+		var is_prototype: bool = bool(item.get("prototype_only", false))
+		var category_color: Color = Color("#ff8b75") if is_prototype else (Color("#ffd36a") if String(item.get("placement_class", "")) != "ceiling" else Color("#b59aff"))
+		var marker_radius: float = 3.2 if is_prototype else 2.0
+		draw_circle(center, marker_radius, category_color)
+		if is_prototype:
+			draw_arc(center, marker_radius + 2.0, 0.0, TAU, 16, category_color, 1.0)
 
 func _world_rect(x: float, y: float, width: float, height: float) -> Rect2:
 	return Rect2(_world_point(x, y), Vector2(width, height) * map_scale)
