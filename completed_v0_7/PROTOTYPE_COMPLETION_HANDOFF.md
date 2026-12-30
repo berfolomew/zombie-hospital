@@ -30,7 +30,7 @@
 
 All retained rooms have door records and corresponding wall openings. Room-to-room connection metadata is symmetric. The geometry still uses uncalibrated `abstract_feet`; these checks do not certify collision-safe pathfinding, physical accessibility, or real-world dimensions.
 
-Procedural generation remains intentionally blocked pending owner-approved per-object rules. The authored baseline outside the requested removed rooms is preserved.
+Random map generation and random object spawning are removed from scope. Future randomization is restricted to rearranging/changing existing baseline instances. The authored baseline outside the requested removed rooms is preserved.
 
 ## Git scope
 
