@@ -1,0 +1,6560 @@
+{
+  "catalog_id": "zombie_hospital_objects_v1",
+  "schema_version": "2.0",
+  "title": "Zombie Hospital — Hospital Object Catalogue",
+  "purpose": "Canonical first-pass list of hospital objects, their natural home room, and major physical components.",
+  "population_rules_status": "not_defined",
+  "design_principles": [
+    "home_room is a natural affinity, not an exclusive placement restriction",
+    "objects may appear outside their home room when later population rules permit",
+    "spawn weights and placement probabilities are intentionally not included",
+    "components describe physical materials and major subassemblies for future dismantling/crafting",
+    "fixed architectural elements are identified as architectural_fixture or building_finish and may later be represented in map geometry instead of as movable instances"
+  ],
+  "objects": [
+    {
+      "id": "hospital_bed",
+      "name": "Hospital bed",
+      "category": "patient_care",
+      "home_room": "patient_room",
+      "components": [
+        "steel or aluminum frame",
+        "electric actuator assemblies (on powered models)",
+        "foam or air mattress",
+        "mattress cover",
+        "side rails",
+        "headboard and footboard",
+        "locking casters",
+        "fasteners and wiring"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or aluminum frame"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "electric actuator assemblies (on powered models)"
+        },
+        {
+          "component_id": "mattress_fill",
+          "source_part_description": "foam or air mattress"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "mattress cover"
+        },
+        {
+          "component_id": "safety_guard",
+          "source_part_description": "side rails"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "headboard and footboard"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "locking casters"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners and wiring"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "motor_drive",
+        "mattress_fill",
+        "soft_covering",
+        "safety_guard",
+        "rigid_panel",
+        "wheel_caster",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 4,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Patient-length item: 2 x 4 (4 x 8 ft) per user decision on bed length."
+    },
+    {
+      "id": "birthing_bed",
+      "name": "Birthing / labor bed",
+      "category": "patient_care",
+      "home_room": "delivery_labor_room",
+      "components": [
+        "steel frame",
+        "adjustable support sections",
+        "foam mattress",
+        "vinyl or fabric upholstery",
+        "leg supports or stirrups",
+        "electric or hydraulic actuators",
+        "casters",
+        "controls and wiring"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel frame"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "adjustable support sections"
+        },
+        {
+          "component_id": "mattress_fill",
+          "source_part_description": "foam mattress"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "vinyl or fabric upholstery"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "leg supports or stirrups"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "electric or hydraulic actuators"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "controls and wiring"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "valve_fitting",
+        "mattress_fill",
+        "soft_covering",
+        "motor_drive",
+        "wheel_caster",
+        "display_interface"
+      ],
+      "grid_width": 2,
+      "grid_depth": 4,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Patient-length item: 2 x 4 (4 x 8 ft) per user decision on bed length."
+    },
+    {
+      "id": "overbed_table",
+      "name": "Over-bed table",
+      "category": "furniture",
+      "home_room": "patient_room",
+      "components": [
+        "laminate or solid-surface tabletop",
+        "steel support column",
+        "height-adjustment mechanism",
+        "metal or polymer base",
+        "casters",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "laminate or solid-surface tabletop"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel support column"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "height-adjustment mechanism"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "metal or polymer base"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "structural_frame",
+        "misc_assembly",
+        "wheel_caster",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 30 x 16 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "bedside_cabinet",
+      "name": "Bedside cabinet / locker",
+      "category": "furniture",
+      "home_room": "patient_room",
+      "components": [
+        "wood or engineered-wood carcass",
+        "laminate finish",
+        "drawers",
+        "hinges and runners",
+        "handles",
+        "lock and hardware"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "wood or engineered-wood carcass"
+        },
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "laminate finish"
+        },
+        {
+          "component_id": "drawer_slide",
+          "source_part_description": "drawers"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "hinges and runners"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles"
+        },
+        {
+          "component_id": "lock_latch",
+          "source_part_description": "lock and hardware"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "surface_finish",
+        "drawer_slide",
+        "hinge_linkage",
+        "upholstery_trim",
+        "lock_latch"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 18 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "visitor_chair",
+      "name": "Visitor chair",
+      "category": "furniture",
+      "home_room": "patient_room",
+      "components": [
+        "steel or wood frame",
+        "foam padding",
+        "fabric or vinyl upholstery",
+        "plastic or metal feet",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or wood frame"
+        },
+        {
+          "component_id": "soft_padding",
+          "source_part_description": "foam padding"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "fabric or vinyl upholstery"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "plastic or metal feet"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "soft_padding",
+        "soft_covering",
+        "upholstery_trim",
+        "fastener"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 22 x 24 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "recliner_chair",
+      "name": "Patient recliner",
+      "category": "furniture",
+      "home_room": "patient_room",
+      "components": [
+        "steel frame",
+        "foam cushions",
+        "vinyl or fabric upholstery",
+        "recline linkage",
+        "armrests",
+        "feet or casters",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel frame"
+        },
+        {
+          "component_id": "soft_padding",
+          "source_part_description": "foam cushions"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "vinyl or fabric upholstery"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "recline linkage"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "armrests"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "feet or casters"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "soft_padding",
+        "soft_covering",
+        "hinge_linkage",
+        "upholstery_trim",
+        "wheel_caster",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 30 x 36 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "privacy_curtain",
+      "name": "Privacy curtain",
+      "category": "soft_furnishing",
+      "home_room": "patient_room",
+      "components": [
+        "fire-retardant fabric",
+        "mesh header",
+        "hooks or carriers"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "fire-retardant fabric"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "mesh header"
+        },
+        {
+          "component_id": "textile_fastener",
+          "source_part_description": "hooks or carriers"
+        }
+      ],
+      "component_ids": [
+        "soft_covering",
+        "textile_fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "ceiling_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 36 x 24 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "privacy_curtain_track",
+      "name": "Privacy curtain track",
+      "category": "fixture",
+      "home_room": "patient_room",
+      "components": [
+        "aluminum track",
+        "mounting brackets",
+        "rollers or carriers",
+        "screws and anchors"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "aluminum track"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting brackets"
+        },
+        {
+          "component_id": "textile_fastener",
+          "source_part_description": "rollers or carriers"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "screws and anchors"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "mounting_hardware",
+        "textile_fastener",
+        "fastener"
+      ],
+      "grid_width": 4,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "ceiling_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 96 x 4 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "headwall_unit",
+      "name": "Medical headwall unit",
+      "category": "medical_fixture",
+      "home_room": "patient_room",
+      "components": [
+        "aluminum extrusion or steel enclosure",
+        "medical-gas outlet assemblies",
+        "electrical outlets",
+        "nurse-call module",
+        "data ports",
+        "lighting module",
+        "internal wiring and tubing",
+        "mounting hardware"
+      ],
+      "notes": "Fixed wall-mounted assembly; its services should be represented as subcomponents rather than separate loose objects unless needed.",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "aluminum extrusion or steel enclosure"
+        },
+        {
+          "component_id": "medical_gas",
+          "source_part_description": "medical-gas outlet assemblies"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "electrical outlets"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "nurse-call module"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "data ports"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "lighting module"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "internal wiring and tubing"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting hardware"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "medical_gas",
+        "valve_fitting",
+        "misc_assembly",
+        "wiring_cable",
+        "mounting_hardware"
+      ],
+      "grid_width": 3,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 60 x 16 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "nurse_call_handset",
+      "name": "Nurse-call handset",
+      "category": "electronics",
+      "home_room": "patient_room",
+      "components": [
+        "plastic housing",
+        "buttons",
+        "speaker or microphone",
+        "cable",
+        "connector",
+        "small circuit board"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "plastic housing"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "buttons"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "speaker or microphone"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "cable"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "connector"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "small circuit board"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "display_interface",
+        "misc_assembly",
+        "wiring_cable",
+        "valve_fitting",
+        "circuit_control"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 4 x 8 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "wall_light",
+      "name": "Wall light fixture",
+      "category": "lighting",
+      "home_room": "patient_room",
+      "components": [
+        "metal or polymer housing",
+        "LED module or lamp",
+        "diffuser",
+        "driver",
+        "wiring",
+        "mounting hardware"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "metal or polymer housing"
+        },
+        {
+          "component_id": "light_source",
+          "source_part_description": "LED module or lamp"
+        },
+        {
+          "component_id": "diffuser_optic",
+          "source_part_description": "diffuser"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "driver"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting hardware"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "light_source",
+        "diffuser_optic",
+        "motor_drive",
+        "wiring_cable",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 24 x 8 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "ceiling_light",
+      "name": "Ceiling light fixture",
+      "category": "lighting",
+      "home_room": "corridor",
+      "components": [
+        "metal or polymer housing",
+        "LED panel or lamp",
+        "diffuser",
+        "driver",
+        "wiring",
+        "mounting hardware"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "metal or polymer housing"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "LED panel or lamp"
+        },
+        {
+          "component_id": "diffuser_optic",
+          "source_part_description": "diffuser"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "driver"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting hardware"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "diffuser_optic",
+        "motor_drive",
+        "wiring_cable",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "ceiling_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 24 x 24 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "television",
+      "name": "Television",
+      "category": "electronics",
+      "home_room": "patient_room",
+      "components": [
+        "display panel",
+        "plastic housing",
+        "circuit boards",
+        "power supply",
+        "speakers",
+        "wiring",
+        "mounting bracket or stand"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "display_interface",
+          "source_part_description": "display panel"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "plastic housing"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "circuit boards"
+        },
+        {
+          "component_id": "power_supply",
+          "source_part_description": "power supply"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "speakers"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting bracket or stand"
+        }
+      ],
+      "component_ids": [
+        "display_interface",
+        "rigid_panel",
+        "circuit_control",
+        "power_supply",
+        "misc_assembly",
+        "wiring_cable",
+        "mounting_hardware"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 32 x 20 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "tv_mount",
+      "name": "Television mounting arm",
+      "category": "fixture",
+      "home_room": "patient_room",
+      "components": [
+        "steel or aluminum arm",
+        "pivot joints",
+        "wall plate",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or aluminum arm"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "pivot joints"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "wall plate"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "hinge_linkage",
+        "mounting_hardware",
+        "fastener"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 24 x 10 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "general_waste_bin",
+      "name": "General waste bin",
+      "category": "container",
+      "home_room": "patient_room",
+      "components": [
+        "plastic or stainless-steel body",
+        "lid (optional)",
+        "pedal or hinge (optional)"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "plastic or stainless-steel body"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "lid (optional)"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "pedal or hinge (optional)"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "misc_assembly",
+        "hinge_linkage"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 16 x 16 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "clinical_waste_bin",
+      "name": "Clinical waste bin",
+      "category": "container",
+      "home_room": "treatment_room",
+      "components": [
+        "plastic or metal body",
+        "lid",
+        "pedal or touch-free mechanism (optional)",
+        "liner"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "plastic or metal body"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "lid"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "pedal or touch-free mechanism (optional)"
+        },
+        {
+          "component_id": "supply_cartridge",
+          "source_part_description": "liner"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "misc_assembly",
+        "supply_cartridge"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 18 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "sharps_container",
+      "name": "Sharps container",
+      "category": "container",
+      "home_room": "exam_room",
+      "components": [
+        "rigid puncture-resistant plastic body",
+        "sealed lid",
+        "aperture assembly",
+        "wall bracket (optional)"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "rigid puncture-resistant plastic body"
+        },
+        {
+          "component_id": "seal_gasket",
+          "source_part_description": "sealed lid"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "aperture assembly"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "wall bracket (optional)"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "seal_gasket",
+        "misc_assembly",
+        "structural_frame"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 12 x 18 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "hand_hygiene_dispenser",
+      "name": "Hand-hygiene dispenser",
+      "category": "fixture",
+      "home_room": "patient_room",
+      "components": [
+        "plastic or stainless-steel housing",
+        "pump mechanism",
+        "reservoir or cartridge",
+        "mounting bracket"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "plastic or stainless-steel housing"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "pump mechanism"
+        },
+        {
+          "component_id": "supply_cartridge",
+          "source_part_description": "reservoir or cartridge"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting bracket"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "motor_drive",
+        "supply_cartridge",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 8 x 12 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "soap_dispenser",
+      "name": "Soap dispenser",
+      "category": "fixture",
+      "home_room": "toilet_room",
+      "components": [
+        "plastic or stainless-steel housing",
+        "pump",
+        "reservoir or cartridge",
+        "mounting hardware"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "plastic or stainless-steel housing"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "pump"
+        },
+        {
+          "component_id": "supply_cartridge",
+          "source_part_description": "reservoir or cartridge"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting hardware"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "motor_drive",
+        "supply_cartridge",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 6 x 10 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "paper_towel_dispenser",
+      "name": "Paper-towel dispenser",
+      "category": "fixture",
+      "home_room": "toilet_room",
+      "components": [
+        "plastic or metal housing",
+        "feed mechanism",
+        "mounting hardware"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "plastic or metal housing"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "feed mechanism"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting hardware"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "misc_assembly",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 14 x 16 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "hand_dryer",
+      "name": "Hand dryer",
+      "category": "appliance",
+      "home_room": "toilet_room",
+      "components": [
+        "metal or polymer housing",
+        "electric motor",
+        "fan",
+        "heating element (model-dependent)",
+        "control board",
+        "wiring",
+        "mounting hardware"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "metal or polymer housing"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "electric motor"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "fan"
+        },
+        {
+          "component_id": "heat_exchange",
+          "source_part_description": "heating element (model-dependent)"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "control board"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting hardware"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "motor_drive",
+        "heat_exchange",
+        "circuit_control",
+        "wiring_cable",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 12 x 14 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "acoustic_panel",
+      "name": "Acoustic wall panel",
+      "category": "building_finish",
+      "home_room": "quiet_room",
+      "components": [
+        "mineral wool or acoustic foam core",
+        "fabric or perforated panel facing",
+        "mounting clips or adhesive"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "insulation",
+          "source_part_description": "mineral wool or acoustic foam core"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "fabric or perforated panel facing"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting clips or adhesive"
+        }
+      ],
+      "component_ids": [
+        "insulation",
+        "soft_covering",
+        "mounting_hardware"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "architectural",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed plan size 48 x 24 in. Part of the architecture; never relocated."
+    },
+    {
+      "id": "carpet_tile",
+      "name": "Carpet / acoustic floor tile",
+      "category": "building_finish",
+      "home_room": "quiet_room",
+      "components": [
+        "nylon or polypropylene pile",
+        "backing layer",
+        "adhesive (if fixed)"
+      ],
+      "notes": "Architectural finish; usually part of room geometry rather than a movable object.",
+      "component_parts": [
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "nylon or polypropylene pile"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "backing layer"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "adhesive (if fixed)"
+        }
+      ],
+      "component_ids": [
+        "misc_assembly",
+        "rigid_panel"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "architectural",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed plan size 24 x 24 in. Part of the architecture; never relocated."
+    },
+    {
+      "id": "whiteboard",
+      "name": "Whiteboard",
+      "category": "fixture",
+      "home_room": "activity_room",
+      "components": [
+        "painted steel or melamine writing surface",
+        "core board",
+        "aluminum or plastic frame",
+        "mounting hardware"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "painted steel or melamine writing surface"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "core board"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "aluminum or plastic frame"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting hardware"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "rigid_panel",
+        "structural_frame",
+        "mounting_hardware"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 48 x 36 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "projection_screen",
+      "name": "Projection screen",
+      "category": "fixture",
+      "home_room": "activity_room",
+      "components": [
+        "fabric or polymer screen",
+        "metal roller or frame",
+        "mounting hardware"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "fabric or polymer screen"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "metal roller or frame"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting hardware"
+        }
+      ],
+      "component_ids": [
+        "soft_covering",
+        "structural_frame",
+        "mounting_hardware"
+      ],
+      "grid_width": 3,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "variable_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 60 x 12 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "activity_storage_cabinet",
+      "name": "Activity-material cabinet",
+      "category": "furniture",
+      "home_room": "activity_room",
+      "components": [
+        "steel or engineered-wood carcass",
+        "shelves",
+        "doors",
+        "hinges",
+        "handles",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "steel or engineered-wood carcass"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "doors"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "hinges"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "hinge_linkage",
+        "upholstery_trim",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 36 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "round_table",
+      "name": "Round table",
+      "category": "furniture",
+      "home_room": "activity_room",
+      "components": [
+        "laminate or solid-wood tabletop",
+        "steel or wood legs/base",
+        "edge trim",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "laminate or solid-wood tabletop"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or wood legs/base"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "edge trim"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "structural_frame",
+        "upholstery_trim",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 42 x 42 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "rectangular_table",
+      "name": "Rectangular table",
+      "category": "furniture",
+      "home_room": "breakroom",
+      "components": [
+        "laminate or solid-wood tabletop",
+        "steel or wood legs",
+        "edge trim",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "laminate or solid-wood tabletop"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or wood legs"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "edge trim"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "structural_frame",
+        "upholstery_trim",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 48 x 24 in (not measured), rounded up to 24 in squares. A 30 in deep table would need depth 2."
+    },
+    {
+      "id": "stackable_chair",
+      "name": "Stackable chair",
+      "category": "furniture",
+      "home_room": "activity_room",
+      "components": [
+        "molded plastic or plywood seat and back",
+        "steel or aluminum frame",
+        "feet",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "molded plastic or plywood seat and back"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or aluminum frame"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "feet"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "structural_frame",
+        "upholstery_trim",
+        "fastener"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 20 x 22 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "sofa",
+      "name": "Sofa",
+      "category": "furniture",
+      "home_room": "quiet_room",
+      "components": [
+        "wood or steel frame",
+        "foam cushions",
+        "fabric or vinyl upholstery",
+        "springs or webbing",
+        "feet"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "wood or steel frame"
+        },
+        {
+          "component_id": "soft_padding",
+          "source_part_description": "foam cushions"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "fabric or vinyl upholstery"
+        },
+        {
+          "component_id": "textile_fastener",
+          "source_part_description": "springs or webbing"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "feet"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "soft_padding",
+        "soft_covering",
+        "textile_fastener",
+        "upholstery_trim"
+      ],
+      "grid_width": 3,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 72 x 32 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "low_table",
+      "name": "Low table",
+      "category": "furniture",
+      "home_room": "quiet_room",
+      "components": [
+        "wood or laminate tabletop",
+        "wood or metal legs",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "wood or laminate tabletop"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "wood or metal legs"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "structural_frame",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 40 x 20 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "bookshelf",
+      "name": "Bookshelf",
+      "category": "furniture",
+      "home_room": "study_library",
+      "components": [
+        "wood, engineered wood, or steel carcass",
+        "shelves",
+        "back panel",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "wood, engineered wood, or steel carcass"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "back panel"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 36 x 12 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "literature_rack",
+      "name": "Literature rack",
+      "category": "furniture",
+      "home_room": "waiting_area",
+      "components": [
+        "steel or plastic frame",
+        "wire or acrylic pockets",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or plastic frame"
+        },
+        {
+          "component_id": "glass_clear_shell",
+          "source_part_description": "wire or acrylic pockets"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "glass_clear_shell",
+        "fastener"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 18 x 14 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "toilet",
+      "name": "Toilet / WC",
+      "category": "plumbing_fixture",
+      "home_room": "toilet_room",
+      "components": [
+        "vitreous-china bowl",
+        "seat and lid",
+        "cistern or flush-valve assembly",
+        "flush pipe",
+        "mounting bolts",
+        "seals"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "vitreous-china bowl"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "seat and lid"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "cistern or flush-valve assembly"
+        },
+        {
+          "component_id": "pipe_tube",
+          "source_part_description": "flush pipe"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting bolts"
+        },
+        {
+          "component_id": "seal_gasket",
+          "source_part_description": "seals"
+        }
+      ],
+      "component_ids": [
+        "misc_assembly",
+        "rigid_panel",
+        "valve_fitting",
+        "pipe_tube",
+        "mounting_hardware",
+        "seal_gasket"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 18 x 28 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "washbasin",
+      "name": "Washbasin",
+      "category": "plumbing_fixture",
+      "home_room": "toilet_room",
+      "components": [
+        "vitreous-china or solid-surface basin",
+        "mixer tap",
+        "supply hoses",
+        "waste fitting",
+        "trap",
+        "mounting brackets"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "fluid_vessel",
+          "source_part_description": "vitreous-china or solid-surface basin"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "mixer tap"
+        },
+        {
+          "component_id": "pipe_tube",
+          "source_part_description": "supply hoses"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "waste fitting"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "trap"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting brackets"
+        }
+      ],
+      "component_ids": [
+        "fluid_vessel",
+        "valve_fitting",
+        "pipe_tube",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 22 x 20 in (not measured), rounded up to 24 in squares. Basin projects into the room even when wall-hung."
+    },
+    {
+      "id": "mirror",
+      "name": "Washroom mirror",
+      "category": "fixture",
+      "home_room": "toilet_room",
+      "components": [
+        "safety glass",
+        "protective backing",
+        "frame or edge finish",
+        "mounting clips"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "glass_clear_shell",
+          "source_part_description": "safety glass"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "protective backing"
+        },
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "frame or edge finish"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting clips"
+        }
+      ],
+      "component_ids": [
+        "glass_clear_shell",
+        "rigid_panel",
+        "surface_finish",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 18 x 30 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "grab_rail",
+      "name": "Accessibility grab rail",
+      "category": "fixture",
+      "home_room": "toilet_room",
+      "components": [
+        "stainless-steel or coated-steel rail",
+        "mounting flanges",
+        "anchors and fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "stainless-steel or coated-steel rail"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting flanges"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "anchors and fasteners"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "mounting_hardware",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 36 x 4 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "fold_down_shower_seat",
+      "name": "Fold-down shower seat",
+      "category": "fixture",
+      "home_room": "shower_room",
+      "components": [
+        "water-resistant seat panel",
+        "stainless-steel support arms",
+        "hinges",
+        "wall brackets",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "water-resistant seat panel"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "stainless-steel support arms"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "hinges"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "wall brackets"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "structural_frame",
+        "hinge_linkage",
+        "fastener"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 24 x 16 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "shower_assembly",
+      "name": "Shower assembly",
+      "category": "plumbing_fixture",
+      "home_room": "shower_room",
+      "components": [
+        "thermostatic mixer valve",
+        "shower head",
+        "hose or pipe",
+        "controls",
+        "wall fittings",
+        "seals"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "thermostatic mixer valve"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "shower head"
+        },
+        {
+          "component_id": "pipe_tube",
+          "source_part_description": "hose or pipe"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "controls"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "wall fittings"
+        },
+        {
+          "component_id": "seal_gasket",
+          "source_part_description": "seals"
+        }
+      ],
+      "component_ids": [
+        "valve_fitting",
+        "misc_assembly",
+        "pipe_tube",
+        "display_interface",
+        "seal_gasket"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 12 x 36 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "shower_tray_drain",
+      "name": "Shower tray and drain",
+      "category": "plumbing_fixture",
+      "home_room": "shower_room",
+      "components": [
+        "acrylic, enamelled steel, or solid-surface tray",
+        "drain fitting",
+        "trap",
+        "seals"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "glass_clear_shell",
+          "source_part_description": "acrylic, enamelled steel, or solid-surface tray"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "drain fitting"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "trap"
+        },
+        {
+          "component_id": "seal_gasket",
+          "source_part_description": "seals"
+        }
+      ],
+      "component_ids": [
+        "glass_clear_shell",
+        "valve_fitting",
+        "seal_gasket"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 36 x 36 in (not measured), rounded up to 24 in squares. Floor area may be walkable; collision behavior is not defined."
+    },
+    {
+      "id": "shower_curtain",
+      "name": "Shower privacy curtain",
+      "category": "soft_furnishing",
+      "home_room": "shower_room",
+      "components": [
+        "water-resistant polymer or fabric curtain",
+        "hooks or rings"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "water-resistant polymer or fabric curtain"
+        },
+        {
+          "component_id": "textile_fastener",
+          "source_part_description": "hooks or rings"
+        }
+      ],
+      "component_ids": [
+        "soft_covering",
+        "textile_fastener"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "variable_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 24 x 18 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "towel_rail",
+      "name": "Towel rail / hooks",
+      "category": "fixture",
+      "home_room": "shower_room",
+      "components": [
+        "stainless steel or chrome-plated metal",
+        "mounting brackets",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "stainless steel or chrome-plated metal"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting brackets"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "mounting_hardware",
+        "fastener"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 24 x 4 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "emergency_pull_cord",
+      "name": "Emergency pull-cord",
+      "category": "safety_fixture",
+      "home_room": "toilet_room",
+      "components": [
+        "plastic pull handle",
+        "cord",
+        "switch assembly",
+        "wiring",
+        "mounting plate"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "plastic pull handle"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "cord"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "switch assembly"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting plate"
+        }
+      ],
+      "component_ids": [
+        "upholstery_trim",
+        "wiring_cable",
+        "misc_assembly",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 4 x 6 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "sanitary_bin",
+      "name": "Sanitary waste bin",
+      "category": "container",
+      "home_room": "toilet_room",
+      "components": [
+        "plastic or coated-metal body",
+        "lid or pedal mechanism",
+        "liner"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "plastic or coated-metal body"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "lid or pedal mechanism"
+        },
+        {
+          "component_id": "supply_cartridge",
+          "source_part_description": "liner"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "misc_assembly",
+        "supply_cartridge"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 12 x 20 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "examination_couch",
+      "name": "Examination couch",
+      "category": "medical_furniture",
+      "home_room": "exam_room",
+      "components": [
+        "steel frame",
+        "foam padding",
+        "vinyl upholstery",
+        "adjustment mechanism",
+        "paper-roll holder",
+        "feet or casters"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel frame"
+        },
+        {
+          "component_id": "soft_padding",
+          "source_part_description": "foam padding"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "vinyl upholstery"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "adjustment mechanism"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "paper-roll holder"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "feet or casters"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "soft_padding",
+        "soft_covering",
+        "misc_assembly",
+        "wheel_caster"
+      ],
+      "grid_width": 1,
+      "grid_depth": 3,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 72 in (not measured), rounded up to 24 in squares. Couches wider than 24 in would need width 2."
+    },
+    {
+      "id": "treatment_chair",
+      "name": "Treatment chair",
+      "category": "medical_furniture",
+      "home_room": "treatment_room",
+      "components": [
+        "steel frame",
+        "padded seat and back",
+        "vinyl upholstery",
+        "adjustable supports",
+        "actuator or linkage (model-dependent)",
+        "controls"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel frame"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "padded seat and back"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "vinyl upholstery"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "adjustable supports"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "actuator or linkage (model-dependent)"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "controls"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "rigid_panel",
+        "soft_covering",
+        "valve_fitting",
+        "motor_drive",
+        "display_interface"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 48 in (not measured), rounded up to 24 in squares. Wider models would need width 2."
+    },
+    {
+      "id": "clinician_stool",
+      "name": "Clinician stool",
+      "category": "furniture",
+      "home_room": "exam_room",
+      "components": [
+        "padded seat",
+        "vinyl upholstery",
+        "gas-lift column",
+        "metal or polymer base",
+        "casters"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "padded seat"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "vinyl upholstery"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "gas-lift column"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "metal or polymer base"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "soft_covering",
+        "misc_assembly",
+        "structural_frame",
+        "wheel_caster"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 22 x 22 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "instrument_trolley",
+      "name": "Instrument trolley",
+      "category": "medical_equipment",
+      "home_room": "treatment_room",
+      "components": [
+        "stainless-steel or polymer shelves",
+        "steel frame",
+        "casters",
+        "handles",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "stainless-steel or polymer shelves"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel frame"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "structural_frame",
+        "wheel_caster",
+        "upholstery_trim",
+        "fastener"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 18 in (not measured), rounded up to 24 in squares. A 30 in wide trolley would need width 2."
+    },
+    {
+      "id": "mayo_stand",
+      "name": "Mayo stand",
+      "category": "medical_equipment",
+      "home_room": "operating_room",
+      "components": [
+        "stainless-steel tray",
+        "height-adjustable metal column",
+        "weighted or wheeled base",
+        "locking mechanism"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "stainless-steel tray"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "height-adjustable metal column"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "weighted or wheeled base"
+        },
+        {
+          "component_id": "lock_latch",
+          "source_part_description": "locking mechanism"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "misc_assembly",
+        "wheel_caster",
+        "lock_latch"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 22 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "diagnostic_wall_set",
+      "name": "Wall-mounted diagnostic set",
+      "category": "medical_equipment",
+      "home_room": "exam_room",
+      "components": [
+        "otoscope",
+        "ophthalmoscope",
+        "blood-pressure cuff",
+        "instrument handles",
+        "charging or power module",
+        "wall rail",
+        "wiring"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "otoscope"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "ophthalmoscope"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "blood-pressure cuff"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "instrument handles"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "charging or power module"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "wall rail"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        }
+      ],
+      "component_ids": [
+        "misc_assembly",
+        "upholstery_trim",
+        "hinge_linkage",
+        "wiring_cable"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 24 x 16 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "clinical_sink_counter",
+      "name": "Clinical hand-wash sink and counter",
+      "category": "fixture",
+      "home_room": "exam_room",
+      "components": [
+        "stainless-steel or solid-surface counter",
+        "basin",
+        "mixer tap",
+        "supply hoses",
+        "trap and waste",
+        "brackets or cabinet carcass"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "stainless-steel or solid-surface counter"
+        },
+        {
+          "component_id": "fluid_vessel",
+          "source_part_description": "basin"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "mixer tap"
+        },
+        {
+          "component_id": "pipe_tube",
+          "source_part_description": "supply hoses"
+        },
+        {
+          "component_id": "plumbing_drain",
+          "source_part_description": "trap and waste"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "brackets or cabinet carcass"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "fluid_vessel",
+        "valve_fitting",
+        "pipe_tube",
+        "plumbing_drain"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 48 x 24 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "storage_cabinet",
+      "name": "Clinical storage cabinet",
+      "category": "furniture",
+      "home_room": "exam_room",
+      "components": [
+        "steel or laminate carcass",
+        "shelves",
+        "doors",
+        "hinges",
+        "handles",
+        "lock (optional)"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "steel or laminate carcass"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "doors"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "hinges"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles"
+        },
+        {
+          "component_id": "lock_latch",
+          "source_part_description": "lock (optional)"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "rigid_panel",
+        "hinge_linkage",
+        "upholstery_trim",
+        "lock_latch"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 36 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "privacy_screen",
+      "name": "Mobile privacy screen",
+      "category": "medical_furniture",
+      "home_room": "exam_room",
+      "components": [
+        "steel or aluminum frame",
+        "fabric or polymer panels",
+        "hinges",
+        "casters"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or aluminum frame"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "fabric or polymer panels"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "hinges"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "soft_covering",
+        "hinge_linkage",
+        "wheel_caster"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 20 x 48 in (not measured), rounded up to 24 in squares. State-dependent: folding screen."
+    },
+    {
+      "id": "medical_refrigerator",
+      "name": "Medical refrigerator",
+      "category": "appliance",
+      "home_room": "treatment_room",
+      "components": [
+        "insulated metal cabinet",
+        "door and seals",
+        "compressor",
+        "cooling circuit",
+        "shelves",
+        "thermostat",
+        "control board",
+        "wiring"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "insulated metal cabinet"
+        },
+        {
+          "component_id": "seal_gasket",
+          "source_part_description": "door and seals"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "compressor"
+        },
+        {
+          "component_id": "heat_exchange",
+          "source_part_description": "cooling circuit"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "thermostat"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "control board"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        }
+      ],
+      "component_ids": [
+        "misc_assembly",
+        "seal_gasket",
+        "motor_drive",
+        "heat_exchange",
+        "rigid_panel",
+        "circuit_control",
+        "wiring_cable"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 24 in (not measured), rounded up to 24 in squares. Upright models over 24 in would need 2 x 2."
+    },
+    {
+      "id": "lockable_medication_cabinet",
+      "name": "Lockable medication cabinet",
+      "category": "furniture",
+      "home_room": "treatment_room",
+      "components": [
+        "steel or laminate cabinet body",
+        "shelves",
+        "reinforced door",
+        "lock and keys",
+        "hinges",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "steel or laminate cabinet body"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "reinforced door"
+        },
+        {
+          "component_id": "lock_latch",
+          "source_part_description": "lock and keys"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "hinges"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "rigid_panel",
+        "lock_latch",
+        "hinge_linkage",
+        "fastener"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "glove_dispenser",
+      "name": "Glove dispenser",
+      "category": "fixture",
+      "home_room": "exam_room",
+      "components": [
+        "wire, acrylic, or stainless-steel holder",
+        "mounting hardware"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "glass_clear_shell",
+          "source_part_description": "wire, acrylic, or stainless-steel holder"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting hardware"
+        }
+      ],
+      "component_ids": [
+        "glass_clear_shell",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 16 x 10 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "clinical_ppe_dispenser",
+      "name": "Clinical PPE dispenser",
+      "category": "fixture",
+      "home_room": "treatment_room",
+      "components": [
+        "plastic or metal housing",
+        "compartments or holders",
+        "mounting hardware"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "plastic or metal housing"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "compartments or holders"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting hardware"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "misc_assembly",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 24 x 16 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "ultrasound_machine",
+      "name": "Ultrasound machine",
+      "category": "diagnostic_equipment",
+      "home_room": "ultrasound_room",
+      "components": [
+        "monitor",
+        "control console",
+        "circuit boards",
+        "ultrasound probes",
+        "probe cables",
+        "wheeled base",
+        "power supply"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "display_interface",
+          "source_part_description": "monitor"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "control console"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "circuit boards"
+        },
+        {
+          "component_id": "sensor_transducer",
+          "source_part_description": "ultrasound probes"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "probe cables"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "wheeled base"
+        },
+        {
+          "component_id": "power_supply",
+          "source_part_description": "power supply"
+        }
+      ],
+      "component_ids": [
+        "display_interface",
+        "misc_assembly",
+        "circuit_control",
+        "sensor_transducer",
+        "wiring_cable",
+        "wheel_caster",
+        "power_supply"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 36 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "ct_scanner",
+      "name": "CT scanner",
+      "category": "diagnostic_equipment",
+      "home_room": "ct_room",
+      "components": [
+        "gantry housing",
+        "X-ray tube assembly",
+        "detector array",
+        "patient table",
+        "drive motors",
+        "control electronics",
+        "power supply",
+        "cabling"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "gantry housing"
+        },
+        {
+          "component_id": "pipe_tube",
+          "source_part_description": "X-ray tube assembly"
+        },
+        {
+          "component_id": "sensor_transducer",
+          "source_part_description": "detector array"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "patient table"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "drive motors"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "control electronics"
+        },
+        {
+          "component_id": "power_supply",
+          "source_part_description": "power supply"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "cabling"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "pipe_tube",
+        "sensor_transducer",
+        "misc_assembly",
+        "motor_drive",
+        "circuit_control",
+        "power_supply"
+      ],
+      "grid_width": 4,
+      "grid_depth": 5,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 80 x 120 in (not measured), rounded up to 24 in squares. Low end of a general web reference (gantry about 79 in wide, assembly about 118-157 in long). Longer systems would need depth 6 or 7."
+    },
+    {
+      "id": "mammography_unit",
+      "name": "Mammography unit",
+      "category": "diagnostic_equipment",
+      "home_room": "mammography_room",
+      "components": [
+        "X-ray tube assembly",
+        "detector",
+        "compression paddle assembly",
+        "support arm",
+        "control console",
+        "power electronics",
+        "cables"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "pipe_tube",
+          "source_part_description": "X-ray tube assembly"
+        },
+        {
+          "component_id": "sensor_transducer",
+          "source_part_description": "detector"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "compression paddle assembly"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "support arm"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "control console"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "power electronics"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "cables"
+        }
+      ],
+      "component_ids": [
+        "pipe_tube",
+        "sensor_transducer",
+        "misc_assembly",
+        "structural_frame",
+        "circuit_control",
+        "wiring_cable"
+      ],
+      "grid_width": 2,
+      "grid_depth": 3,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 48 x 72 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "mobile_lead_screen",
+      "name": "Mobile lead shield",
+      "category": "protective_equipment",
+      "home_room": "xray_room",
+      "components": [
+        "lead or lead-composite panel",
+        "steel frame",
+        "viewing window (optional)",
+        "casters",
+        "handles"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "lead or lead-composite panel"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel frame"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "viewing window (optional)"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "structural_frame",
+        "misc_assembly",
+        "wheel_caster",
+        "upholstery_trim"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 36 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "changing_cubicle",
+      "name": "Patient changing cubicle",
+      "category": "fixture",
+      "home_room": "xray_room",
+      "components": [
+        "partition panels",
+        "door or curtain",
+        "frame",
+        "hooks",
+        "hardware"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "partition panels"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "door or curtain"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "frame"
+        },
+        {
+          "component_id": "textile_fastener",
+          "source_part_description": "hooks"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "hardware"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "soft_covering",
+        "structural_frame",
+        "textile_fastener",
+        "misc_assembly"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 42 x 42 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "operating_table",
+      "name": "Operating table",
+      "category": "medical_furniture",
+      "home_room": "operating_room",
+      "components": [
+        "multi-section metal tabletop",
+        "padded patient supports",
+        "electro-hydraulic or electric base",
+        "side rails",
+        "controls",
+        "wiring",
+        "casters or floor lock"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "multi-section metal tabletop"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "padded patient supports"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "electro-hydraulic or electric base"
+        },
+        {
+          "component_id": "safety_guard",
+          "source_part_description": "side rails"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "controls"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters or floor lock"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "valve_fitting",
+        "structural_frame",
+        "safety_guard",
+        "display_interface",
+        "wiring_cable",
+        "wheel_caster"
+      ],
+      "grid_width": 2,
+      "grid_depth": 4,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Patient-length item: 2 x 4 (4 x 8 ft) per user decision on bed length."
+    },
+    {
+      "id": "surgical_light",
+      "name": "Surgical light",
+      "category": "medical_equipment",
+      "home_room": "operating_room",
+      "components": [
+        "multi-arm metal suspension",
+        "LED light heads",
+        "sterilizable handles",
+        "power and control modules",
+        "wiring"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "multi-arm metal suspension"
+        },
+        {
+          "component_id": "light_source",
+          "source_part_description": "LED light heads"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "sterilizable handles"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "power and control modules"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        }
+      ],
+      "component_ids": [
+        "hinge_linkage",
+        "light_source",
+        "upholstery_trim",
+        "circuit_control",
+        "wiring_cable"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "ceiling_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 48 x 24 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "anesthesia_machine",
+      "name": "Anesthesia machine",
+      "category": "medical_equipment",
+      "home_room": "operating_room",
+      "components": [
+        "metal and polymer console",
+        "gas flow components",
+        "vaporizers",
+        "breathing circuit connections",
+        "monitor displays",
+        "casters",
+        "electronics"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "metal and polymer console"
+        },
+        {
+          "component_id": "medical_gas",
+          "source_part_description": "gas flow components"
+        },
+        {
+          "component_id": "medical_gas",
+          "source_part_description": "vaporizers"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "breathing circuit connections"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "monitor displays"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "electronics"
+        }
+      ],
+      "component_ids": [
+        "misc_assembly",
+        "medical_gas",
+        "display_interface",
+        "wheel_caster",
+        "circuit_control"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 36 in (not measured), rounded up to 24 in squares. Workstations wider than 24 in would need width 2."
+    },
+    {
+      "id": "ceiling_service_pendant",
+      "name": "Ceiling service pendant / boom",
+      "category": "medical_fixture",
+      "home_room": "operating_room",
+      "components": [
+        "steel or aluminum support arm",
+        "medical-gas outlets",
+        "electrical outlets",
+        "data ports",
+        "shelves or accessory rails",
+        "internal tubing and wiring",
+        "ceiling mount"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or aluminum support arm"
+        },
+        {
+          "component_id": "medical_gas",
+          "source_part_description": "medical-gas outlets"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "electrical outlets"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "data ports"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves or accessory rails"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "internal tubing and wiring"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "ceiling mount"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "medical_gas",
+        "valve_fitting",
+        "rigid_panel",
+        "wiring_cable",
+        "mounting_hardware"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "ceiling_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 48 x 24 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "sterile_supply_cabinet",
+      "name": "Sterile-supply cabinet",
+      "category": "furniture",
+      "home_room": "operating_room",
+      "components": [
+        "stainless-steel or coated-steel carcass",
+        "shelves",
+        "sealed doors",
+        "hinges",
+        "handles"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "stainless-steel or coated-steel carcass"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "seal_gasket",
+          "source_part_description": "sealed doors"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "hinges"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "seal_gasket",
+        "hinge_linkage",
+        "upholstery_trim"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 48 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "scrub_sink",
+      "name": "Surgical scrub sink",
+      "category": "plumbing_fixture",
+      "home_room": "operating_room",
+      "components": [
+        "stainless-steel basin",
+        "hands-free tap controls",
+        "water supply fittings",
+        "drain and trap",
+        "support frame"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "stainless-steel basin"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "hands-free tap controls"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "water supply fittings"
+        },
+        {
+          "component_id": "plumbing_drain",
+          "source_part_description": "drain and trap"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "support frame"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "display_interface",
+        "valve_fitting",
+        "plumbing_drain"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 48 x 24 in (not measured), rounded up to 24 in squares. Usually wall-hung, but projects into the room."
+    },
+    {
+      "id": "fluid_waste_container",
+      "name": "Medical fluid-waste container",
+      "category": "container",
+      "home_room": "operating_room",
+      "components": [
+        "rigid polymer or stainless-steel vessel",
+        "lid",
+        "sealed fittings",
+        "mounting or trolley frame"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "fluid_vessel",
+          "source_part_description": "rigid polymer or stainless-steel vessel"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "lid"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "sealed fittings"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting or trolley frame"
+        }
+      ],
+      "component_ids": [
+        "fluid_vessel",
+        "misc_assembly",
+        "valve_fitting",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 18 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "infant_warmer",
+      "name": "Infant warmer / resuscitation unit",
+      "category": "medical_equipment",
+      "home_room": "delivery_labor_room",
+      "components": [
+        "wheeled base",
+        "heated mattress platform",
+        "radiant heat source",
+        "temperature controller",
+        "monitor",
+        "sensors",
+        "power supply",
+        "wiring"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "wheeled base"
+        },
+        {
+          "component_id": "mattress_fill",
+          "source_part_description": "heated mattress platform"
+        },
+        {
+          "component_id": "light_source",
+          "source_part_description": "radiant heat source"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "temperature controller"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "monitor"
+        },
+        {
+          "component_id": "sensor_transducer",
+          "source_part_description": "sensors"
+        },
+        {
+          "component_id": "power_supply",
+          "source_part_description": "power supply"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        }
+      ],
+      "component_ids": [
+        "wheel_caster",
+        "mattress_fill",
+        "light_source",
+        "circuit_control",
+        "display_interface",
+        "sensor_transducer",
+        "power_supply",
+        "wiring_cable"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 30 x 42 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "infant_bassinet",
+      "name": "Infant bassinet",
+      "category": "medical_furniture",
+      "home_room": "nursery_neonatal_ward",
+      "components": [
+        "clear plastic or acrylic bassinet",
+        "metal or polymer stand",
+        "casters",
+        "mattress",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "glass_clear_shell",
+          "source_part_description": "clear plastic or acrylic bassinet"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "metal or polymer stand"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters"
+        },
+        {
+          "component_id": "mattress_fill",
+          "source_part_description": "mattress"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "glass_clear_shell",
+        "structural_frame",
+        "wheel_caster",
+        "mattress_fill",
+        "fastener"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 20 x 32 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "neonatal_incubator",
+      "name": "Neonatal incubator",
+      "category": "medical_equipment",
+      "home_room": "nursery_neonatal_ward",
+      "components": [
+        "transparent hood",
+        "heated enclosure",
+        "wheeled base",
+        "temperature and humidity controls",
+        "monitoring sensors",
+        "power supply",
+        "wiring"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "glass_clear_shell",
+          "source_part_description": "transparent hood"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "heated enclosure"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "wheeled base"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "temperature and humidity controls"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "monitoring sensors"
+        },
+        {
+          "component_id": "power_supply",
+          "source_part_description": "power supply"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        }
+      ],
+      "component_ids": [
+        "glass_clear_shell",
+        "rigid_panel",
+        "wheel_caster",
+        "display_interface",
+        "power_supply",
+        "wiring_cable"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 30 x 42 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "open_care_warmer",
+      "name": "Open-care infant warmer",
+      "category": "medical_equipment",
+      "home_room": "nursery_neonatal_ward",
+      "components": [
+        "heated platform",
+        "radiant heater",
+        "support frame",
+        "temperature controller",
+        "sensors",
+        "monitor",
+        "power supply"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "heated platform"
+        },
+        {
+          "component_id": "heat_exchange",
+          "source_part_description": "radiant heater"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "support frame"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "temperature controller"
+        },
+        {
+          "component_id": "sensor_transducer",
+          "source_part_description": "sensors"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "monitor"
+        },
+        {
+          "component_id": "power_supply",
+          "source_part_description": "power supply"
+        }
+      ],
+      "component_ids": [
+        "misc_assembly",
+        "heat_exchange",
+        "structural_frame",
+        "circuit_control",
+        "sensor_transducer",
+        "display_interface",
+        "power_supply"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 30 x 42 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "formula_storage_cabinet",
+      "name": "Infant-care supply cabinet",
+      "category": "furniture",
+      "home_room": "nursery_neonatal_ward",
+      "components": [
+        "laminate or metal carcass",
+        "shelves",
+        "doors",
+        "hinges",
+        "handles"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "laminate or metal carcass"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "doors"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "hinges"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "rigid_panel",
+        "hinge_linkage",
+        "upholstery_trim"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 36 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "nurse_station_counter",
+      "name": "Nurse-station counter",
+      "category": "furniture",
+      "home_room": "nurse_station",
+      "components": [
+        "laminate or solid-surface countertop",
+        "steel or wood frame",
+        "cable-management channels",
+        "drawer units",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "laminate or solid-surface countertop"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or wood frame"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "cable-management channels"
+        },
+        {
+          "component_id": "drawer_slide",
+          "source_part_description": "drawer units"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "structural_frame",
+        "wiring_cable",
+        "drawer_slide",
+        "fastener"
+      ],
+      "grid_width": 4,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 96 x 24 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "reception_desk",
+      "name": "Reception desk",
+      "category": "furniture",
+      "home_room": "reception",
+      "components": [
+        "laminate or solid-surface counter",
+        "wood or steel carcass",
+        "drawer units",
+        "cable ports",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "laminate or solid-surface counter"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "wood or steel carcass"
+        },
+        {
+          "component_id": "drawer_slide",
+          "source_part_description": "drawer units"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "cable ports"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "rigid_panel",
+        "drawer_slide",
+        "wiring_cable",
+        "fastener"
+      ],
+      "grid_width": 3,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 72 x 24 in (not measured), rounded up to 24 in squares. Deeper desks would need depth 2."
+    },
+    {
+      "id": "task_chair",
+      "name": "Task chair",
+      "category": "furniture",
+      "home_room": "office",
+      "components": [
+        "steel or polymer base",
+        "casters",
+        "gas-lift column",
+        "adjustable mechanism",
+        "foam padding",
+        "fabric or mesh upholstery"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or polymer base"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "gas-lift column"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "adjustable mechanism"
+        },
+        {
+          "component_id": "soft_padding",
+          "source_part_description": "foam padding"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "fabric or mesh upholstery"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "wheel_caster",
+        "misc_assembly",
+        "soft_padding",
+        "soft_covering"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 24 in (not measured), rounded up to 24 in squares. Some bases are wider than 24 in."
+    },
+    {
+      "id": "status_whiteboard",
+      "name": "Patient status whiteboard",
+      "category": "fixture",
+      "home_room": "nurse_station",
+      "components": [
+        "whiteboard surface or display panel",
+        "frame",
+        "mounting hardware"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "display_interface",
+          "source_part_description": "whiteboard surface or display panel"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "frame"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting hardware"
+        }
+      ],
+      "component_ids": [
+        "display_interface",
+        "structural_frame",
+        "mounting_hardware"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 48 x 36 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "filing_cabinet",
+      "name": "Filing cabinet",
+      "category": "furniture",
+      "home_room": "records",
+      "components": [
+        "steel or wood carcass",
+        "drawers",
+        "drawer runners",
+        "handles",
+        "lock and keys"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "steel or wood carcass"
+        },
+        {
+          "component_id": "drawer_slide",
+          "source_part_description": "drawers"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "drawer runners"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles"
+        },
+        {
+          "component_id": "lock_latch",
+          "source_part_description": "lock and keys"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "drawer_slide",
+        "hinge_linkage",
+        "upholstery_trim",
+        "lock_latch"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 18 x 24 in (not measured), rounded up to 24 in squares. Deep vertical files (25-29 in) would need depth 2."
+    },
+    {
+      "id": "office_desk",
+      "name": "Office desk",
+      "category": "furniture",
+      "home_room": "office",
+      "components": [
+        "wood or laminate top",
+        "wood or steel frame",
+        "drawers",
+        "drawer runners",
+        "cable ports",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "wood or laminate top"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "wood or steel frame"
+        },
+        {
+          "component_id": "drawer_slide",
+          "source_part_description": "drawers"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "drawer runners"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "cable ports"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "structural_frame",
+        "drawer_slide",
+        "hinge_linkage",
+        "wiring_cable",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 48 x 24 in (not measured), rounded up to 24 in squares. A 30 in deep desk would need depth 2."
+    },
+    {
+      "id": "visitor_seating",
+      "name": "Visitor seating",
+      "category": "furniture",
+      "home_room": "waiting_area",
+      "components": [
+        "steel or polymer frame",
+        "plastic or upholstered seat and back",
+        "armrests (optional)",
+        "feet",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or polymer frame"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "plastic or upholstered seat and back"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "armrests (optional)"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "feet"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "rigid_panel",
+        "upholstery_trim",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 48 x 24 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "lockable_records_cabinet",
+      "name": "Lockable records cabinet",
+      "category": "furniture",
+      "home_room": "records",
+      "components": [
+        "steel or wood carcass",
+        "shelves",
+        "reinforced door",
+        "lock",
+        "hinges",
+        "handles"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "steel or wood carcass"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "reinforced door"
+        },
+        {
+          "component_id": "lock_latch",
+          "source_part_description": "lock"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "hinges"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "lock_latch",
+        "hinge_linkage",
+        "upholstery_trim"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "server_rack",
+      "name": "Small server / network rack",
+      "category": "electronics",
+      "home_room": "records",
+      "components": [
+        "steel rack enclosure",
+        "servers or network switches",
+        "cooling fans",
+        "power distribution unit",
+        "cables",
+        "mounting rails"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "steel rack enclosure"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "servers or network switches"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "cooling fans"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "power distribution unit"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "cables"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting rails"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "misc_assembly",
+        "motor_drive",
+        "wiring_cable",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 42 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "laboratory_bench",
+      "name": "Laboratory bench",
+      "category": "furniture",
+      "home_room": "laboratory",
+      "components": [
+        "steel or wood frame",
+        "epoxy-resin or phenolic worktop",
+        "drawers or cupboards",
+        "sink module (optional)",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or wood frame"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "epoxy-resin or phenolic worktop"
+        },
+        {
+          "component_id": "drawer_slide",
+          "source_part_description": "drawers or cupboards"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "sink module (optional)"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "misc_assembly",
+        "drawer_slide",
+        "fastener"
+      ],
+      "grid_width": 3,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 72 x 24 in (not measured), rounded up to 24 in squares. Benches 30 in deep would need depth 2."
+    },
+    {
+      "id": "laboratory_sink",
+      "name": "Laboratory sink",
+      "category": "plumbing_fixture",
+      "home_room": "laboratory",
+      "components": [
+        "chemical-resistant basin",
+        "tap",
+        "supply fittings",
+        "chemical-resistant trap and waste",
+        "mounting brackets"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "fluid_vessel",
+          "source_part_description": "chemical-resistant basin"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "tap"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "supply fittings"
+        },
+        {
+          "component_id": "plumbing_drain",
+          "source_part_description": "chemical-resistant trap and waste"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting brackets"
+        }
+      ],
+      "component_ids": [
+        "fluid_vessel",
+        "valve_fitting",
+        "plumbing_drain",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 24 in (not measured), rounded up to 24 in squares. May be integral to a laboratory bench; avoid counting both."
+    },
+    {
+      "id": "lab_refrigerator",
+      "name": "Laboratory refrigerator / freezer",
+      "category": "appliance",
+      "home_room": "laboratory",
+      "components": [
+        "insulated metal cabinet",
+        "compressor",
+        "cooling circuit",
+        "shelves or drawers",
+        "door seals",
+        "temperature controller",
+        "wiring"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "insulated metal cabinet"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "compressor"
+        },
+        {
+          "component_id": "heat_exchange",
+          "source_part_description": "cooling circuit"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves or drawers"
+        },
+        {
+          "component_id": "seal_gasket",
+          "source_part_description": "door seals"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "temperature controller"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        }
+      ],
+      "component_ids": [
+        "misc_assembly",
+        "motor_drive",
+        "heat_exchange",
+        "rigid_panel",
+        "seal_gasket",
+        "circuit_control",
+        "wiring_cable"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 24 in (not measured), rounded up to 24 in squares. Larger upright models would need 2 x 2."
+    },
+    {
+      "id": "biosafety_cabinet",
+      "name": "Biosafety cabinet",
+      "category": "laboratory_equipment",
+      "home_room": "laboratory",
+      "components": [
+        "steel enclosure",
+        "sash window",
+        "blower motor",
+        "HEPA filters",
+        "work surface",
+        "lighting",
+        "control electronics"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "steel enclosure"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "sash window"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "blower motor"
+        },
+        {
+          "component_id": "filter_media",
+          "source_part_description": "HEPA filters"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "work surface"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "lighting"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "control electronics"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "misc_assembly",
+        "motor_drive",
+        "filter_media",
+        "circuit_control"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 48 x 32 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "fume_hood",
+      "name": "Laboratory fume hood",
+      "category": "laboratory_equipment",
+      "home_room": "laboratory",
+      "components": [
+        "metal enclosure",
+        "sash",
+        "work surface",
+        "blower and duct connection",
+        "lighting",
+        "controls"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "metal enclosure"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "sash"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "work surface"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "blower and duct connection"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "lighting"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "controls"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "misc_assembly",
+        "display_interface"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 48 x 32 in (not measured), rounded up to 24 in squares. 60-72 in hoods would need width 3."
+    },
+    {
+      "id": "reagent_shelving",
+      "name": "Laboratory reagent shelving",
+      "category": "furniture",
+      "home_room": "laboratory",
+      "components": [
+        "steel or chemical-resistant polymer frame",
+        "shelves",
+        "retaining lips",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or chemical-resistant polymer frame"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "retaining lips"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "rigid_panel",
+        "misc_assembly",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 36 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "pharmacy_shelving",
+      "name": "Pharmacy shelving",
+      "category": "furniture",
+      "home_room": "pharmacy",
+      "components": [
+        "steel or laminate uprights",
+        "shelves",
+        "brackets",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "steel or laminate uprights"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "brackets"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "rigid_panel",
+        "structural_frame",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 36 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "medication_refrigerator",
+      "name": "Medication refrigerator",
+      "category": "appliance",
+      "home_room": "pharmacy",
+      "components": [
+        "insulated cabinet",
+        "compressor",
+        "cooling circuit",
+        "shelves",
+        "door lock",
+        "temperature controller",
+        "wiring"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "insulated cabinet"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "compressor"
+        },
+        {
+          "component_id": "heat_exchange",
+          "source_part_description": "cooling circuit"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "door lock"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "temperature controller"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        }
+      ],
+      "component_ids": [
+        "misc_assembly",
+        "motor_drive",
+        "heat_exchange",
+        "rigid_panel",
+        "circuit_control",
+        "wiring_cable"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 24 in (not measured), rounded up to 24 in squares. Larger upright models would need 2 x 2."
+    },
+    {
+      "id": "automated_dispensing_cabinet",
+      "name": "Automated medication dispensing cabinet",
+      "category": "electronics",
+      "home_room": "pharmacy",
+      "components": [
+        "steel cabinet body",
+        "lockable drawers",
+        "electronic locks",
+        "touchscreen",
+        "computer module",
+        "power supply",
+        "wiring"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel cabinet body"
+        },
+        {
+          "component_id": "drawer_slide",
+          "source_part_description": "lockable drawers"
+        },
+        {
+          "component_id": "lock_latch",
+          "source_part_description": "electronic locks"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "touchscreen"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "computer module"
+        },
+        {
+          "component_id": "power_supply",
+          "source_part_description": "power supply"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "drawer_slide",
+        "lock_latch",
+        "display_interface",
+        "circuit_control",
+        "power_supply",
+        "wiring_cable"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 48 x 24 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "pharmacy_counter",
+      "name": "Pharmacy dispensing counter",
+      "category": "furniture",
+      "home_room": "pharmacy",
+      "components": [
+        "laminate or solid-surface top",
+        "wood or steel carcass",
+        "drawers",
+        "shelves",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "laminate or solid-surface top"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "wood or steel carcass"
+        },
+        {
+          "component_id": "drawer_slide",
+          "source_part_description": "drawers"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "rigid_panel",
+        "drawer_slide",
+        "fastener"
+      ],
+      "grid_width": 3,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 72 x 24 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "compounding_hood",
+      "name": "Pharmacy compounding hood",
+      "category": "medical_equipment",
+      "home_room": "pharmacy",
+      "components": [
+        "stainless-steel work surface",
+        "metal enclosure",
+        "airflow or filtration module",
+        "lighting",
+        "controls",
+        "power supply"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "stainless-steel work surface"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "metal enclosure"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "airflow or filtration module"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "lighting"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "controls"
+        },
+        {
+          "component_id": "power_supply",
+          "source_part_description": "power supply"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "rigid_panel",
+        "misc_assembly",
+        "display_interface",
+        "power_supply"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 48 x 32 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "open_shelving",
+      "name": "Open storage shelving",
+      "category": "furniture",
+      "home_room": "storage",
+      "components": [
+        "steel or polymer uprights",
+        "shelves",
+        "braces",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or polymer uprights"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "braces"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "rigid_panel",
+        "misc_assembly",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 36 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "closed_storage_cabinet",
+      "name": "Closed storage cabinet",
+      "category": "furniture",
+      "home_room": "storage",
+      "components": [
+        "steel or engineered-wood carcass",
+        "shelves",
+        "doors",
+        "hinges",
+        "handles",
+        "lock (optional)"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "steel or engineered-wood carcass"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "doors"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "hinges"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles"
+        },
+        {
+          "component_id": "lock_latch",
+          "source_part_description": "lock (optional)"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "hinge_linkage",
+        "upholstery_trim",
+        "lock_latch"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 36 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "supply_cart",
+      "name": "Supply cart",
+      "category": "cart",
+      "home_room": "clean_utility",
+      "components": [
+        "stainless-steel or polymer shelves",
+        "metal frame",
+        "casters",
+        "handles",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "stainless-steel or polymer shelves"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "metal frame"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "structural_frame",
+        "wheel_caster",
+        "upholstery_trim",
+        "fastener"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 36 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "linen_hamper",
+      "name": "Linen hamper",
+      "category": "container",
+      "home_room": "soiled_utility",
+      "components": [
+        "polymer or coated-metal frame",
+        "fabric or polymer bag",
+        "lid (optional)",
+        "casters (optional)"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "polymer or coated-metal frame"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "fabric or polymer bag"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "lid (optional)"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters (optional)"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "soft_covering",
+        "misc_assembly",
+        "wheel_caster"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 18 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "clinical_hopper_sink",
+      "name": "Clinical hopper / sluice sink",
+      "category": "plumbing_fixture",
+      "home_room": "soiled_utility",
+      "components": [
+        "stainless-steel or ceramic hopper",
+        "flush assembly",
+        "spray fitting",
+        "pipework",
+        "trap",
+        "support frame"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "stainless-steel or ceramic hopper"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "flush assembly"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "spray fitting"
+        },
+        {
+          "component_id": "pipe_tube",
+          "source_part_description": "pipework"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "trap"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "support frame"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "misc_assembly",
+        "valve_fitting",
+        "pipe_tube"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 22 x 24 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "bedpan_washer",
+      "name": "Bedpan washer-disinfector",
+      "category": "appliance",
+      "home_room": "soiled_utility",
+      "components": [
+        "stainless-steel chamber",
+        "wash arms",
+        "heater",
+        "pump",
+        "control board",
+        "door and seals",
+        "pipework"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "fluid_vessel",
+          "source_part_description": "stainless-steel chamber"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "wash arms"
+        },
+        {
+          "component_id": "light_source",
+          "source_part_description": "heater"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "pump"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "control board"
+        },
+        {
+          "component_id": "seal_gasket",
+          "source_part_description": "door and seals"
+        },
+        {
+          "component_id": "pipe_tube",
+          "source_part_description": "pipework"
+        }
+      ],
+      "component_ids": [
+        "fluid_vessel",
+        "hinge_linkage",
+        "light_source",
+        "motor_drive",
+        "circuit_control",
+        "seal_gasket",
+        "pipe_tube"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 30 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "janitorial_sink",
+      "name": "Janitorial / mop sink",
+      "category": "plumbing_fixture",
+      "home_room": "storage_housekeeping",
+      "components": [
+        "ceramic or stainless-steel basin",
+        "tap",
+        "supply fittings",
+        "drain and trap",
+        "mounting frame"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "ceramic or stainless-steel basin"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "tap"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "supply fittings"
+        },
+        {
+          "component_id": "plumbing_drain",
+          "source_part_description": "drain and trap"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting frame"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "valve_fitting",
+        "plumbing_drain",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 24 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "cleaning_cart",
+      "name": "Housekeeping cart",
+      "category": "cart",
+      "home_room": "storage_housekeeping",
+      "components": [
+        "polymer or metal frame",
+        "shelves and compartments",
+        "casters",
+        "handles",
+        "bag holder"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "polymer or metal frame"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves and compartments"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "bag holder"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "rigid_panel",
+        "wheel_caster",
+        "upholstery_trim",
+        "misc_assembly"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 22 x 44 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "refrigerator",
+      "name": "Kitchen refrigerator",
+      "category": "appliance",
+      "home_room": "kitchen",
+      "components": [
+        "insulated metal cabinet",
+        "compressor",
+        "cooling circuit",
+        "shelves",
+        "door seals",
+        "thermostat",
+        "wiring"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "insulated metal cabinet"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "compressor"
+        },
+        {
+          "component_id": "heat_exchange",
+          "source_part_description": "cooling circuit"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "seal_gasket",
+          "source_part_description": "door seals"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "thermostat"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        }
+      ],
+      "component_ids": [
+        "misc_assembly",
+        "motor_drive",
+        "heat_exchange",
+        "rigid_panel",
+        "seal_gasket",
+        "wiring_cable"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 24 in (not measured), rounded up to 24 in squares. Commercial reach-in units are usually deeper and wider, needing 2 x 2."
+    },
+    {
+      "id": "commercial_range",
+      "name": "Commercial cooking range",
+      "category": "appliance",
+      "home_room": "kitchen",
+      "components": [
+        "stainless-steel body",
+        "burners or heating elements",
+        "control valves",
+        "grates",
+        "insulation",
+        "wiring or gas fittings"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "stainless-steel body"
+        },
+        {
+          "component_id": "heat_exchange",
+          "source_part_description": "burners or heating elements"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "control valves"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "grates"
+        },
+        {
+          "component_id": "insulation",
+          "source_part_description": "insulation"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "wiring or gas fittings"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "heat_exchange",
+        "valve_fitting",
+        "misc_assembly",
+        "insulation"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 36 x 34 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "commercial_oven",
+      "name": "Commercial oven",
+      "category": "appliance",
+      "home_room": "kitchen",
+      "components": [
+        "stainless-steel enclosure",
+        "insulation",
+        "heating elements or burner assembly",
+        "racks",
+        "door and seals",
+        "controls",
+        "wiring or gas fittings"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "stainless-steel enclosure"
+        },
+        {
+          "component_id": "insulation",
+          "source_part_description": "insulation"
+        },
+        {
+          "component_id": "heat_exchange",
+          "source_part_description": "heating elements or burner assembly"
+        },
+        {
+          "component_id": "storage_insert",
+          "source_part_description": "racks"
+        },
+        {
+          "component_id": "seal_gasket",
+          "source_part_description": "door and seals"
+        },
+        {
+          "component_id": "display_interface",
+          "source_part_description": "controls"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "wiring or gas fittings"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "insulation",
+        "heat_exchange",
+        "storage_insert",
+        "seal_gasket",
+        "display_interface",
+        "valve_fitting"
+      ],
+      "grid_width": 2,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 40 x 40 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "dishwasher",
+      "name": "Commercial dishwasher",
+      "category": "appliance",
+      "home_room": "kitchen",
+      "components": [
+        "stainless-steel chamber",
+        "wash pump",
+        "spray arms",
+        "heater",
+        "racks",
+        "control board",
+        "water fittings",
+        "drain pump"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "fluid_vessel",
+          "source_part_description": "stainless-steel chamber"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "wash pump"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "spray arms"
+        },
+        {
+          "component_id": "light_source",
+          "source_part_description": "heater"
+        },
+        {
+          "component_id": "storage_insert",
+          "source_part_description": "racks"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "control board"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "water fittings"
+        },
+        {
+          "component_id": "plumbing_drain",
+          "source_part_description": "drain pump"
+        }
+      ],
+      "component_ids": [
+        "fluid_vessel",
+        "motor_drive",
+        "hinge_linkage",
+        "light_source",
+        "storage_insert",
+        "circuit_control",
+        "valve_fitting",
+        "plumbing_drain"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 48 x 24 in (not measured), rounded up to 24 in squares. Varies widely by type (undercounter, door, conveyor)."
+    },
+    {
+      "id": "food_prep_table",
+      "name": "Stainless-steel food preparation table",
+      "category": "furniture",
+      "home_room": "kitchen",
+      "components": [
+        "stainless-steel top",
+        "stainless-steel legs and frame",
+        "undershelf",
+        "adjustable feet",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "stainless-steel top"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "stainless-steel legs and frame"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "undershelf"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "adjustable feet"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "rigid_panel",
+        "upholstery_trim",
+        "fastener"
+      ],
+      "grid_width": 3,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 72 x 24 in (not measured), rounded up to 24 in squares. A 30 in deep table would need depth 2."
+    },
+    {
+      "id": "food_storage_shelving",
+      "name": "Food storage shelving",
+      "category": "furniture",
+      "home_room": "kitchen",
+      "components": [
+        "stainless-steel or polymer-coated frame",
+        "shelves",
+        "braces",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "stainless-steel or polymer-coated frame"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "braces"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "rigid_panel",
+        "misc_assembly",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 48 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "kitchen_cart",
+      "name": "Kitchen service cart",
+      "category": "cart",
+      "home_room": "kitchen",
+      "components": [
+        "stainless-steel or polymer shelves",
+        "metal frame",
+        "casters",
+        "handles"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "stainless-steel or polymer shelves"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "metal frame"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "structural_frame",
+        "wheel_caster",
+        "upholstery_trim"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 36 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "ventilation_fan",
+      "name": "Ventilation fan",
+      "category": "building_system",
+      "home_room": "mechanical_room",
+      "components": [
+        "metal or polymer housing",
+        "impeller",
+        "electric motor",
+        "bearings",
+        "wiring",
+        "mounting frame"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "metal or polymer housing"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "impeller"
+        },
+        {
+          "component_id": "motor_drive",
+          "source_part_description": "electric motor"
+        },
+        {
+          "component_id": "mechanical_bearing",
+          "source_part_description": "bearings"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting frame"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "motor_drive",
+        "mechanical_bearing",
+        "wiring_cable",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "variable_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 24 x 24 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "electrical_panel",
+      "name": "Electrical distribution panel",
+      "category": "building_system",
+      "home_room": "mechanical_room",
+      "components": [
+        "steel enclosure",
+        "circuit breakers",
+        "busbars",
+        "insulators",
+        "wiring",
+        "labels"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "steel enclosure"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "circuit breakers"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "busbars"
+        },
+        {
+          "component_id": "insulation",
+          "source_part_description": "insulators"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        },
+        {
+          "component_id": "sign_graphic",
+          "source_part_description": "labels"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "misc_assembly",
+        "insulation",
+        "wiring_cable",
+        "sign_graphic"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 20 x 36 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "entrance_reception_counter",
+      "name": "Entrance reception counter",
+      "category": "furniture",
+      "home_room": "main_entrance",
+      "components": [
+        "laminate or solid-surface counter",
+        "steel or wood frame",
+        "drawer units",
+        "cable management",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "laminate or solid-surface counter"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or wood frame"
+        },
+        {
+          "component_id": "drawer_slide",
+          "source_part_description": "drawer units"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "cable management"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "structural_frame",
+        "drawer_slide",
+        "wiring_cable",
+        "fastener"
+      ],
+      "grid_width": 4,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "built_in",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 96 x 24 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "waiting_bench",
+      "name": "Waiting-area bench",
+      "category": "furniture",
+      "home_room": "waiting_area",
+      "components": [
+        "steel or wood frame",
+        "plastic, wood, or upholstered seat panels",
+        "armrests (optional)",
+        "fasteners"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or wood frame"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "plastic, wood, or upholstered seat panels"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "armrests (optional)"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "rigid_panel",
+        "upholstery_trim",
+        "fastener"
+      ],
+      "grid_width": 3,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 72 x 24 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "wayfinding_sign",
+      "name": "Wayfinding sign",
+      "category": "signage",
+      "home_room": "corridor",
+      "components": [
+        "printed or engraved plastic/metal panel",
+        "frame",
+        "mounting hardware"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "sign_graphic",
+          "source_part_description": "printed or engraved plastic/metal panel"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "frame"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting hardware"
+        }
+      ],
+      "component_ids": [
+        "sign_graphic",
+        "structural_frame",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "variable_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 24 x 12 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "digital_information_display",
+      "name": "Digital information display",
+      "category": "electronics",
+      "home_room": "main_entrance",
+      "components": [
+        "display panel",
+        "metal or plastic housing",
+        "computer module",
+        "power supply",
+        "mounting bracket",
+        "wiring"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "display_interface",
+          "source_part_description": "display panel"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "metal or plastic housing"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "computer module"
+        },
+        {
+          "component_id": "power_supply",
+          "source_part_description": "power supply"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting bracket"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        }
+      ],
+      "component_ids": [
+        "display_interface",
+        "rigid_panel",
+        "circuit_control",
+        "power_supply",
+        "mounting_hardware",
+        "wiring_cable"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 32 x 20 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "security_camera",
+      "name": "Security camera",
+      "category": "security_equipment",
+      "home_room": "corridor",
+      "components": [
+        "camera lens and sensor",
+        "plastic or metal housing",
+        "circuit board",
+        "mounting bracket",
+        "power/network cable"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "sensor_transducer",
+          "source_part_description": "camera lens and sensor"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "plastic or metal housing"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "circuit board"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting bracket"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "power/network cable"
+        }
+      ],
+      "component_ids": [
+        "sensor_transducer",
+        "rigid_panel",
+        "circuit_control",
+        "mounting_hardware",
+        "wiring_cable"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "variable_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 8 x 8 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "access_control_reader",
+      "name": "Access-control reader",
+      "category": "security_equipment",
+      "home_room": "main_entrance",
+      "components": [
+        "plastic or metal housing",
+        "reader electronics",
+        "indicator",
+        "wiring",
+        "mounting plate"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "plastic or metal housing"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "reader electronics"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "indicator"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting plate"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "circuit_control",
+        "misc_assembly",
+        "wiring_cable",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 4 x 6 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "coat_locker",
+      "name": "Staff locker",
+      "category": "furniture",
+      "home_room": "breakroom",
+      "components": [
+        "sheet-steel or laminate carcass",
+        "door",
+        "hinges",
+        "lock",
+        "shelves or hooks",
+        "ventilation slots"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "surface_finish",
+          "source_part_description": "sheet-steel or laminate carcass"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "door"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "hinges"
+        },
+        {
+          "component_id": "lock_latch",
+          "source_part_description": "lock"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves or hooks"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "ventilation slots"
+        }
+      ],
+      "component_ids": [
+        "surface_finish",
+        "rigid_panel",
+        "hinge_linkage",
+        "lock_latch",
+        "misc_assembly"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 15 x 18 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "water_dispenser",
+      "name": "Water dispenser",
+      "category": "appliance",
+      "home_room": "waiting_area",
+      "components": [
+        "plastic or metal housing",
+        "water reservoir or bottle support",
+        "cooling/heating module",
+        "tap assembly",
+        "drip tray",
+        "wiring"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "plastic or metal housing"
+        },
+        {
+          "component_id": "fluid_vessel",
+          "source_part_description": "water reservoir or bottle support"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "cooling/heating module"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "tap assembly"
+        },
+        {
+          "component_id": "storage_insert",
+          "source_part_description": "drip tray"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "fluid_vessel",
+        "misc_assembly",
+        "valve_fitting",
+        "storage_insert",
+        "wiring_cable"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 14 x 14 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "fire_extinguisher",
+      "name": "Fire extinguisher",
+      "category": "safety_equipment",
+      "home_room": "corridor",
+      "components": [
+        "steel cylinder",
+        "extinguishing agent",
+        "valve assembly",
+        "hose or nozzle",
+        "pressure gauge",
+        "mounting bracket"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel cylinder"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "extinguishing agent"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "valve assembly"
+        },
+        {
+          "component_id": "pipe_tube",
+          "source_part_description": "hose or nozzle"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "pressure gauge"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting bracket"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "misc_assembly",
+        "valve_fitting",
+        "pipe_tube",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 8 x 24 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "fire_alarm_call_point",
+      "name": "Fire alarm call point",
+      "category": "safety_fixture",
+      "home_room": "corridor",
+      "components": [
+        "plastic housing",
+        "break-glass or resettable element",
+        "switch",
+        "circuit board",
+        "wiring"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "plastic housing"
+        },
+        {
+          "component_id": "glass_clear_shell",
+          "source_part_description": "break-glass or resettable element"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "switch"
+        },
+        {
+          "component_id": "circuit_control",
+          "source_part_description": "circuit board"
+        },
+        {
+          "component_id": "wiring_cable",
+          "source_part_description": "wiring"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "glass_clear_shell",
+        "misc_assembly",
+        "circuit_control",
+        "wiring_cable"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 6 x 6 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "first_aid_cabinet",
+      "name": "First-aid cabinet",
+      "category": "furniture",
+      "home_room": "corridor",
+      "components": [
+        "steel or polymer cabinet",
+        "door",
+        "shelves",
+        "hinges",
+        "latch",
+        "mounting hardware"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or polymer cabinet"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "door"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "hinges"
+        },
+        {
+          "component_id": "lock_latch",
+          "source_part_description": "latch"
+        },
+        {
+          "component_id": "mounting_hardware",
+          "source_part_description": "mounting hardware"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "rigid_panel",
+        "hinge_linkage",
+        "lock_latch",
+        "mounting_hardware"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "wall_mounted",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed size 16 x 20 in lying flat once detached. Takes no floor squares while mounted."
+    },
+    {
+      "id": "waste_collection_cart",
+      "name": "Waste collection cart",
+      "category": "cart",
+      "home_room": "soiled_utility",
+      "components": [
+        "polymer or metal body",
+        "lid",
+        "wheels",
+        "handle",
+        "liner or removable container"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "polymer or metal body"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "lid"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "wheels"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handle"
+        },
+        {
+          "component_id": "fluid_vessel",
+          "source_part_description": "liner or removable container"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "misc_assembly",
+        "wheel_caster",
+        "upholstery_trim",
+        "fluid_vessel"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 36 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "wheelchair",
+      "name": "Wheelchair",
+      "category": "mobility_equipment",
+      "home_room": "waiting_area",
+      "components": [
+        "steel or aluminum frame",
+        "seat and back upholstery",
+        "large wheels",
+        "small casters",
+        "hand rims",
+        "footrests",
+        "brakes"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or aluminum frame"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "seat and back upholstery"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "large wheels"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "small casters"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "hand rims"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "footrests"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "brakes"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "soft_covering",
+        "wheel_caster",
+        "misc_assembly"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 44 in (not measured), rounded up to 24 in squares. Overall widths over 24 in would need width 2."
+    },
+    {
+      "id": "patient_stretcher",
+      "name": "Patient stretcher",
+      "category": "mobility_equipment",
+      "home_room": "emergency_room",
+      "components": [
+        "steel or aluminum frame",
+        "padded mattress",
+        "side rails",
+        "casters",
+        "brakes",
+        "height-adjustment mechanism"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or aluminum frame"
+        },
+        {
+          "component_id": "mattress_fill",
+          "source_part_description": "padded mattress"
+        },
+        {
+          "component_id": "safety_guard",
+          "source_part_description": "side rails"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "brakes"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "height-adjustment mechanism"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "mattress_fill",
+        "safety_guard",
+        "wheel_caster",
+        "misc_assembly"
+      ],
+      "grid_width": 2,
+      "grid_depth": 4,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Patient-length item: 2 x 4 (4 x 8 ft) per user decision on bed length."
+    },
+    {
+      "id": "portable_oxygen_cylinder",
+      "name": "Portable oxygen cylinder assembly",
+      "category": "medical_equipment",
+      "home_room": "emergency_room",
+      "components": [
+        "aluminum or steel pressure cylinder",
+        "valve",
+        "pressure regulator",
+        "pressure gauge",
+        "flowmeter",
+        "tubing",
+        "protective cap"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "aluminum or steel pressure cylinder"
+        },
+        {
+          "component_id": "valve_fitting",
+          "source_part_description": "valve"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "pressure regulator"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "pressure gauge"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "flowmeter"
+        },
+        {
+          "component_id": "pipe_tube",
+          "source_part_description": "tubing"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "protective cap"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "valve_fitting",
+        "misc_assembly",
+        "pipe_tube"
+      ],
+      "grid_width": 1,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 12 x 12 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "medical_supply_cart",
+      "name": "Medical supply cart",
+      "category": "cart",
+      "home_room": "clean_utility",
+      "components": [
+        "metal or polymer frame",
+        "drawers or shelves",
+        "casters",
+        "handles",
+        "locks"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "metal or polymer frame"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "drawers or shelves"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles"
+        },
+        {
+          "component_id": "lock_latch",
+          "source_part_description": "locks"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "rigid_panel",
+        "wheel_caster",
+        "upholstery_trim",
+        "lock_latch"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 36 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "linen_cart",
+      "name": "Clean-linen cart",
+      "category": "cart",
+      "home_room": "clean_utility",
+      "components": [
+        "steel or polymer frame",
+        "shelves or enclosed body",
+        "casters",
+        "handles",
+        "linen cover (optional)"
+      ],
+      "notes": "",
+      "component_parts": [
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "steel or polymer frame"
+        },
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "shelves or enclosed body"
+        },
+        {
+          "component_id": "wheel_caster",
+          "source_part_description": "casters"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles"
+        },
+        {
+          "component_id": "soft_covering",
+          "source_part_description": "linen cover (optional)"
+        }
+      ],
+      "component_ids": [
+        "structural_frame",
+        "rigid_panel",
+        "wheel_caster",
+        "upholstery_trim",
+        "soft_covering"
+      ],
+      "grid_width": 1,
+      "grid_depth": 2,
+      "footprint_status": "provisional",
+      "placement_type": "freestanding",
+      "floor_occupancy": "occupies",
+      "footprint_basis": "Assumed small-model envelope 24 x 48 in (not measured), rounded up to 24 in squares."
+    },
+    {
+      "id": "door_assembly",
+      "name": "Interior door assembly",
+      "category": "architectural_fixture",
+      "home_room": "corridor",
+      "components": [
+        "door leaf (wood, metal, or composite)",
+        "frame",
+        "hinges",
+        "handle or lever",
+        "latch or lock",
+        "closer (optional)"
+      ],
+      "notes": "Architectural element; normally belongs to map geometry, but catalogued for future damage/repair interactions.",
+      "component_parts": [
+        {
+          "component_id": "rigid_panel",
+          "source_part_description": "door leaf (wood, metal, or composite)"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "frame"
+        },
+        {
+          "component_id": "hinge_linkage",
+          "source_part_description": "hinges"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handle or lever"
+        },
+        {
+          "component_id": "lock_latch",
+          "source_part_description": "latch or lock"
+        },
+        {
+          "component_id": "misc_assembly",
+          "source_part_description": "closer (optional)"
+        }
+      ],
+      "component_ids": [
+        "rigid_panel",
+        "structural_frame",
+        "hinge_linkage",
+        "upholstery_trim",
+        "lock_latch",
+        "misc_assembly"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "architectural",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed plan size 48 x 6 in. Part of the architecture; never relocated."
+    },
+    {
+      "id": "window_assembly",
+      "name": "Window assembly",
+      "category": "architectural_fixture",
+      "home_room": "patient_room",
+      "components": [
+        "glass or safety glazing",
+        "aluminum or steel frame",
+        "seals",
+        "handles or latches",
+        "fasteners"
+      ],
+      "notes": "Architectural element; normally belongs to map geometry, but catalogued for future damage/repair interactions.",
+      "component_parts": [
+        {
+          "component_id": "glass_clear_shell",
+          "source_part_description": "glass or safety glazing"
+        },
+        {
+          "component_id": "structural_frame",
+          "source_part_description": "aluminum or steel frame"
+        },
+        {
+          "component_id": "seal_gasket",
+          "source_part_description": "seals"
+        },
+        {
+          "component_id": "upholstery_trim",
+          "source_part_description": "handles or latches"
+        },
+        {
+          "component_id": "fastener",
+          "source_part_description": "fasteners"
+        }
+      ],
+      "component_ids": [
+        "glass_clear_shell",
+        "structural_frame",
+        "seal_gasket",
+        "upholstery_trim",
+        "fastener"
+      ],
+      "grid_width": 2,
+      "grid_depth": 1,
+      "footprint_status": "provisional",
+      "placement_type": "architectural",
+      "floor_occupancy": "none",
+      "footprint_basis": "Assumed plan size 48 x 6 in. Part of the architecture; never relocated."
+    }
+  ],
+  "component_library_id": "zombie_hospital_components_v1",
+  "component_model_note": "Each object retains its specific part descriptions and references reusable generalized component classes. Use component_id for crafting interchangeability; do not discard source_part_description.",
+  "retired_object_ids": [
+    "ultrasound_probe",
+    "computer_workstation",
+    "nurse_call_console",
+    "telephone",
+    "printer",
+    "microscope",
+    "centrifuge",
+    "microwave",
+    "coffee_machine",
+    "display_screen",
+    "procedure_light",
+    "xray_system",
+    "imaging_control_console",
+    "lead_apron",
+    "imaging_positioning_aids",
+    "patient_monitor",
+    "fetal_monitor",
+    "lab_analyzer",
+    "eyewash_station",
+    "cleaning_equipment",
+    "air_handler",
+    "transformer",
+    "water_pump",
+    "pipe_manifold",
+    "control_panel"
+  ]
+}

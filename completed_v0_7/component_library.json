@@ -1,0 +1,206 @@
+{
+  "library_id": "zombie_hospital_components_v1",
+  "version": "1.0",
+  "components": [
+    {
+      "id": "structural_frame",
+      "name": "Structural frame / support",
+      "description": "Load-bearing frame, legs, rails, posts, brackets and structural supports. Useful for frames, stands, carts, furniture and improvised structures."
+    },
+    {
+      "id": "rigid_panel",
+      "name": "Rigid panel / sheet",
+      "description": "Flat or shaped rigid material: sheet metal, plastic, wood, laminate, board, tabletop or enclosure panel."
+    },
+    {
+      "id": "soft_padding",
+      "name": "Foam / padding",
+      "description": "Compressible foam, cushioning and padding."
+    },
+    {
+      "id": "soft_covering",
+      "name": "Fabric / flexible covering",
+      "description": "Fabric, mesh, vinyl, upholstery, curtains and flexible covers."
+    },
+    {
+      "id": "mattress_fill",
+      "name": "Mattress / soft fill",
+      "description": "Mattress, foam/air mattress and similar body-support fill."
+    },
+    {
+      "id": "wheel_caster",
+      "name": "Wheel / caster assembly",
+      "description": "Wheel, caster, axle, swivel and rolling hardware."
+    },
+    {
+      "id": "fastener",
+      "name": "Fasteners / anchors",
+      "description": "Screws, bolts, nuts, rivets, anchors and general joining hardware."
+    },
+    {
+      "id": "hinge_linkage",
+      "name": "Hinge / linkage",
+      "description": "Hinges, pivot joints, arms, linkages and mechanical connections."
+    },
+    {
+      "id": "lock_latch",
+      "name": "Lock / latch",
+      "description": "Lock cylinders, keys, latches and securing hardware."
+    },
+    {
+      "id": "drawer_slide",
+      "name": "Drawer / sliding mechanism",
+      "description": "Drawer boxes, runners, slides and tracks."
+    },
+    {
+      "id": "motor_drive",
+      "name": "Motor / drive",
+      "description": "Electric motor, drive unit and powered movement mechanism."
+    },
+    {
+      "id": "power_supply",
+      "name": "Power supply",
+      "description": "Battery, power supply, transformer and power conversion."
+    },
+    {
+      "id": "wiring_cable",
+      "name": "Wire / cable",
+      "description": "Electrical wiring, power cables, signal cables and network leads."
+    },
+    {
+      "id": "circuit_control",
+      "name": "Circuit / control electronics",
+      "description": "Circuit boards, controllers, relays, control modules and electronic logic."
+    },
+    {
+      "id": "display_interface",
+      "name": "Display / user interface",
+      "description": "Screens, displays, buttons, keypads, knobs and operator controls."
+    },
+    {
+      "id": "sensor_transducer",
+      "name": "Sensor / transducer",
+      "description": "Sensors, probes, detectors, transducers and measurement elements."
+    },
+    {
+      "id": "optical_element",
+      "name": "Optical element",
+      "description": "Lenses, mirrors and optical assemblies."
+    },
+    {
+      "id": "light_source",
+      "name": "Lamp / light source",
+      "description": "LED modules, lamps, radiant emitters and illumination elements."
+    },
+    {
+      "id": "diffuser_optic",
+      "name": "Diffuser / optical cover",
+      "description": "Diffusers, transparent optical windows and light covers."
+    },
+    {
+      "id": "fluid_vessel",
+      "name": "Tank / vessel / basin",
+      "description": "Container, tank, basin, reservoir, chamber and fluid-holding vessel."
+    },
+    {
+      "id": "pipe_tube",
+      "name": "Pipe / tube / hose",
+      "description": "Rigid pipe, tubing, hose and fluid conduits."
+    },
+    {
+      "id": "valve_fitting",
+      "name": "Valve / fitting / connector",
+      "description": "Valves, taps, connectors, ports, couplings and plumbing fittings."
+    },
+    {
+      "id": "seal_gasket",
+      "name": "Seal / gasket",
+      "description": "Door seals, gaskets, O-rings and sealing materials."
+    },
+    {
+      "id": "filter_media",
+      "name": "Filter media",
+      "description": "Air, fluid and particulate filter elements."
+    },
+    {
+      "id": "heat_exchange",
+      "name": "Heating / cooling element",
+      "description": "Heating coils, cooling coils, heat exchangers and thermal elements."
+    },
+    {
+      "id": "insulation",
+      "name": "Insulation",
+      "description": "Thermal, acoustic or electrical insulating material."
+    },
+    {
+      "id": "safety_guard",
+      "name": "Guard / protective barrier",
+      "description": "Rails, guards, shields, covers and protective barriers."
+    },
+    {
+      "id": "textile_fastener",
+      "name": "Hook / carrier / textile hardware",
+      "description": "Hooks, rings, curtain carriers and textile suspension pieces."
+    },
+    {
+      "id": "storage_insert",
+      "name": "Tray / rack / insert",
+      "description": "Removable trays, racks, baskets and internal organizers."
+    },
+    {
+      "id": "supply_cartridge",
+      "name": "Consumable cartridge / reservoir",
+      "description": "Replaceable cartridges, liners and consumable holders."
+    },
+    {
+      "id": "plumbing_drain",
+      "name": "Drain / waste fitting",
+      "description": "Drain fittings, traps and waste outlets."
+    },
+    {
+      "id": "surface_finish",
+      "name": "Surface finish / coating",
+      "description": "Paint, laminate, plating and protective finish layers."
+    },
+    {
+      "id": "sign_graphic",
+      "name": "Sign / graphic panel",
+      "description": "Printed, engraved or labeled wayfinding and information elements."
+    },
+    {
+      "id": "mounting_hardware",
+      "name": "Mount / bracket hardware",
+      "description": "Mounting plates, rails, brackets and wall/ceiling attachment assemblies."
+    },
+    {
+      "id": "medical_gas",
+      "name": "Medical gas service assembly",
+      "description": "Medical gas outlets, regulators and service-specific tubing."
+    },
+    {
+      "id": "upholstery_trim",
+      "name": "Trim / edge / finishing parts",
+      "description": "Edge trim, feet, handles and small finishing pieces."
+    },
+    {
+      "id": "mechanical_bearing",
+      "name": "Bearing / shaft assembly",
+      "description": "Bearings, shafts and rotating mechanical interfaces."
+    },
+    {
+      "id": "acoustic_absorber",
+      "name": "Acoustic absorption element",
+      "description": "Acoustic panels and sound absorbing material."
+    },
+    {
+      "id": "glass_clear_shell",
+      "name": "Transparent shell / glazing",
+      "description": "Clear plastic, acrylic, glass and transparent protective enclosure."
+    },
+    {
+      "id": "misc_assembly",
+      "name": "Other defined assembly",
+      "description": "Specific component not safely reducible to another reusable class. Retain source wording."
+    }
+  ]
+}

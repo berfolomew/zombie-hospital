@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.0",
+  "method": "authored_room_furnishing_profiles",
+  "profiles": {
+    "patient_room": {
+      "hospital_bed": 2,
+      "overbed_table": 2,
+      "bedside_cabinet": 2,
+      "visitor_chair": 2,
+      "general_waste_bin": 1,
+      "privacy_curtain": 1,
+      "nurse_call_handset": 2,
+      "wall_light": 2,
+      "hand_hygiene_dispenser": 1
+    },
+    "exam_room": {
+      "examination_couch": 1,
+      "clinician_stool": 1,
+      "diagnostic_wall_set": 1,
+      "clinical_sink_counter": 1,
+      "storage_cabinet": 1,
+      "sharps_container": 1,
+      "glove_dispenser": 1,
+      "general_waste_bin": 1
+    },
+    "office": {
+      "office_desk": 1,
+      "task_chair": 1,
+      "filing_cabinet": 1,
+      "general_waste_bin": 1
+    },
+    "nurse_station": {
+      "nurse_station_counter": 1,
+      "task_chair": 2,
+      "status_whiteboard": 1
+    },
+    "reception": {
+      "reception_desk": 1,
+      "task_chair": 1,
+      "visitor_seating": 3,
+      "digital_information_display": 1
+    },
+    "treatment_room": {
+      "treatment_chair": 1,
+      "instrument_trolley": 1,
+      "medical_refrigerator": 1,
+      "lockable_medication_cabinet": 1,
+      "clinical_ppe_dispenser": 1,
+      "clinical_waste_bin": 1
+    },
+    "ultrasound_room": {
+      "ultrasound_machine": 1,
+      "examination_couch": 1,
+      "clinician_stool": 1,
+      "storage_cabinet": 1,
+      "general_waste_bin": 1
+    },
+    "ct_room": {
+      "ct_scanner": 1,
+      "storage_cabinet": 1
+    },
+    "xray_room": {
+      "storage_cabinet": 1
+    },
+    "xray_control_room": {
+      "task_chair": 1
+    },
+    "mammography_room": {
+      "mammography_unit": 1,
+      "clinician_stool": 1,
+      "storage_cabinet": 1
+    },
+    "laboratory": {
+      "laboratory_bench": 2,
+      "laboratory_sink": 1,
+      "storage_cabinet": 2
+    },
+    "operating_room": {
+      "operating_table": 1,
+      "surgical_light": 1,
+      "anesthesia_machine": 1,
+      "instrument_trolley": 2,
+      "mayo_stand": 1,
+      "sterile_supply_cabinet": 2,
+      "scrub_sink": 1
+    },
+    "delivery_labor_room": {
+      "birthing_bed": 1,
+      "infant_warmer": 1,
+      "storage_cabinet": 1
+    },
+    "nursery_neonatal_ward": {
+      "infant_bassinet": 4,
+      "neonatal_incubator": 1,
+      "open_care_warmer": 1,
+      "formula_storage_cabinet": 1
+    },
+    "kitchen": {
+      "refrigerator": 1,
+      "commercial_range": 1,
+      "commercial_oven": 1,
+      "dishwasher": 1,
+      "food_prep_table": 2,
+      "food_storage_shelving": 3,
+      "kitchen_cart": 1
+    },
+    "breakroom": {
+      "rectangular_table": 1,
+      "stackable_chair": 4,
+      "refrigerator": 1,
+      "general_waste_bin": 1
+    },
+    "waiting_area": {
+      "waiting_bench": 2,
+      "visitor_seating": 4,
+      "digital_information_display": 1,
+      "general_waste_bin": 1
+    },
+    "main_entrance": {
+      "entrance_reception_counter": 1,
+      "waiting_bench": 2,
+      "digital_information_display": 1,
+      "security_camera": 2,
+      "access_control_reader": 1
+    },
+    "mechanical_room": {
+      "ventilation_fan": 2,
+      "electrical_panel": 1
+    },
+    "pharmacy": {
+      "lockable_medication_cabinet": 3,
+      "medical_refrigerator": 1,
+      "task_chair": 1,
+      "storage_cabinet": 2
+    },
+    "clean_utility": {
+      "storage_cabinet": 2,
+      "food_storage_shelving": 1,
+      "general_waste_bin": 1
+    },
+    "soiled_utility": {
+      "general_waste_bin": 2,
+      "clinical_waste_bin": 2,
+      "storage_cabinet": 1
+    },
+    "storage": {
+      "food_storage_shelving": 3,
+      "storage_cabinet": 2,
+      "general_waste_bin": 1
+    },
+    "storage_housekeeping": {
+      "food_storage_shelving": 2,
+      "kitchen_cart": 1,
+      "general_waste_bin": 1
+    },
+    "records": {
+      "filing_cabinet": 3,
+      "lockable_records_cabinet": 2,
+      "task_chair": 1
+    },
+    "activity_room": {
+      "round_table": 2,
+      "stackable_chair": 8,
+      "whiteboard": 1,
+      "activity_storage_cabinet": 1
+    },
+    "quiet_room": {
+      "visitor_chair": 2,
+      "acoustic_panel": 4,
+      "general_waste_bin": 1
+    },
+    "study_library": {
+      "round_table": 2,
+      "stackable_chair": 6,
+      "activity_storage_cabinet": 2,
+      "whiteboard": 1
+    },
+    "corridor": {
+      "wayfinding_sign": 2,
+      "security_camera": 1,
+      "general_waste_bin": 1
+    },
+    "emergency_room": {
+      "examination_couch": 2,
+      "instrument_trolley": 1,
+      "clinical_sink_counter": 1,
+      "sharps_container": 1,
+      "clinical_waste_bin": 1
+    },
+    "toilet_room": {
+      "toilet": 2,
+      "washbasin": 2,
+      "mirror": 1,
+      "soap_dispenser": 1,
+      "paper_towel_dispenser": 1,
+      "grab_rail": 2,
+      "sanitary_bin": 1,
+      "general_waste_bin": 1
+    },
+    "shower_room": {
+      "shower_tray_drain": 2,
+      "shower_assembly": 2,
+      "shower_curtain": 2,
+      "fold_down_shower_seat": 1,
+      "grab_rail": 1,
+      "towel_rail": 1,
+      "general_waste_bin": 1
+    }
+  },
+  "placement": "baseline positions sampled within each room footprint; retain these coordinates unless relocation roll succeeds",
+  "note": "First-pass furnishing counts are editable assumptions. They are not measured from source drawings."
+}

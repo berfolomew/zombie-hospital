@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "checks": [
+    "all room ids unique within template",
+    "all room types resolve to a known room type",
+    "all baseline furnishing object ids exist in object catalogue",
+    "all generated object instance ids unique",
+    "all object positions remain within assigned room bounds",
+    "no forbidden solid-object overlaps",
+    "architectural objects never relocate",
+    "floor-standing fixed fixtures and building systems never relocate",
+    "relocated mounted objects are detached and occupy floor space",
+    "mounted objects that have not relocated occupy no floor space",
+    "condition state is valid for object profile",
+    "relocation and condition distributions sum to 1 within tolerance",
+    "same template and seed reproduce identical output",
+    "failed placement falls back to original baseline position and is reported"
+  ],
+  "report_fields": [
+    "template_id",
+    "seed",
+    "room_count",
+    "object_count",
+    "relocated_count",
+    "relocation_blocked_count",
+    "condition_counts",
+    "objects_by_room",
+    "validation_errors",
+    "warnings"
+  ]
+}
