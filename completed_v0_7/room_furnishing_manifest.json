@@ -3627,7 +3627,7 @@
     },
     "map_002_outpatient_clinic_floor": {
       "title": "Outpatient Clinic Floor",
-      "room_count": 45,
+      "room_count": 44,
       "rooms": [
         {
           "room_id": "doctor_s_office_nw_1",
@@ -7121,76 +7121,6 @@
         },
         {
           "room_id": "doctor_s_office_south_36",
-          "room_name": "Doctor's Office South",
-          "source_room_type": "unclassified",
-          "furnishing_profile_id": "office",
-          "objects": [
-            {
-              "instance_id": "doctor_s_office_south_36__office_desk__1",
-              "object_id": "office_desk",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.14,
-                "y": 0.2
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.16,
-                "height": 0.12
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "doctor_s_office_south_36__task_chair__1",
-              "object_id": "task_chair",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.5,
-                "y": 0.2
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.09,
-                "height": 0.09
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "doctor_s_office_south_36__filing_cabinet__1",
-              "object_id": "filing_cabinet",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.86,
-                "y": 0.2
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.16,
-                "height": 0.12
-              },
-              "placement_class": "interior"
-            },
-            {
-              "instance_id": "doctor_s_office_south_36__general_waste_bin__1",
-              "object_id": "general_waste_bin",
-              "quantity_index": 1,
-              "position": {
-                "x": 0.14,
-                "y": 0.8
-              },
-              "rotation_deg": 0,
-              "footprint_normalized": {
-                "width": 0.07,
-                "height": 0.07
-              },
-              "placement_class": "interior"
-            }
-          ],
-          "object_count": 4,
-          "design_rationale": "Baseline office layout matched to the room's recorded type (corrected in v0.5)."
-        },
-        {
-          "room_id": "doctor_s_office_south_36",
           "room_name": "Doctor's Office South West",
           "source_room_type": "unclassified",
           "furnishing_profile_id": null,
@@ -7280,7 +7210,7 @@
           "design_rationale": "Room boundary reconstructed from the source floor plan; baseline furnishings are intentionally not inferred."
         }
       ],
-      "object_instance_count": 214
+      "object_instance_count": 210
     },
     "map_003_inpatient_rehabilitation_floor": {
       "title": "Inpatient Rehabilitation Floor",
