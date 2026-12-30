@@ -510,7 +510,7 @@ func _start_asset_downloads() -> void:
 		asset_requests[kind] = request
 		request.request_completed.connect(_on_asset_download_completed.bind(kind, request))
 		var start_error := request.request(String(EXTERNAL_ASSET_SOURCES[kind]))
-			if start_error != OK:
+		if start_error != OK:
 			var message := "3D prop download could not start (" + kind + "): " + error_string(start_error)
 			push_warning(message)
 			asset_status_text = message
