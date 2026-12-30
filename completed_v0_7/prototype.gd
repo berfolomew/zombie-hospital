@@ -1,7 +1,7 @@
 extends Control
 
 const TEMPLATE_IDS: Array[String] = ["map_001_clinical_diagnostic_floor", "map_002_outpatient_clinic_floor", "map_003_inpatient_rehabilitation_floor"]
-const TEMPLATE_LABELS: Array[String] = ["Clinical / Diagnostic — 30 rooms", "Outpatient Clinic — 44 rooms", "Inpatient Rehabilitation — 28 rooms"]
+const TEMPLATE_LABELS: Array[String] = ["Clinical / Diagnostic — 30 rooms", "Outpatient Clinic — 44 rooms", "Inpatient Rehabilitation — 29 rooms"]
 const GEOMETRY_FILES: Array[String] = ["map_001_clinical_diagnostic_floor_geometry.json", "map_002_outpatient_clinic_floor_geometry.json", "map_003_inpatient_rehabilitation_floor_geometry.json"]
 const IMAGE_FILES: Array[String] = ["map_001_clinical_diagnostic_floor_source.webp", "map_002_outpatient_clinic_floor_source.webp", "map_003_inpatient_rehabilitation_floor_source.webp"]
 const PACKAGE: String = "res://completed_v0_7/"
@@ -427,8 +427,8 @@ func _run_internal_validation() -> void:
 		var expected_count: int = [221, 210, 299][TEMPLATE_IDS.find(template_id)]
 		if count != expected_count:
 			failures.append("baseline instance count mismatch for %s: %d != %d" % [template_id, count, expected_count])
-	if global_rooms != 102:
-		failures.append("manifest rooms %d != 102" % global_rooms)
+	if global_rooms != 103:
+		failures.append("manifest rooms %d != 103" % global_rooms)
 	if global_objects != 730:
 		failures.append("baseline instances %d != 730" % global_objects)
 	if _baseline_fingerprint() != baseline_hash or manifest != baseline_snapshot:
