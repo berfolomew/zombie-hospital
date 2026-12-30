@@ -171,8 +171,24 @@ class Validator:
                 self.warn(f"{geometry_name}: {duplicate_openings} exact duplicate opening records retained for owner review")
             if out_of_wall_openings:
                 self.warn(f"{geometry_name}: {out_of_wall_openings} opening spans extend beyond their wall segments; geometry unchanged")
+            map_bounds = geometry.get("map_bounds", {})
+            if not isinstance(map_bounds, dict) or not all(self.finite_number(map_bounds.get(k)) for k in ("x", "y", "width", "height")):
+                self.fail(f"{geometry_name}: explicit map_bounds are missing or invalid")
+            else:
+                bx, by = float(map_bounds["x"]), float(map_bounds["y"])
+                bw, bh = float(map_bounds["width"]), float(map_bounds["height"])
+                if bw <= 0.0 or bh <= 0.0:
+                    self.fail(f"{geometry_name}: map_bounds have non-positive dimensions")
+                for room in geometry_rooms:
+                    if not isinstance(room, dict):
+                        continue
+                    rx, ry = float(room.get("x", 0.0)), float(room.get("y", 0.0))
+                    rw, rh = float(room.get("width", 0.0)), float(room.get("height", 0.0))
+                    if rx < bx - 1e-6 or ry < by - 1e-6 or rx + rw > bx + bw + 1e-6 or ry + rh > by + bh + 1e-6:
+                        self.fail(f"{geometry_name}: room {room.get('id')} extends beyond map_bounds")
             doors = geometry.get("doors", [])
             door_ids: set[str] = set()
+            door_covered_rooms: set[str] = set()
             for door in doors if isinstance(doors, list) else []:
                 if not isinstance(door, dict):
                     self.fail(f"{geometry_name}: non-object door record")
@@ -183,9 +199,13 @@ class Validator:
                 door_ids.add(door_id)
                 if str(door.get("room_a", "")) not in room_id_set:
                     self.fail(f"{geometry_name}: door {door_id} has unknown room_a")
+                else:
+                    door_covered_rooms.add(str(door.get("room_a", "")))
                 room_b = door.get("room_b")
                 if room_b is not None and str(room_b) not in room_id_set:
                     self.fail(f"{geometry_name}: door {door_id} has unknown room_b")
+                elif room_b is not None:
+                    door_covered_rooms.add(str(room_b))
                 corridor_id = door.get("corridor_id")
                 if corridor_id is not None:
                     corridor_rows = geometry.get("corridors", [])
@@ -244,6 +264,8 @@ class Validator:
                 ]
                 if not matching:
                     self.fail(f"{geometry_name}: door {door_id} has no matching opening in wall {wall.get('id')}")
+            for room_id in sorted(room_id_set - door_covered_rooms):
+                self.fail(f"{geometry_name}: room {room_id} has no door record")
             for connection in geometry.get("connections", []):
                 if not isinstance(connection, dict):
                     self.fail(f"{geometry_name}: non-object connection record")
