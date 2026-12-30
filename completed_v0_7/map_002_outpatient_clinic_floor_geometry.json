@@ -1,485 +1,407 @@
 {
   "template_id": "map_002_outpatient_clinic_floor",
-  "geometry_version": "1.2",
+  "geometry_version": "1.0",
   "units": "abstract_feet",
-  "design_note": "Freeform connected hospital game layout. Source plans are historical references only. Room identities, dimensions and furnishing placements are preserved. Rooms are arranged in bottom-aligned rows opening directly to cross-corridors; two continuous circulation spines connect every cross-corridor. This is a game-map design, not a construction document.",
+  "design_note": "Finished orthogonal architectural interpretation based on the supplied reference plan. Room footprints, continuous walls, door openings, corridor links and exterior connections are explicit game geometry; dimensions are normalized design units, not construction documents. Creative adjustments preserve room adjacency and functional zoning.",
   "rooms": [
     {
       "id": "doctor_s_office_nw_1",
       "name": "Doctor's Office NW",
-      "x": 5.4,
-      "y": 1.6,
+      "x": 4.16,
+      "y": 3.42,
       "width": 10.35,
-      "height": 6.83,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_doctor_s_office_nw_1"
+      "height": 6.83
     },
     {
       "id": "exam_nw_1_2",
       "name": "Exam NW 1",
-      "x": 16.95,
-      "y": 1.6,
+      "x": 14.61,
+      "y": 3.42,
       "width": 7.15,
-      "height": 6.83,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_nw_1_2"
+      "height": 6.83
     },
     {
       "id": "exam_nw_2_3",
       "name": "Exam NW 2",
-      "x": 25.299999999999997,
-      "y": 1.6,
+      "x": 21.87,
+      "y": 3.42,
       "width": 6.83,
-      "height": 6.83,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_nw_2_3"
+      "height": 6.83
     },
     {
       "id": "reception_4",
       "name": "Reception",
-      "x": 33.33,
-      "y": 0,
+      "x": 40.11,
+      "y": 13.02,
       "width": 13.23,
-      "height": 8.43,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_reception_4"
+      "height": 8.43
     },
     {
       "id": "nurse_station_nw_5",
       "name": "Nurse Station NW",
-      "x": 47.76,
-      "y": 0.32,
+      "x": 14.4,
+      "y": 13.45,
       "width": 14.19,
-      "height": 8.11,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_nurse_station_nw_5"
+      "height": 8.11
     },
     {
       "id": "exam_west_upper_6",
       "name": "Exam West Upper",
-      "x": 5.4,
-      "y": 14.76,
+      "x": 4.16,
+      "y": 10.46,
       "width": 10.24,
-      "height": 7.05,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_west_upper_6"
+      "height": 7.05
     },
     {
       "id": "doctor_s_office_west_mid_7",
       "name": "Doctor's Office West Mid",
-      "x": 16.84,
-      "y": 12.63,
+      "x": 4.16,
+      "y": 21.67,
       "width": 10.24,
-      "height": 9.18,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_doctor_s_office_west_mid_7"
+      "height": 9.18
     },
     {
       "id": "exam_west_mid_8",
       "name": "Exam West Mid",
-      "x": 28.28,
-      "y": 15.19,
+      "x": 4.16,
+      "y": 31.06,
       "width": 10.24,
-      "height": 6.62,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_west_mid_8"
+      "height": 6.62
     },
     {
       "id": "exam_west_lower_1_9",
       "name": "Exam West Lower 1",
-      "x": 39.72,
-      "y": 14.87,
+      "x": 4.16,
+      "y": 37.9,
       "width": 10.24,
-      "height": 6.94,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_west_lower_1_9"
+      "height": 6.94
     },
     {
       "id": "exam_west_lower_2_10",
       "name": "Exam West Lower 2",
-      "x": 51.16,
-      "y": 15.09,
+      "x": 4.16,
+      "y": 44.94,
       "width": 10.24,
-      "height": 6.72,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_west_lower_2_10"
+      "height": 6.72
     },
     {
       "id": "treatment_west_1_12",
       "name": "Treatment West 1",
-      "x": 5.4,
-      "y": 27.4,
+      "x": 21.87,
+      "y": 21.56,
       "width": 8.96,
-      "height": 14.2,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_treatment_west_1_12"
+      "height": 14.2
     },
     {
       "id": "treatment_west_2_13",
       "name": "Treatment West 2",
-      "x": 15.56,
-      "y": 26.01,
+      "x": 21.87,
+      "y": 35.87,
       "width": 8.96,
-      "height": 15.59,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_treatment_west_2_13"
+      "height": 15.59
     },
     {
       "id": "exam_west_inner_1_14",
       "name": "Exam West Inner 1",
-      "x": 25.72,
-      "y": 34.45,
+      "x": 14.4,
+      "y": 21.56,
       "width": 7.36,
-      "height": 7.15,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_west_inner_1_14"
+      "height": 7.15
     },
     {
       "id": "exam_west_inner_2_15",
       "name": "Exam West Inner 2",
-      "x": 34.28,
-      "y": 34.55,
+      "x": 14.4,
+      "y": 28.82,
       "width": 7.36,
-      "height": 7.05,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_west_inner_2_15"
+      "height": 7.05
     },
     {
       "id": "exam_west_inner_3_16",
       "name": "Exam West Inner 3",
-      "x": 42.84,
-      "y": 34.34,
+      "x": 14.4,
+      "y": 35.97,
       "width": 7.36,
-      "height": 7.26,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_west_inner_3_16"
+      "height": 7.26
     },
     {
       "id": "nurse_station_west_17",
       "name": "Nurse Station West",
-      "x": 5.4,
-      "y": 51.57,
+      "x": 14.4,
+      "y": 43.34,
       "width": 7.36,
-      "height": 8.11,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_nurse_station_west_17"
+      "height": 8.11
     },
     {
       "id": "breakroom_18",
       "name": "Breakroom",
-      "x": 13.96,
-      "y": 45.8,
+      "x": 34.13,
+      "y": 21.78,
       "width": 12.37,
-      "height": 13.88,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_breakroom_18"
+      "height": 13.88
     },
     {
       "id": "ultrasound_west_1_19",
       "name": "Ultrasound West 1",
-      "x": 27.53,
-      "y": 51.89,
+      "x": 34.13,
+      "y": 35.76,
       "width": 12.37,
-      "height": 7.79,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_ultrasound_west_1_19"
+      "height": 7.79
     },
     {
       "id": "ultrasound_west_2_20",
       "name": "Ultrasound West 2",
-      "x": 41.1,
-      "y": 51.89,
+      "x": 34.13,
+      "y": 43.66,
       "width": 12.37,
-      "height": 7.79,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_ultrasound_west_2_20"
+      "height": 7.79
     },
     {
       "id": "records_21",
       "name": "Records",
-      "x": 54.67,
-      "y": 45.8,
+      "x": 46.72,
+      "y": 21.78,
       "width": 12.37,
-      "height": 13.88,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_records_21"
+      "height": 13.88
     },
     {
       "id": "laboratory_22",
       "name": "Laboratory",
-      "x": 5.4,
-      "y": 64.74,
+      "x": 46.72,
+      "y": 35.76,
       "width": 12.37,
-      "height": 7.79,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_laboratory_22"
+      "height": 7.79
     },
     {
       "id": "treatment_central_23",
       "name": "Treatment Central",
-      "x": 18.97,
-      "y": 64.74,
+      "x": 46.72,
+      "y": 43.66,
       "width": 12.37,
-      "height": 7.79,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_treatment_central_23"
+      "height": 7.79
     },
     {
       "id": "counseling_24",
       "name": "Counseling",
-      "x": 32.54,
-      "y": 63.88,
+      "x": 62.51,
+      "y": 21.78,
       "width": 16.85,
-      "height": 8.65,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_counseling_24"
+      "height": 8.65
     },
     {
       "id": "office_east_1_25",
       "name": "Office East 1",
-      "x": 50.59,
-      "y": 65.27,
+      "x": 62.51,
+      "y": 30.53,
       "width": 16.85,
-      "height": 7.26,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_office_east_1_25"
+      "height": 7.26
     },
     {
       "id": "office_east_2_26",
       "name": "Office East 2",
-      "x": 68.64,
-      "y": 65.59,
+      "x": 62.51,
+      "y": 37.9,
       "width": 16.85,
-      "height": 6.94,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_office_east_2_26"
+      "height": 6.94
     },
     {
       "id": "storage_and_housekeeping_27",
       "name": "Storage and Housekeeping",
-      "x": 5.4,
-      "y": 78.12,
+      "x": 62.51,
+      "y": 44.94,
       "width": 16.85,
-      "height": 6.72,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_storage_and_housekeeping_27"
+      "height": 6.72
     },
     {
       "id": "nurse_station_east_28",
       "name": "Nurse Station East",
-      "x": 23.450000000000003,
-      "y": 76.73,
+      "x": 69.65,
+      "y": 13.45,
       "width": 9.71,
-      "height": 8.11,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_nurse_station_east_28"
+      "height": 8.11
     },
     {
       "id": "doctor_s_office_ne_29",
       "name": "Doctor's Office NE",
-      "x": 34.36,
-      "y": 78.01,
+      "x": 79.04,
+      "y": 3.42,
       "width": 10.45,
-      "height": 6.83,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_doctor_s_office_ne_29"
+      "height": 6.83
     },
     {
       "id": "exam_east_upper_30",
       "name": "Exam East Upper",
-      "x": 46.01,
-      "y": 78.01,
+      "x": 64.75,
+      "y": 3.42,
       "width": 14.29,
-      "height": 6.83,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_east_upper_30"
+      "height": 6.83
     },
     {
       "id": "exam_east_side_31",
       "name": "Exam East Side",
-      "x": 61.5,
-      "y": 77.79,
+      "x": 81.3,
+      "y": 10.46,
       "width": 8.19,
-      "height": 7.05,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_east_side_31"
+      "height": 7.05
     },
     {
       "id": "doctor_s_office_east_mid_32",
       "name": "Doctor's Office East Mid",
-      "x": 5.4,
-      "y": 89.04,
+      "x": 81.3,
+      "y": 21.67,
       "width": 8.19,
-      "height": 9.18,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_doctor_s_office_east_mid_32"
+      "height": 9.18
     },
     {
       "id": "exam_east_mid_33",
       "name": "Exam East Mid",
-      "x": 14.79,
-      "y": 91.6,
+      "x": 81.3,
+      "y": 31.06,
       "width": 8.19,
-      "height": 6.62,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_east_mid_33"
+      "height": 6.62
     },
     {
       "id": "exam_east_lower_1_34",
       "name": "Exam East Lower 1",
-      "x": 24.18,
-      "y": 91.28,
+      "x": 81.3,
+      "y": 37.9,
       "width": 8.19,
-      "height": 6.94,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_east_lower_1_34"
+      "height": 6.94
     },
     {
       "id": "exam_east_lower_2_35",
       "name": "Exam East Lower 2",
-      "x": 33.57,
-      "y": 91.5,
+      "x": 81.3,
+      "y": 44.94,
       "width": 8.19,
-      "height": 6.72,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_east_lower_2_35"
+      "height": 6.72
     },
     {
       "id": "doctor_s_office_south_36",
       "name": "Doctor's Office South West",
-      "x": 42.96,
-      "y": 91.17,
+      "x": 4.16,
+      "y": 54.66,
       "width": 10.35,
-      "height": 7.05,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_doctor_s_office_south_36"
+      "height": 7.05
     },
     {
       "id": "exam_south_37",
       "name": "Exam South 1",
-      "x": 5.4,
-      "y": 102.42,
+      "x": 14.61,
+      "y": 54.66,
       "width": 7.15,
-      "height": 7.05,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_south_37"
+      "height": 7.05
     },
     {
       "id": "exam_south_38",
       "name": "Exam South 2",
-      "x": 13.75,
-      "y": 102.42,
+      "x": 21.87,
+      "y": 54.66,
       "width": 7.15,
-      "height": 7.05,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_south_38"
+      "height": 7.05
     },
     {
       "id": "exam_south_39",
       "name": "Exam South 3",
-      "x": 22.1,
-      "y": 102.42,
+      "x": 29.13,
+      "y": 54.66,
       "width": 7.15,
-      "height": 7.05,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_south_39"
+      "height": 7.05
     },
     {
       "id": "doctor_s_office_south_40",
       "name": "Doctor's Office South 2",
-      "x": 30.450000000000003,
-      "y": 102.42,
+      "x": 36.39,
+      "y": 54.66,
       "width": 8.11,
-      "height": 7.05,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_doctor_s_office_south_40"
+      "height": 7.05
     },
     {
       "id": "doctor_s_office_south_41",
       "name": "Doctor's Office South 3",
-      "x": 39.760000000000005,
-      "y": 102.42,
+      "x": 44.61,
+      "y": 54.66,
       "width": 12.16,
-      "height": 7.05,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_doctor_s_office_south_41"
+      "height": 7.05
     },
     {
       "id": "exam_south_42",
       "name": "Exam South 4",
-      "x": 5.4,
-      "y": 113.67,
+      "x": 56.83,
+      "y": 54.66,
       "width": 8,
-      "height": 7.05,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_south_42"
+      "height": 7.05
     },
     {
       "id": "exam_south_43",
       "name": "Exam South 5",
-      "x": 14.6,
-      "y": 113.67,
+      "x": 64.94,
+      "y": 54.66,
       "width": 7.9,
-      "height": 7.05,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_south_43"
+      "height": 7.05
     },
     {
       "id": "exam_south_44",
       "name": "Exam South 6",
-      "x": 23.7,
-      "y": 113.67,
+      "x": 72.95,
+      "y": 54.66,
       "width": 8,
-      "height": 7.05,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_exam_south_44"
+      "height": 7.05
     },
     {
       "id": "doctor_s_office_south_45",
       "name": "Doctor's Office South East",
-      "x": 32.9,
-      "y": 113.67,
+      "x": 81.05,
+      "y": 54.66,
       "width": 8.44,
-      "height": 7.05,
-      "layout_status": "freeform_connected_layout",
-      "access_door_id": "corridor_door_doctor_s_office_south_45"
+      "height": 7.05
     }
   ],
   "walls": [
     {
       "id": "wall_doctor_s_office_nw_1_n",
       "room_id": "doctor_s_office_nw_1",
-      "x1": 5.4,
-      "y1": 1.6,
-      "x2": 15.75,
-      "y2": 1.6,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_doctor_s_office_nw_1_e",
-      "room_id": "doctor_s_office_nw_1",
-      "x1": 15.75,
-      "y1": 1.6,
-      "x2": 15.75,
-      "y2": 8.43,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_doctor_s_office_nw_1_s",
-      "room_id": "doctor_s_office_nw_1",
-      "x1": 5.4,
-      "y1": 8.43,
-      "x2": 15.75,
-      "y2": 8.43,
+      "x1": 4.16,
+      "y1": 3.42,
+      "x2": 14.51,
+      "y2": 3.42,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 10.575,
+          "center": 9.34,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_doctor_s_office_nw_1_s",
+      "room_id": "doctor_s_office_nw_1",
+      "x1": 4.16,
+      "y1": 10.25,
+      "x2": 14.51,
+      "y2": 10.25,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 9.28,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_doctor_s_office_nw_1_e",
+      "room_id": "doctor_s_office_nw_1",
+      "x1": 14.51,
+      "y1": 3.42,
+      "x2": 14.51,
+      "y2": 10.25,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 6.83,
           "width": 1.5
         }
       ]
@@ -487,32 +409,26 @@
     {
       "id": "wall_doctor_s_office_nw_1_w",
       "room_id": "doctor_s_office_nw_1",
-      "x1": 5.4,
-      "y1": 1.6,
-      "x2": 5.4,
-      "y2": 8.43,
+      "x1": 4.16,
+      "y1": 3.42,
+      "x2": 4.16,
+      "y2": 10.25,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 6.83,
+          "width": 1.8
+        }
+      ]
     },
     {
       "id": "wall_exam_nw_1_2_n",
       "room_id": "exam_nw_1_2",
-      "x1": 16.95,
-      "y1": 1.6,
-      "x2": 24.1,
-      "y2": 1.6,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_nw_1_2_e",
-      "room_id": "exam_nw_1_2",
-      "x1": 24.1,
-      "y1": 1.6,
-      "x2": 24.1,
-      "y2": 8.43,
+      "x1": 14.61,
+      "y1": 3.42,
+      "x2": 21.759999999999998,
+      "y2": 3.42,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -520,15 +436,26 @@
     {
       "id": "wall_exam_nw_1_2_s",
       "room_id": "exam_nw_1_2",
-      "x1": 16.95,
-      "y1": 8.43,
-      "x2": 24.1,
-      "y2": 8.43,
+      "x1": 14.61,
+      "y1": 10.25,
+      "x2": 21.759999999999998,
+      "y2": 10.25,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_exam_nw_1_2_e",
+      "room_id": "exam_nw_1_2",
+      "x1": 21.759999999999998,
+      "y1": 3.42,
+      "x2": 21.759999999999998,
+      "y2": 10.25,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 20.525,
+          "center": 6.83,
           "width": 1.5
         }
       ]
@@ -536,32 +463,26 @@
     {
       "id": "wall_exam_nw_1_2_w",
       "room_id": "exam_nw_1_2",
-      "x1": 16.95,
-      "y1": 1.6,
-      "x2": 16.95,
-      "y2": 8.43,
+      "x1": 14.61,
+      "y1": 3.42,
+      "x2": 14.61,
+      "y2": 10.25,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 6.83,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_exam_nw_2_3_n",
       "room_id": "exam_nw_2_3",
-      "x1": 25.299999999999997,
-      "y1": 1.6,
-      "x2": 32.129999999999995,
-      "y2": 1.6,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_nw_2_3_e",
-      "room_id": "exam_nw_2_3",
-      "x1": 32.129999999999995,
-      "y1": 1.6,
-      "x2": 32.129999999999995,
-      "y2": 8.43,
+      "x1": 21.87,
+      "y1": 3.42,
+      "x2": 28.700000000000003,
+      "y2": 3.42,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -569,97 +490,116 @@
     {
       "id": "wall_exam_nw_2_3_s",
       "room_id": "exam_nw_2_3",
-      "x1": 25.299999999999997,
-      "y1": 8.43,
-      "x2": 32.129999999999995,
-      "y2": 8.43,
+      "x1": 21.87,
+      "y1": 10.25,
+      "x2": 28.700000000000003,
+      "y2": 10.25,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_exam_nw_2_3_e",
+      "room_id": "exam_nw_2_3",
+      "x1": 28.700000000000003,
+      "y1": 3.42,
+      "x2": 28.700000000000003,
+      "y2": 10.25,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_exam_nw_2_3_w",
+      "room_id": "exam_nw_2_3",
+      "x1": 21.87,
+      "y1": 3.42,
+      "x2": 21.87,
+      "y2": 10.25,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 28.715,
+          "center": 6.83,
           "width": 1.5
         }
       ]
     },
     {
-      "id": "wall_exam_nw_2_3_w",
-      "room_id": "exam_nw_2_3",
-      "x1": 25.299999999999997,
-      "y1": 1.6,
-      "x2": 25.299999999999997,
-      "y2": 8.43,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
       "id": "wall_reception_4_n",
       "room_id": "reception_4",
-      "x1": 33.33,
-      "y1": 0,
-      "x2": 46.56,
-      "y2": 0,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_reception_4_e",
-      "room_id": "reception_4",
-      "x1": 46.56,
-      "y1": 0,
-      "x2": 46.56,
-      "y2": 8.43,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_reception_4_s",
-      "room_id": "reception_4",
-      "x1": 33.33,
-      "y1": 8.43,
-      "x2": 46.56,
-      "y2": 8.43,
+      "x1": 40.11,
+      "y1": 13.02,
+      "x2": 53.34,
+      "y2": 13.02,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 39.945,
+          "center": 46.73,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_reception_4_s",
+      "room_id": "reception_4",
+      "x1": 40.11,
+      "y1": 21.45,
+      "x2": 53.34,
+      "y2": 21.45,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 50.03,
           "width": 1.5
+        },
+        {
+          "center": 43.3,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_reception_4_e",
+      "room_id": "reception_4",
+      "x1": 53.34,
+      "y1": 13.02,
+      "x2": 53.34,
+      "y2": 21.45,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 17.23,
+          "width": 1.8
         }
       ]
     },
     {
       "id": "wall_reception_4_w",
       "room_id": "reception_4",
-      "x1": 33.33,
-      "y1": 0,
-      "x2": 33.33,
-      "y2": 8.43,
+      "x1": 40.11,
+      "y1": 13.02,
+      "x2": 40.11,
+      "y2": 21.45,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 17.23,
+          "width": 1.8
+        }
+      ]
     },
     {
       "id": "wall_nurse_station_nw_5_n",
       "room_id": "nurse_station_nw_5",
-      "x1": 47.76,
-      "y1": 0.32,
-      "x2": 61.949999999999996,
-      "y2": 0.32,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_nurse_station_nw_5_e",
-      "room_id": "nurse_station_nw_5",
-      "x1": 61.949999999999996,
-      "y1": 0.32,
-      "x2": 61.949999999999996,
-      "y2": 8.43,
+      "x1": 14.4,
+      "y1": 13.45,
+      "x2": 28.59,
+      "y2": 13.45,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -667,37 +607,73 @@
     {
       "id": "wall_nurse_station_nw_5_s",
       "room_id": "nurse_station_nw_5",
-      "x1": 47.76,
-      "y1": 8.43,
-      "x2": 61.949999999999996,
-      "y2": 8.43,
+      "x1": 14.4,
+      "y1": 21.56,
+      "x2": 28.59,
+      "y2": 21.56,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 54.855,
+          "center": 18.08,
+          "width": 1.5
+        },
+        {
+          "center": 25.23,
           "width": 1.5
         }
       ]
     },
     {
-      "id": "wall_nurse_station_nw_5_w",
+      "id": "wall_nurse_station_nw_5_e",
       "room_id": "nurse_station_nw_5",
-      "x1": 47.76,
-      "y1": 0.32,
-      "x2": 47.76,
-      "y2": 8.43,
+      "x1": 28.59,
+      "y1": 13.45,
+      "x2": 28.59,
+      "y2": 21.56,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
+      "id": "wall_nurse_station_nw_5_w",
+      "room_id": "nurse_station_nw_5",
+      "x1": 14.4,
+      "y1": 13.45,
+      "x2": 14.4,
+      "y2": 21.56,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 15.48,
+          "width": 1.5
+        }
+      ]
+    },
+    {
       "id": "wall_exam_west_upper_6_n",
       "room_id": "exam_west_upper_6",
-      "x1": 5.4,
-      "y1": 14.76,
-      "x2": 15.64,
-      "y2": 14.76,
+      "x1": 4.16,
+      "y1": 10.46,
+      "x2": 14.4,
+      "y2": 10.46,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 9.28,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_upper_6_s",
+      "room_id": "exam_west_upper_6",
+      "x1": 4.16,
+      "y1": 17.51,
+      "x2": 14.4,
+      "y2": 17.51,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -705,26 +681,15 @@
     {
       "id": "wall_exam_west_upper_6_e",
       "room_id": "exam_west_upper_6",
-      "x1": 15.64,
-      "y1": 14.76,
-      "x2": 15.64,
-      "y2": 21.81,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_upper_6_s",
-      "room_id": "exam_west_upper_6",
-      "x1": 5.4,
-      "y1": 21.81,
-      "x2": 15.64,
-      "y2": 21.81,
+      "x1": 14.4,
+      "y1": 10.46,
+      "x2": 14.4,
+      "y2": 17.51,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 10.52,
+          "center": 15.48,
           "width": 1.5
         }
       ]
@@ -732,10 +697,10 @@
     {
       "id": "wall_exam_west_upper_6_w",
       "room_id": "exam_west_upper_6",
-      "x1": 5.4,
-      "y1": 14.76,
-      "x2": 5.4,
-      "y2": 21.81,
+      "x1": 4.16,
+      "y1": 10.46,
+      "x2": 4.16,
+      "y2": 17.51,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -743,37 +708,47 @@
     {
       "id": "wall_doctor_s_office_west_mid_7_n",
       "room_id": "doctor_s_office_west_mid_7",
-      "x1": 16.84,
-      "y1": 12.63,
-      "x2": 27.08,
-      "y2": 12.63,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_doctor_s_office_west_mid_7_e",
-      "room_id": "doctor_s_office_west_mid_7",
-      "x1": 27.08,
-      "y1": 12.63,
-      "x2": 27.08,
-      "y2": 21.810000000000002,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_doctor_s_office_west_mid_7_s",
-      "room_id": "doctor_s_office_west_mid_7",
-      "x1": 16.84,
-      "y1": 21.81,
-      "x2": 27.08,
-      "y2": 21.81,
+      "x1": 4.16,
+      "y1": 21.67,
+      "x2": 14.4,
+      "y2": 21.67,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 21.96,
+          "center": 9.28,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_doctor_s_office_west_mid_7_s",
+      "room_id": "doctor_s_office_west_mid_7",
+      "x1": 4.16,
+      "y1": 30.85,
+      "x2": 14.4,
+      "y2": 30.85,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 9.28,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_doctor_s_office_west_mid_7_e",
+      "room_id": "doctor_s_office_west_mid_7",
+      "x1": 14.4,
+      "y1": 21.67,
+      "x2": 14.4,
+      "y2": 30.85,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 25.19,
           "width": 1.5
         }
       ]
@@ -781,48 +756,63 @@
     {
       "id": "wall_doctor_s_office_west_mid_7_w",
       "room_id": "doctor_s_office_west_mid_7",
-      "x1": 16.84,
-      "y1": 12.63,
-      "x2": 16.84,
-      "y2": 21.810000000000002,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_mid_8_n",
-      "room_id": "exam_west_mid_8",
-      "x1": 28.28,
-      "y1": 15.19,
-      "x2": 38.52,
-      "y2": 15.19,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_mid_8_e",
-      "room_id": "exam_west_mid_8",
-      "x1": 38.52,
-      "y1": 15.19,
-      "x2": 38.52,
-      "y2": 21.81,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_mid_8_s",
-      "room_id": "exam_west_mid_8",
-      "x1": 28.28,
-      "y1": 21.81,
-      "x2": 38.52,
-      "y2": 21.81,
+      "x1": 4.16,
+      "y1": 21.67,
+      "x2": 4.16,
+      "y2": 30.85,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 33.4,
+          "center": 26.26,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_mid_8_n",
+      "room_id": "exam_west_mid_8",
+      "x1": 4.16,
+      "y1": 31.06,
+      "x2": 14.4,
+      "y2": 31.06,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 9.28,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_mid_8_s",
+      "room_id": "exam_west_mid_8",
+      "x1": 4.16,
+      "y1": 37.68,
+      "x2": 14.4,
+      "y2": 37.68,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 9.28,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_mid_8_e",
+      "room_id": "exam_west_mid_8",
+      "x1": 14.4,
+      "y1": 31.06,
+      "x2": 14.4,
+      "y2": 37.68,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 33.46,
           "width": 1.5
         }
       ]
@@ -830,10 +820,10 @@
     {
       "id": "wall_exam_west_mid_8_w",
       "room_id": "exam_west_mid_8",
-      "x1": 28.28,
-      "y1": 15.19,
-      "x2": 28.28,
-      "y2": 21.81,
+      "x1": 4.16,
+      "y1": 31.06,
+      "x2": 4.16,
+      "y2": 37.68,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -841,37 +831,47 @@
     {
       "id": "wall_exam_west_lower_1_9_n",
       "room_id": "exam_west_lower_1_9",
-      "x1": 39.72,
-      "y1": 14.87,
-      "x2": 49.96,
-      "y2": 14.87,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_lower_1_9_e",
-      "room_id": "exam_west_lower_1_9",
-      "x1": 49.96,
-      "y1": 14.87,
-      "x2": 49.96,
-      "y2": 21.81,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_lower_1_9_s",
-      "room_id": "exam_west_lower_1_9",
-      "x1": 39.72,
-      "y1": 21.81,
-      "x2": 49.96,
-      "y2": 21.81,
+      "x1": 4.16,
+      "y1": 37.9,
+      "x2": 14.4,
+      "y2": 37.9,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 44.84,
+          "center": 9.28,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_lower_1_9_s",
+      "room_id": "exam_west_lower_1_9",
+      "x1": 4.16,
+      "y1": 44.839999999999996,
+      "x2": 14.4,
+      "y2": 44.839999999999996,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 9.28,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_lower_1_9_e",
+      "room_id": "exam_west_lower_1_9",
+      "x1": 14.4,
+      "y1": 37.9,
+      "x2": 14.4,
+      "y2": 44.839999999999996,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 40.56,
           "width": 1.5
         }
       ]
@@ -879,10 +879,10 @@
     {
       "id": "wall_exam_west_lower_1_9_w",
       "room_id": "exam_west_lower_1_9",
-      "x1": 39.72,
-      "y1": 14.87,
-      "x2": 39.72,
-      "y2": 21.81,
+      "x1": 4.16,
+      "y1": 37.9,
+      "x2": 4.16,
+      "y2": 44.839999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -890,37 +890,47 @@
     {
       "id": "wall_exam_west_lower_2_10_n",
       "room_id": "exam_west_lower_2_10",
-      "x1": 51.16,
-      "y1": 15.09,
-      "x2": 61.4,
-      "y2": 15.09,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_lower_2_10_e",
-      "room_id": "exam_west_lower_2_10",
-      "x1": 61.4,
-      "y1": 15.09,
-      "x2": 61.4,
-      "y2": 21.81,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_lower_2_10_s",
-      "room_id": "exam_west_lower_2_10",
-      "x1": 51.16,
-      "y1": 21.81,
-      "x2": 61.4,
-      "y2": 21.81,
+      "x1": 4.16,
+      "y1": 44.94,
+      "x2": 14.4,
+      "y2": 44.94,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 56.28,
+          "center": 9.28,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_lower_2_10_s",
+      "room_id": "exam_west_lower_2_10",
+      "x1": 4.16,
+      "y1": 51.66,
+      "x2": 14.4,
+      "y2": 51.66,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 9.28,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_lower_2_10_e",
+      "room_id": "exam_west_lower_2_10",
+      "x1": 14.4,
+      "y1": 44.94,
+      "x2": 14.4,
+      "y2": 51.66,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 48.2,
           "width": 1.5
         }
       ]
@@ -928,146 +938,194 @@
     {
       "id": "wall_exam_west_lower_2_10_w",
       "room_id": "exam_west_lower_2_10",
-      "x1": 51.16,
-      "y1": 15.09,
-      "x2": 51.16,
-      "y2": 21.81,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_treatment_west_1_12_n",
-      "room_id": "treatment_west_1_12",
-      "x1": 5.4,
-      "y1": 27.4,
-      "x2": 14.360000000000001,
-      "y2": 27.4,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_treatment_west_1_12_e",
-      "room_id": "treatment_west_1_12",
-      "x1": 14.360000000000001,
-      "y1": 27.4,
-      "x2": 14.360000000000001,
-      "y2": 41.599999999999994,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_treatment_west_1_12_s",
-      "room_id": "treatment_west_1_12",
-      "x1": 5.4,
-      "y1": 41.6,
-      "x2": 14.360000000000001,
-      "y2": 41.6,
+      "x1": 4.16,
+      "y1": 44.94,
+      "x2": 4.16,
+      "y2": 51.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 9.88,
+          "center": 48.3,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_treatment_west_1_12_n",
+      "room_id": "treatment_west_1_12",
+      "x1": 21.87,
+      "y1": 21.56,
+      "x2": 30.830000000000002,
+      "y2": 21.56,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 25.23,
           "width": 1.5
         }
       ]
     },
     {
-      "id": "wall_treatment_west_1_12_w",
+      "id": "wall_treatment_west_1_12_s",
       "room_id": "treatment_west_1_12",
-      "x1": 5.4,
-      "y1": 27.4,
-      "x2": 5.4,
-      "y2": 41.599999999999994,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_treatment_west_2_13_n",
-      "room_id": "treatment_west_2_13",
-      "x1": 15.56,
-      "y1": 26.01,
-      "x2": 24.520000000000003,
-      "y2": 26.01,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_treatment_west_2_13_e",
-      "room_id": "treatment_west_2_13",
-      "x1": 24.520000000000003,
-      "y1": 26.01,
-      "x2": 24.520000000000003,
-      "y2": 41.6,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_treatment_west_2_13_s",
-      "room_id": "treatment_west_2_13",
-      "x1": 15.56,
-      "y1": 41.6,
-      "x2": 24.520000000000003,
-      "y2": 41.6,
+      "x1": 21.87,
+      "y1": 35.76,
+      "x2": 30.830000000000002,
+      "y2": 35.76,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 20.04,
+          "center": 26.35,
           "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_treatment_west_1_12_e",
+      "room_id": "treatment_west_1_12",
+      "x1": 30.830000000000002,
+      "y1": 21.56,
+      "x2": 30.830000000000002,
+      "y2": 35.76,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_treatment_west_1_12_w",
+      "room_id": "treatment_west_1_12",
+      "x1": 21.87,
+      "y1": 21.56,
+      "x2": 21.87,
+      "y2": 35.76,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 25.13,
+          "width": 1.5
+        },
+        {
+          "center": 32.29,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_treatment_west_2_13_n",
+      "room_id": "treatment_west_2_13",
+      "x1": 21.87,
+      "y1": 35.87,
+      "x2": 30.830000000000002,
+      "y2": 35.87,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 26.35,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_treatment_west_2_13_s",
+      "room_id": "treatment_west_2_13",
+      "x1": 21.87,
+      "y1": 51.459999999999994,
+      "x2": 30.830000000000002,
+      "y2": 51.459999999999994,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 26.35,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_treatment_west_2_13_e",
+      "room_id": "treatment_west_2_13",
+      "x1": 30.830000000000002,
+      "y1": 35.87,
+      "x2": 30.830000000000002,
+      "y2": 51.459999999999994,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 43.66,
+          "width": 1.8
         }
       ]
     },
     {
       "id": "wall_treatment_west_2_13_w",
       "room_id": "treatment_west_2_13",
-      "x1": 15.56,
-      "y1": 26.01,
-      "x2": 15.56,
-      "y2": 41.6,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_inner_1_14_n",
-      "room_id": "exam_west_inner_1_14",
-      "x1": 25.72,
-      "y1": 34.45,
-      "x2": 33.08,
-      "y2": 34.45,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_inner_1_14_e",
-      "room_id": "exam_west_inner_1_14",
-      "x1": 33.08,
-      "y1": 34.45,
-      "x2": 33.08,
-      "y2": 41.6,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_inner_1_14_s",
-      "room_id": "exam_west_inner_1_14",
-      "x1": 25.72,
-      "y1": 41.6,
-      "x2": 33.08,
-      "y2": 41.6,
+      "x1": 21.87,
+      "y1": 35.87,
+      "x2": 21.87,
+      "y2": 51.459999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 29.4,
+          "center": 47.4,
+          "width": 1.5
+        },
+        {
+          "center": 39.6,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_inner_1_14_n",
+      "room_id": "exam_west_inner_1_14",
+      "x1": 14.4,
+      "y1": 21.56,
+      "x2": 21.76,
+      "y2": 21.56,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 18.08,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_inner_1_14_s",
+      "room_id": "exam_west_inner_1_14",
+      "x1": 14.4,
+      "y1": 28.71,
+      "x2": 21.76,
+      "y2": 28.71,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 18.08,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_inner_1_14_e",
+      "room_id": "exam_west_inner_1_14",
+      "x1": 21.76,
+      "y1": 21.56,
+      "x2": 21.76,
+      "y2": 28.71,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 25.13,
           "width": 1.5
         }
       ]
@@ -1075,48 +1133,63 @@
     {
       "id": "wall_exam_west_inner_1_14_w",
       "room_id": "exam_west_inner_1_14",
-      "x1": 25.72,
-      "y1": 34.45,
-      "x2": 25.72,
-      "y2": 41.6,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_inner_2_15_n",
-      "room_id": "exam_west_inner_2_15",
-      "x1": 34.28,
-      "y1": 34.55,
-      "x2": 41.64,
-      "y2": 34.55,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_inner_2_15_e",
-      "room_id": "exam_west_inner_2_15",
-      "x1": 41.64,
-      "y1": 34.55,
-      "x2": 41.64,
-      "y2": 41.599999999999994,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_inner_2_15_s",
-      "room_id": "exam_west_inner_2_15",
-      "x1": 34.28,
-      "y1": 41.6,
-      "x2": 41.64,
-      "y2": 41.6,
+      "x1": 14.4,
+      "y1": 21.56,
+      "x2": 14.4,
+      "y2": 28.71,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 37.96,
+          "center": 25.19,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_inner_2_15_n",
+      "room_id": "exam_west_inner_2_15",
+      "x1": 14.4,
+      "y1": 28.82,
+      "x2": 21.76,
+      "y2": 28.82,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 18.08,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_inner_2_15_s",
+      "room_id": "exam_west_inner_2_15",
+      "x1": 14.4,
+      "y1": 35.87,
+      "x2": 21.76,
+      "y2": 35.87,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 18.08,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_inner_2_15_e",
+      "room_id": "exam_west_inner_2_15",
+      "x1": 21.76,
+      "y1": 28.82,
+      "x2": 21.76,
+      "y2": 35.87,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 32.29,
           "width": 1.5
         }
       ]
@@ -1124,48 +1197,63 @@
     {
       "id": "wall_exam_west_inner_2_15_w",
       "room_id": "exam_west_inner_2_15",
-      "x1": 34.28,
-      "y1": 34.55,
-      "x2": 34.28,
-      "y2": 41.599999999999994,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_inner_3_16_n",
-      "room_id": "exam_west_inner_3_16",
-      "x1": 42.84,
-      "y1": 34.34,
-      "x2": 50.2,
-      "y2": 34.34,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_inner_3_16_e",
-      "room_id": "exam_west_inner_3_16",
-      "x1": 50.2,
-      "y1": 34.34,
-      "x2": 50.2,
-      "y2": 41.6,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_west_inner_3_16_s",
-      "room_id": "exam_west_inner_3_16",
-      "x1": 42.84,
-      "y1": 41.6,
-      "x2": 50.2,
-      "y2": 41.6,
+      "x1": 14.4,
+      "y1": 28.82,
+      "x2": 14.4,
+      "y2": 35.87,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 46.52,
+          "center": 33.46,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_inner_3_16_n",
+      "room_id": "exam_west_inner_3_16",
+      "x1": 14.4,
+      "y1": 35.97,
+      "x2": 21.76,
+      "y2": 35.97,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 18.08,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_inner_3_16_s",
+      "room_id": "exam_west_inner_3_16",
+      "x1": 14.4,
+      "y1": 43.23,
+      "x2": 21.76,
+      "y2": 43.23,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 18.08,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_west_inner_3_16_e",
+      "room_id": "exam_west_inner_3_16",
+      "x1": 21.76,
+      "y1": 35.97,
+      "x2": 21.76,
+      "y2": 43.23,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 39.6,
           "width": 1.5
         }
       ]
@@ -1173,21 +1261,42 @@
     {
       "id": "wall_exam_west_inner_3_16_w",
       "room_id": "exam_west_inner_3_16",
-      "x1": 42.84,
-      "y1": 34.34,
-      "x2": 42.84,
-      "y2": 41.6,
+      "x1": 14.4,
+      "y1": 35.97,
+      "x2": 14.4,
+      "y2": 43.23,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 40.56,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_nurse_station_west_17_n",
       "room_id": "nurse_station_west_17",
-      "x1": 5.4,
-      "y1": 51.57,
-      "x2": 12.760000000000002,
-      "y2": 51.57,
+      "x1": 14.4,
+      "y1": 43.34,
+      "x2": 21.76,
+      "y2": 43.34,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 18.08,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_nurse_station_west_17_s",
+      "room_id": "nurse_station_west_17",
+      "x1": 14.4,
+      "y1": 51.45,
+      "x2": 21.76,
+      "y2": 51.45,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1195,26 +1304,15 @@
     {
       "id": "wall_nurse_station_west_17_e",
       "room_id": "nurse_station_west_17",
-      "x1": 12.760000000000002,
-      "y1": 51.57,
-      "x2": 12.760000000000002,
-      "y2": 59.68,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_nurse_station_west_17_s",
-      "room_id": "nurse_station_west_17",
-      "x1": 5.4,
-      "y1": 59.68,
-      "x2": 12.760000000000002,
-      "y2": 59.68,
+      "x1": 21.76,
+      "y1": 43.34,
+      "x2": 21.76,
+      "y2": 51.45,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 9.08,
+          "center": 47.4,
           "width": 1.5
         }
       ]
@@ -1222,48 +1320,63 @@
     {
       "id": "wall_nurse_station_west_17_w",
       "room_id": "nurse_station_west_17",
-      "x1": 5.4,
-      "y1": 51.57,
-      "x2": 5.4,
-      "y2": 59.68,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_breakroom_18_n",
-      "room_id": "breakroom_18",
-      "x1": 13.96,
-      "y1": 45.8,
-      "x2": 26.33,
-      "y2": 45.8,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_breakroom_18_e",
-      "room_id": "breakroom_18",
-      "x1": 26.33,
-      "y1": 45.8,
-      "x2": 26.33,
-      "y2": 59.68,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_breakroom_18_s",
-      "room_id": "breakroom_18",
-      "x1": 13.96,
-      "y1": 59.68,
-      "x2": 26.33,
-      "y2": 59.68,
+      "x1": 14.4,
+      "y1": 43.34,
+      "x2": 14.4,
+      "y2": 51.45,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 20.145,
+          "center": 48.2,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_breakroom_18_n",
+      "room_id": "breakroom_18",
+      "x1": 34.13,
+      "y1": 21.78,
+      "x2": 46.5,
+      "y2": 21.78,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 43.3,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_breakroom_18_s",
+      "room_id": "breakroom_18",
+      "x1": 34.13,
+      "y1": 35.660000000000004,
+      "x2": 46.5,
+      "y2": 35.660000000000004,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 40.31,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_breakroom_18_e",
+      "room_id": "breakroom_18",
+      "x1": 46.5,
+      "y1": 21.78,
+      "x2": 46.5,
+      "y2": 35.660000000000004,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 28.72,
           "width": 1.5
         }
       ]
@@ -1271,10 +1384,10 @@
     {
       "id": "wall_breakroom_18_w",
       "room_id": "breakroom_18",
-      "x1": 13.96,
-      "y1": 45.8,
-      "x2": 13.96,
-      "y2": 59.68,
+      "x1": 34.13,
+      "y1": 21.78,
+      "x2": 34.13,
+      "y2": 35.660000000000004,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1282,37 +1395,47 @@
     {
       "id": "wall_ultrasound_west_1_19_n",
       "room_id": "ultrasound_west_1_19",
-      "x1": 27.53,
-      "y1": 51.89,
-      "x2": 39.9,
-      "y2": 51.89,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_ultrasound_west_1_19_e",
-      "room_id": "ultrasound_west_1_19",
-      "x1": 39.9,
-      "y1": 51.89,
-      "x2": 39.9,
-      "y2": 59.68,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_ultrasound_west_1_19_s",
-      "room_id": "ultrasound_west_1_19",
-      "x1": 27.53,
-      "y1": 59.68,
-      "x2": 39.9,
-      "y2": 59.68,
+      "x1": 34.13,
+      "y1": 35.76,
+      "x2": 46.5,
+      "y2": 35.76,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 33.715,
+          "center": 40.31,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_ultrasound_west_1_19_s",
+      "room_id": "ultrasound_west_1_19",
+      "x1": 34.13,
+      "y1": 43.55,
+      "x2": 46.5,
+      "y2": 43.55,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 40.31,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_ultrasound_west_1_19_e",
+      "room_id": "ultrasound_west_1_19",
+      "x1": 46.5,
+      "y1": 35.76,
+      "x2": 46.5,
+      "y2": 43.55,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 39.66,
           "width": 1.5
         }
       ]
@@ -1320,21 +1443,42 @@
     {
       "id": "wall_ultrasound_west_1_19_w",
       "room_id": "ultrasound_west_1_19",
-      "x1": 27.53,
-      "y1": 51.89,
-      "x2": 27.53,
-      "y2": 59.68,
+      "x1": 34.13,
+      "y1": 35.76,
+      "x2": 34.13,
+      "y2": 43.55,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 39.66,
+          "width": 1.8
+        }
+      ]
     },
     {
       "id": "wall_ultrasound_west_2_20_n",
       "room_id": "ultrasound_west_2_20",
-      "x1": 41.1,
-      "y1": 51.89,
-      "x2": 53.47,
-      "y2": 51.89,
+      "x1": 34.13,
+      "y1": 43.66,
+      "x2": 46.5,
+      "y2": 43.66,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 40.31,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_ultrasound_west_2_20_s",
+      "room_id": "ultrasound_west_2_20",
+      "x1": 34.13,
+      "y1": 51.449999999999996,
+      "x2": 46.5,
+      "y2": 51.449999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1342,26 +1486,15 @@
     {
       "id": "wall_ultrasound_west_2_20_e",
       "room_id": "ultrasound_west_2_20",
-      "x1": 53.47,
-      "y1": 51.89,
-      "x2": 53.47,
-      "y2": 59.68,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_ultrasound_west_2_20_s",
-      "room_id": "ultrasound_west_2_20",
-      "x1": 41.1,
-      "y1": 59.68,
-      "x2": 53.47,
-      "y2": 59.68,
+      "x1": 46.5,
+      "y1": 43.66,
+      "x2": 46.5,
+      "y2": 51.449999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 47.285,
+          "center": 47.55,
           "width": 1.5
         }
       ]
@@ -1369,10 +1502,10 @@
     {
       "id": "wall_ultrasound_west_2_20_w",
       "room_id": "ultrasound_west_2_20",
-      "x1": 41.1,
-      "y1": 51.89,
-      "x2": 41.1,
-      "y2": 59.68,
+      "x1": 34.13,
+      "y1": 43.66,
+      "x2": 34.13,
+      "y2": 51.449999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1380,108 +1513,149 @@
     {
       "id": "wall_records_21_n",
       "room_id": "records_21",
-      "x1": 54.67,
-      "y1": 45.8,
-      "x2": 67.04,
-      "y2": 45.8,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_records_21_e",
-      "room_id": "records_21",
-      "x1": 67.04,
-      "y1": 45.8,
-      "x2": 67.04,
-      "y2": 59.68,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_records_21_s",
-      "room_id": "records_21",
-      "x1": 54.67,
-      "y1": 59.68,
-      "x2": 67.04,
-      "y2": 59.68,
+      "x1": 46.72,
+      "y1": 21.78,
+      "x2": 59.089999999999996,
+      "y2": 21.78,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 60.855,
+          "center": 50.03,
           "width": 1.5
         }
       ]
     },
     {
-      "id": "wall_records_21_w",
+      "id": "wall_records_21_s",
       "room_id": "records_21",
-      "x1": 54.67,
-      "y1": 45.8,
-      "x2": 54.67,
-      "y2": 59.68,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_laboratory_22_n",
-      "room_id": "laboratory_22",
-      "x1": 5.4,
-      "y1": 64.74,
-      "x2": 17.77,
-      "y2": 64.74,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_laboratory_22_e",
-      "room_id": "laboratory_22",
-      "x1": 17.77,
-      "y1": 64.74,
-      "x2": 17.77,
-      "y2": 72.53,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_laboratory_22_s",
-      "room_id": "laboratory_22",
-      "x1": 5.4,
-      "y1": 72.53,
-      "x2": 17.77,
-      "y2": 72.53,
+      "x1": 46.72,
+      "y1": 35.660000000000004,
+      "x2": 59.089999999999996,
+      "y2": 35.660000000000004,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 11.585,
+          "center": 52.91,
           "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_records_21_e",
+      "room_id": "records_21",
+      "x1": 59.089999999999996,
+      "y1": 21.78,
+      "x2": 59.089999999999996,
+      "y2": 35.660000000000004,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_records_21_w",
+      "room_id": "records_21",
+      "x1": 46.72,
+      "y1": 21.78,
+      "x2": 46.72,
+      "y2": 35.660000000000004,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 28.72,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_laboratory_22_n",
+      "room_id": "laboratory_22",
+      "x1": 46.72,
+      "y1": 35.76,
+      "x2": 59.089999999999996,
+      "y2": 35.76,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 52.91,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_laboratory_22_s",
+      "room_id": "laboratory_22",
+      "x1": 46.72,
+      "y1": 43.55,
+      "x2": 59.089999999999996,
+      "y2": 43.55,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 52.91,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_laboratory_22_e",
+      "room_id": "laboratory_22",
+      "x1": 59.089999999999996,
+      "y1": 35.76,
+      "x2": 59.089999999999996,
+      "y2": 43.55,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 39.66,
+          "width": 1.8
         }
       ]
     },
     {
       "id": "wall_laboratory_22_w",
       "room_id": "laboratory_22",
-      "x1": 5.4,
-      "y1": 64.74,
-      "x2": 5.4,
-      "y2": 72.53,
+      "x1": 46.72,
+      "y1": 35.76,
+      "x2": 46.72,
+      "y2": 43.55,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 39.66,
+          "width": 1.5
+        }
+      ]
     },
     {
       "id": "wall_treatment_central_23_n",
       "room_id": "treatment_central_23",
-      "x1": 18.97,
-      "y1": 64.74,
-      "x2": 31.339999999999996,
-      "y2": 64.74,
+      "x1": 46.72,
+      "y1": 43.66,
+      "x2": 59.089999999999996,
+      "y2": 43.66,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 52.91,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_treatment_central_23_s",
+      "room_id": "treatment_central_23",
+      "x1": 46.72,
+      "y1": 51.449999999999996,
+      "x2": 59.089999999999996,
+      "y2": 51.449999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1489,59 +1663,37 @@
     {
       "id": "wall_treatment_central_23_e",
       "room_id": "treatment_central_23",
-      "x1": 31.339999999999996,
-      "y1": 64.74,
-      "x2": 31.339999999999996,
-      "y2": 72.53,
+      "x1": 59.089999999999996,
+      "y1": 43.66,
+      "x2": 59.089999999999996,
+      "y2": 51.449999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_treatment_central_23_s",
+      "id": "wall_treatment_central_23_w",
       "room_id": "treatment_central_23",
-      "x1": 18.97,
-      "y1": 72.53,
-      "x2": 31.339999999999996,
-      "y2": 72.53,
+      "x1": 46.72,
+      "y1": 43.66,
+      "x2": 46.72,
+      "y2": 51.449999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 25.155,
+          "center": 47.55,
           "width": 1.5
         }
       ]
     },
     {
-      "id": "wall_treatment_central_23_w",
-      "room_id": "treatment_central_23",
-      "x1": 18.97,
-      "y1": 64.74,
-      "x2": 18.97,
-      "y2": 72.53,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
       "id": "wall_counseling_24_n",
       "room_id": "counseling_24",
-      "x1": 32.54,
-      "y1": 63.88,
-      "x2": 49.39,
-      "y2": 63.88,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_counseling_24_e",
-      "room_id": "counseling_24",
-      "x1": 49.39,
-      "y1": 63.88,
-      "x2": 49.39,
-      "y2": 72.53,
+      "x1": 62.51,
+      "y1": 21.78,
+      "x2": 79.36,
+      "y2": 21.78,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1549,26 +1701,37 @@
     {
       "id": "wall_counseling_24_s",
       "room_id": "counseling_24",
-      "x1": 32.54,
-      "y1": 72.53,
-      "x2": 49.39,
-      "y2": 72.53,
+      "x1": 62.51,
+      "y1": 30.43,
+      "x2": 79.36,
+      "y2": 30.43,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 40.965,
+          "center": 70.94,
           "width": 1.5
         }
       ]
     },
     {
+      "id": "wall_counseling_24_e",
+      "room_id": "counseling_24",
+      "x1": 79.36,
+      "y1": 21.78,
+      "x2": 79.36,
+      "y2": 30.43,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
       "id": "wall_counseling_24_w",
       "room_id": "counseling_24",
-      "x1": 32.54,
-      "y1": 63.88,
-      "x2": 32.54,
-      "y2": 72.53,
+      "x1": 62.51,
+      "y1": 21.78,
+      "x2": 62.51,
+      "y2": 30.43,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1576,97 +1739,117 @@
     {
       "id": "wall_office_east_1_25_n",
       "room_id": "office_east_1_25",
-      "x1": 50.59,
-      "y1": 65.27,
-      "x2": 67.44,
-      "y2": 65.27,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_office_east_1_25_e",
-      "room_id": "office_east_1_25",
-      "x1": 67.44,
-      "y1": 65.27,
-      "x2": 67.44,
-      "y2": 72.53,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_office_east_1_25_s",
-      "room_id": "office_east_1_25",
-      "x1": 50.59,
-      "y1": 72.53,
-      "x2": 67.44,
-      "y2": 72.53,
+      "x1": 62.51,
+      "y1": 30.53,
+      "x2": 79.36,
+      "y2": 30.53,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 59.015,
+          "center": 70.94,
           "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_office_east_1_25_s",
+      "room_id": "office_east_1_25",
+      "x1": 62.51,
+      "y1": 37.79,
+      "x2": 79.36,
+      "y2": 37.79,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 70.94,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_office_east_1_25_e",
+      "room_id": "office_east_1_25",
+      "x1": 79.36,
+      "y1": 30.53,
+      "x2": 79.36,
+      "y2": 37.79,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 34.16,
+          "width": 1.8
         }
       ]
     },
     {
       "id": "wall_office_east_1_25_w",
       "room_id": "office_east_1_25",
-      "x1": 50.59,
-      "y1": 65.27,
-      "x2": 50.59,
-      "y2": 72.53,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_office_east_2_26_n",
-      "room_id": "office_east_2_26",
-      "x1": 68.64,
-      "y1": 65.59,
-      "x2": 85.49000000000001,
-      "y2": 65.59,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_office_east_2_26_e",
-      "room_id": "office_east_2_26",
-      "x1": 85.49000000000001,
-      "y1": 65.59,
-      "x2": 85.49000000000001,
-      "y2": 72.53,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_office_east_2_26_s",
-      "room_id": "office_east_2_26",
-      "x1": 68.64,
-      "y1": 72.53,
-      "x2": 85.49000000000001,
-      "y2": 72.53,
+      "x1": 62.51,
+      "y1": 30.53,
+      "x2": 62.51,
+      "y2": 37.79,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 77.065,
+          "center": 34.16,
+          "width": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_office_east_2_26_n",
+      "room_id": "office_east_2_26",
+      "x1": 62.51,
+      "y1": 37.9,
+      "x2": 79.36,
+      "y2": 37.9,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 70.94,
           "width": 1.5
         }
       ]
     },
     {
+      "id": "wall_office_east_2_26_s",
+      "room_id": "office_east_2_26",
+      "x1": 62.51,
+      "y1": 44.839999999999996,
+      "x2": 79.36,
+      "y2": 44.839999999999996,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 70.94,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_office_east_2_26_e",
+      "room_id": "office_east_2_26",
+      "x1": 79.36,
+      "y1": 37.9,
+      "x2": 79.36,
+      "y2": 44.839999999999996,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
       "id": "wall_office_east_2_26_w",
       "room_id": "office_east_2_26",
-      "x1": 68.64,
-      "y1": 65.59,
-      "x2": 68.64,
-      "y2": 72.53,
+      "x1": 62.51,
+      "y1": 37.9,
+      "x2": 62.51,
+      "y2": 44.839999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1674,10 +1857,26 @@
     {
       "id": "wall_storage_and_housekeeping_27_n",
       "room_id": "storage_and_housekeeping_27",
-      "x1": 5.4,
-      "y1": 78.12,
-      "x2": 22.25,
-      "y2": 78.12,
+      "x1": 62.51,
+      "y1": 44.94,
+      "x2": 79.36,
+      "y2": 44.94,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 70.94,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_storage_and_housekeeping_27_s",
+      "room_id": "storage_and_housekeeping_27",
+      "x1": 62.51,
+      "y1": 51.66,
+      "x2": 79.36,
+      "y2": 51.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1685,37 +1884,21 @@
     {
       "id": "wall_storage_and_housekeeping_27_e",
       "room_id": "storage_and_housekeeping_27",
-      "x1": 22.25,
-      "y1": 78.12,
-      "x2": 22.25,
-      "y2": 84.84,
+      "x1": 79.36,
+      "y1": 44.94,
+      "x2": 79.36,
+      "y2": 51.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_storage_and_housekeeping_27_s",
-      "room_id": "storage_and_housekeeping_27",
-      "x1": 5.4,
-      "y1": 84.84,
-      "x2": 22.25,
-      "y2": 84.84,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 13.825,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_storage_and_housekeeping_27_w",
       "room_id": "storage_and_housekeeping_27",
-      "x1": 5.4,
-      "y1": 78.12,
-      "x2": 5.4,
-      "y2": 84.84,
+      "x1": 62.51,
+      "y1": 44.94,
+      "x2": 62.51,
+      "y2": 51.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1723,21 +1906,10 @@
     {
       "id": "wall_nurse_station_east_28_n",
       "room_id": "nurse_station_east_28",
-      "x1": 23.450000000000003,
-      "y1": 76.73,
-      "x2": 33.160000000000004,
-      "y2": 76.73,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_nurse_station_east_28_e",
-      "room_id": "nurse_station_east_28",
-      "x1": 33.160000000000004,
-      "y1": 76.73,
-      "x2": 33.160000000000004,
-      "y2": 84.84,
+      "x1": 69.65,
+      "y1": 13.45,
+      "x2": 79.36000000000001,
+      "y2": 13.45,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1745,48 +1917,53 @@
     {
       "id": "wall_nurse_station_east_28_s",
       "room_id": "nurse_station_east_28",
-      "x1": 23.450000000000003,
-      "y1": 84.84,
-      "x2": 33.160000000000004,
-      "y2": 84.84,
+      "x1": 69.65,
+      "y1": 21.56,
+      "x2": 79.36000000000001,
+      "y2": 21.56,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_nurse_station_east_28_e",
+      "room_id": "nurse_station_east_28",
+      "x1": 79.36000000000001,
+      "y1": 13.45,
+      "x2": 79.36000000000001,
+      "y2": 21.56,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 28.305,
-          "width": 1.5
+          "center": 17.5,
+          "width": 1.8
         }
       ]
     },
     {
       "id": "wall_nurse_station_east_28_w",
       "room_id": "nurse_station_east_28",
-      "x1": 23.450000000000003,
-      "y1": 76.73,
-      "x2": 23.450000000000003,
-      "y2": 84.84,
+      "x1": 69.65,
+      "y1": 13.45,
+      "x2": 69.65,
+      "y2": 21.56,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
-      "openings": []
+      "openings": [
+        {
+          "center": 17.5,
+          "width": 1.8
+        }
+      ]
     },
     {
       "id": "wall_doctor_s_office_ne_29_n",
       "room_id": "doctor_s_office_ne_29",
-      "x1": 34.36,
-      "y1": 78.01,
-      "x2": 44.81,
-      "y2": 78.01,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_doctor_s_office_ne_29_e",
-      "room_id": "doctor_s_office_ne_29",
-      "x1": 44.81,
-      "y1": 78.01,
-      "x2": 44.81,
-      "y2": 84.84,
+      "x1": 79.04,
+      "y1": 3.42,
+      "x2": 89.49000000000001,
+      "y2": 3.42,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1794,48 +1971,48 @@
     {
       "id": "wall_doctor_s_office_ne_29_s",
       "room_id": "doctor_s_office_ne_29",
-      "x1": 34.36,
-      "y1": 84.84,
-      "x2": 44.81,
-      "y2": 84.84,
+      "x1": 79.04,
+      "y1": 10.25,
+      "x2": 89.49000000000001,
+      "y2": 10.25,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_doctor_s_office_ne_29_e",
+      "room_id": "doctor_s_office_ne_29",
+      "x1": 89.49000000000001,
+      "y1": 3.42,
+      "x2": 89.49000000000001,
+      "y2": 10.25,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_doctor_s_office_ne_29_w",
+      "room_id": "doctor_s_office_ne_29",
+      "x1": 79.04,
+      "y1": 3.42,
+      "x2": 79.04,
+      "y2": 10.25,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 39.585,
+          "center": 6.83,
           "width": 1.5
         }
       ]
     },
     {
-      "id": "wall_doctor_s_office_ne_29_w",
-      "room_id": "doctor_s_office_ne_29",
-      "x1": 34.36,
-      "y1": 78.01,
-      "x2": 34.36,
-      "y2": 84.84,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
       "id": "wall_exam_east_upper_30_n",
       "room_id": "exam_east_upper_30",
-      "x1": 46.01,
-      "y1": 78.01,
-      "x2": 60.3,
-      "y2": 78.01,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": []
-    },
-    {
-      "id": "wall_exam_east_upper_30_e",
-      "room_id": "exam_east_upper_30",
-      "x1": 60.3,
-      "y1": 78.01,
-      "x2": 60.3,
-      "y2": 84.84,
+      "x1": 64.75,
+      "y1": 3.42,
+      "x2": 79.03999999999999,
+      "y2": 3.42,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1843,15 +2020,26 @@
     {
       "id": "wall_exam_east_upper_30_s",
       "room_id": "exam_east_upper_30",
-      "x1": 46.01,
-      "y1": 84.84,
-      "x2": 60.3,
-      "y2": 84.84,
+      "x1": 64.75,
+      "y1": 10.25,
+      "x2": 79.03999999999999,
+      "y2": 10.25,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": []
+    },
+    {
+      "id": "wall_exam_east_upper_30_e",
+      "room_id": "exam_east_upper_30",
+      "x1": 79.03999999999999,
+      "y1": 3.42,
+      "x2": 79.03999999999999,
+      "y2": 10.25,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": [
         {
-          "center": 53.155,
+          "center": 6.83,
           "width": 1.5
         }
       ]
@@ -1859,10 +2047,10 @@
     {
       "id": "wall_exam_east_upper_30_w",
       "room_id": "exam_east_upper_30",
-      "x1": 46.01,
-      "y1": 78.01,
-      "x2": 46.01,
-      "y2": 84.84,
+      "x1": 64.75,
+      "y1": 3.42,
+      "x2": 64.75,
+      "y2": 10.25,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1870,10 +2058,26 @@
     {
       "id": "wall_exam_east_side_31_n",
       "room_id": "exam_east_side_31",
-      "x1": 61.5,
-      "y1": 77.79,
-      "x2": 69.69,
-      "y2": 77.79,
+      "x1": 81.3,
+      "y1": 10.46,
+      "x2": 89.49,
+      "y2": 10.46,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 85.395,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_east_side_31_s",
+      "room_id": "exam_east_side_31",
+      "x1": 81.3,
+      "y1": 17.51,
+      "x2": 89.49,
+      "y2": 17.51,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1881,37 +2085,21 @@
     {
       "id": "wall_exam_east_side_31_e",
       "room_id": "exam_east_side_31",
-      "x1": 69.69,
-      "y1": 77.79,
-      "x2": 69.69,
-      "y2": 84.84,
+      "x1": 89.49,
+      "y1": 10.46,
+      "x2": 89.49,
+      "y2": 17.51,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_exam_east_side_31_s",
-      "room_id": "exam_east_side_31",
-      "x1": 61.5,
-      "y1": 84.84,
-      "x2": 69.69,
-      "y2": 84.84,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 65.595,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_exam_east_side_31_w",
       "room_id": "exam_east_side_31",
-      "x1": 61.5,
-      "y1": 77.79,
-      "x2": 61.5,
-      "y2": 84.84,
+      "x1": 81.3,
+      "y1": 10.46,
+      "x2": 81.3,
+      "y2": 17.51,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1919,10 +2107,26 @@
     {
       "id": "wall_doctor_s_office_east_mid_32_n",
       "room_id": "doctor_s_office_east_mid_32",
-      "x1": 5.4,
-      "y1": 89.04,
-      "x2": 13.59,
-      "y2": 89.04,
+      "x1": 81.3,
+      "y1": 21.67,
+      "x2": 89.49,
+      "y2": 21.67,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 85.395,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_doctor_s_office_east_mid_32_s",
+      "room_id": "doctor_s_office_east_mid_32",
+      "x1": 81.3,
+      "y1": 30.85,
+      "x2": 89.49,
+      "y2": 30.85,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1930,37 +2134,21 @@
     {
       "id": "wall_doctor_s_office_east_mid_32_e",
       "room_id": "doctor_s_office_east_mid_32",
-      "x1": 13.59,
-      "y1": 89.04,
-      "x2": 13.59,
-      "y2": 98.22,
+      "x1": 89.49,
+      "y1": 21.67,
+      "x2": 89.49,
+      "y2": 30.85,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_doctor_s_office_east_mid_32_s",
-      "room_id": "doctor_s_office_east_mid_32",
-      "x1": 5.4,
-      "y1": 98.22,
-      "x2": 13.59,
-      "y2": 98.22,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 9.495,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_doctor_s_office_east_mid_32_w",
       "room_id": "doctor_s_office_east_mid_32",
-      "x1": 5.4,
-      "y1": 89.04,
-      "x2": 5.4,
-      "y2": 98.22,
+      "x1": 81.3,
+      "y1": 21.67,
+      "x2": 81.3,
+      "y2": 30.85,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1968,10 +2156,26 @@
     {
       "id": "wall_exam_east_mid_33_n",
       "room_id": "exam_east_mid_33",
-      "x1": 14.79,
-      "y1": 91.6,
-      "x2": 22.979999999999997,
-      "y2": 91.6,
+      "x1": 81.3,
+      "y1": 31.06,
+      "x2": 89.49,
+      "y2": 31.06,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 85.395,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_east_mid_33_s",
+      "room_id": "exam_east_mid_33",
+      "x1": 81.3,
+      "y1": 37.68,
+      "x2": 89.49,
+      "y2": 37.68,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -1979,37 +2183,21 @@
     {
       "id": "wall_exam_east_mid_33_e",
       "room_id": "exam_east_mid_33",
-      "x1": 22.979999999999997,
-      "y1": 91.6,
-      "x2": 22.979999999999997,
-      "y2": 98.22,
+      "x1": 89.49,
+      "y1": 31.06,
+      "x2": 89.49,
+      "y2": 37.68,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_exam_east_mid_33_s",
-      "room_id": "exam_east_mid_33",
-      "x1": 14.79,
-      "y1": 98.22,
-      "x2": 22.979999999999997,
-      "y2": 98.22,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 18.885,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_exam_east_mid_33_w",
       "room_id": "exam_east_mid_33",
-      "x1": 14.79,
-      "y1": 91.6,
-      "x2": 14.79,
-      "y2": 98.22,
+      "x1": 81.3,
+      "y1": 31.06,
+      "x2": 81.3,
+      "y2": 37.68,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2017,10 +2205,26 @@
     {
       "id": "wall_exam_east_lower_1_34_n",
       "room_id": "exam_east_lower_1_34",
-      "x1": 24.18,
-      "y1": 91.28,
-      "x2": 32.37,
-      "y2": 91.28,
+      "x1": 81.3,
+      "y1": 37.9,
+      "x2": 89.49,
+      "y2": 37.9,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 85.395,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_east_lower_1_34_s",
+      "room_id": "exam_east_lower_1_34",
+      "x1": 81.3,
+      "y1": 44.839999999999996,
+      "x2": 89.49,
+      "y2": 44.839999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2028,37 +2232,21 @@
     {
       "id": "wall_exam_east_lower_1_34_e",
       "room_id": "exam_east_lower_1_34",
-      "x1": 32.37,
-      "y1": 91.28,
-      "x2": 32.37,
-      "y2": 98.22,
+      "x1": 89.49,
+      "y1": 37.9,
+      "x2": 89.49,
+      "y2": 44.839999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_exam_east_lower_1_34_s",
-      "room_id": "exam_east_lower_1_34",
-      "x1": 24.18,
-      "y1": 98.22,
-      "x2": 32.37,
-      "y2": 98.22,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 28.275,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_exam_east_lower_1_34_w",
       "room_id": "exam_east_lower_1_34",
-      "x1": 24.18,
-      "y1": 91.28,
-      "x2": 24.18,
-      "y2": 98.22,
+      "x1": 81.3,
+      "y1": 37.9,
+      "x2": 81.3,
+      "y2": 44.839999999999996,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2066,10 +2254,26 @@
     {
       "id": "wall_exam_east_lower_2_35_n",
       "room_id": "exam_east_lower_2_35",
-      "x1": 33.57,
-      "y1": 91.5,
-      "x2": 41.76,
-      "y2": 91.5,
+      "x1": 81.3,
+      "y1": 44.94,
+      "x2": 89.49,
+      "y2": 44.94,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 85.395,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_east_lower_2_35_s",
+      "room_id": "exam_east_lower_2_35",
+      "x1": 81.3,
+      "y1": 51.66,
+      "x2": 89.49,
+      "y2": 51.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2077,37 +2281,21 @@
     {
       "id": "wall_exam_east_lower_2_35_e",
       "room_id": "exam_east_lower_2_35",
-      "x1": 41.76,
-      "y1": 91.5,
-      "x2": 41.76,
-      "y2": 98.22,
+      "x1": 89.49,
+      "y1": 44.94,
+      "x2": 89.49,
+      "y2": 51.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_exam_east_lower_2_35_s",
-      "room_id": "exam_east_lower_2_35",
-      "x1": 33.57,
-      "y1": 98.22,
-      "x2": 41.76,
-      "y2": 98.22,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 37.665,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_exam_east_lower_2_35_w",
       "room_id": "exam_east_lower_2_35",
-      "x1": 33.57,
-      "y1": 91.5,
-      "x2": 33.57,
-      "y2": 98.22,
+      "x1": 81.3,
+      "y1": 44.94,
+      "x2": 81.3,
+      "y2": 51.66,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2115,10 +2303,26 @@
     {
       "id": "wall_doctor_s_office_south_36_n",
       "room_id": "doctor_s_office_south_36",
-      "x1": 42.96,
-      "y1": 91.17,
-      "x2": 53.31,
-      "y2": 91.17,
+      "x1": 4.16,
+      "y1": 54.66,
+      "x2": 14.51,
+      "y2": 54.66,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 9.335,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_doctor_s_office_south_36_s",
+      "room_id": "doctor_s_office_south_36",
+      "x1": 4.16,
+      "y1": 61.709999999999994,
+      "x2": 14.51,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2126,37 +2330,21 @@
     {
       "id": "wall_doctor_s_office_south_36_e",
       "room_id": "doctor_s_office_south_36",
-      "x1": 53.31,
-      "y1": 91.17,
-      "x2": 53.31,
-      "y2": 98.22,
+      "x1": 14.51,
+      "y1": 54.66,
+      "x2": 14.51,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_doctor_s_office_south_36_s",
-      "room_id": "doctor_s_office_south_36",
-      "x1": 42.96,
-      "y1": 98.22,
-      "x2": 53.31,
-      "y2": 98.22,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 48.135,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_doctor_s_office_south_36_w",
       "room_id": "doctor_s_office_south_36",
-      "x1": 42.96,
-      "y1": 91.17,
-      "x2": 42.96,
-      "y2": 98.22,
+      "x1": 4.16,
+      "y1": 54.66,
+      "x2": 4.16,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2164,10 +2352,26 @@
     {
       "id": "wall_exam_south_37_n",
       "room_id": "exam_south_37",
-      "x1": 5.4,
-      "y1": 102.42,
-      "x2": 12.55,
-      "y2": 102.42,
+      "x1": 14.61,
+      "y1": 54.66,
+      "x2": 21.759999999999998,
+      "y2": 54.66,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 18.185,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_south_37_s",
+      "room_id": "exam_south_37",
+      "x1": 14.61,
+      "y1": 61.709999999999994,
+      "x2": 21.759999999999998,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2175,37 +2379,21 @@
     {
       "id": "wall_exam_south_37_e",
       "room_id": "exam_south_37",
-      "x1": 12.55,
-      "y1": 102.42,
-      "x2": 12.55,
-      "y2": 109.47,
+      "x1": 21.759999999999998,
+      "y1": 54.66,
+      "x2": 21.759999999999998,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_exam_south_37_s",
-      "room_id": "exam_south_37",
-      "x1": 5.4,
-      "y1": 109.47,
-      "x2": 12.55,
-      "y2": 109.47,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 8.975,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_exam_south_37_w",
       "room_id": "exam_south_37",
-      "x1": 5.4,
-      "y1": 102.42,
-      "x2": 5.4,
-      "y2": 109.47,
+      "x1": 14.61,
+      "y1": 54.66,
+      "x2": 14.61,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2213,10 +2401,26 @@
     {
       "id": "wall_exam_south_38_n",
       "room_id": "exam_south_38",
-      "x1": 13.75,
-      "y1": 102.42,
-      "x2": 20.9,
-      "y2": 102.42,
+      "x1": 21.87,
+      "y1": 54.66,
+      "x2": 29.020000000000003,
+      "y2": 54.66,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 25.445,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_south_38_s",
+      "room_id": "exam_south_38",
+      "x1": 21.87,
+      "y1": 61.709999999999994,
+      "x2": 29.020000000000003,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2224,37 +2428,21 @@
     {
       "id": "wall_exam_south_38_e",
       "room_id": "exam_south_38",
-      "x1": 20.9,
-      "y1": 102.42,
-      "x2": 20.9,
-      "y2": 109.47,
+      "x1": 29.020000000000003,
+      "y1": 54.66,
+      "x2": 29.020000000000003,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_exam_south_38_s",
-      "room_id": "exam_south_38",
-      "x1": 13.75,
-      "y1": 109.47,
-      "x2": 20.9,
-      "y2": 109.47,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 17.325,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_exam_south_38_w",
       "room_id": "exam_south_38",
-      "x1": 13.75,
-      "y1": 102.42,
-      "x2": 13.75,
-      "y2": 109.47,
+      "x1": 21.87,
+      "y1": 54.66,
+      "x2": 21.87,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2262,10 +2450,26 @@
     {
       "id": "wall_exam_south_39_n",
       "room_id": "exam_south_39",
-      "x1": 22.1,
-      "y1": 102.42,
-      "x2": 29.25,
-      "y2": 102.42,
+      "x1": 29.13,
+      "y1": 54.66,
+      "x2": 36.28,
+      "y2": 54.66,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 32.705,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_south_39_s",
+      "room_id": "exam_south_39",
+      "x1": 29.13,
+      "y1": 61.709999999999994,
+      "x2": 36.28,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2273,37 +2477,21 @@
     {
       "id": "wall_exam_south_39_e",
       "room_id": "exam_south_39",
-      "x1": 29.25,
-      "y1": 102.42,
-      "x2": 29.25,
-      "y2": 109.47,
+      "x1": 36.28,
+      "y1": 54.66,
+      "x2": 36.28,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_exam_south_39_s",
-      "room_id": "exam_south_39",
-      "x1": 22.1,
-      "y1": 109.47,
-      "x2": 29.25,
-      "y2": 109.47,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 25.675,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_exam_south_39_w",
       "room_id": "exam_south_39",
-      "x1": 22.1,
-      "y1": 102.42,
-      "x2": 22.1,
-      "y2": 109.47,
+      "x1": 29.13,
+      "y1": 54.66,
+      "x2": 29.13,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2311,10 +2499,26 @@
     {
       "id": "wall_doctor_s_office_south_40_n",
       "room_id": "doctor_s_office_south_40",
-      "x1": 30.450000000000003,
-      "y1": 102.42,
-      "x2": 38.56,
-      "y2": 102.42,
+      "x1": 36.39,
+      "y1": 54.66,
+      "x2": 44.5,
+      "y2": 54.66,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 40.445,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_doctor_s_office_south_40_s",
+      "room_id": "doctor_s_office_south_40",
+      "x1": 36.39,
+      "y1": 61.709999999999994,
+      "x2": 44.5,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2322,37 +2526,21 @@
     {
       "id": "wall_doctor_s_office_south_40_e",
       "room_id": "doctor_s_office_south_40",
-      "x1": 38.56,
-      "y1": 102.42,
-      "x2": 38.56,
-      "y2": 109.47,
+      "x1": 44.5,
+      "y1": 54.66,
+      "x2": 44.5,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_doctor_s_office_south_40_s",
-      "room_id": "doctor_s_office_south_40",
-      "x1": 30.450000000000003,
-      "y1": 109.47,
-      "x2": 38.56,
-      "y2": 109.47,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 34.505,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_doctor_s_office_south_40_w",
       "room_id": "doctor_s_office_south_40",
-      "x1": 30.450000000000003,
-      "y1": 102.42,
-      "x2": 30.450000000000003,
-      "y2": 109.47,
+      "x1": 36.39,
+      "y1": 54.66,
+      "x2": 36.39,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2360,10 +2548,26 @@
     {
       "id": "wall_doctor_s_office_south_41_n",
       "room_id": "doctor_s_office_south_41",
-      "x1": 39.760000000000005,
-      "y1": 102.42,
-      "x2": 51.92,
-      "y2": 102.42,
+      "x1": 44.61,
+      "y1": 54.66,
+      "x2": 56.769999999999996,
+      "y2": 54.66,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 50.69,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_doctor_s_office_south_41_s",
+      "room_id": "doctor_s_office_south_41",
+      "x1": 44.61,
+      "y1": 61.709999999999994,
+      "x2": 56.769999999999996,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2371,37 +2575,21 @@
     {
       "id": "wall_doctor_s_office_south_41_e",
       "room_id": "doctor_s_office_south_41",
-      "x1": 51.92,
-      "y1": 102.42,
-      "x2": 51.92,
-      "y2": 109.47,
+      "x1": 56.769999999999996,
+      "y1": 54.66,
+      "x2": 56.769999999999996,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_doctor_s_office_south_41_s",
-      "room_id": "doctor_s_office_south_41",
-      "x1": 39.760000000000005,
-      "y1": 109.47,
-      "x2": 51.92,
-      "y2": 109.47,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 45.84,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_doctor_s_office_south_41_w",
       "room_id": "doctor_s_office_south_41",
-      "x1": 39.760000000000005,
-      "y1": 102.42,
-      "x2": 39.760000000000005,
-      "y2": 109.47,
+      "x1": 44.61,
+      "y1": 54.66,
+      "x2": 44.61,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2409,10 +2597,26 @@
     {
       "id": "wall_exam_south_42_n",
       "room_id": "exam_south_42",
-      "x1": 5.4,
-      "y1": 113.67,
-      "x2": 13.4,
-      "y2": 113.67,
+      "x1": 56.83,
+      "y1": 54.66,
+      "x2": 64.83,
+      "y2": 54.66,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 60.83,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_south_42_s",
+      "room_id": "exam_south_42",
+      "x1": 56.83,
+      "y1": 61.709999999999994,
+      "x2": 64.83,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2420,37 +2624,21 @@
     {
       "id": "wall_exam_south_42_e",
       "room_id": "exam_south_42",
-      "x1": 13.4,
-      "y1": 113.67,
-      "x2": 13.4,
-      "y2": 120.72,
+      "x1": 64.83,
+      "y1": 54.66,
+      "x2": 64.83,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_exam_south_42_s",
-      "room_id": "exam_south_42",
-      "x1": 5.4,
-      "y1": 120.72,
-      "x2": 13.4,
-      "y2": 120.72,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 9.4,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_exam_south_42_w",
       "room_id": "exam_south_42",
-      "x1": 5.4,
-      "y1": 113.67,
-      "x2": 5.4,
-      "y2": 120.72,
+      "x1": 56.83,
+      "y1": 54.66,
+      "x2": 56.83,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2458,10 +2646,26 @@
     {
       "id": "wall_exam_south_43_n",
       "room_id": "exam_south_43",
-      "x1": 14.6,
-      "y1": 113.67,
-      "x2": 22.5,
-      "y2": 113.67,
+      "x1": 64.94,
+      "y1": 54.66,
+      "x2": 72.84,
+      "y2": 54.66,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 68.89,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_south_43_s",
+      "room_id": "exam_south_43",
+      "x1": 64.94,
+      "y1": 61.709999999999994,
+      "x2": 72.84,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2469,37 +2673,21 @@
     {
       "id": "wall_exam_south_43_e",
       "room_id": "exam_south_43",
-      "x1": 22.5,
-      "y1": 113.67,
-      "x2": 22.5,
-      "y2": 120.72,
+      "x1": 72.84,
+      "y1": 54.66,
+      "x2": 72.84,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_exam_south_43_s",
-      "room_id": "exam_south_43",
-      "x1": 14.6,
-      "y1": 120.72,
-      "x2": 22.5,
-      "y2": 120.72,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 18.55,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_exam_south_43_w",
       "room_id": "exam_south_43",
-      "x1": 14.6,
-      "y1": 113.67,
-      "x2": 14.6,
-      "y2": 120.72,
+      "x1": 64.94,
+      "y1": 54.66,
+      "x2": 64.94,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2507,10 +2695,26 @@
     {
       "id": "wall_exam_south_44_n",
       "room_id": "exam_south_44",
-      "x1": 23.7,
-      "y1": 113.67,
-      "x2": 31.7,
-      "y2": 113.67,
+      "x1": 72.95,
+      "y1": 54.66,
+      "x2": 80.95,
+      "y2": 54.66,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 76.95,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_exam_south_44_s",
+      "room_id": "exam_south_44",
+      "x1": 72.95,
+      "y1": 61.709999999999994,
+      "x2": 80.95,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2518,37 +2722,21 @@
     {
       "id": "wall_exam_south_44_e",
       "room_id": "exam_south_44",
-      "x1": 31.7,
-      "y1": 113.67,
-      "x2": 31.7,
-      "y2": 120.72,
+      "x1": 80.95,
+      "y1": 54.66,
+      "x2": 80.95,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_exam_south_44_s",
-      "room_id": "exam_south_44",
-      "x1": 23.7,
-      "y1": 120.72,
-      "x2": 31.7,
-      "y2": 120.72,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 27.7,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_exam_south_44_w",
       "room_id": "exam_south_44",
-      "x1": 23.7,
-      "y1": 113.67,
-      "x2": 23.7,
-      "y2": 120.72,
+      "x1": 72.95,
+      "y1": 54.66,
+      "x2": 72.95,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2556,10 +2744,26 @@
     {
       "id": "wall_doctor_s_office_south_45_n",
       "room_id": "doctor_s_office_south_45",
-      "x1": 32.9,
-      "y1": 113.67,
-      "x2": 41.339999999999996,
-      "y2": 113.67,
+      "x1": 81.05,
+      "y1": 54.66,
+      "x2": 89.49,
+      "y2": 54.66,
+      "thickness": 0.18,
+      "material": "painted_masonry_or_gypsum",
+      "openings": [
+        {
+          "center": 85.27,
+          "width": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_doctor_s_office_south_45_s",
+      "room_id": "doctor_s_office_south_45",
+      "x1": 81.05,
+      "y1": 61.709999999999994,
+      "x2": 89.49,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2567,37 +2771,21 @@
     {
       "id": "wall_doctor_s_office_south_45_e",
       "room_id": "doctor_s_office_south_45",
-      "x1": 41.339999999999996,
-      "y1": 113.67,
-      "x2": 41.339999999999996,
-      "y2": 120.72,
+      "x1": 89.49,
+      "y1": 54.66,
+      "x2": 89.49,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
     },
     {
-      "id": "wall_doctor_s_office_south_45_s",
-      "room_id": "doctor_s_office_south_45",
-      "x1": 32.9,
-      "y1": 120.72,
-      "x2": 41.339999999999996,
-      "y2": 120.72,
-      "thickness": 0.18,
-      "material": "painted_masonry_or_gypsum",
-      "openings": [
-        {
-          "center": 37.12,
-          "width": 1.5
-        }
-      ]
-    },
-    {
       "id": "wall_doctor_s_office_south_45_w",
       "room_id": "doctor_s_office_south_45",
-      "x1": 32.9,
-      "y1": 113.67,
-      "x2": 32.9,
-      "y2": 120.72,
+      "x1": 81.05,
+      "y1": 54.66,
+      "x2": 81.05,
+      "y2": 61.709999999999994,
       "thickness": 0.18,
       "material": "painted_masonry_or_gypsum",
       "openings": []
@@ -2605,640 +2793,1176 @@
   ],
   "doors": [
     {
-      "id": "corridor_door_doctor_s_office_nw_1",
+      "id": "exterior_doctor_s_office_nw_1_n",
       "room_a": "doctor_s_office_nw_1",
       "room_b": null,
-      "x": 10.575,
-      "y": 8.43,
-      "width": 1.5,
-      "type": "corridor_access",
+      "x": 9.34,
+      "y": 3.42,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_nw_1_2",
+      "id": "door_doctor_s_office_nw_1_exam_west_upper_6",
+      "room_a": "doctor_s_office_nw_1",
+      "room_b": "exam_west_upper_6",
+      "x": 9.28,
+      "y": 10.25,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_doctor_s_office_nw_1_w",
+      "room_a": "doctor_s_office_nw_1",
+      "room_b": null,
+      "x": 4.16,
+      "y": 6.83,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_doctor_s_office_nw_1_exam_nw_1_2",
+      "room_a": "doctor_s_office_nw_1",
+      "room_b": "exam_nw_1_2",
+      "x": 14.51,
+      "y": 6.83,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_nw_1_2_doctor_s_office_nw_1",
       "room_a": "exam_nw_1_2",
-      "room_b": null,
-      "x": 20.525,
-      "y": 8.43,
+      "room_b": "doctor_s_office_nw_1",
+      "x": 14.61,
+      "y": 6.83,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_nw_2_3",
+      "id": "door_exam_nw_1_2_exam_nw_2_3",
+      "room_a": "exam_nw_1_2",
+      "room_b": "exam_nw_2_3",
+      "x": 21.76,
+      "y": 6.83,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_nw_2_3_exam_nw_1_2",
       "room_a": "exam_nw_2_3",
-      "room_b": null,
-      "x": 28.715,
-      "y": 8.43,
+      "room_b": "exam_nw_1_2",
+      "x": 21.87,
+      "y": 6.83,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_reception_4",
+      "id": "exterior_reception_4_n",
       "room_a": "reception_4",
       "room_b": null,
-      "x": 39.945,
-      "y": 8.43,
-      "width": 1.5,
-      "type": "corridor_access",
+      "x": 46.73,
+      "y": 13.02,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
       "status": "closed"
     },
     {
-      "id": "corridor_door_nurse_station_nw_5",
+      "id": "door_reception_4_records_21",
+      "room_a": "reception_4",
+      "room_b": "records_21",
+      "x": 50.03,
+      "y": 21.45,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_reception_4_w",
+      "room_a": "reception_4",
+      "room_b": null,
+      "x": 40.11,
+      "y": 17.23,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_reception_4_e",
+      "room_a": "reception_4",
+      "room_b": null,
+      "x": 53.34,
+      "y": 17.23,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_nurse_station_nw_5_exam_west_inner_1_14",
       "room_a": "nurse_station_nw_5",
-      "room_b": null,
-      "x": 54.855,
-      "y": 8.43,
+      "room_b": "exam_west_inner_1_14",
+      "x": 18.08,
+      "y": 21.56,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_west_upper_6",
+      "id": "door_nurse_station_nw_5_exam_west_upper_6",
+      "room_a": "nurse_station_nw_5",
+      "room_b": "exam_west_upper_6",
+      "x": 14.4,
+      "y": 15.48,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_west_upper_6_doctor_s_office_nw_1",
       "room_a": "exam_west_upper_6",
-      "room_b": null,
-      "x": 10.52,
-      "y": 21.81,
+      "room_b": "doctor_s_office_nw_1",
+      "x": 9.28,
+      "y": 10.46,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_doctor_s_office_west_mid_7",
+      "id": "door_exam_west_upper_6_nurse_station_nw_5",
+      "room_a": "exam_west_upper_6",
+      "room_b": "nurse_station_nw_5",
+      "x": 14.4,
+      "y": 15.48,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_doctor_s_office_west_mid_7_n",
       "room_a": "doctor_s_office_west_mid_7",
       "room_b": null,
-      "x": 21.96,
-      "y": 21.81,
-      "width": 1.5,
-      "type": "corridor_access",
+      "x": 9.28,
+      "y": 21.67,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_west_mid_8",
+      "id": "door_doctor_s_office_west_mid_7_exam_west_mid_8",
+      "room_a": "doctor_s_office_west_mid_7",
+      "room_b": "exam_west_mid_8",
+      "x": 9.28,
+      "y": 30.85,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_doctor_s_office_west_mid_7_w",
+      "room_a": "doctor_s_office_west_mid_7",
+      "room_b": null,
+      "x": 4.16,
+      "y": 26.26,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_doctor_s_office_west_mid_7_exam_west_inner_1_14",
+      "room_a": "doctor_s_office_west_mid_7",
+      "room_b": "exam_west_inner_1_14",
+      "x": 14.4,
+      "y": 25.19,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_west_mid_8_doctor_s_office_west_mid_7",
       "room_a": "exam_west_mid_8",
-      "room_b": null,
-      "x": 33.4,
-      "y": 21.81,
+      "room_b": "doctor_s_office_west_mid_7",
+      "x": 9.28,
+      "y": 31.06,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_west_lower_1_9",
+      "id": "door_exam_west_mid_8_exam_west_lower_1_9",
+      "room_a": "exam_west_mid_8",
+      "room_b": "exam_west_lower_1_9",
+      "x": 9.28,
+      "y": 37.68,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_west_mid_8_exam_west_inner_2_15",
+      "room_a": "exam_west_mid_8",
+      "room_b": "exam_west_inner_2_15",
+      "x": 14.4,
+      "y": 33.46,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_west_lower_1_9_exam_west_mid_8",
       "room_a": "exam_west_lower_1_9",
-      "room_b": null,
-      "x": 44.84,
-      "y": 21.81,
+      "room_b": "exam_west_mid_8",
+      "x": 9.28,
+      "y": 37.9,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_west_lower_2_10",
+      "id": "door_exam_west_lower_1_9_exam_west_lower_2_10",
+      "room_a": "exam_west_lower_1_9",
+      "room_b": "exam_west_lower_2_10",
+      "x": 9.28,
+      "y": 44.84,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_west_lower_1_9_exam_west_inner_3_16",
+      "room_a": "exam_west_lower_1_9",
+      "room_b": "exam_west_inner_3_16",
+      "x": 14.4,
+      "y": 40.56,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_west_lower_2_10_exam_west_lower_1_9",
+      "room_a": "exam_west_lower_2_10",
+      "room_b": "exam_west_lower_1_9",
+      "x": 9.28,
+      "y": 44.94,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_exam_west_lower_2_10_w",
       "room_a": "exam_west_lower_2_10",
       "room_b": null,
-      "x": 56.28,
-      "y": 21.81,
-      "width": 1.5,
-      "type": "corridor_access",
+      "x": 4.16,
+      "y": 48.3,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
       "status": "closed"
     },
     {
-      "id": "corridor_door_treatment_west_1_12",
+      "id": "door_exam_west_lower_2_10_nurse_station_west_17",
+      "room_a": "exam_west_lower_2_10",
+      "room_b": "nurse_station_west_17",
+      "x": 14.4,
+      "y": 48.2,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_treatment_west_1_12_nurse_station_nw_5",
       "room_a": "treatment_west_1_12",
-      "room_b": null,
-      "x": 9.88,
-      "y": 41.6,
+      "room_b": "nurse_station_nw_5",
+      "x": 25.23,
+      "y": 21.56,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_treatment_west_2_13",
+      "id": "door_treatment_west_1_12_treatment_west_2_13",
+      "room_a": "treatment_west_1_12",
+      "room_b": "treatment_west_2_13",
+      "x": 26.35,
+      "y": 35.76,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_treatment_west_1_12_exam_west_inner_1_14",
+      "room_a": "treatment_west_1_12",
+      "room_b": "exam_west_inner_1_14",
+      "x": 21.87,
+      "y": 25.13,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_treatment_west_2_13_treatment_west_1_12",
+      "room_a": "treatment_west_2_13",
+      "room_b": "treatment_west_1_12",
+      "x": 26.35,
+      "y": 35.87,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_treatment_west_2_13_s",
       "room_a": "treatment_west_2_13",
       "room_b": null,
-      "x": 20.04,
-      "y": 41.6,
-      "width": 1.5,
-      "type": "corridor_access",
+      "x": 26.35,
+      "y": 51.46,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_west_inner_1_14",
+      "id": "door_treatment_west_2_13_nurse_station_west_17",
+      "room_a": "treatment_west_2_13",
+      "room_b": "nurse_station_west_17",
+      "x": 21.87,
+      "y": 47.4,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_treatment_west_2_13_e",
+      "room_a": "treatment_west_2_13",
+      "room_b": null,
+      "x": 30.83,
+      "y": 43.66,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_west_inner_1_14_nurse_station_nw_5",
       "room_a": "exam_west_inner_1_14",
-      "room_b": null,
-      "x": 29.4,
-      "y": 41.6,
+      "room_b": "nurse_station_nw_5",
+      "x": 18.08,
+      "y": 21.56,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_west_inner_2_15",
+      "id": "door_exam_west_inner_1_14_exam_west_inner_2_15",
+      "room_a": "exam_west_inner_1_14",
+      "room_b": "exam_west_inner_2_15",
+      "x": 18.08,
+      "y": 28.71,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_west_inner_1_14_doctor_s_office_west_mid_7",
+      "room_a": "exam_west_inner_1_14",
+      "room_b": "doctor_s_office_west_mid_7",
+      "x": 14.4,
+      "y": 25.19,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_west_inner_1_14_treatment_west_1_12",
+      "room_a": "exam_west_inner_1_14",
+      "room_b": "treatment_west_1_12",
+      "x": 21.76,
+      "y": 25.13,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_west_inner_2_15_exam_west_inner_1_14",
       "room_a": "exam_west_inner_2_15",
-      "room_b": null,
-      "x": 37.96,
-      "y": 41.6,
+      "room_b": "exam_west_inner_1_14",
+      "x": 18.08,
+      "y": 28.82,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_west_inner_3_16",
+      "id": "door_exam_west_inner_2_15_exam_west_inner_3_16",
+      "room_a": "exam_west_inner_2_15",
+      "room_b": "exam_west_inner_3_16",
+      "x": 18.08,
+      "y": 35.87,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_west_inner_2_15_exam_west_mid_8",
+      "room_a": "exam_west_inner_2_15",
+      "room_b": "exam_west_mid_8",
+      "x": 14.4,
+      "y": 33.46,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_west_inner_2_15_treatment_west_1_12",
+      "room_a": "exam_west_inner_2_15",
+      "room_b": "treatment_west_1_12",
+      "x": 21.76,
+      "y": 32.29,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_west_inner_3_16_exam_west_inner_2_15",
       "room_a": "exam_west_inner_3_16",
-      "room_b": null,
-      "x": 46.52,
-      "y": 41.6,
+      "room_b": "exam_west_inner_2_15",
+      "x": 18.08,
+      "y": 35.97,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_nurse_station_west_17",
+      "id": "door_exam_west_inner_3_16_nurse_station_west_17",
+      "room_a": "exam_west_inner_3_16",
+      "room_b": "nurse_station_west_17",
+      "x": 18.08,
+      "y": 43.23,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_west_inner_3_16_exam_west_lower_1_9",
+      "room_a": "exam_west_inner_3_16",
+      "room_b": "exam_west_lower_1_9",
+      "x": 14.4,
+      "y": 40.56,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_exam_west_inner_3_16_treatment_west_2_13",
+      "room_a": "exam_west_inner_3_16",
+      "room_b": "treatment_west_2_13",
+      "x": 21.76,
+      "y": 39.6,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_nurse_station_west_17_exam_west_inner_3_16",
       "room_a": "nurse_station_west_17",
-      "room_b": null,
-      "x": 9.08,
-      "y": 59.68,
+      "room_b": "exam_west_inner_3_16",
+      "x": 18.08,
+      "y": 43.34,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_breakroom_18",
+      "id": "door_nurse_station_west_17_exam_west_lower_2_10",
+      "room_a": "nurse_station_west_17",
+      "room_b": "exam_west_lower_2_10",
+      "x": 14.4,
+      "y": 48.2,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_nurse_station_west_17_treatment_west_2_13",
+      "room_a": "nurse_station_west_17",
+      "room_b": "treatment_west_2_13",
+      "x": 21.76,
+      "y": 47.4,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_breakroom_18_reception_4",
       "room_a": "breakroom_18",
-      "room_b": null,
-      "x": 20.145,
-      "y": 59.68,
+      "room_b": "reception_4",
+      "x": 43.3,
+      "y": 21.78,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_ultrasound_west_1_19",
+      "id": "door_breakroom_18_ultrasound_west_1_19",
+      "room_a": "breakroom_18",
+      "room_b": "ultrasound_west_1_19",
+      "x": 40.31,
+      "y": 35.66,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_breakroom_18_records_21",
+      "room_a": "breakroom_18",
+      "room_b": "records_21",
+      "x": 46.5,
+      "y": 28.72,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_ultrasound_west_1_19_breakroom_18",
+      "room_a": "ultrasound_west_1_19",
+      "room_b": "breakroom_18",
+      "x": 40.31,
+      "y": 35.76,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_ultrasound_west_1_19_ultrasound_west_2_20",
+      "room_a": "ultrasound_west_1_19",
+      "room_b": "ultrasound_west_2_20",
+      "x": 40.31,
+      "y": 43.55,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_ultrasound_west_1_19_w",
       "room_a": "ultrasound_west_1_19",
       "room_b": null,
-      "x": 33.715,
-      "y": 59.68,
-      "width": 1.5,
-      "type": "corridor_access",
+      "x": 34.13,
+      "y": 39.66,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
       "status": "closed"
     },
     {
-      "id": "corridor_door_ultrasound_west_2_20",
+      "id": "door_ultrasound_west_1_19_laboratory_22",
+      "room_a": "ultrasound_west_1_19",
+      "room_b": "laboratory_22",
+      "x": 46.5,
+      "y": 39.66,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_ultrasound_west_2_20_ultrasound_west_1_19",
       "room_a": "ultrasound_west_2_20",
-      "room_b": null,
-      "x": 47.285,
-      "y": 59.68,
+      "room_b": "ultrasound_west_1_19",
+      "x": 40.31,
+      "y": 43.66,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_records_21",
+      "id": "door_ultrasound_west_2_20_treatment_central_23",
+      "room_a": "ultrasound_west_2_20",
+      "room_b": "treatment_central_23",
+      "x": 46.5,
+      "y": 47.55,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_records_21_reception_4",
       "room_a": "records_21",
-      "room_b": null,
-      "x": 60.855,
-      "y": 59.68,
+      "room_b": "reception_4",
+      "x": 50.03,
+      "y": 21.78,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_laboratory_22",
+      "id": "door_records_21_laboratory_22",
+      "room_a": "records_21",
+      "room_b": "laboratory_22",
+      "x": 52.91,
+      "y": 35.66,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_records_21_breakroom_18",
+      "room_a": "records_21",
+      "room_b": "breakroom_18",
+      "x": 46.72,
+      "y": 28.72,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_laboratory_22_records_21",
+      "room_a": "laboratory_22",
+      "room_b": "records_21",
+      "x": 52.91,
+      "y": 35.76,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_laboratory_22_treatment_central_23",
+      "room_a": "laboratory_22",
+      "room_b": "treatment_central_23",
+      "x": 52.91,
+      "y": 43.55,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_laboratory_22_ultrasound_west_1_19",
+      "room_a": "laboratory_22",
+      "room_b": "ultrasound_west_1_19",
+      "x": 46.72,
+      "y": 39.66,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_laboratory_22_e",
       "room_a": "laboratory_22",
       "room_b": null,
-      "x": 11.585,
-      "y": 72.53,
-      "width": 1.5,
-      "type": "corridor_access",
+      "x": 59.09,
+      "y": 39.66,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
       "status": "closed"
     },
     {
-      "id": "corridor_door_treatment_central_23",
+      "id": "door_treatment_central_23_laboratory_22",
       "room_a": "treatment_central_23",
-      "room_b": null,
-      "x": 25.155,
-      "y": 72.53,
+      "room_b": "laboratory_22",
+      "x": 52.91,
+      "y": 43.66,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_counseling_24",
+      "id": "door_treatment_central_23_ultrasound_west_2_20",
+      "room_a": "treatment_central_23",
+      "room_b": "ultrasound_west_2_20",
+      "x": 46.72,
+      "y": 47.55,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_counseling_24_office_east_1_25",
       "room_a": "counseling_24",
-      "room_b": null,
-      "x": 40.965,
-      "y": 72.53,
+      "room_b": "office_east_1_25",
+      "x": 70.94,
+      "y": 30.43,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_office_east_1_25",
+      "id": "door_office_east_1_25_counseling_24",
+      "room_a": "office_east_1_25",
+      "room_b": "counseling_24",
+      "x": 70.94,
+      "y": 30.53,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_office_east_1_25_office_east_2_26",
+      "room_a": "office_east_1_25",
+      "room_b": "office_east_2_26",
+      "x": 70.94,
+      "y": 37.79,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "exterior_office_east_1_25_w",
       "room_a": "office_east_1_25",
       "room_b": null,
-      "x": 59.015,
-      "y": 72.53,
-      "width": 1.5,
-      "type": "corridor_access",
+      "x": 62.51,
+      "y": 34.16,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
       "status": "closed"
     },
     {
-      "id": "corridor_door_office_east_2_26",
+      "id": "exterior_office_east_1_25_e",
+      "room_a": "office_east_1_25",
+      "room_b": null,
+      "x": 79.36,
+      "y": 34.16,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
+      "status": "closed"
+    },
+    {
+      "id": "door_office_east_2_26_office_east_1_25",
       "room_a": "office_east_2_26",
-      "room_b": null,
-      "x": 77.065,
-      "y": 72.53,
+      "room_b": "office_east_1_25",
+      "x": 70.94,
+      "y": 37.9,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_storage_and_housekeeping_27",
+      "id": "door_office_east_2_26_storage_and_housekeeping_27",
+      "room_a": "office_east_2_26",
+      "room_b": "storage_and_housekeeping_27",
+      "x": 70.94,
+      "y": 44.84,
+      "width": 1.5,
+      "type": "interior",
+      "status": "closed"
+    },
+    {
+      "id": "door_storage_and_housekeeping_27_office_east_2_26",
       "room_a": "storage_and_housekeeping_27",
-      "room_b": null,
-      "x": 13.825,
-      "y": 84.84,
+      "room_b": "office_east_2_26",
+      "x": 70.94,
+      "y": 44.94,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_nurse_station_east_28",
+      "id": "exterior_nurse_station_east_28_w",
       "room_a": "nurse_station_east_28",
       "room_b": null,
-      "x": 28.305,
-      "y": 84.84,
-      "width": 1.5,
-      "type": "corridor_access",
+      "x": 79.36,
+      "y": 17.5,
+      "width": 1.8,
+      "type": "exterior_or_stair_connection",
       "status": "closed"
     },
     {
-      "id": "corridor_door_doctor_s_office_ne_29",
+      "id": "door_doctor_s_office_ne_29_exam_east_upper_30",
       "room_a": "doctor_s_office_ne_29",
-      "room_b": null,
-      "x": 39.585,
-      "y": 84.84,
+      "room_b": "exam_east_upper_30",
+      "x": 79.04,
+      "y": 6.83,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_east_upper_30",
+      "id": "door_exam_east_upper_30_doctor_s_office_ne_29",
       "room_a": "exam_east_upper_30",
-      "room_b": null,
-      "x": 53.155,
-      "y": 84.84,
+      "room_b": "doctor_s_office_ne_29",
+      "x": 79.04,
+      "y": 6.83,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_east_side_31",
+      "id": "door_exam_east_side_31_south_corridor",
       "room_a": "exam_east_side_31",
       "room_b": null,
-      "x": 65.595,
-      "y": 84.84,
+      "x": 85.395,
+      "y": 10.46,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior_corridor",
       "status": "closed"
     },
     {
-      "id": "corridor_door_doctor_s_office_east_mid_32",
+      "id": "door_doctor_s_office_east_mid_32_south_corridor",
       "room_a": "doctor_s_office_east_mid_32",
       "room_b": null,
-      "x": 9.495,
-      "y": 98.22,
+      "x": 85.395,
+      "y": 21.67,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior_corridor",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_east_mid_33",
+      "id": "door_exam_east_mid_33_south_corridor",
       "room_a": "exam_east_mid_33",
       "room_b": null,
-      "x": 18.885,
-      "y": 98.22,
+      "x": 85.395,
+      "y": 31.06,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior_corridor",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_east_lower_1_34",
+      "id": "door_exam_east_lower_1_34_south_corridor",
       "room_a": "exam_east_lower_1_34",
       "room_b": null,
-      "x": 28.275,
-      "y": 98.22,
+      "x": 85.395,
+      "y": 37.9,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior_corridor",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_east_lower_2_35",
+      "id": "door_exam_east_lower_2_35_south_corridor",
       "room_a": "exam_east_lower_2_35",
       "room_b": null,
-      "x": 37.665,
-      "y": 98.22,
+      "x": 85.395,
+      "y": 44.94,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior_corridor",
       "status": "closed"
     },
     {
-      "id": "corridor_door_doctor_s_office_south_36",
+      "id": "door_doctor_s_office_south_36_south_corridor",
       "room_a": "doctor_s_office_south_36",
       "room_b": null,
-      "x": 48.135,
-      "y": 98.22,
+      "x": 9.335,
+      "y": 54.66,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior_corridor",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_south_37",
+      "id": "door_exam_south_37_south_corridor",
       "room_a": "exam_south_37",
       "room_b": null,
-      "x": 8.975,
-      "y": 109.47,
+      "x": 18.185,
+      "y": 54.66,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior_corridor",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_south_38",
+      "id": "door_exam_south_38_south_corridor",
       "room_a": "exam_south_38",
       "room_b": null,
-      "x": 17.325,
-      "y": 109.47,
+      "x": 25.445,
+      "y": 54.66,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior_corridor",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_south_39",
+      "id": "door_exam_south_39_south_corridor",
       "room_a": "exam_south_39",
       "room_b": null,
-      "x": 25.675,
-      "y": 109.47,
+      "x": 32.705,
+      "y": 54.66,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior_corridor",
       "status": "closed"
     },
     {
-      "id": "corridor_door_doctor_s_office_south_40",
+      "id": "door_doctor_s_office_south_40_south_corridor",
       "room_a": "doctor_s_office_south_40",
       "room_b": null,
-      "x": 34.505,
-      "y": 109.47,
+      "x": 40.445,
+      "y": 54.66,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior_corridor",
       "status": "closed"
     },
     {
-      "id": "corridor_door_doctor_s_office_south_41",
+      "id": "door_doctor_s_office_south_41_south_corridor",
       "room_a": "doctor_s_office_south_41",
       "room_b": null,
-      "x": 45.84,
-      "y": 109.47,
+      "x": 50.69,
+      "y": 54.66,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior_corridor",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_south_42",
+      "id": "door_exam_south_42_south_corridor",
       "room_a": "exam_south_42",
       "room_b": null,
-      "x": 9.4,
-      "y": 120.72,
+      "x": 60.83,
+      "y": 54.66,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior_corridor",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_south_43",
+      "id": "door_exam_south_43_south_corridor",
       "room_a": "exam_south_43",
       "room_b": null,
-      "x": 18.55,
-      "y": 120.72,
+      "x": 68.89,
+      "y": 54.66,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior_corridor",
       "status": "closed"
     },
     {
-      "id": "corridor_door_exam_south_44",
+      "id": "door_exam_south_44_south_corridor",
       "room_a": "exam_south_44",
       "room_b": null,
-      "x": 27.7,
-      "y": 120.72,
+      "x": 76.95,
+      "y": 54.66,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior_corridor",
       "status": "closed"
     },
     {
-      "id": "corridor_door_doctor_s_office_south_45",
+      "id": "door_doctor_s_office_south_45_south_corridor",
       "room_a": "doctor_s_office_south_45",
       "room_b": null,
-      "x": 37.12,
-      "y": 120.72,
+      "x": 85.27,
+      "y": 54.66,
       "width": 1.5,
-      "type": "corridor_access",
+      "type": "interior_corridor",
       "status": "closed"
     }
   ],
   "corridors": [
     {
-      "id": "main_spine_west",
-      "name": "West main circulation spine",
-      "x": 0,
-      "y": 0,
-      "width": 4.2,
-      "height": 124.92
+      "id": "north_public_corridor",
+      "name": "North public corridor",
+      "x": 28.7,
+      "y": 10.3,
+      "width": 11.3,
+      "height": 11.1
     },
     {
-      "id": "main_spine_east",
-      "name": "East main circulation spine",
-      "x": 86.69000000000001,
-      "y": 0,
-      "width": 4.2,
-      "height": 124.92
+      "id": "central_south_corridor",
+      "name": "Central south corridor",
+      "x": 30.9,
+      "y": 51.7,
+      "width": 31.4,
+      "height": 2.9
     },
     {
-      "id": "cross_corridor_01",
-      "name": "Cross corridor 1",
-      "x": 0,
-      "y": 8.43,
-      "width": 90.89000000000001,
-      "height": 4.2
+      "id": "south_public_corridor",
+      "name": "South public corridor",
+      "x": 14.4,
+      "y": 51.77,
+      "width": 75.09,
+      "height": 2.89
     },
     {
-      "id": "cross_corridor_02",
-      "name": "Cross corridor 2",
-      "x": 0,
-      "y": 21.81,
-      "width": 90.89000000000001,
-      "height": 4.2
-    },
-    {
-      "id": "cross_corridor_03",
-      "name": "Cross corridor 3",
-      "x": 0,
-      "y": 41.6,
-      "width": 90.89000000000001,
-      "height": 4.2
-    },
-    {
-      "id": "cross_corridor_04",
-      "name": "Cross corridor 4",
-      "x": 0,
-      "y": 59.68,
-      "width": 90.89000000000001,
-      "height": 4.2
-    },
-    {
-      "id": "cross_corridor_05",
-      "name": "Cross corridor 5",
-      "x": 0,
-      "y": 72.53,
-      "width": 90.89000000000001,
-      "height": 4.2
-    },
-    {
-      "id": "cross_corridor_06",
-      "name": "Cross corridor 6",
-      "x": 0,
-      "y": 84.84,
-      "width": 90.89000000000001,
-      "height": 4.2
-    },
-    {
-      "id": "cross_corridor_07",
-      "name": "Cross corridor 7",
-      "x": 0,
-      "y": 98.22,
-      "width": 90.89000000000001,
-      "height": 4.2
-    },
-    {
-      "id": "cross_corridor_08",
-      "name": "Cross corridor 8",
-      "x": 0,
-      "y": 109.47,
-      "width": 90.89000000000001,
-      "height": 4.2
-    },
-    {
-      "id": "cross_corridor_09",
-      "name": "Cross corridor 9",
-      "x": 0,
-      "y": 120.72,
-      "width": 90.89000000000001,
-      "height": 4.2
+      "id": "north_cross_public_corridor",
+      "name": "North cross-public corridor",
+      "x": 28.7,
+      "y": 10.25,
+      "width": 36.05,
+      "height": 2.77
     }
   ],
   "connections": [
     {
       "room_id": "doctor_s_office_nw_1",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "exam_west_upper_6",
+        "exam_nw_1_2"
+      ]
     },
     {
       "room_id": "exam_nw_1_2",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "doctor_s_office_nw_1",
+        "exam_nw_2_3"
+      ]
     },
     {
       "room_id": "exam_nw_2_3",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "exam_nw_1_2"
+      ]
     },
     {
       "room_id": "reception_4",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "records_21",
+        "breakroom_18"
+      ]
     },
     {
       "room_id": "nurse_station_nw_5",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "exam_west_inner_1_14",
+        "exam_west_upper_6",
+        "treatment_west_1_12"
+      ]
     },
     {
       "room_id": "exam_west_upper_6",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "doctor_s_office_nw_1",
+        "nurse_station_nw_5"
+      ]
     },
     {
       "room_id": "doctor_s_office_west_mid_7",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "exam_west_mid_8",
+        "exam_west_inner_1_14"
+      ]
     },
     {
       "room_id": "exam_west_mid_8",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "doctor_s_office_west_mid_7",
+        "exam_west_lower_1_9",
+        "exam_west_inner_2_15"
+      ]
     },
     {
       "room_id": "exam_west_lower_1_9",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "exam_west_mid_8",
+        "exam_west_lower_2_10",
+        "exam_west_inner_3_16"
+      ]
     },
     {
       "room_id": "exam_west_lower_2_10",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "exam_west_lower_1_9",
+        "nurse_station_west_17"
+      ]
     },
     {
       "room_id": "treatment_west_1_12",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "nurse_station_nw_5",
+        "treatment_west_2_13",
+        "exam_west_inner_1_14",
+        "exam_west_inner_2_15"
+      ]
     },
     {
       "room_id": "treatment_west_2_13",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "treatment_west_1_12",
+        "nurse_station_west_17",
+        "exam_west_inner_3_16"
+      ]
     },
     {
       "room_id": "exam_west_inner_1_14",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "nurse_station_nw_5",
+        "doctor_s_office_west_mid_7",
+        "treatment_west_1_12",
+        "exam_west_inner_2_15"
+      ]
     },
     {
       "room_id": "exam_west_inner_2_15",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "exam_west_mid_8",
+        "exam_west_inner_1_14",
+        "exam_west_inner_3_16",
+        "treatment_west_1_12"
+      ]
     },
     {
       "room_id": "exam_west_inner_3_16",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "exam_west_lower_1_9",
+        "exam_west_inner_2_15",
+        "nurse_station_west_17",
+        "treatment_west_2_13"
+      ]
     },
     {
       "room_id": "nurse_station_west_17",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "exam_west_lower_2_10",
+        "treatment_west_2_13",
+        "exam_west_inner_3_16"
+      ]
     },
     {
       "room_id": "breakroom_18",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "reception_4",
+        "ultrasound_west_1_19",
+        "records_21"
+      ]
     },
     {
       "room_id": "ultrasound_west_1_19",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "breakroom_18",
+        "ultrasound_west_2_20",
+        "laboratory_22"
+      ]
     },
     {
       "room_id": "ultrasound_west_2_20",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "ultrasound_west_1_19",
+        "treatment_central_23"
+      ]
     },
     {
       "room_id": "records_21",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "reception_4",
+        "breakroom_18",
+        "laboratory_22"
+      ]
     },
     {
       "room_id": "laboratory_22",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "ultrasound_west_1_19",
+        "records_21",
+        "treatment_central_23"
+      ]
     },
     {
       "room_id": "treatment_central_23",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "ultrasound_west_2_20",
+        "laboratory_22"
+      ]
     },
     {
       "room_id": "counseling_24",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "office_east_1_25"
+      ]
     },
     {
       "room_id": "office_east_1_25",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "counseling_24",
+        "office_east_2_26"
+      ]
     },
     {
       "room_id": "office_east_2_26",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "office_east_1_25",
+        "storage_and_housekeeping_27"
+      ]
     },
     {
       "room_id": "storage_and_housekeeping_27",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "office_east_2_26"
+      ]
     },
     {
       "room_id": "nurse_station_east_28",
@@ -3246,11 +3970,15 @@
     },
     {
       "room_id": "doctor_s_office_ne_29",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "exam_east_upper_30"
+      ]
     },
     {
       "room_id": "exam_east_upper_30",
-      "connected_room_ids": []
+      "connected_room_ids": [
+        "doctor_s_office_ne_29"
+      ]
     },
     {
       "room_id": "exam_east_side_31",
@@ -3312,587 +4040,5 @@
       "room_id": "doctor_s_office_south_45",
       "connected_room_ids": []
     }
-  ],
-  "circulation_network": {
-    "nodes": [
-      {
-        "id": "main_spine_west",
-        "kind": "corridor"
-      },
-      {
-        "id": "main_spine_east",
-        "kind": "corridor"
-      },
-      {
-        "id": "cross_corridor_01",
-        "kind": "corridor"
-      },
-      {
-        "id": "cross_corridor_02",
-        "kind": "corridor"
-      },
-      {
-        "id": "cross_corridor_03",
-        "kind": "corridor"
-      },
-      {
-        "id": "cross_corridor_04",
-        "kind": "corridor"
-      },
-      {
-        "id": "cross_corridor_05",
-        "kind": "corridor"
-      },
-      {
-        "id": "cross_corridor_06",
-        "kind": "corridor"
-      },
-      {
-        "id": "cross_corridor_07",
-        "kind": "corridor"
-      },
-      {
-        "id": "cross_corridor_08",
-        "kind": "corridor"
-      },
-      {
-        "id": "cross_corridor_09",
-        "kind": "corridor"
-      },
-      {
-        "id": "doctor_s_office_nw_1",
-        "kind": "room"
-      },
-      {
-        "id": "exam_nw_1_2",
-        "kind": "room"
-      },
-      {
-        "id": "exam_nw_2_3",
-        "kind": "room"
-      },
-      {
-        "id": "reception_4",
-        "kind": "room"
-      },
-      {
-        "id": "nurse_station_nw_5",
-        "kind": "room"
-      },
-      {
-        "id": "exam_west_upper_6",
-        "kind": "room"
-      },
-      {
-        "id": "doctor_s_office_west_mid_7",
-        "kind": "room"
-      },
-      {
-        "id": "exam_west_mid_8",
-        "kind": "room"
-      },
-      {
-        "id": "exam_west_lower_1_9",
-        "kind": "room"
-      },
-      {
-        "id": "exam_west_lower_2_10",
-        "kind": "room"
-      },
-      {
-        "id": "treatment_west_1_12",
-        "kind": "room"
-      },
-      {
-        "id": "treatment_west_2_13",
-        "kind": "room"
-      },
-      {
-        "id": "exam_west_inner_1_14",
-        "kind": "room"
-      },
-      {
-        "id": "exam_west_inner_2_15",
-        "kind": "room"
-      },
-      {
-        "id": "exam_west_inner_3_16",
-        "kind": "room"
-      },
-      {
-        "id": "nurse_station_west_17",
-        "kind": "room"
-      },
-      {
-        "id": "breakroom_18",
-        "kind": "room"
-      },
-      {
-        "id": "ultrasound_west_1_19",
-        "kind": "room"
-      },
-      {
-        "id": "ultrasound_west_2_20",
-        "kind": "room"
-      },
-      {
-        "id": "records_21",
-        "kind": "room"
-      },
-      {
-        "id": "laboratory_22",
-        "kind": "room"
-      },
-      {
-        "id": "treatment_central_23",
-        "kind": "room"
-      },
-      {
-        "id": "counseling_24",
-        "kind": "room"
-      },
-      {
-        "id": "office_east_1_25",
-        "kind": "room"
-      },
-      {
-        "id": "office_east_2_26",
-        "kind": "room"
-      },
-      {
-        "id": "storage_and_housekeeping_27",
-        "kind": "room"
-      },
-      {
-        "id": "nurse_station_east_28",
-        "kind": "room"
-      },
-      {
-        "id": "doctor_s_office_ne_29",
-        "kind": "room"
-      },
-      {
-        "id": "exam_east_upper_30",
-        "kind": "room"
-      },
-      {
-        "id": "exam_east_side_31",
-        "kind": "room"
-      },
-      {
-        "id": "doctor_s_office_east_mid_32",
-        "kind": "room"
-      },
-      {
-        "id": "exam_east_mid_33",
-        "kind": "room"
-      },
-      {
-        "id": "exam_east_lower_1_34",
-        "kind": "room"
-      },
-      {
-        "id": "exam_east_lower_2_35",
-        "kind": "room"
-      },
-      {
-        "id": "doctor_s_office_south_36",
-        "kind": "room"
-      },
-      {
-        "id": "exam_south_37",
-        "kind": "room"
-      },
-      {
-        "id": "exam_south_38",
-        "kind": "room"
-      },
-      {
-        "id": "exam_south_39",
-        "kind": "room"
-      },
-      {
-        "id": "doctor_s_office_south_40",
-        "kind": "room"
-      },
-      {
-        "id": "doctor_s_office_south_41",
-        "kind": "room"
-      },
-      {
-        "id": "exam_south_42",
-        "kind": "room"
-      },
-      {
-        "id": "exam_south_43",
-        "kind": "room"
-      },
-      {
-        "id": "exam_south_44",
-        "kind": "room"
-      },
-      {
-        "id": "doctor_s_office_south_45",
-        "kind": "room"
-      }
-    ],
-    "edges": [
-      {
-        "from": "main_spine_west",
-        "to": "cross_corridor_01",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_east",
-        "to": "cross_corridor_01",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_west",
-        "to": "cross_corridor_02",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_east",
-        "to": "cross_corridor_02",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_west",
-        "to": "cross_corridor_03",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_east",
-        "to": "cross_corridor_03",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_west",
-        "to": "cross_corridor_04",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_east",
-        "to": "cross_corridor_04",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_west",
-        "to": "cross_corridor_05",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_east",
-        "to": "cross_corridor_05",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_west",
-        "to": "cross_corridor_06",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_east",
-        "to": "cross_corridor_06",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_west",
-        "to": "cross_corridor_07",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_east",
-        "to": "cross_corridor_07",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_west",
-        "to": "cross_corridor_08",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_east",
-        "to": "cross_corridor_08",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_west",
-        "to": "cross_corridor_09",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "main_spine_east",
-        "to": "cross_corridor_09",
-        "connection": "continuous_intersection"
-      },
-      {
-        "from": "doctor_s_office_nw_1",
-        "to": "cross_corridor_01",
-        "connection": "door",
-        "door_id": "corridor_door_doctor_s_office_nw_1"
-      },
-      {
-        "from": "exam_nw_1_2",
-        "to": "cross_corridor_01",
-        "connection": "door",
-        "door_id": "corridor_door_exam_nw_1_2"
-      },
-      {
-        "from": "exam_nw_2_3",
-        "to": "cross_corridor_01",
-        "connection": "door",
-        "door_id": "corridor_door_exam_nw_2_3"
-      },
-      {
-        "from": "reception_4",
-        "to": "cross_corridor_01",
-        "connection": "door",
-        "door_id": "corridor_door_reception_4"
-      },
-      {
-        "from": "nurse_station_nw_5",
-        "to": "cross_corridor_01",
-        "connection": "door",
-        "door_id": "corridor_door_nurse_station_nw_5"
-      },
-      {
-        "from": "exam_west_upper_6",
-        "to": "cross_corridor_02",
-        "connection": "door",
-        "door_id": "corridor_door_exam_west_upper_6"
-      },
-      {
-        "from": "doctor_s_office_west_mid_7",
-        "to": "cross_corridor_02",
-        "connection": "door",
-        "door_id": "corridor_door_doctor_s_office_west_mid_7"
-      },
-      {
-        "from": "exam_west_mid_8",
-        "to": "cross_corridor_02",
-        "connection": "door",
-        "door_id": "corridor_door_exam_west_mid_8"
-      },
-      {
-        "from": "exam_west_lower_1_9",
-        "to": "cross_corridor_02",
-        "connection": "door",
-        "door_id": "corridor_door_exam_west_lower_1_9"
-      },
-      {
-        "from": "exam_west_lower_2_10",
-        "to": "cross_corridor_02",
-        "connection": "door",
-        "door_id": "corridor_door_exam_west_lower_2_10"
-      },
-      {
-        "from": "treatment_west_1_12",
-        "to": "cross_corridor_03",
-        "connection": "door",
-        "door_id": "corridor_door_treatment_west_1_12"
-      },
-      {
-        "from": "treatment_west_2_13",
-        "to": "cross_corridor_03",
-        "connection": "door",
-        "door_id": "corridor_door_treatment_west_2_13"
-      },
-      {
-        "from": "exam_west_inner_1_14",
-        "to": "cross_corridor_03",
-        "connection": "door",
-        "door_id": "corridor_door_exam_west_inner_1_14"
-      },
-      {
-        "from": "exam_west_inner_2_15",
-        "to": "cross_corridor_03",
-        "connection": "door",
-        "door_id": "corridor_door_exam_west_inner_2_15"
-      },
-      {
-        "from": "exam_west_inner_3_16",
-        "to": "cross_corridor_03",
-        "connection": "door",
-        "door_id": "corridor_door_exam_west_inner_3_16"
-      },
-      {
-        "from": "nurse_station_west_17",
-        "to": "cross_corridor_04",
-        "connection": "door",
-        "door_id": "corridor_door_nurse_station_west_17"
-      },
-      {
-        "from": "breakroom_18",
-        "to": "cross_corridor_04",
-        "connection": "door",
-        "door_id": "corridor_door_breakroom_18"
-      },
-      {
-        "from": "ultrasound_west_1_19",
-        "to": "cross_corridor_04",
-        "connection": "door",
-        "door_id": "corridor_door_ultrasound_west_1_19"
-      },
-      {
-        "from": "ultrasound_west_2_20",
-        "to": "cross_corridor_04",
-        "connection": "door",
-        "door_id": "corridor_door_ultrasound_west_2_20"
-      },
-      {
-        "from": "records_21",
-        "to": "cross_corridor_04",
-        "connection": "door",
-        "door_id": "corridor_door_records_21"
-      },
-      {
-        "from": "laboratory_22",
-        "to": "cross_corridor_05",
-        "connection": "door",
-        "door_id": "corridor_door_laboratory_22"
-      },
-      {
-        "from": "treatment_central_23",
-        "to": "cross_corridor_05",
-        "connection": "door",
-        "door_id": "corridor_door_treatment_central_23"
-      },
-      {
-        "from": "counseling_24",
-        "to": "cross_corridor_05",
-        "connection": "door",
-        "door_id": "corridor_door_counseling_24"
-      },
-      {
-        "from": "office_east_1_25",
-        "to": "cross_corridor_05",
-        "connection": "door",
-        "door_id": "corridor_door_office_east_1_25"
-      },
-      {
-        "from": "office_east_2_26",
-        "to": "cross_corridor_05",
-        "connection": "door",
-        "door_id": "corridor_door_office_east_2_26"
-      },
-      {
-        "from": "storage_and_housekeeping_27",
-        "to": "cross_corridor_06",
-        "connection": "door",
-        "door_id": "corridor_door_storage_and_housekeeping_27"
-      },
-      {
-        "from": "nurse_station_east_28",
-        "to": "cross_corridor_06",
-        "connection": "door",
-        "door_id": "corridor_door_nurse_station_east_28"
-      },
-      {
-        "from": "doctor_s_office_ne_29",
-        "to": "cross_corridor_06",
-        "connection": "door",
-        "door_id": "corridor_door_doctor_s_office_ne_29"
-      },
-      {
-        "from": "exam_east_upper_30",
-        "to": "cross_corridor_06",
-        "connection": "door",
-        "door_id": "corridor_door_exam_east_upper_30"
-      },
-      {
-        "from": "exam_east_side_31",
-        "to": "cross_corridor_06",
-        "connection": "door",
-        "door_id": "corridor_door_exam_east_side_31"
-      },
-      {
-        "from": "doctor_s_office_east_mid_32",
-        "to": "cross_corridor_07",
-        "connection": "door",
-        "door_id": "corridor_door_doctor_s_office_east_mid_32"
-      },
-      {
-        "from": "exam_east_mid_33",
-        "to": "cross_corridor_07",
-        "connection": "door",
-        "door_id": "corridor_door_exam_east_mid_33"
-      },
-      {
-        "from": "exam_east_lower_1_34",
-        "to": "cross_corridor_07",
-        "connection": "door",
-        "door_id": "corridor_door_exam_east_lower_1_34"
-      },
-      {
-        "from": "exam_east_lower_2_35",
-        "to": "cross_corridor_07",
-        "connection": "door",
-        "door_id": "corridor_door_exam_east_lower_2_35"
-      },
-      {
-        "from": "doctor_s_office_south_36",
-        "to": "cross_corridor_07",
-        "connection": "door",
-        "door_id": "corridor_door_doctor_s_office_south_36"
-      },
-      {
-        "from": "exam_south_37",
-        "to": "cross_corridor_08",
-        "connection": "door",
-        "door_id": "corridor_door_exam_south_37"
-      },
-      {
-        "from": "exam_south_38",
-        "to": "cross_corridor_08",
-        "connection": "door",
-        "door_id": "corridor_door_exam_south_38"
-      },
-      {
-        "from": "exam_south_39",
-        "to": "cross_corridor_08",
-        "connection": "door",
-        "door_id": "corridor_door_exam_south_39"
-      },
-      {
-        "from": "doctor_s_office_south_40",
-        "to": "cross_corridor_08",
-        "connection": "door",
-        "door_id": "corridor_door_doctor_s_office_south_40"
-      },
-      {
-        "from": "doctor_s_office_south_41",
-        "to": "cross_corridor_08",
-        "connection": "door",
-        "door_id": "corridor_door_doctor_s_office_south_41"
-      },
-      {
-        "from": "exam_south_42",
-        "to": "cross_corridor_09",
-        "connection": "door",
-        "door_id": "corridor_door_exam_south_42"
-      },
-      {
-        "from": "exam_south_43",
-        "to": "cross_corridor_09",
-        "connection": "door",
-        "door_id": "corridor_door_exam_south_43"
-      },
-      {
-        "from": "exam_south_44",
-        "to": "cross_corridor_09",
-        "connection": "door",
-        "door_id": "corridor_door_exam_south_44"
-      },
-      {
-        "from": "doctor_s_office_south_45",
-        "to": "cross_corridor_09",
-        "connection": "door",
-        "door_id": "corridor_door_doctor_s_office_south_45"
-      }
-    ],
-    "design_status": "connected_by_geometry",
-    "connectivity_note": "Rooms in each row are bottom-aligned to the row's cross-corridor; each access door is on that shared corridor boundary. Both continuous circulation spines intersect every cross-corridor."
-  }
+  ]
 }
