@@ -19,6 +19,11 @@ var status_label: Label
 var touch_move := Vector2.ZERO
 var look_touch_active := false
 var last_look_position := Vector2.ZERO
+var active_touches: Dictionary = {}
+var pinch_start_distance := 0.0
+var pinch_start_zoom := 4.8
+var camera_zoom_distance := 4.8
+var mouse_look_active := false
 var yaw := 0.0
 var pitch := deg_to_rad(-13.0)
 var movement_remaining := TACTICAL_MOVE_RANGE
@@ -711,7 +716,7 @@ func _build_player() -> void:
 	head.material_override = _material(Color("#d6b49a"))
 	player.add_child(head)
 	camera = Camera3D.new()
-	camera.position = Vector3(0, 2.35, 4.8)
+	camera.position = Vector3(0, camera_zoom_distance * 0.49, camera_zoom_distance)
 	camera.rotation.x = pitch
 	camera.current = true
 	player.add_child(camera)
@@ -754,40 +759,107 @@ func _unhandled_input(event: InputEvent) -> void:
 	elif event is InputEventMouseButton:
 		var mouse := event as InputEventMouseButton
 		if mouse.button_index == MOUSE_BUTTON_RIGHT:
+			mouse_look_active = mouse.pressed
 			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED if mouse.pressed else Input.MOUSE_MODE_VISIBLE
 		elif mouse.button_index == MOUSE_BUTTON_LEFT and mouse.pressed:
 			if arrange_mode:
 				_begin_object_drag(mouse.position)
-			else:
+				if not dragging_object:
+					mouse_look_active = true
+			elif _is_inside_movement_range(mouse.position):
 				_issue_tactical_move(mouse.position)
-		elif mouse.button_index == MOUSE_BUTTON_LEFT and not mouse.pressed and dragging_object:
-			_finish_object_drag()
+			else:
+				mouse_look_active = true
+		elif mouse.button_index == MOUSE_BUTTON_LEFT and not mouse.pressed:
+			mouse_look_active = false
+			if dragging_object:
+				_finish_object_drag()
+		elif mouse.button_index == MOUSE_BUTTON_WHEEL_UP and mouse.pressed:
+			_set_camera_zoom(camera_zoom_distance - 0.55)
+		elif mouse.button_index == MOUSE_BUTTON_WHEEL_DOWN and mouse.pressed:
+			_set_camera_zoom(camera_zoom_distance + 0.55)
 	elif event is InputEventMouseMotion:
 		var motion := event as InputEventMouseMotion
 		if dragging_object:
 			_drag_selected_object(motion.position)
-		elif Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+		elif mouse_look_active or Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 			_apply_look(motion.relative)
 	elif event is InputEventScreenTouch:
 		var touch := event as InputEventScreenTouch
 		if touch.pressed:
-			if arrange_mode:
-				_begin_object_drag(touch.position)
-			elif touch.position.x > get_viewport().get_visible_rect().size.x * 0.62:
-				look_touch_active = true
-				last_look_position = touch.position
-			else:
-				_issue_tactical_move(touch.position)
+			active_touches[touch.index] = touch.position
+			if active_touches.size() == 2:
+				_begin_pinch()
+				look_touch_active = false
+				if dragging_object:
+					_finish_object_drag()
+			elif active_touches.size() == 1:
+				if arrange_mode:
+					_begin_object_drag(touch.position)
+					if not dragging_object:
+						look_touch_active = true
+						last_look_position = touch.position
+				elif _is_inside_movement_range(touch.position):
+					_issue_tactical_move(touch.position)
+					look_touch_active = false
+				else:
+					look_touch_active = true
+					last_look_position = touch.position
 		else:
-			look_touch_active = false
-			if dragging_object:
-				_finish_object_drag()
+			active_touches.erase(touch.index)
+			if active_touches.size() < 2:
+				pinch_start_distance = 0.0
+			if active_touches.is_empty():
+				look_touch_active = false
+				if dragging_object:
+					_finish_object_drag()
+			elif active_touches.size() == 1:
+				var remaining_position: Vector2 = active_touches.values()[0]
+				last_look_position = remaining_position
+				look_touch_active = true
 	elif event is InputEventScreenDrag:
 		var drag := event as InputEventScreenDrag
-		if dragging_object:
+		active_touches[drag.index] = drag.position
+		if active_touches.size() >= 2:
+			_update_pinch()
+		elif dragging_object:
 			_drag_selected_object(drag.position)
 		elif look_touch_active:
 			_apply_look(drag.relative)
+
+func _is_inside_movement_range(screen_position: Vector2) -> bool:
+	if arrange_mode or movement_remaining <= 0.05:
+		return false
+	var point: Variant = _screen_floor_point(screen_position)
+	if point == null:
+		return false
+	var destination: Vector3 = point
+	var distance := Vector2(destination.x - player.global_position.x, destination.z - player.global_position.z).length()
+	return distance >= 0.15 and distance <= movement_remaining + 0.02
+
+func _begin_pinch() -> void:
+	var positions: Array = active_touches.values()
+	if positions.size() < 2:
+		return
+	pinch_start_distance = (positions[0] as Vector2).distance_to(positions[1] as Vector2)
+	pinch_start_zoom = camera_zoom_distance
+
+func _update_pinch() -> void:
+	var positions: Array = active_touches.values()
+	if positions.size() < 2:
+		return
+	var current_distance := (positions[0] as Vector2).distance_to(positions[1] as Vector2)
+	if pinch_start_distance <= 1.0:
+		_begin_pinch()
+		return
+	# Fingers moving apart zoom in; moving together zoom out.
+	var zoom_ratio := pinch_start_distance / maxf(current_distance, 1.0)
+	_set_camera_zoom(pinch_start_zoom * zoom_ratio)
+
+func _set_camera_zoom(distance: float) -> void:
+	camera_zoom_distance = clampf(distance, 2.2, 10.0)
+	if camera != null:
+		camera.position = Vector3(0.0, camera_zoom_distance * 0.49, camera_zoom_distance)
 
 func _apply_look(relative: Vector2) -> void:
 	yaw -= relative.x * LOOK_SENSITIVITY
