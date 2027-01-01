@@ -11,22 +11,66 @@ const WALL_THICKNESS_FALLBACK := 0.18
 const PLAYER_HEIGHT := 1.65
 const MOVE_SPEED := 4.0
 const LOOK_SENSITIVITY := 0.0025
+const TACTICAL_MOVE_RANGE := 6.0
 
 var player: CharacterBody3D
 var camera: Camera3D
 var status_label: Label
-var room_label: Label
-var holding_label: Label
-var room_records: Array = []
-var held_object: Node3D = null
-var held_object_name := ""
-var movable_objects: Array[Node3D] = []
 var touch_move := Vector2.ZERO
 var look_touch_active := false
 var last_look_position := Vector2.ZERO
 var yaw := 0.0
-var pitch := 0.0
+var pitch := deg_to_rad(-13.0)
+var movement_remaining := TACTICAL_MOVE_RANGE
+var move_target := Vector3.ZERO
+var moving_to_target := false
+var movement_ring: MeshInstance3D
+var arrange_mode := false
+var selected_object: Node3D
+var dragging_object := false
+var object_nodes: Array[Node3D] = []
+var room_records: Array = []
+var room_label: Label
+var selected_label: Label
 var floor_bounds := Rect2(0, 0, 96, 65.37)
+
+# CC0 hospital prop models. The former stainless instrument trolley source is
+# intentionally excluded; no trolley GLB is requested or cached.
+const EXTERNAL_ASSETS := [
+	{"id":"bed", "url":"https://mint.gg/free-3d-models/download/adjustable-hospital-bed.glb", "cache":"bed.glb", "fit":Vector3(0.95, 1.05, 1.9)},
+	{"id":"gurney", "url":"https://mint.gg/free-3d-models/download/hospital-gurney-stretcher.glb", "cache":"gurney.glb", "fit":Vector3(1.0, 1.15, 1.9)},
+	{"id":"wheelchair", "url":"https://mint.gg/free-3d-models/download/folding-wheelchair.glb", "cache":"wheelchair.glb", "fit":Vector3(0.85, 1.1, 0.95)},
+	{"id":"cabinet", "url":"https://mint.gg/free-3d-models/download/hospital-bedside-cabinet.glb", "cache":"cabinet.glb", "fit":Vector3(0.85, 1.35, 0.75)},
+	{"id":"monitor", "url":"https://mint.gg/free-3d-models/download/hospital-patient-monitor.glb", "cache":"monitor.glb", "fit":Vector3(0.85, 1.35, 0.75)},
+	{"id":"crash_cart", "url":"https://mint.gg/free-3d-models/download/medical-crash-cart.glb", "cache":"crash_cart.glb", "fit":Vector3(0.95, 1.45, 0.85)},
+	{"id":"chair", "url":"https://mint.gg/free-3d-models/download/hospital-waiting-room-chairs.glb", "cache":"chair.glb", "fit":Vector3(1.25, 1.1, 0.75)},
+	{"id":"exam_table", "url":"https://mint.gg/free-3d-models/download/hospital-exam-table.glb", "cache":"exam_table.glb", "fit":Vector3(1.0, 1.2, 1.9)},
+	{"id":"privacy_screen", "url":"https://mint.gg/free-3d-models/download/hospital-privacy-screen.glb", "cache":"privacy_screen.glb", "fit":Vector3(1.55, 1.85, 0.75)},
+	{"id":"waste_bin", "url":"https://mint.gg/free-3d-models/download/biohazard-waste-bag-bin.glb", "cache":"waste_bin.glb", "fit":Vector3(0.55, 0.95, 0.55)},
+	{"id":"ct_scanner", "url":"https://mint.gg/free-3d-models/download/ct-scanner-machine.glb", "cache":"ct_scanner.glb", "fit":Vector3(2.0, 2.0, 2.0)},
+	{"id":"ecg", "url":"https://mint.gg/free-3d-models/download/ecg-machine.glb", "cache":"ecg.glb", "fit":Vector3(0.8, 1.4, 0.8)},
+	{"id":"ultrasound", "url":"https://mint.gg/free-3d-models/download/ultrasound-machine.glb", "cache":"ultrasound.glb", "fit":Vector3(0.9, 1.5, 0.9)},
+	{"id":"mammography", "url":"https://mint.gg/free-3d-models/download/mammography-machine.glb", "cache":"mammography.glb", "fit":Vector3(1.0, 1.9, 1.2)},
+	{"id":"anesthesia", "url":"https://mint.gg/free-3d-models/download/anesthesia-machine.glb", "cache":"anesthesia.glb", "fit":Vector3(0.9, 1.5, 0.9)},
+	{"id":"oxygen", "url":"https://mint.gg/free-3d-models/download/medical-oxygen-cylinder.glb", "cache":"oxygen.glb", "fit":Vector3(0.7, 1.8, 0.75)},
+	{"id":"fire_extinguisher", "url":"https://mint.gg/free-3d-models/download/fire-extinguisher.glb", "cache":"fire_extinguisher.glb", "fit":Vector3(0.45, 1.0, 0.45)},
+	{"id":"table", "url":"https://mint.gg/free-3d-models/download/oak-dining-table.glb", "cache":"table.glb", "fit":Vector3(1.6, 0.9, 1.1)},
+	{"id":"bookshelf", "url":"https://mint.gg/free-3d-models/download/wooden-bookshelf.glb", "cache":"bookshelf.glb", "fit":Vector3(0.9, 1.8, 0.45)},
+	{"id":"sink", "url":"https://mint.gg/free-3d-models/download/pedestal-bathroom-sink.glb", "cache":"sink.glb", "fit":Vector3(0.9, 1.0, 0.8)},
+	{"id":"toilet", "url":"https://mint.gg/free-3d-models/download/white-porcelain-toilet.glb", "cache":"toilet.glb", "fit":Vector3(0.9, 1.0, 1.0)},
+	{"id":"refrigerator", "url":"https://mint.gg/free-3d-models/download/white-top-freezer-refrigerator.glb", "cache":"refrigerator.glb", "fit":Vector3(0.85, 1.9, 0.9)},
+	{"id":"surgical_light", "url":"https://mint.gg/free-3d-models/download/surgical-operating-light.glb", "cache":"surgical_light.glb", "fit":Vector3(1.0, 1.25, 1.0)},
+	{"id":"sanitizer", "url":"https://mint.gg/free-3d-models/download/hand-sanitizer-dispenser-stand.glb", "cache":"sanitizer.glb", "fit":Vector3(0.55, 1.9, 0.6)},
+	{"id":"washer", "url":"https://mint.gg/free-3d-models/download/front-load-washing-machine.glb", "cache":"washer.glb", "fit":Vector3(1.0, 1.9, 1.0)},
+	{"id":"dryer", "url":"https://mint.gg/free-3d-models/download/clothes-dryer.glb", "cache":"dryer.glb", "fit":Vector3(0.85, 1.0, 0.85)},
+	{"id":"dishwasher", "url":"https://mint.gg/free-3d-models/download/built-in-dishwasher.glb", "cache":"dishwasher.glb", "fit":Vector3(1.0, 1.9, 1.0)},
+	{"id":"oven", "url":"https://mint.gg/free-3d-models/download/built-in-wall-oven.glb", "cache":"oven.glb", "fit":Vector3(1.0, 1.9, 1.0)},
+	{"id":"range", "url":"https://mint.gg/free-3d-models/download/kitchen-gas-stove.glb", "cache":"range.glb", "fit":Vector3(1.0, 1.9, 1.0)},
+	{"id":"whiteboard", "url":"https://mint.gg/free-3d-models/download/wall-mounted-whiteboard.glb", "cache":"whiteboard.glb", "fit":Vector3(1.9, 1.45, 0.3)}
+]
+var asset_targets: Dictionary = {}
+var asset_load_status: Dictionary = {}
+var asset_loading_started := false
 
 func _ready() -> void:
 	if get_tree().root.has_meta("zombie_hospital_active_floor"):
@@ -36,13 +80,13 @@ func _ready() -> void:
 	_build_player()
 	_build_interface()
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	# Keep stable procedural models active; avoid network asset downloads.
 
 func _configure_input() -> void:
 	_add_key_action("move_forward", [KEY_W, KEY_UP])
 	_add_key_action("move_back", [KEY_S, KEY_DOWN])
 	_add_key_action("move_left", [KEY_A, KEY_LEFT])
 	_add_key_action("move_right", [KEY_D, KEY_RIGHT])
-	_add_key_action("interact", [KEY_E])
 
 func _add_key_action(action_name: String, key_codes: Array) -> void:
 	if not InputMap.has_action(action_name):
@@ -407,30 +451,29 @@ func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> 
 			height = 0.6
 		_static_box(group, Vector3(0, height*0.5+0.25, 0), Vector3(maxf(w,0.25), height, maxf(d,0.18)), color, false)
 	group.set_meta("object_id", object_id)
-	var display_name := String(record.get("name", record.get("display_name", object_id.replace("_", " ").capitalize())))
-	group.set_meta("display_name", display_name)
-	# The catalogue's placement_type is the authority: freestanding items
-	# can be picked up; mounted, built-in and architectural items stay fixed.
-	var placement_type := String(record.get("placement_type", "freestanding"))
-	var is_fixed := placement_type != "freestanding"
-	if not is_fixed:
-		var pick_body := StaticBody3D.new()
-		pick_body.name = "PickupCollision"
-		# Dedicated pickup layer keeps walls and floor from blocking the interaction ray.
-		pick_body.collision_layer = 2
-		pick_body.collision_mask = 0
-		pick_body.position = Vector3(0, 1.0, 0)
-		pick_body.set_meta("pickup_owner", group.get_instance_id())
-		var pick_shape_node := CollisionShape3D.new()
-		var pick_shape := BoxShape3D.new()
-		pick_shape.size = Vector3(maxf(w, 0.45), 2.0, maxf(d, 0.45))
-		pick_shape_node.shape = pick_shape
-		pick_body.add_child(pick_shape_node)
-		group.add_child(pick_body)
-		group.set_meta("liftable", true)
-		movable_objects.append(group)
-	else:
-		group.set_meta("liftable", false)
+	group.set_meta("instance_id", String(item.get("instance_id", object_id)))
+	group.set_meta("room_id", String(item.get("room_id", room.get("id", ""))))
+	group.set_meta("footprint_width", w)
+	group.set_meta("footprint_depth", d)
+	var pick_body := StaticBody3D.new()
+	pick_body.name = "LayoutSelectionCollider"
+	pick_body.collision_layer = 2
+	pick_body.collision_mask = 0
+	var pick_shape := CollisionShape3D.new()
+	var pick_box := BoxShape3D.new()
+	pick_box.size = Vector3(maxf(w, 0.3), 1.8, maxf(d, 0.3))
+	pick_shape.shape = pick_box
+	pick_shape.position.y = 0.9
+	pick_body.add_child(pick_shape)
+	group.add_child(pick_body)
+	object_nodes.append(group)
+	# Register every supported prop family. Each model is applied to every
+	# matching instance on this active floor; other floors do the same when loaded.
+	var asset_id := _asset_category_for_object(object_id)
+	if not asset_id.is_empty():
+		if not asset_targets.has(asset_id):
+			asset_targets[asset_id] = []
+		asset_targets[asset_id].append(group)
 
 func _add_legs(parent: Node3D, width: float, depth: float, height: float) -> void:
 	for x in [-0.38, 0.38]:
@@ -458,9 +501,186 @@ func _object_color(kind: String, category: String) -> Color:
 	if kind.contains("light") or kind.contains("display") or kind.contains("monitor"): return Color("#3b535e")
 	return Color("#aeb9bc")
 
+
+func _asset_category_for_object(object_id: String) -> String:
+	var kind := object_id.to_lower()
+	if kind.contains("wheelchair"):
+		return "wheelchair"
+	if kind.contains("stretcher") or kind.contains("patient_trolley"):
+		return "gurney"
+	if (kind.contains("bed") and not kind.contains("bedside")) or kind == "birthing_bed":
+		return "bed"
+	if kind.contains("ct_scanner") or kind.contains("mri_scanner"):
+		return "ct_scanner"
+	if kind.contains("ecg"):
+		return "ecg"
+	if kind.contains("ultrasound"):
+		return "ultrasound"
+	if kind.contains("mammography"):
+		return "mammography"
+	if kind.contains("anesthesia"):
+		return "anesthesia"
+	if kind.contains("oxygen"):
+		return "oxygen"
+	if kind == "toilet":
+		return "toilet"
+	if kind.contains("refrigerator"):
+		return "refrigerator"
+	if kind.contains("fire_extinguisher"):
+		return "fire_extinguisher"
+	if kind.contains("surgical_light") or kind.contains("dental_operating_light"):
+		return "surgical_light"
+	if kind == "hand_hygiene_dispenser":
+		return "sanitizer"
+	if kind == "commercial_laundry_washer":
+		return "washer"
+	if kind == "commercial_laundry_dryer":
+		return "dryer"
+	if kind == "dishwasher":
+		return "dishwasher"
+	if kind == "commercial_oven":
+		return "oven"
+	if kind == "commercial_range":
+		return "range"
+	if kind == "whiteboard" or kind == "status_whiteboard":
+		return "whiteboard"
+	if kind.contains("bookshelf") or kind.contains("literature_rack"):
+		return "bookshelf"
+	if kind.contains("sink") or kind.contains("washbasin"):
+		return "sink"
+	if kind.contains("overbed_table") or kind.contains("round_table") or kind.contains("rectangular_table") or kind.contains("low_table") or kind.contains("office_desk") or kind.contains("reception_desk") or kind.contains("counter") or kind.contains("food_prep_table") or kind.contains("laboratory_bench"):
+		return "table"
+	if kind.contains("monitor") or kind.contains("digital_information_display") or kind == "television" or kind.contains("display_screen"):
+		return "monitor"
+	if kind.contains("cart") or kind.contains("trolley") or kind.contains("delivery_unit"):
+		return "crash_cart"
+	if kind.contains("privacy_screen") or kind.contains("mobile_lead_screen") or kind.contains("changing_cubicle"):
+		return "privacy_screen"
+	if kind.contains("bin") or kind.contains("waste") or kind.contains("hamper") or kind.contains("basket") or kind.contains("sharps_container"):
+		return "waste_bin"
+	if kind.contains("cabinet") or kind.contains("locker") or kind.contains("cupboard") or kind.contains("wardrobe") or kind.contains("shelving"):
+		return "cabinet"
+	if kind.contains("exam") or kind.contains("couch") or kind.contains("operating_table") or kind.contains("treatment_table") or kind.contains("linen_sorting_table") or kind.contains("radiographic_patient_table"):
+		return "exam_table"
+	if kind.contains("chair") or kind.contains("stool") or kind.contains("sofa") or kind.contains("seating") or kind.contains("bench"):
+		return "chair"
+	return ""
+
+func _start_external_assets() -> void:
+	if asset_loading_started:
+		return
+	asset_loading_started = true
+	var cache_dir := ProjectSettings.globalize_path("user://zombie_hospital_assets")
+	var dir_error := DirAccess.make_dir_recursive_absolute(cache_dir)
+	if dir_error != OK and dir_error != ERR_ALREADY_EXISTS:
+		push_warning("Could not create external asset cache; all procedural props will remain.")
+		return
+	var total_replaced := 0
+	for asset_variant in EXTERNAL_ASSETS:
+		var asset: Dictionary = asset_variant
+		var asset_id := String(asset.get("id", ""))
+		var targets: Array = asset_targets.get(asset_id, [])
+		if targets.is_empty():
+			continue
+		var cache_path := "user://zombie_hospital_assets/" + String(asset.get("cache", ""))
+		if not FileAccess.file_exists(cache_path):
+			var downloaded := await _download_external_asset(String(asset.get("url", "")), cache_path, asset_id)
+			if not downloaded:
+				continue
+		var document := GLTFDocument.new()
+		var state := GLTFState.new()
+		var load_error := document.append_from_file(cache_path, state)
+		if load_error != OK:
+			push_warning("Could not import " + asset_id + " GLB: " + error_string(load_error) + ". Keeping procedural props.")
+			continue
+		var template := document.generate_scene(state)
+		if template == null:
+			push_warning(asset_id + " GLB produced no scene; keeping procedural props.")
+			continue
+		var fit_size: Vector3 = asset.get("fit", Vector3.ONE)
+		var replaced := await _replace_asset_targets(targets, template, fit_size)
+		asset_load_status[asset_id] = replaced
+		total_replaced += replaced
+		print("External ", asset_id, " model replaced ", replaced, " of ", targets.size(), " matching props.")
+		await get_tree().process_frame
+	print("External hospital asset pass complete: ", total_replaced, " props replaced across ", asset_load_status.size(), " model families. The instrument trolley download is skipped.")
+
+func _download_external_asset(url: String, cache_path: String, asset_id: String) -> bool:
+	var request := HTTPRequest.new()
+	request.name = "HospitalAssetDownload_" + asset_id
+	request.use_threads = true
+	request.timeout = 60.0
+	request.body_size_limit = 12 * 1024 * 1024
+	request.max_redirects = 8
+	add_child(request)
+	var request_error := request.request(url)
+	if request_error != OK:
+		push_warning("Could not start " + asset_id + " download; keeping procedural props.")
+		request.queue_free()
+		return false
+	var response: Array = await request.request_completed
+	request.queue_free()
+	var result := int(response[0])
+	var response_code := int(response[1])
+	var body: PackedByteArray = response[3]
+	if result != HTTPRequest.RESULT_SUCCESS or response_code < 200 or response_code >= 300 or body.size() < 20:
+		push_warning(asset_id + " download failed; keeping procedural props.")
+		return false
+	if body.slice(0, 4) != PackedByteArray([0x67, 0x6c, 0x54, 0x46]):
+		push_warning(asset_id + " response was not a GLB; keeping procedural props.")
+		return false
+	var file := FileAccess.open(cache_path, FileAccess.WRITE)
+	if file == null:
+		push_warning("Could not cache " + asset_id + "; keeping procedural props.")
+		return false
+	file.store_buffer(body)
+	file.close()
+	return true
+
+func _replace_asset_targets(targets: Array, template: Node3D, target_size: Vector3) -> int:
+	var replaced := 0
+	for target_variant in targets:
+		var target := target_variant as Node3D
+		if not is_instance_valid(target):
+			continue
+		var instance := template.duplicate() as Node3D
+		if instance == null:
+			continue
+		for child in target.get_children():
+			target.remove_child(child)
+			child.queue_free()
+		target.add_child(instance)
+		_fit_external_asset(instance, target_size)
+		replaced += 1
+		if replaced % 8 == 0:
+			await get_tree().process_frame
+	return replaced
+
+func _fit_external_asset(root: Node3D, target_size: Vector3) -> void:
+	var combined := AABB()
+	var found_mesh := false
+	for node in root.find_children("*", "MeshInstance3D", true, false):
+		var mesh_instance := node as MeshInstance3D
+		if mesh_instance == null or mesh_instance.mesh == null:
+			continue
+		var relative_transform := root.global_transform.affine_inverse() * mesh_instance.global_transform
+		var mesh_bounds := relative_transform * mesh_instance.get_aabb()
+		if not found_mesh:
+			combined = mesh_bounds
+			found_mesh = true
+		else:
+			combined = combined.merge(mesh_bounds)
+	if not found_mesh or combined.size.length() <= 0.001:
+		return
+	var scale_factor := minf(target_size.x / maxf(combined.size.x, 0.001), minf(target_size.y / maxf(combined.size.y, 0.001), target_size.z / maxf(combined.size.z, 0.001)))
+	root.scale = Vector3.ONE * scale_factor
+	var center_x := combined.position.x + combined.size.x * 0.5
+	var center_z := combined.position.z + combined.size.z * 0.5
+	root.position = Vector3(-center_x * scale_factor, -combined.position.y * scale_factor, -center_z * scale_factor)
+
 func _build_player() -> void:
 	player = CharacterBody3D.new()
-	player.name = "FirstPersonPlayer"
+	player.name = "TacticalPlayerCharacter"
 	var start_room: Dictionary = {}
 	var geometry := _load_json(PACKAGE + active_floor_id + "_geometry.json")
 	if not geometry.get("rooms", []).is_empty():
@@ -473,55 +693,104 @@ func _build_player() -> void:
 	collision.shape = capsule
 	collision.position.y = 0.85
 	player.add_child(collision)
+	var body := MeshInstance3D.new()
+	var body_mesh := CapsuleMesh.new()
+	body_mesh.radius = 0.34
+	body_mesh.height = 1.55
+	body.mesh = body_mesh
+	body.position.y = 0.82
+	body.material_override = _material(Color("#3f7184"))
+	player.add_child(body)
+	var head := MeshInstance3D.new()
+	var head_mesh := SphereMesh.new()
+	head_mesh.radius = 0.23
+	head_mesh.height = 0.46
+	head.mesh = head_mesh
+	head.position.y = 1.72
+	head.material_override = _material(Color("#d6b49a"))
+	player.add_child(head)
 	camera = Camera3D.new()
-	camera.position.y = 1.55
+	camera.position = Vector3(0, 2.35, 4.8)
+	camera.rotation.x = pitch
 	camera.current = true
 	player.add_child(camera)
 	add_child(player)
+	_build_movement_ring()
 
-func _physics_process(_delta: float) -> void:
+func _physics_process(delta: float) -> void:
 	if player == null:
 		return
-	var input_vector := Vector2.ZERO
-	input_vector.x = Input.get_action_strength("move_right") - Input.get_action_strength("move_left")
-	input_vector.y = Input.get_action_strength("move_back") - Input.get_action_strength("move_forward")
-	input_vector += touch_move
-	input_vector = input_vector.limit_length(1.0)
-	var direction := (player.global_transform.basis * Vector3(input_vector.x, 0, input_vector.y)).normalized()
-	player.velocity.x = direction.x * MOVE_SPEED
-	player.velocity.z = direction.z * MOVE_SPEED
-	if not player.is_on_floor():
-		player.velocity.y -= 20.0 * _delta
+	if moving_to_target and not arrange_mode:
+		var offset := move_target - player.global_position
+		offset.y = 0.0
+		if offset.length() < 0.12:
+			moving_to_target = false
+			player.velocity = Vector3.ZERO
+		else:
+			var direction := offset.normalized()
+			player.rotation.y = atan2(-direction.x, -direction.z)
+			player.velocity.x = direction.x * MOVE_SPEED
+			player.velocity.z = direction.z * MOVE_SPEED
+			player.velocity.y = -0.1 if player.is_on_floor() else player.velocity.y - 20.0 * delta
+			player.move_and_slide()
 	else:
-		player.velocity.y = -0.1
-	player.move_and_slide()
+		player.velocity = Vector3.ZERO
+		if not player.is_on_floor():
+			player.velocity.y = -20.0 * delta
+		player.move_and_slide()
+	if movement_ring != null:
+		movement_ring.global_position = Vector3(player.global_position.x, 0.035, player.global_position.z)
+		movement_ring.scale = Vector3.ONE * (movement_remaining / TACTICAL_MOVE_RANGE)
+	_update_status()
 	_update_location_hud()
-	if held_object != null and is_instance_valid(held_object):
-		held_object.global_position = camera.global_position + (-camera.global_transform.basis.z * 1.15) + (camera.global_transform.basis.x * 0.42) - (camera.global_transform.basis.y * 0.28)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed and event.keycode == KEY_ESCAPE:
-		_return_to_editor()
-	elif event is InputEventKey and event.pressed and event.keycode == KEY_E:
-		_interact_with_object()
-	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
-		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-	elif event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
-		_apply_look(event.relative)
+		if arrange_mode:
+			_set_arrange_mode(false)
+		else:
+			_return_to_editor()
+	elif event is InputEventMouseButton:
+		var mouse := event as InputEventMouseButton
+		if mouse.button_index == MOUSE_BUTTON_RIGHT:
+			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED if mouse.pressed else Input.MOUSE_MODE_VISIBLE
+		elif mouse.button_index == MOUSE_BUTTON_LEFT and mouse.pressed:
+			if arrange_mode:
+				_begin_object_drag(mouse.position)
+			else:
+				_issue_tactical_move(mouse.position)
+		elif mouse.button_index == MOUSE_BUTTON_LEFT and not mouse.pressed and dragging_object:
+			_finish_object_drag()
+	elif event is InputEventMouseMotion:
+		var motion := event as InputEventMouseMotion
+		if dragging_object:
+			_drag_selected_object(motion.position)
+		elif Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+			_apply_look(motion.relative)
 	elif event is InputEventScreenTouch:
 		var touch := event as InputEventScreenTouch
-		if touch.pressed and touch.position.x > get_viewport().get_visible_rect().size.x * 0.35:
-			look_touch_active = true
-			last_look_position = touch.position
-		elif not touch.pressed:
+		if touch.pressed:
+			if arrange_mode:
+				_begin_object_drag(touch.position)
+			elif touch.position.x > get_viewport().get_visible_rect().size.x * 0.62:
+				look_touch_active = true
+				last_look_position = touch.position
+			else:
+				_issue_tactical_move(touch.position)
+		else:
 			look_touch_active = false
-	elif event is InputEventScreenDrag and look_touch_active:
+			if dragging_object:
+				_finish_object_drag()
+	elif event is InputEventScreenDrag:
 		var drag := event as InputEventScreenDrag
-		_apply_look(drag.relative)
+		if dragging_object:
+			_drag_selected_object(drag.position)
+		elif look_touch_active:
+			_apply_look(drag.relative)
 
 func _apply_look(relative: Vector2) -> void:
 	yaw -= relative.x * LOOK_SENSITIVITY
-	pitch = clampf(pitch - relative.y * LOOK_SENSITIVITY, deg_to_rad(-78), deg_to_rad(78))
+	pitch = clampf(pitch - relative.y * LOOK_SENSITIVITY, deg_to_rad(-35), deg_to_rad(-5))
 	player.rotation.y = yaw
 	camera.rotation.x = pitch
 
@@ -530,7 +799,6 @@ func _build_interface() -> void:
 	add_child(layer)
 	var panel := PanelContainer.new()
 	panel.position = Vector2(12, 12)
-	panel.custom_minimum_size = Vector2(300, 54)
 	layer.add_child(panel)
 	var row := HBoxContainer.new()
 	panel.add_child(row)
@@ -539,30 +807,6 @@ func _build_interface() -> void:
 	back.pressed.connect(_return_to_editor)
 	row.add_child(back)
 	status_label = Label.new()
-	status_label.text = FLOOR_LABELS[FLOOR_IDS.find(active_floor_id)] + " FLOOR  •  WASD + mouse / touch-look"
-	room_label = Label.new()
-	# Dedicated opaque HUD panel: room and held-object lines stay readable
-	# and no longer overlap the movement hint.
-	var location_panel := PanelContainer.new()
-	location_panel.name = "LocationAndHoldingHUD"
-	location_panel.position = Vector2(12, 72)
-	location_panel.custom_minimum_size = Vector2(420, 76)
-	location_panel.z_index = 100
-	location_panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	layer.add_child(location_panel)
-	var location_stack := VBoxContainer.new()
-	location_stack.add_theme_constant_override("separation", 5)
-	location_panel.add_child(location_stack)
-	room_label = Label.new()
-	room_label.text = "ROOM: locating…"
-	room_label.add_theme_color_override("font_color", Color("#17252b"))
-	room_label.add_theme_font_size_override("font_size", 20)
-	location_stack.add_child(room_label)
-	holding_label = Label.new()
-	holding_label.text = "HOLDING: nothing"
-	holding_label.add_theme_color_override("font_color", Color("#8a5a00"))
-	holding_label.add_theme_font_size_override("font_size", 18)
-	location_stack.add_child(holding_label)
 	status_label.add_theme_color_override("font_color", Color("#26343a"))
 	row.add_child(status_label)
 	for i in range(FLOOR_IDS.size()):
@@ -570,125 +814,59 @@ func _build_interface() -> void:
 		floor_button.text = FLOOR_LABELS[i]
 		floor_button.pressed.connect(_switch_floor.bind(FLOOR_IDS[i]))
 		row.add_child(floor_button)
+	var controls := HBoxContainer.new()
+	controls.position = Vector2(12, 62)
+	layer.add_child(controls)
+	var arrange := Button.new()
+	arrange.text = "Arrange Room"
+	arrange.pressed.connect(func(): _set_arrange_mode(not arrange_mode))
+	controls.add_child(arrange)
+	var rotate := Button.new()
+	rotate.text = "Rotate Selected"
+	rotate.pressed.connect(_rotate_selected_object)
+	controls.add_child(rotate)
+	var save := Button.new()
+	save.text = "Save Layout"
+	save.pressed.connect(_save_layout_working_copy)
+	controls.add_child(save)
+	var export_button := Button.new()
+	export_button.text = "Copy Layout JSON"
+	export_button.pressed.connect(_export_layout_json)
+	controls.add_child(export_button)
+	var reset := Button.new()
+	reset.text = "Reset Movement"
+	reset.pressed.connect(_reset_movement)
+	controls.add_child(reset)
+	var location_panel := PanelContainer.new()
+	location_panel.name = "RoomAndSelectionHUD"
+	location_panel.position = Vector2(12, 108)
+	location_panel.custom_minimum_size = Vector2(410, 62)
+	location_panel.z_index = 80
+	location_panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	layer.add_child(location_panel)
+	var location_stack := VBoxContainer.new()
+	location_stack.add_theme_constant_override("separation", 3)
+	location_panel.add_child(location_stack)
+	room_label = Label.new()
+	room_label.text = "ROOM: locating…"
+	room_label.add_theme_font_size_override("font_size", 19)
+	location_stack.add_child(room_label)
+	selected_label = Label.new()
+	selected_label.text = "SELECTED: none"
+	selected_label.add_theme_font_size_override("font_size", 16)
+	location_stack.add_child(selected_label)
 	var hint := Label.new()
-	hint.text = "WASD: move  •  Mouse: look  •  Esc: return  •  Touch: drag right side to look"
-	hint.position = Vector2(14, 146)
+	hint.text = "Tap within the green circle to move • Drag right side to rotate camera • Arrange Room to move furnishings"
+	hint.position = Vector2(14, 178)
 	hint.add_theme_color_override("font_color", Color.WHITE)
 	layer.add_child(hint)
 	_build_touch_controls(layer)
+	_update_status()
 	_update_location_hud()
 
-func _build_touch_controls(layer: CanvasLayer) -> void:
-	var pad := PanelContainer.new()
-	pad.anchor_left = 0.0
-	pad.anchor_top = 1.0
-	pad.anchor_right = 0.0
-	pad.anchor_bottom = 1.0
-	pad.offset_left = 18
-	pad.offset_top = -172
-	pad.offset_right = 174
-	pad.offset_bottom = -18
-	layer.add_child(pad)
-	var grid := GridContainer.new()
-	grid.columns = 3
-	pad.add_child(grid)
-	for label in ["", "↑", "", "←", "↓", "→"]:
-		var button := Button.new()
-		button.text = label
-		button.custom_minimum_size = Vector2(44, 42)
-		grid.add_child(button)
-		if label != "":
-			button.button_down.connect(_set_touch_direction.bind(label, true))
-			button.button_up.connect(_set_touch_direction.bind(label, false))
-	var interact_button := Button.new()
-	interact_button.text = "PICK UP / DROP"
-	interact_button.custom_minimum_size = Vector2(132, 54)
-	interact_button.anchor_left = 1.0
-	interact_button.anchor_right = 1.0
-	interact_button.anchor_top = 1.0
-	interact_button.anchor_bottom = 1.0
-	interact_button.offset_left = -154
-	interact_button.offset_right = -18
-	interact_button.offset_top = -82
-	interact_button.offset_bottom = -18
-	interact_button.pressed.connect(_interact_with_object)
-	layer.add_child(interact_button)
-
-func _interact_with_object() -> void:
-	if held_object != null and is_instance_valid(held_object):
-		var held := held_object
-		var drop_position := player.global_position + (-player.global_transform.basis.z * 1.35)
-		drop_position.y = 0.0
-		var old_transform := held.global_transform
-		held.reparent(self)
-		held.global_transform = old_transform
-		held.global_position = drop_position
-		held_object = null
-		held_object_name = ""
-		if holding_label != null:
-			holding_label.text = "HOLDING: nothing"
-		return
-
-	# Select from the actual furnishing roots, not physics collision results.
-	# The earlier raycast depended on child collision bodies and could miss
-	# visible furniture even when the player was aiming directly at it.
-	var ray_origin := camera.global_position
-	var ray_direction := -camera.global_transform.basis.z.normalized()
-	var best_object: Node3D = null
-	var best_distance := 4.5
-	for candidate in movable_objects:
-		if candidate == null or not is_instance_valid(candidate):
-			continue
-		if candidate == held_object:
-			continue
-		# Furnishing roots sit on the floor, while the camera is at eye
-		# height. Aim at the visible body of each object, not its floor pivot.
-		var object_id := String(candidate.name).to_lower()
-		var target_height := 0.75
-		if object_id.contains("bed") or object_id.contains("trolley") or object_id.contains("stretcher"):
-			target_height = 0.82
-		var target_point := candidate.global_position + Vector3.UP * target_height
-		var offset := target_point - ray_origin
-		var forward_distance := offset.dot(ray_direction)
-		if forward_distance < 0.0 or forward_distance > 4.5:
-			continue
-		var closest_point := ray_origin + ray_direction * forward_distance
-		var lateral_distance := target_point.distance_to(closest_point)
-		var target_radius := 0.9
-		if object_id.contains("bed") or object_id.contains("trolley") or object_id.contains("stretcher"):
-			target_radius = 1.45
-		if lateral_distance <= target_radius and forward_distance < best_distance:
-			best_distance = forward_distance
-			best_object = candidate
-
-	if best_object == null:
-		return
-	held_object = best_object
-	held_object_name = String(best_object.get_meta("display_name", best_object.name))
-	best_object.reparent(camera)
-	best_object.position = Vector3(0.42, -0.28, -1.15)
-	best_object.rotation = Vector3.ZERO
-	if holding_label != null:
-		holding_label.text = "HOLDING: " + held_object_name
-
-func _update_location_hud() -> void:
-	if player == null or room_label == null:
-		return
-	var point := Vector2(player.global_position.x, player.global_position.z)
-	var found_name := "Corridor / Open Area"
-	for room_variant in room_records:
-		if not room_variant is Dictionary:
-			continue
-		var room: Dictionary = room_variant
-		var rect := Rect2(float(room.get("x", 0.0)), float(room.get("y", 0.0)), float(room.get("width", 0.0)), float(room.get("height", 0.0)))
-		if rect.has_point(point):
-			found_name = String(room.get("name", room.get("room_name", room.get("id", "Room"))))
-			break
-	room_label.text = "ROOM: " + found_name
-	room_label.visible = true
-	if holding_label != null:
-		holding_label.visible = true
-		holding_label.text = "HOLDING: " + held_object_name if held_object != null and is_instance_valid(held_object) else "HOLDING: nothing"
+func _build_touch_controls(_layer: CanvasLayer) -> void:
+	# Tactical movement is destination-based; the old free-movement D-pad is removed.
+	pass
 
 func _set_touch_direction(label: String, pressed: bool) -> void:
 	var delta := Vector2.ZERO
@@ -713,3 +891,153 @@ func _switch_floor(floor_id: String) -> void:
 func _return_to_editor() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	get_tree().change_scene_to_file("res://completed_v0_7/prototype.tscn")
+
+func _build_movement_ring() -> void:
+	var ring_mesh := ImmediateMesh.new()
+	var ring_material := _material(Color("#42d8a0"))
+	ring_mesh.surface_begin(Mesh.PRIMITIVE_LINE_STRIP, ring_material)
+	for i in range(65):
+		var angle := TAU * float(i) / 64.0
+		ring_mesh.surface_add_vertex(Vector3(cos(angle) * TACTICAL_MOVE_RANGE, 0.0, sin(angle) * TACTICAL_MOVE_RANGE))
+	ring_mesh.surface_end()
+	movement_ring = MeshInstance3D.new()
+	movement_ring.name = "TacticalMovementRange"
+	movement_ring.mesh = ring_mesh
+	add_child(movement_ring)
+
+func _screen_floor_point(screen_position: Vector2) -> Variant:
+	var origin := camera.project_ray_origin(screen_position)
+	var direction := camera.project_ray_normal(screen_position)
+	return Plane(Vector3.UP, 0.0).intersects_ray(origin, direction)
+
+func _issue_tactical_move(screen_position: Vector2) -> void:
+	if movement_remaining <= 0.05:
+		return
+	var point: Variant = _screen_floor_point(screen_position)
+	if point == null:
+		return
+	var destination: Vector3 = point
+	var distance := Vector2(destination.x - player.global_position.x, destination.z - player.global_position.z).length()
+	if distance < 0.15 or distance > movement_remaining + 0.02:
+		return
+	move_target = Vector3(destination.x, 0.0, destination.z)
+	movement_remaining = maxf(0.0, movement_remaining - distance)
+	moving_to_target = true
+
+func _begin_object_drag(screen_position: Vector2) -> void:
+	# Select from every authored furnishing root, independent of child collider hits.
+	var origin := camera.project_ray_origin(screen_position)
+	var direction := camera.project_ray_normal(screen_position).normalized()
+	var best: Node3D = null
+	var best_distance := INF
+	for candidate in object_nodes:
+		if candidate == null or not is_instance_valid(candidate):
+			continue
+		var target := candidate.global_position + Vector3.UP * 0.8
+		var offset := target - origin
+		var along := offset.dot(direction)
+		if along <= 0.0 or along > 100.0:
+			continue
+		var nearest_point := origin + direction * along
+		var width := float(candidate.get_meta("footprint_width", 0.5))
+		var depth := float(candidate.get_meta("footprint_depth", 0.5))
+		var radius := maxf(0.7, Vector2(width, depth).length() * 0.7)
+		if target.distance_to(nearest_point) <= radius and along < best_distance:
+			best = candidate
+			best_distance = along
+	if best == null:
+		return
+	selected_object = best
+	dragging_object = true
+	_update_location_hud()
+	_drag_selected_object(screen_position)
+
+func _drag_selected_object(screen_position: Vector2) -> void:
+	if not dragging_object or selected_object == null:
+		return
+	var point: Variant = _screen_floor_point(screen_position)
+	if point == null:
+		return
+	var destination: Vector3 = point
+	# Room identity never restricts placement; only the authored floor boundary does.
+	var half_w := float(selected_object.get_meta("footprint_width", 0.3)) * 0.5
+	var half_d := float(selected_object.get_meta("footprint_depth", 0.3)) * 0.5
+	destination.x = clampf(destination.x, floor_bounds.position.x + half_w, floor_bounds.end.x - half_w)
+	destination.z = clampf(destination.z, floor_bounds.position.y + half_d, floor_bounds.end.y - half_d)
+	selected_object.global_position = Vector3(destination.x, 0.0, destination.z)
+	_update_location_hud()
+
+func _finish_object_drag() -> void:
+	dragging_object = false
+	_update_location_hud()
+
+func _rotate_selected_object() -> void:
+	if selected_object != null:
+		selected_object.rotation.y += deg_to_rad(90.0)
+
+func _set_arrange_mode(enabled: bool) -> void:
+	arrange_mode = enabled
+	moving_to_target = false
+	if movement_ring != null:
+		movement_ring.visible = not enabled
+	_update_status()
+
+func _layout_export_data() -> Dictionary:
+	var result := {"schema_version": 1, "floor_id": active_floor_id, "mode": "working_copy_not_finalized", "objects": []}
+	for node in object_nodes:
+		if not is_instance_valid(node):
+			continue
+		var position := node.global_position
+		result.objects.append({
+			"instance_id": String(node.get_meta("instance_id", node.name)),
+			"object_id": String(node.get_meta("object_id", "")),
+			"room_id": String(node.get_meta("room_id", "")),
+			"world_position": {"x": snappedf(position.x, 0.001), "y": snappedf(position.z, 0.001)},
+			"rotation_deg": snappedf(rad_to_deg(node.rotation.y), 0.1)
+		})
+	return result
+
+func _save_layout_working_copy() -> void:
+	var file := FileAccess.open("user://layout_working_" + active_floor_id + ".json", FileAccess.WRITE)
+	if file == null:
+		push_warning("Could not save layout working copy.")
+		return
+	file.store_string(JSON.stringify(_layout_export_data(), "\t"))
+	file.close()
+	if status_label != null:
+		status_label.text = "Working layout saved locally — not finalized"
+
+func _export_layout_json() -> void:
+	DisplayServer.clipboard_set(JSON.stringify(_layout_export_data(), "\t"))
+	if status_label != null:
+		status_label.text = "Layout JSON copied — paste it into ChatGPT for review"
+
+func _reset_movement() -> void:
+	movement_remaining = TACTICAL_MOVE_RANGE
+	moving_to_target = false
+	_update_status()
+
+func _update_status() -> void:
+	if status_label != null:
+		var mode := "ARRANGE" if arrange_mode else "TACTICAL"
+		status_label.text = mode + " • Movement " + str(snappedf(movement_remaining, 0.1)) + " / " + str(TACTICAL_MOVE_RANGE) + " units"
+
+func _update_location_hud() -> void:
+	if player == null or room_label == null:
+		return
+	var point := Vector2(player.global_position.x, player.global_position.z)
+	var current_room := "Corridor / Open Area"
+	for room_variant in room_records:
+		if not room_variant is Dictionary:
+			continue
+		var room: Dictionary = room_variant
+		var bounds := Rect2(float(room.get("x", 0.0)), float(room.get("y", 0.0)), float(room.get("width", 0.0)), float(room.get("height", 0.0)))
+		if bounds.has_point(point):
+			current_room = String(room.get("name", room.get("room_name", room.get("id", "Room"))))
+			break
+	room_label.text = "ROOM: " + current_room
+	if selected_label != null:
+		var selected_name := "none"
+		if selected_object != null and is_instance_valid(selected_object):
+			selected_name = String(selected_object.get_meta("object_id", selected_object.name)).replace("_", " ").capitalize()
+		selected_label.text = "SELECTED: " + selected_name
