@@ -615,7 +615,7 @@ func _interact_with_object() -> void:
 			body.collision_mask = 1
 		held_object = null
 		held_object_name = ""
-		helding_label.text = ""
+		holding_label.text = ""
 		return
 	var from := camera.global_position
 	var to := from + (-camera.global_transform.basis.z * 3.25)
@@ -640,7 +640,7 @@ func _interact_with_object() -> void:
 	candidate.reparent(camera)
 	candidate.position = Vector3(0.42, -0.28, -1.15)
 	candidate.rotation = Vector3.ZERO
-	helding_label.text = "HOLDING: " + held_object_name
+	holding_label.text = "HOLDING: " + held_object_name
 
 func _update_location_hud() -> void:
 	if player == null or room_label == null:
