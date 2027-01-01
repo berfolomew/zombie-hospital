@@ -625,8 +625,6 @@ func _interact_with_object() -> void:
 		held.global_position = drop_position
 		held_object = null
 		held_object_name = ""
-		held_object = null
-		held_object_name = ""
 		if holding_label != null:
 			holding_label.text = "HOLDING: nothing"
 		return
