@@ -11,6 +11,7 @@ const WALL_THICKNESS_FALLBACK := 0.18
 const PLAYER_HEIGHT := 1.65
 const MOVE_SPEED := 4.0
 const LOOK_SENSITIVITY := 0.0025
+const TACTICAL_MOVE_RANGE := 6.0
 
 var player: CharacterBody3D
 var camera: Camera3D
@@ -19,7 +20,15 @@ var touch_move := Vector2.ZERO
 var look_touch_active := false
 var last_look_position := Vector2.ZERO
 var yaw := 0.0
-var pitch := 0.0
+var pitch := deg_to_rad(-13.0)
+var movement_remaining := TACTICAL_MOVE_RANGE
+var move_target := Vector3.ZERO
+var moving_to_target := false
+var movement_ring: MeshInstance3D
+var arrange_mode := false
+var selected_object: Node3D
+var dragging_object := false
+var object_nodes: Array[Node3D] = []
 var floor_bounds := Rect2(0, 0, 96, 65.37)
 
 # CC0 hospital prop models. The former stainless instrument trolley source is
@@ -440,6 +449,22 @@ func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> 
 			height = 0.6
 		_static_box(group, Vector3(0, height*0.5+0.25, 0), Vector3(maxf(w,0.25), height, maxf(d,0.18)), color, false)
 	group.set_meta("object_id", object_id)
+	group.set_meta("instance_id", String(item.get("instance_id", object_id)))
+	group.set_meta("room_id", String(item.get("room_id", room.get("id", ""))))
+	group.set_meta("footprint_width", w)
+	group.set_meta("footprint_depth", d)
+	var pick_body := StaticBody3D.new()
+	pick_body.name = "LayoutSelectionCollider"
+	pick_body.collision_layer = 2
+	pick_body.collision_mask = 0
+	var pick_shape := CollisionShape3D.new()
+	var pick_box := BoxShape3D.new()
+	pick_box.size = Vector3(maxf(w, 0.3), 1.8, maxf(d, 0.3))
+	pick_shape.shape = pick_box
+	pick_shape.position.y = 0.9
+	pick_body.add_child(pick_shape)
+	group.add_child(pick_body)
+	object_nodes.append(group)
 	# Register every supported prop family. Each model is applied to every
 	# matching instance on this active floor; other floors do the same when loaded.
 	var asset_id := _asset_category_for_object(object_id)
@@ -653,7 +678,7 @@ func _fit_external_asset(root: Node3D, target_size: Vector3) -> void:
 
 func _build_player() -> void:
 	player = CharacterBody3D.new()
-	player.name = "FirstPersonPlayer"
+	player.name = "TacticalPlayerCharacter"
 	var start_room: Dictionary = {}
 	var geometry := _load_json(PACKAGE + active_floor_id + "_geometry.json")
 	if not geometry.get("rooms", []).is_empty():
@@ -666,11 +691,29 @@ func _build_player() -> void:
 	collision.shape = capsule
 	collision.position.y = 0.85
 	player.add_child(collision)
+	var body := MeshInstance3D.new()
+	var body_mesh := CapsuleMesh.new()
+	body_mesh.radius = 0.34
+	body_mesh.height = 1.55
+	body.mesh = body_mesh
+	body.position.y = 0.82
+	body.material_override = _material(Color("#3f7184"))
+	player.add_child(body)
+	var head := MeshInstance3D.new()
+	var head_mesh := SphereMesh.new()
+	head_mesh.radius = 0.23
+	head_mesh.height = 0.46
+	head.mesh = head_mesh
+	head.position.y = 1.72
+	head.material_override = _material(Color("#d6b49a"))
+	player.add_child(head)
 	camera = Camera3D.new()
-	camera.position.y = 1.55
+	camera.position = Vector3(0, 2.35, 4.8)
+	camera.rotation.x = pitch
 	camera.current = true
 	player.add_child(camera)
 	add_child(player)
+	_build_movement_ring()
 
 func _physics_process(_delta: float) -> void:
 	if player == null:
