@@ -995,4 +995,3 @@ func _update_status() -> void:
 	if status_label != null:
 		var mode := "ARRANGE" if arrange_mode else "TACTICAL"
 		status_label.text = mode + " • Movement " + str(snappedf(movement_remaining, 0.1)) + " / " + str(TACTICAL_MOVE_RANGE) + " units"
-
