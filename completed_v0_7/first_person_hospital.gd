@@ -20,6 +20,7 @@ var holding_label: Label
 var room_records: Array = []
 var held_object: Node3D = null
 var held_object_name := ""
+var movable_objects: Array[Node3D] = []
 var touch_move := Vector2.ZERO
 var look_touch_active := false
 var last_look_position := Vector2.ZERO
@@ -427,6 +428,7 @@ func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> 
 		pick_body.add_child(pick_shape_node)
 		group.add_child(pick_body)
 		group.set_meta("liftable", true)
+		movable_objects.append(group)
 	else:
 		group.set_meta("liftable", false)
 
@@ -542,11 +544,14 @@ func _build_interface() -> void:
 	# Dedicated opaque HUD panel: room and held-object lines stay readable
 	# and no longer overlap the movement hint.
 	var location_panel := PanelContainer.new()
+	location_panel.name = "LocationAndHoldingHUD"
 	location_panel.position = Vector2(12, 72)
-	location_panel.custom_minimum_size = Vector2(360, 66)
+	location_panel.custom_minimum_size = Vector2(420, 76)
+	location_panel.z_index = 100
+	location_panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	layer.add_child(location_panel)
 	var location_stack := VBoxContainer.new()
-	location_stack.add_theme_constant_override("separation", 3)
+	location_stack.add_theme_constant_override("separation", 5)
 	location_panel.add_child(location_stack)
 	room_label = Label.new()
 	room_label.text = "ROOM: locating…"
@@ -618,39 +623,48 @@ func _interact_with_object() -> void:
 		held.reparent(self)
 		held.global_transform = old_transform
 		held.global_position = drop_position
-		var body := held.get_node_or_null("PickupCollision") as StaticBody3D
-		if body != null:
-			body.collision_layer = 2
-			body.collision_mask = 0
 		held_object = null
 		held_object_name = ""
-		holding_label.text = "HOLDING: nothing"
+		held_object = null
+		held_object_name = ""
+		if holding_label != null:
+			holding_label.text = "HOLDING: nothing"
 		return
-	var from := camera.global_position
-	var to := from + (-camera.global_transform.basis.z * 3.25)
-	var query := PhysicsRayQueryParameters3D.create(from, to)
-	query.collision_mask = 2
-	query.collide_with_areas = false
-	var hit := get_world_3d().direct_space_state.intersect_ray(query)
-	if hit.is_empty():
+
+	# Select from the actual furnishing roots, not physics collision results.
+	# The earlier raycast depended on child collision bodies and could miss
+	# visible furniture even when the player was aiming directly at it.
+	var ray_origin := camera.global_position
+	var ray_direction := -camera.global_transform.basis.z.normalized()
+	var best_object: Node3D = null
+	var best_distance := 4.5
+	for candidate in movable_objects:
+		if candidate == null or not is_instance_valid(candidate):
+			continue
+		if candidate == held_object:
+			continue
+		var offset := candidate.global_position - ray_origin
+		var forward_distance := offset.dot(ray_direction)
+		if forward_distance < 0.0 or forward_distance > 4.5:
+			continue
+		var closest_point := ray_origin + ray_direction * forward_distance
+		var lateral_distance := candidate.global_position.distance_to(closest_point)
+		var target_radius := 0.85
+		if String(candidate.get_meta("object_id", "")).contains("bed") or String(candidate.get_meta("object_id", "")).contains("trolley"):
+			target_radius = 1.35
+		if lateral_distance <= target_radius and forward_distance < best_distance:
+			best_distance = forward_distance
+			best_object = candidate
+
+	if best_object == null:
 		return
-	var collider := hit.get("collider") as Node
-	if collider == null or not collider.has_meta("pickup_owner"):
-		return
-	var owner_id := int(collider.get_meta("pickup_owner"))
-	var candidate := instance_from_id(owner_id) as Node3D
-	if candidate == null or not candidate.has_meta("liftable") or not bool(candidate.get_meta("liftable")):
-		return
-	held_object = candidate
-	held_object_name = String(candidate.get_meta("display_name", candidate.name))
-	var pickup_body := candidate.get_node_or_null("PickupCollision") as StaticBody3D
-	if pickup_body != null:
-		pickup_body.collision_layer = 0
-		pickup_body.collision_mask = 0
-	candidate.reparent(camera)
-	candidate.position = Vector3(0.42, -0.28, -1.15)
-	candidate.rotation = Vector3.ZERO
-	holding_label.text = "HOLDING: " + held_object_name
+	held_object = best_object
+	held_object_name = String(best_object.get_meta("display_name", best_object.name))
+	best_object.reparent(camera)
+	best_object.position = Vector3(0.42, -0.28, -1.15)
+	best_object.rotation = Vector3.ZERO
+	if holding_label != null:
+		holding_label.text = "HOLDING: " + held_object_name
 
 func _update_location_hud() -> void:
 	if player == null or room_label == null:
@@ -666,7 +680,9 @@ func _update_location_hud() -> void:
 			found_name = String(room.get("name", room.get("room_name", room.get("id", "Room"))))
 			break
 	room_label.text = "ROOM: " + found_name
+	room_label.visible = true
 	if holding_label != null:
+		holding_label.visible = true
 		holding_label.text = "HOLDING: " + held_object_name if held_object != null and is_instance_valid(held_object) else "HOLDING: nothing"
 
 func _set_touch_direction(label: String, pressed: bool) -> void:
