@@ -32,6 +32,7 @@ var object_nodes: Array[Node3D] = []
 var room_records: Array = []
 var room_label: Label
 var selected_label: Label
+var arrange_button: Button
 var floor_bounds := Rect2(0, 0, 96, 65.37)
 
 # CC0 hospital prop models. The former stainless instrument trolley source is
@@ -817,10 +818,10 @@ func _build_interface() -> void:
 	var controls := HBoxContainer.new()
 	controls.position = Vector2(12, 62)
 	layer.add_child(controls)
-	var arrange := Button.new()
-	arrange.text = "Arrange Room"
-	arrange.pressed.connect(func(): _set_arrange_mode(not arrange_mode))
-	controls.add_child(arrange)
+	arrange_button = Button.new()
+	arrange_button.text = "Arrange Room"
+	arrange_button.pressed.connect(func(): _set_arrange_mode(not arrange_mode))
+	controls.add_child(arrange_button)
 	var rotate := Button.new()
 	rotate.text = "Rotate Selected"
 	rotate.pressed.connect(_rotate_selected_object)
@@ -843,6 +844,17 @@ func _build_interface() -> void:
 	location_panel.custom_minimum_size = Vector2(410, 62)
 	location_panel.z_index = 80
 	location_panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var hud_style := StyleBoxFlat.new()
+	hud_style.bg_color = Color(0.91, 0.94, 0.95, 0.96)
+	hud_style.corner_radius_top_left = 7
+	hud_style.corner_radius_top_right = 7
+	hud_style.corner_radius_bottom_left = 7
+	hud_style.corner_radius_bottom_right = 7
+	hud_style.content_margin_left = 10.0
+	hud_style.content_margin_right = 10.0
+	hud_style.content_margin_top = 6.0
+	hud_style.content_margin_bottom = 6.0
+	location_panel.add_theme_stylebox_override("panel", hud_style)
 	layer.add_child(location_panel)
 	var location_stack := VBoxContainer.new()
 	location_stack.add_theme_constant_override("separation", 3)
@@ -850,10 +862,12 @@ func _build_interface() -> void:
 	room_label = Label.new()
 	room_label.text = "ROOM: locating…"
 	room_label.add_theme_font_size_override("font_size", 19)
+	room_label.add_theme_color_override("font_color", Color("#17252b"))
 	location_stack.add_child(room_label)
 	selected_label = Label.new()
 	selected_label.text = "SELECTED: none"
 	selected_label.add_theme_font_size_override("font_size", 16)
+	selected_label.add_theme_color_override("font_color", Color("#765000"))
 	location_stack.add_child(selected_label)
 	var hint := Label.new()
 	hint.text = "Tap within the green circle to move • Drag right side to rotate camera • Arrange Room to move furnishings"
@@ -980,7 +994,10 @@ func _set_arrange_mode(enabled: bool) -> void:
 	moving_to_target = false
 	if movement_ring != null:
 		movement_ring.visible = not enabled
+	if arrange_button != null:
+		arrange_button.text = "Finish Arranging" if enabled else "Arrange Room"
 	_update_status()
+	_update_location_hud()
 
 func _layout_export_data() -> Dictionary:
 	var result := {"schema_version": 1, "floor_id": active_floor_id, "mode": "working_copy_not_finalized", "objects": []}
