@@ -15,6 +15,11 @@ const LOOK_SENSITIVITY := 0.0025
 var player: CharacterBody3D
 var camera: Camera3D
 var status_label: Label
+var room_label: Label
+var holding_label: Label
+var room_records: Array = []
+var held_object: Node3D = null
+var held_object_name := ""
 var touch_move := Vector2.ZERO
 var look_touch_active := false
 var last_look_position := Vector2.ZERO
@@ -36,6 +41,7 @@ func _configure_input() -> void:
 	_add_key_action("move_back", [KEY_S, KEY_DOWN])
 	_add_key_action("move_left", [KEY_A, KEY_LEFT])
 	_add_key_action("move_right", [KEY_D, KEY_RIGHT])
+	_add_key_action("interact", [KEY_E])
 
 func _add_key_action(action_name: String, key_codes: Array) -> void:
 	if not InputMap.has_action(action_name):
@@ -61,6 +67,7 @@ func _load_and_build_world() -> void:
 	var catalogue := _load_json(OBJECTS_PATH)
 	if geometry.is_empty() or manifest.is_empty() or catalogue.is_empty():
 		return
+	room_records = geometry.get("rooms", [])
 	var bounds: Dictionary = geometry.get("map_bounds", {})
 	floor_bounds = Rect2(float(bounds.get("x", 0.0)), float(bounds.get("y", 0.0)), float(bounds.get("width", 96.0)), float(bounds.get("height", 65.37)))
 	_build_floor()
@@ -399,6 +406,28 @@ func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> 
 			height = 0.6
 		_static_box(group, Vector3(0, height*0.5+0.25, 0), Vector3(maxf(w,0.25), height, maxf(d,0.18)), color, false)
 	group.set_meta("object_id", object_id)
+	var display_name := String(record.get("name", record.get("display_name", object_id.replace("_", " ").capitalize())))
+	group.set_meta("display_name", display_name)
+	var fixed_keywords := ["wall", "headwall", "dispenser", "whiteboard", "mirror", "handset", "light", "sign", "curtain", "rail", "mounted", "fixed"]
+	var is_fixed := false
+	for keyword in fixed_keywords:
+		if kind.contains(keyword):
+			is_fixed = true
+			break
+	if not is_fixed:
+		var pick_body := StaticBody3D.new()
+		pick_body.name = "PickupCollision"
+		pick_body.position = Vector3(0, 1.0, 0)
+		pick_body.set_meta("pickup_owner", group.get_instance_id())
+		var pick_shape_node := CollisionShape3D.new()
+		var pick_shape := BoxShape3D.new()
+		pick_shape.size = Vector3(maxf(w, 0.45), 2.0, maxf(d, 0.45))
+		pick_shape_node.shape = pick_shape
+		pick_body.add_child(pick_shape_node)
+		group.add_child(pick_body)
+		group.set_meta("liftable", true)
+	else:
+		group.set_meta("liftable", false)
 
 func _add_legs(parent: Node3D, width: float, depth: float, height: float) -> void:
 	for x in [-0.38, 0.38]:
@@ -463,10 +492,15 @@ func _physics_process(_delta: float) -> void:
 	else:
 		player.velocity.y = -0.1
 	player.move_and_slide()
+	_update_location_hud()
+	if held_object != null and is_instance_valid(held_object):
+		held_object.global_position = camera.global_position + (-camera.global_transform.basis.z * 1.15) + (camera.global_transform.basis.x * 0.42) - (camera.global_transform.basis.y * 0.28)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed and event.keycode == KEY_ESCAPE:
 		_return_to_editor()
+	elif event is InputEventKey and event.pressed and event.keycode == KEY_E:
+		_interact_with_object()
 	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	elif event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
@@ -503,6 +537,18 @@ func _build_interface() -> void:
 	row.add_child(back)
 	status_label = Label.new()
 	status_label.text = FLOOR_LABELS[FLOOR_IDS.find(active_floor_id)] + " FLOOR  •  WASD + mouse / touch-look"
+	room_label = Label.new()
+	room_label.text = "ROOM: locating…"
+	room_label.position = Vector2(16, 62)
+	room_label.add_theme_color_override("font_color", Color.WHITE)
+	room_label.add_theme_font_size_override("font_size", 22)
+	layer.add_child(room_label)
+	holding_label = Label.new()
+	holding_label.text = ""
+	holding_label.position = Vector2(16, 91)
+	holding_label.add_theme_color_override("font_color", Color("#ffe08a"))
+	holding_label.add_theme_font_size_override("font_size", 20)
+	layer.add_child(holding_label)
 	status_label.add_theme_color_override("font_color", Color("#26343a"))
 	row.add_child(status_label)
 	for i in range(FLOOR_IDS.size()):
@@ -516,6 +562,7 @@ func _build_interface() -> void:
 	hint.add_theme_color_override("font_color", Color.WHITE)
 	layer.add_child(hint)
 	_build_touch_controls(layer)
+	_update_location_hud()
 
 func _build_touch_controls(layer: CanvasLayer) -> void:
 	var pad := PanelContainer.new()
@@ -539,6 +586,78 @@ func _build_touch_controls(layer: CanvasLayer) -> void:
 		if label != "":
 			button.button_down.connect(_set_touch_direction.bind(label, true))
 			button.button_up.connect(_set_touch_direction.bind(label, false))
+	var interact_button := Button.new()
+	interact_button.text = "PICK UP / DROP"
+	interact_button.custom_minimum_size = Vector2(132, 54)
+	interact_button.anchor_left = 1.0
+	interact_button.anchor_right = 1.0
+	interact_button.anchor_top = 1.0
+	interact_button.anchor_bottom = 1.0
+	interact_button.offset_left = -154
+	interact_button.offset_right = -18
+	interact_button.offset_top = -82
+	interact_button.offset_bottom = -18
+	interact_button.pressed.connect(_interact_with_object)
+	layer.add_child(interact_button)
+
+func _interact_with_object() -> void:
+	if held_object != null and is_instance_valid(held_object):
+		var held := held_object
+		var drop_position := player.global_position + (-player.global_transform.basis.z * 1.35)
+		drop_position.y = 0.0
+		var old_transform := held.global_transform
+		held.reparent(self)
+		held.global_transform = old_transform
+		held.global_position = drop_position
+		var body := held.get_node_or_null("PickupCollision") as StaticBody3D
+		if body != null:
+			body.collision_layer = 1
+			body.collision_mask = 1
+		held_object = null
+		held_object_name = ""
+		helding_label.text = ""
+		return
+	var from := camera.global_position
+	var to := from + (-camera.global_transform.basis.z * 3.25)
+	var query := PhysicsRayQueryParameters3D.create(from, to)
+	query.collide_with_areas = false
+	var hit := get_world_3d().direct_space_state.intersect_ray(query)
+	if hit.is_empty():
+		return
+	var collider := hit.get("collider") as Node
+	if collider == null or not collider.has_meta("pickup_owner"):
+		return
+	var owner_id := int(collider.get_meta("pickup_owner"))
+	var candidate := instance_from_id(owner_id) as Node3D
+	if candidate == null or not candidate.has_meta("liftable") or not bool(candidate.get_meta("liftable")):
+		return
+	held_object = candidate
+	held_object_name = String(candidate.get_meta("display_name", candidate.name))
+	var pickup_body := candidate.get_node_or_null("PickupCollision") as StaticBody3D
+	if pickup_body != null:
+		pickup_body.collision_layer = 0
+		pickup_body.collision_mask = 0
+	candidate.reparent(camera)
+	candidate.position = Vector3(0.42, -0.28, -1.15)
+	candidate.rotation = Vector3.ZERO
+	helding_label.text = "HOLDING: " + held_object_name
+
+func _update_location_hud() -> void:
+	if player == null or room_label == null:
+		return
+	var point := Vector2(player.global_position.x, player.global_position.z)
+	var found_name := "Corridor / Open Area"
+	for room_variant in room_records:
+		if not room_variant is Dictionary:
+			continue
+		var room: Dictionary = room_variant
+		var rect := Rect2(float(room.get("x", 0.0)), float(room.get("y", 0.0)), float(room.get("width", 0.0)), float(room.get("height", 0.0)))
+		if rect.has_point(point):
+			found_name = String(room.get("name", room.get("room_name", room.get("id", "Room"))))
+			break
+	room_label.text = "ROOM: " + found_name
+	if holding_label != null:
+		holding_label.text = "HOLDING: " + held_object_name if held_object != null and is_instance_valid(held_object) else ""
 
 func _set_touch_direction(label: String, pressed: bool) -> void:
 	var delta := Vector2.ZERO
