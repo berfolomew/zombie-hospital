@@ -796,7 +796,6 @@ func _build_interface() -> void:
 	add_child(layer)
 	var panel := PanelContainer.new()
 	panel.position = Vector2(12, 12)
-	panel.custom_minimum_size = Vector2(300, 54)
 	layer.add_child(panel)
 	var row := HBoxContainer.new()
 	panel.add_child(row)
@@ -805,7 +804,6 @@ func _build_interface() -> void:
 	back.pressed.connect(_return_to_editor)
 	row.add_child(back)
 	status_label = Label.new()
-	status_label.text = FLOOR_LABELS[FLOOR_IDS.find(active_floor_id)] + " FLOOR  •  WASD + mouse / touch-look"
 	status_label.add_theme_color_override("font_color", Color("#26343a"))
 	row.add_child(status_label)
 	for i in range(FLOOR_IDS.size()):
@@ -813,12 +811,36 @@ func _build_interface() -> void:
 		floor_button.text = FLOOR_LABELS[i]
 		floor_button.pressed.connect(_switch_floor.bind(FLOOR_IDS[i]))
 		row.add_child(floor_button)
+	var controls := HBoxContainer.new()
+	controls.position = Vector2(12, 62)
+	layer.add_child(controls)
+	var arrange := Button.new()
+	arrange.text = "Arrange Objects"
+	arrange.pressed.connect(func(): _set_arrange_mode(not arrange_mode))
+	controls.add_child(arrange)
+	var rotate := Button.new()
+	rotate.text = "Rotate Selected"
+	rotate.pressed.connect(_rotate_selected_object)
+	controls.add_child(rotate)
+	var save := Button.new()
+	save.text = "Save Layout"
+	save.pressed.connect(_save_layout_working_copy)
+	controls.add_child(save)
+	var export_button := Button.new()
+	export_button.text = "Copy Layout JSON"
+	export_button.pressed.connect(_export_layout_json)
+	controls.add_child(export_button)
+	var reset := Button.new()
+	reset.text = "Reset Movement"
+	reset.pressed.connect(_reset_movement)
+	controls.add_child(reset)
 	var hint := Label.new()
-	hint.text = "WASD: move  •  Mouse: look  •  Esc: return  •  Touch: drag right side to look"
-	hint.position = Vector2(14, 76)
+	hint.text = "Tap inside the green circle to move • Drag right side to rotate camera • Arrange Objects to reposition furnishings"
+	hint.position = Vector2(14, 104)
 	hint.add_theme_color_override("font_color", Color.WHITE)
 	layer.add_child(hint)
 	_build_touch_controls(layer)
+	_update_status()
 
 func _build_touch_controls(_layer: CanvasLayer) -> void:
 	# Tactical movement is destination-based; the old free-movement D-pad is removed.
