@@ -641,15 +641,22 @@ func _interact_with_object() -> void:
 			continue
 		if candidate == held_object:
 			continue
-		var offset := candidate.global_position - ray_origin
+		# Furnishing roots sit on the floor, while the camera is at eye
+		# height. Aim at the visible body of each object, not its floor pivot.
+		var object_id := String(candidate.name).to_lower()
+		var target_height := 0.75
+		if object_id.contains("bed") or object_id.contains("trolley") or object_id.contains("stretcher"):
+			target_height = 0.82
+		var target_point := candidate.global_position + Vector3.UP * target_height
+		var offset := target_point - ray_origin
 		var forward_distance := offset.dot(ray_direction)
 		if forward_distance < 0.0 or forward_distance > 4.5:
 			continue
 		var closest_point := ray_origin + ray_direction * forward_distance
-		var lateral_distance := candidate.global_position.distance_to(closest_point)
-		var target_radius := 0.85
-		if String(candidate.get_meta("object_id", "")).contains("bed") or String(candidate.get_meta("object_id", "")).contains("trolley"):
-			target_radius = 1.35
+		var lateral_distance := target_point.distance_to(closest_point)
+		var target_radius := 0.9
+		if object_id.contains("bed") or object_id.contains("trolley") or object_id.contains("stretcher"):
+			target_radius = 1.45
 		if lateral_distance <= target_radius and forward_distance < best_distance:
 			best_distance = forward_distance
 			best_object = candidate
