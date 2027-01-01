@@ -415,6 +415,9 @@ func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> 
 	if not is_fixed:
 		var pick_body := StaticBody3D.new()
 		pick_body.name = "PickupCollision"
+		# Dedicated pickup layer keeps walls and floor from blocking the interaction ray.
+		pick_body.collision_layer = 2
+		pick_body.collision_mask = 0
 		pick_body.position = Vector3(0, 1.0, 0)
 		pick_body.set_meta("pickup_owner", group.get_instance_id())
 		var pick_shape_node := CollisionShape3D.new()
@@ -536,17 +539,25 @@ func _build_interface() -> void:
 	status_label = Label.new()
 	status_label.text = FLOOR_LABELS[FLOOR_IDS.find(active_floor_id)] + " FLOOR  •  WASD + mouse / touch-look"
 	room_label = Label.new()
+	# Dedicated opaque HUD panel: room and held-object lines stay readable
+	# and no longer overlap the movement hint.
+	var location_panel := PanelContainer.new()
+	location_panel.position = Vector2(12, 72)
+	location_panel.custom_minimum_size = Vector2(360, 66)
+	layer.add_child(location_panel)
+	var location_stack := VBoxContainer.new()
+	location_stack.add_theme_constant_override("separation", 3)
+	location_panel.add_child(location_stack)
+	room_label = Label.new()
 	room_label.text = "ROOM: locating…"
-	room_label.position = Vector2(16, 62)
-	room_label.add_theme_color_override("font_color", Color.WHITE)
-	room_label.add_theme_font_size_override("font_size", 22)
-	layer.add_child(room_label)
+	room_label.add_theme_color_override("font_color", Color("#17252b"))
+	room_label.add_theme_font_size_override("font_size", 20)
+	location_stack.add_child(room_label)
 	holding_label = Label.new()
-	holding_label.text = ""
-	holding_label.position = Vector2(16, 91)
-	holding_label.add_theme_color_override("font_color", Color("#ffe08a"))
-	holding_label.add_theme_font_size_override("font_size", 20)
-	layer.add_child(holding_label)
+	holding_label.text = "HOLDING: nothing"
+	holding_label.add_theme_color_override("font_color", Color("#8a5a00"))
+	holding_label.add_theme_font_size_override("font_size", 18)
+	location_stack.add_child(holding_label)
 	status_label.add_theme_color_override("font_color", Color("#26343a"))
 	row.add_child(status_label)
 	for i in range(FLOOR_IDS.size()):
@@ -556,7 +567,7 @@ func _build_interface() -> void:
 		row.add_child(floor_button)
 	var hint := Label.new()
 	hint.text = "WASD: move  •  Mouse: look  •  Esc: return  •  Touch: drag right side to look"
-	hint.position = Vector2(14, 76)
+	hint.position = Vector2(14, 146)
 	hint.add_theme_color_override("font_color", Color.WHITE)
 	layer.add_child(hint)
 	_build_touch_controls(layer)
@@ -609,15 +620,16 @@ func _interact_with_object() -> void:
 		held.global_position = drop_position
 		var body := held.get_node_or_null("PickupCollision") as StaticBody3D
 		if body != null:
-			body.collision_layer = 1
-			body.collision_mask = 1
+			body.collision_layer = 2
+			body.collision_mask = 0
 		held_object = null
 		held_object_name = ""
-		holding_label.text = ""
+		holding_label.text = "HOLDING: nothing"
 		return
 	var from := camera.global_position
 	var to := from + (-camera.global_transform.basis.z * 3.25)
 	var query := PhysicsRayQueryParameters3D.create(from, to)
+	query.collision_mask = 2
 	query.collide_with_areas = false
 	var hit := get_world_3d().direct_space_state.intersect_ray(query)
 	if hit.is_empty():
@@ -655,7 +667,7 @@ func _update_location_hud() -> void:
 			break
 	room_label.text = "ROOM: " + found_name
 	if holding_label != null:
-		holding_label.text = "HOLDING: " + held_object_name if held_object != null and is_instance_valid(held_object) else ""
+		holding_label.text = "HOLDING: " + held_object_name if held_object != null and is_instance_valid(held_object) else "HOLDING: nothing"
 
 func _set_touch_direction(label: String, pressed: bool) -> void:
 	var delta := Vector2.ZERO
