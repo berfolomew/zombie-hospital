@@ -715,44 +715,79 @@ func _build_player() -> void:
 	add_child(player)
 	_build_movement_ring()
 
-func _physics_process(_delta: float) -> void:
+func _physics_process(delta: float) -> void:
 	if player == null:
 		return
-	var input_vector := Vector2.ZERO
-	input_vector.x = Input.get_action_strength("move_right") - Input.get_action_strength("move_left")
-	input_vector.y = Input.get_action_strength("move_back") - Input.get_action_strength("move_forward")
-	input_vector += touch_move
-	input_vector = input_vector.limit_length(1.0)
-	var direction := (player.global_transform.basis * Vector3(input_vector.x, 0, input_vector.y)).normalized()
-	player.velocity.x = direction.x * MOVE_SPEED
-	player.velocity.z = direction.z * MOVE_SPEED
-	if not player.is_on_floor():
-		player.velocity.y -= 20.0 * _delta
+	if moving_to_target and not arrange_mode:
+		var offset := move_target - player.global_position
+		offset.y = 0.0
+		if offset.length() < 0.12:
+			moving_to_target = false
+			player.velocity = Vector3.ZERO
+		else:
+			var direction := offset.normalized()
+			player.rotation.y = atan2(-direction.x, -direction.z)
+			player.velocity.x = direction.x * MOVE_SPEED
+			player.velocity.z = direction.z * MOVE_SPEED
+			player.velocity.y = -0.1 if player.is_on_floor() else player.velocity.y - 20.0 * delta
+			player.move_and_slide()
 	else:
-		player.velocity.y = -0.1
-	player.move_and_slide()
+		player.velocity = Vector3.ZERO
+		if not player.is_on_floor():
+			player.velocity.y = -20.0 * delta
+		player.move_and_slide()
+	if movement_ring != null:
+		movement_ring.global_position = Vector3(player.global_position.x, 0.035, player.global_position.z)
+		movement_ring.scale = Vector3.ONE * (movement_remaining / TACTICAL_MOVE_RANGE)
+	_update_status()
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed and event.keycode == KEY_ESCAPE:
-		_return_to_editor()
-	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
-		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-	elif event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
-		_apply_look(event.relative)
+		if arrange_mode:
+			_set_arrange_mode(false)
+		else:
+			_return_to_editor()
+	elif event is InputEventMouseButton:
+		var mouse := event as InputEventMouseButton
+		if mouse.button_index == MOUSE_BUTTON_RIGHT:
+			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED if mouse.pressed else Input.MOUSE_MODE_VISIBLE
+		elif mouse.button_index == MOUSE_BUTTON_LEFT and mouse.pressed:
+			if arrange_mode:
+				_begin_object_drag(mouse.position)
+			else:
+				_issue_tactical_move(mouse.position)
+		elif mouse.button_index == MOUSE_BUTTON_LEFT and not mouse.pressed and dragging_object:
+			_finish_object_drag()
+	elif event is InputEventMouseMotion:
+		var motion := event as InputEventMouseMotion
+		if dragging_object:
+			_drag_selected_object(motion.position)
+		elif Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+			_apply_look(motion.relative)
 	elif event is InputEventScreenTouch:
 		var touch := event as InputEventScreenTouch
-		if touch.pressed and touch.position.x > get_viewport().get_visible_rect().size.x * 0.35:
-			look_touch_active = true
-			last_look_position = touch.position
-		elif not touch.pressed:
+		if touch.pressed:
+			if arrange_mode:
+				_begin_object_drag(touch.position)
+			elif touch.position.x > get_viewport().get_visible_rect().size.x * 0.62:
+				look_touch_active = true
+				last_look_position = touch.position
+			else:
+				_issue_tactical_move(touch.position)
+		else:
 			look_touch_active = false
-	elif event is InputEventScreenDrag and look_touch_active:
+			if dragging_object:
+				_finish_object_drag()
+	elif event is InputEventScreenDrag:
 		var drag := event as InputEventScreenDrag
-		_apply_look(drag.relative)
+		if dragging_object:
+			_drag_selected_object(drag.position)
+		elif look_touch_active:
+			_apply_look(drag.relative)
 
 func _apply_look(relative: Vector2) -> void:
 	yaw -= relative.x * LOOK_SENSITIVITY
-	pitch = clampf(pitch - relative.y * LOOK_SENSITIVITY, deg_to_rad(-78), deg_to_rad(78))
+	pitch = clampf(pitch - relative.y * LOOK_SENSITIVITY, deg_to_rad(-35), deg_to_rad(-5))
 	player.rotation.y = yaw
 	camera.rotation.x = pitch
 
@@ -785,28 +820,9 @@ func _build_interface() -> void:
 	layer.add_child(hint)
 	_build_touch_controls(layer)
 
-func _build_touch_controls(layer: CanvasLayer) -> void:
-	var pad := PanelContainer.new()
-	pad.anchor_left = 0.0
-	pad.anchor_top = 1.0
-	pad.anchor_right = 0.0
-	pad.anchor_bottom = 1.0
-	pad.offset_left = 18
-	pad.offset_top = -172
-	pad.offset_right = 174
-	pad.offset_bottom = -18
-	layer.add_child(pad)
-	var grid := GridContainer.new()
-	grid.columns = 3
-	pad.add_child(grid)
-	for label in ["", "↑", "", "←", "↓", "→"]:
-		var button := Button.new()
-		button.text = label
-		button.custom_minimum_size = Vector2(44, 42)
-		grid.add_child(button)
-		if label != "":
-			button.button_down.connect(_set_touch_direction.bind(label, true))
-			button.button_up.connect(_set_touch_direction.bind(label, false))
+func _build_touch_controls(_layer: CanvasLayer) -> void:
+	# Tactical movement is destination-based; the old free-movement D-pad is removed.
+	pass
 
 func _set_touch_direction(label: String, pressed: bool) -> void:
 	var delta := Vector2.ZERO
@@ -831,3 +847,130 @@ func _switch_floor(floor_id: String) -> void:
 func _return_to_editor() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	get_tree().change_scene_to_file("res://completed_v0_7/prototype.tscn")
+
+func _build_movement_ring() -> void:
+	var ring_mesh := ImmediateMesh.new()
+	var ring_material := _material(Color("#42d8a0"))
+	ring_mesh.surface_begin(Mesh.PRIMITIVE_LINE_STRIP, ring_material)
+	for i in range(65):
+		var angle := TAU * float(i) / 64.0
+		ring_mesh.surface_add_vertex(Vector3(cos(angle) * TACTICAL_MOVE_RANGE, 0.0, sin(angle) * TACTICAL_MOVE_RANGE))
+	ring_mesh.surface_end()
+	movement_ring = MeshInstance3D.new()
+	movement_ring.name = "TacticalMovementRange"
+	movement_ring.mesh = ring_mesh
+	add_child(movement_ring)
+
+func _screen_floor_point(screen_position: Vector2) -> Variant:
+	var origin := camera.project_ray_origin(screen_position)
+	var direction := camera.project_ray_normal(screen_position)
+	return Plane(Vector3.UP, 0.0).intersects_ray(origin, direction)
+
+func _issue_tactical_move(screen_position: Vector2) -> void:
+	if movement_remaining <= 0.05:
+		return
+	var point: Variant = _screen_floor_point(screen_position)
+	if point == null:
+		return
+	var destination: Vector3 = point
+	var distance := Vector2(destination.x - player.global_position.x, destination.z - player.global_position.z).length()
+	if distance < 0.15 or distance > movement_remaining + 0.02:
+		return
+	move_target = Vector3(destination.x, 0.0, destination.z)
+	movement_remaining = maxf(0.0, movement_remaining - distance)
+	moving_to_target = true
+
+func _begin_object_drag(screen_position: Vector2) -> void:
+	var origin := camera.project_ray_origin(screen_position)
+	var direction := camera.project_ray_normal(screen_position)
+	var query := PhysicsRayQueryParameters3D.create(origin, origin + direction * 100.0)
+	query.collision_mask = 2
+	var hit := get_world_3d().direct_space_state.intersect_ray(query)
+	if hit.is_empty():
+		return
+	var collider := hit.get("collider") as Node
+	if collider == null:
+		return
+	var candidate := collider.get_parent() as Node3D
+	if candidate == null or not candidate.has_meta("object_id"):
+		return
+	selected_object = candidate
+	dragging_object = true
+	_drag_selected_object(screen_position)
+
+func _drag_selected_object(screen_position: Vector2) -> void:
+	if not dragging_object or selected_object == null:
+		return
+	var point: Variant = _screen_floor_point(screen_position)
+	if point == null:
+		return
+	var destination: Vector3 = point
+	var room_id := String(selected_object.get_meta("room_id", ""))
+	var geometry := _load_json(PACKAGE + active_floor_id + "_geometry.json")
+	for room_variant in geometry.get("rooms", []):
+		if not room_variant is Dictionary:
+			continue
+		var room: Dictionary = room_variant
+		if String(room.get("id", "")) != room_id:
+			continue
+		var half_w := float(selected_object.get_meta("footprint_width", 0.3)) * 0.5
+		var half_d := float(selected_object.get_meta("footprint_depth", 0.3)) * 0.5
+		destination.x = clampf(destination.x, float(room.get("x", 0.0)) + half_w, float(room.get("x", 0.0)) + float(room.get("width", 1.0)) - half_w)
+		destination.z = clampf(destination.z, float(room.get("y", 0.0)) + half_d, float(room.get("y", 0.0)) + float(room.get("height", 1.0)) - half_d)
+		break
+	selected_object.global_position = Vector3(destination.x, 0.0, destination.z)
+
+func _finish_object_drag() -> void:
+	dragging_object = false
+
+func _rotate_selected_object() -> void:
+	if selected_object != null:
+		selected_object.rotation.y += deg_to_rad(90.0)
+
+func _set_arrange_mode(enabled: bool) -> void:
+	arrange_mode = enabled
+	moving_to_target = false
+	if movement_ring != null:
+		movement_ring.visible = not enabled
+	_update_status()
+
+func _layout_export_data() -> Dictionary:
+	var result := {"schema_version": 1, "floor_id": active_floor_id, "mode": "working_copy_not_finalized", "objects": []}
+	for node in object_nodes:
+		if not is_instance_valid(node):
+			continue
+		var position := node.global_position
+		result.objects.append({
+			"instance_id": String(node.get_meta("instance_id", node.name)),
+			"object_id": String(node.get_meta("object_id", "")),
+			"room_id": String(node.get_meta("room_id", "")),
+			"world_position": {"x": snappedf(position.x, 0.001), "y": snappedf(position.z, 0.001)},
+			"rotation_deg": snappedf(rad_to_deg(node.rotation.y), 0.1)
+		})
+	return result
+
+func _save_layout_working_copy() -> void:
+	var file := FileAccess.open("user://layout_working_" + active_floor_id + ".json", FileAccess.WRITE)
+	if file == null:
+		push_warning("Could not save layout working copy.")
+		return
+	file.store_string(JSON.stringify(_layout_export_data(), "\t"))
+	file.close()
+	if status_label != null:
+		status_label.text = "Working layout saved locally — not finalized"
+
+func _export_layout_json() -> void:
+	DisplayServer.clipboard_set(JSON.stringify(_layout_export_data(), "\t"))
+	if status_label != null:
+		status_label.text = "Layout JSON copied — paste it into ChatGPT for review"
+
+func _reset_movement() -> void:
+	movement_remaining = TACTICAL_MOVE_RANGE
+	moving_to_target = false
+	_update_status()
+
+func _update_status() -> void:
+	if status_label != null:
+		var mode := "ARRANGE" if arrange_mode else "TACTICAL"
+		status_label.text = mode + " • Movement " + str(snappedf(movement_remaining, 0.1)) + " / " + str(TACTICAL_MOVE_RANGE) + " units"
+
