@@ -408,12 +408,10 @@ func _build_furnishing(item: Dictionary, room: Dictionary, catalogue: Array) -> 
 	group.set_meta("object_id", object_id)
 	var display_name := String(record.get("name", record.get("display_name", object_id.replace("_", " ").capitalize())))
 	group.set_meta("display_name", display_name)
-	var fixed_keywords := ["wall", "headwall", "dispenser", "whiteboard", "mirror", "handset", "light", "sign", "curtain", "rail", "mounted", "fixed"]
-	var is_fixed := false
-	for keyword in fixed_keywords:
-		if kind.contains(keyword):
-			is_fixed = true
-			break
+	# The catalogue's placement_type is the authority: freestanding items
+	# can be picked up; mounted, built-in and architectural items stay fixed.
+	var placement_type := String(record.get("placement_type", "freestanding"))
+	var is_fixed := placement_type != "freestanding"
 	if not is_fixed:
 		var pick_body := StaticBody3D.new()
 		pick_body.name = "PickupCollision"
